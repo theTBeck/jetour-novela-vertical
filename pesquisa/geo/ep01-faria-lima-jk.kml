@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>JETOUR Ep01/Ep06 — Corredor Faria Lima × Av. JK (Itaim Bibi, SP)</name>
+    <description>Torres corporativas AAA verificadas (CBRE / ArchDaily / Wikimedia, 29 nov 2026). Abrir no Google Earth Pro ou Google My Maps.</description>
+
+    <Placemark>
+      <name>CANDIDATO 1 — Birmann 32 (B32) · 125 m · vidro controle solar</name>
+      <description>Av. Brig. Faria Lima, 3.732, Itaim Bibi. Pei Partnership, 2020/2021, 125 m, AAA / LEED Platinum, praça 8.000 m². CBRE: -23.5889959, -46.6821196.</description>
+      <Point>
+        <coordinates>-46.6821196,-23.5889959,125</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CANDIDATO 2 — São Paulo Corporate Towers · 29 andares · torres torcidas</name>
+      <description>Av. Pres. Juscelino Kubitschek, 1.909 (ao lado do Parque do Povo). Pelli Clarke Pelli + aflalo/gasperini. Duas torres de vidro 360°, 29 andares. CBRE: -23.5929513, -46.6877169.</description>
+      <Point>
+        <coordinates>-46.6877169,-23.5929513,120</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CANDIDATO 3 — Pátio Victor Malzoni · vidro azul + vão livre 44 m</name>
+      <description>Av. Brig. Faria Lima, 3.477, Itaim Bibi. Botti Rubin, 2012, sede Google/BTG, vão monumental sobre Casa Bandeirista. CBRE: -23.5864794, -46.6820784.</description>
+      <Point>
+        <coordinates>-46.6820784,-23.5864794,90</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CANDIDATO 4 — JK 1455 · heliponto 6 toneladas (rooftop asa-delta)</name>
+      <description>Av. Pres. Juscelino Kubitschek, 1.455, Itaim Bibi. AAA, 13 andares, heliponto homologado 6t. CBRE: -23.5911842, -46.6828086.</description>
+      <Point>
+        <coordinates>-46.6828086,-23.5911842,60</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CANDIDATO 5 — Miss Silvia Morizono · esquina Faria Lima × JK</name>
+      <description>Av. Brig. Faria Lima, 4.100, esquina exata com Av. JK. AAA (2017), 13 andares, lajes sem pilares internos. CBRE: -23.5921157, -46.6817577.</description>
+      <Point>
+        <coordinates>-46.6817577,-23.5921157,60</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>CANDIDATO 6 — Infinity Tower · 18 andares entre Faria Lima e JK</name>
+      <description>Rua Leopoldo Couto de Magalhães Júnior, 700, Itaim Bibi. 18 andares, pé-direito 3,20 m. CBRE: -23.5875247, -46.6796441.</description>
+      <Point>
+        <coordinates>-46.6796441,-23.5875247,75</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>COMPLEMENTO — Faria Lima 3500 (trapézio invertido em vidro)</name>
+      <description>Av. Brig. Faria Lima, 3.500. 6 andares AAA. SP Corporate: -23.567384, -46.685176.</description>
+      <Point>
+        <coordinates>-46.685176,-23.567384,30</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>COMPLEMENTO — Faria Lima Square 3600</name>
+      <description>Av. Brig. Faria Lima, 3.600. 11 andares AAA. CBRE: -23.588454, -46.6826388.</description>
+      <Point>
+        <coordinates>-46.6826388,-23.588454,50</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

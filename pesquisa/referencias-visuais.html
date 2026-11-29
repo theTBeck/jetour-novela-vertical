@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Referências Visuais e Pesquisa Avançada — Novela Vertical JETOUR · STUDIO PHOTON</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1a1814;
+      --muted: #5c564c;
+      --line: #d9d3c7;
+      --paper: #f6f3ec;
+      --card: #fffcf7;
+      --accent: #8c3a2f;
+      --tag-bg: #ede7db;
+    }
+    * { box-sizing: border-box; }
+    html { scrollbar-gutter: stable; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.55 Georgia, "Iowan Old Style", Palatino, serif;
+    }
+    header {
+      padding-block: 40px 24px;
+      padding-inline: 6vw;
+      border-block-end: 1px solid var(--line);
+    }
+    .kicker {
+      margin: 0;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font: 12px/1.4 system-ui, sans-serif;
+      color: var(--accent);
+    }
+    h1 {
+      margin-block: 10px 8px;
+      font-size: clamp(28px, 4vw, 40px);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0;
+      max-inline-size: 74ch;
+      color: var(--muted);
+      font: 15px/1.5 system-ui, sans-serif;
+    }
+    .back-link {
+      display: inline-block;
+      margin-block-start: 14px;
+      font: 13px/1.4 system-ui, sans-serif;
+      color: var(--accent);
+    }
+    main {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 40px;
+      max-inline-size: 1240px;
+      padding-block: 32px 80px;
+      padding-inline: 6vw;
+    }
+    nav {
+      position: sticky;
+      inset-block-start: 20px;
+      align-self: start;
+      font: 13px/1.45 system-ui, sans-serif;
+    }
+    nav ul { list-style: none; padding: 0; margin: 0; }
+    nav li { margin-block-end: 7px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--ink); text-decoration: underline; }
+    section { margin-block-end: 48px; }
+    h2 {
+      margin-block: 0 12px;
+      padding-block-end: 8px;
+      border-block-end: 1px solid var(--line);
+      font-size: 25px;
+      font-weight: 500;
+    }
+    h3 {
+      margin-block: 22px 10px;
+      font-size: 17px;
+      font-weight: 600;
+      font-family: system-ui, sans-serif;
+    }
+    p, li { margin-block: 0 10px; }
+    ul { padding-inline-start: 1.25em; }
+    a { color: var(--accent); }
+    code { font: 0.9em ui-monospace, Consolas, monospace; }
+    .nota {
+      background: var(--card);
+      border-inline-start: 3px solid var(--accent);
+      padding-block: 12px;
+      padding-inline: 16px;
+      margin-block: 14px;
+      font: 14px/1.5 system-ui, sans-serif;
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-block: 8px 14px;
+    }
+    .tag {
+      background: var(--tag-bg);
+      color: var(--ink);
+      padding-block: 3px;
+      padding-inline: 9px;
+      font: 12px/1.4 system-ui, sans-serif;
+    }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+      margin-block: 14px 20px;
+    }
+    .card {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+    .card img {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-block-end: 1px solid var(--line);
+    }
+    .card.portrait img {
+      aspect-ratio: 4 / 5;
+      object-fit: contain;
+      background: #efeae0;
+    }
+    .card figcaption {
+      padding: 12px;
+      font: 13px/1.45 system-ui, sans-serif;
+      color: var(--ink);
+    }
+    .card .meta {
+      display: block;
+      margin-block-start: 6px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    details {
+      margin-block: 12px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 10px 14px;
+      font: 14px/1.5 system-ui, sans-serif;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      font: 14px/1.45 system-ui, sans-serif;
+      margin-block: 12px;
+    }
+    th, td {
+      text-align: start;
+      vertical-align: top;
+      border-block-end: 1px solid var(--line);
+      padding-block: 8px;
+      padding-inline-end: 12px;
+    }
+    @media (max-width: 860px) {
+      main { grid-template-columns: 1fr; }
+      nav { position: static; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="kicker">STUDIO PHOTON · Pesquisa Avançada · Fontes Verídicas · 28 de novembro de 2026</p>
+    <h1>Painel de Referências — Novela Vertical JETOUR</h1>
+    <p class="lead">Compilação de referências reais (textos, obras literárias, cinema, direção de fotografia, 13 imagens de acervo público e 14 vídeos do YouTube) cruzadas com a escaleta de 6 episódios. Nenhuma imagem foi gerada por IA; onde faltou fonte primária, a lacuna está declarada.</p>
+    <a class="back-link" href="../documento-mestre.html">← Voltar ao Documento Mestre</a>
+  </header>
+
+  <main>
+    <nav aria-label="Navegação por eixo e episódio">
+      <ul>
+        <li><a href="#guy-ritchie">1. Guy Ritchie (Câmera &amp; Ritmo)</a></li>
+        <li><a href="#ep01">2. Ep01 · São Paulo, Monstro &amp; Herói</a></li>
+        <li><a href="#ep02">3. Ep02 · Portal, Alice &amp; Mata Atlântica</a></li>
+        <li><a href="#ep03-04">4. Ep03–04 · Cratera, T-Rex &amp; G700</a></li>
+        <li><a href="#ep05">5. Ep05 · Contraluz, Velas &amp; Voal</a></li>
+        <li><a href="#ep06">6. Ep06 · São Paulo Solar</a></li>
+        <li><a href="#lacunas">7. Conflitos e Lacunas</a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <section id="guy-ritchie">
+        <h2>1. Estética Guy Ritchie — Speed Ramps, Alta Taxa de Quadros e Multicâmera</h2>
+        <div class="tag-row">
+          <span class="tag">Ep01 · Combate ao monstro</span>
+          <span class="tag">Ep02 · Transição do portal</span>
+          <span class="tag">Ep03–04 · Cratera e perseguição dos dinossauros</span>
+        </div>
+        <p>As fontes técnicas lidas documentam exatamente a gramática pedida pelo Mestre:</p>
+        <ul>
+          <li><strong>Speed ramping com alta taxa de quadros (<cite>overcranking</cite>):</strong> em <cite>Snatch</cite> (2000), a produção filmou impactos a <strong>800 fps</strong>; em <cite>Sherlock Holmes</cite> (2009), o DP Philippe Rousselot usou a câmera <strong>Phantom HD</strong> acima de <strong>1.000 fps</strong> (exigindo 10× a 12× mais luz); em <cite>Sherlock Holmes: A Game of Shadows</cite> (2011), a queda na cachoeira usou <strong>Phantom HD Gold a 432 fps</strong> — múltiplo exato de 24 fps, permitindo desacelerar 19× ou pular quadros para tempo real exato na curva de rampa. Em <cite>King Arthur: Legend of the Sword</cite> (2017), o DP John Mathieson operou a <strong>Phantom Flex 4K</strong> entre <strong>15 e 1.000 fps</strong>.</li>
+          <li><strong>Multicâmera lado a lado na floresta:</strong> na cena de fuga pela floresta de <cite>Sherlock Holmes: A Game of Shadows</cite>, a equipe montou <strong>duas câmeras Phantom lado a lado</strong> — uma com lente grande-angular e outra com teleobjetiva — permitindo ao montador James Herbert "entrar e sair" (<em>punch in and out</em>) da ação com cortes bruscos e precisos.</li>
+          <li><strong>SnorriCam e retenção de contexto:</strong> câmera presa ao torso do ator mantém o rosto fixo enquanto o fundo gira em desfoque (choque/dissociação para o burnout do Ep01 e a travessia do portal no Ep02), somada a <em>close-ups</em> descontextualizados que abrem bruscamente para o quadro amplo.</li>
+        </ul>
+
+        <h3>Vídeos de referência verificados (Guy Ritchie)</h3>
+        <div class="media-grid">
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=RlPwCeRcL0o" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-guy-ritchie-style.jpg" width="480" height="360" fetchpriority="high" alt="Thumbnail do vídeo How Guy Ritchie Shoots a Film at 3 Budget Levels">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=RlPwCeRcL0o" target="_blank" rel="noopener">How Guy Ritchie Shoots a Film at 3 Budget Levels</a>
+              <span class="meta">YouTube · In Depth Cine · Speed ramp, SnorriCam, Photosonics 800 fps, lentes grandes-angulares.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=b4O9vZ8O4yE" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-guy-ritchie-sherlock.jpg" width="480" height="360" fetchpriority="high" alt="Thumbnail do vídeo Guy Ritchie on directing Sherlock Holmes: A Game of Shadows action scenes">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=b4O9vZ8O4yE" target="_blank" rel="noopener">Guy Ritchie on directing Sherlock Holmes: Game of Shadows action scenes</a>
+              <span class="meta">YouTube · Cinemax · Direção de ação com câmeras Phantom e ritmo de corte.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <details>
+          <summary>Fontes técnicas primárias deste eixo</summary>
+          <ul>
+            <li>Ian Failes, <cite>A Game of Shadows: more to the mystery</cite>, fxguide, 26 jan. 2012 — <a href="https://www.fxguide.com/fxfeatured/a-game-of-shadows-more-to-the-mystery/" target="_blank" rel="noopener">fxguide.com</a></li>
+            <li>Patrick Kevin Day, <cite>Throwing punches with 'Sherlock Holmes'</cite>, Los Angeles Times, 7 jan. 2010 — <a href="https://www.latimes.com/archives/la-xpm-2010-jan-07-la-et-scene7-2010jan07-story.html" target="_blank" rel="noopener">latimes.com</a></li>
+            <li>John Horn, <cite>Here's a clue</cite>, Los Angeles Times, 8 dez. 2011 — <a href="https://www.latimes.com/archives/la-xpm-2011-dec-08-la-et-guy-ritchie-20111208-story.html" target="_blank" rel="noopener">latimes.com</a></li>
+            <li><cite>British Cinematographer</cite>, Issue 83 (2017), entrevista com John Mathieson BSC sobre <cite>King Arthur</cite> — <a href="https://issuu.com/open-box/docs/bc83" target="_blank" rel="noopener">issuu.com</a></li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="ep01">
+        <h2>2. Episódio 01 — São Paulo Soturna, Burnout, Asa-Delta, Tokusatsu e Pose de Herói (DC/Marvel)</h2>
+        <p><strong>Da escaleta:</strong> Magaiver no escritório em burnout, elevador até o terraço ("T"), parapeito, fuga de asa-delta, aterrissagem quase em pose de super-herói diante do G700, monstro no estilo das criaturas de Jaspion destruindo a cidade, perseguição e portal por comando de voz. Observação da escaleta: <em>luz de São Paulo mais soturna</em>.</p>
+        <ul>
+          <li><strong>Burnout corporativo:</strong> linhagem visual de <cite>Office Space</cite> (1999), <cite>The Matrix</cite> (1999) e <cite>Fight Club</cite> (1999) — luz fluorescente esverdeada/cinza e claustrofobia de cubículos e elevador.</li>
+          <li><strong>Tokusatsu (Jaspion / Super Sentai / Power Rangers):</strong> <strong>Eiji Tsuburaya</strong> (<cite>Godzilla</cite>, 1954) fundou a <em>suitmation</em> (traje prático + miniaturas em alta taxa de quadros para gerar peso físico). <strong>Katsushi Murakami</strong> (Toei/Bandai) desenhou <em>Leopardon</em> (1978, matriz dos robôs gigantes de <cite>Super Sentai</cite> e <cite>Power Rangers</cite>) e a linha <cite>Metal Hero</cite> (<cite>Gavan</cite>, <cite>Sharivan</cite>, <cite>Shaider</cite>, <cite>Kyojuu Tokusou Juspion</cite>, 1985).</li>
+          <li><strong>Ponte Japão → DC / Marvel (pose de aterrissagem):</strong> a pose de três apoios (<em>three-point landing</em> / <em>santen chakuchi</em>) nasce na cultura visual japonesa de <em>tokusatsu</em> e anime (ex.: <cite>Daicon IV</cite>, 1983) e consolida-se em Marvel/DC modernos (<cite>Spider-Man</cite> de Sam Raimi, <cite>Iron Man</cite>, <cite>Black Panther</cite>) com ângulo baixo, grande-angular e <em>slow-motion</em> no impacto.</li>
+        </ul>
+
+        <h3>Imagens e vídeos de referência (Ep01)</h3>
+        <div class="media-grid">
+          <figure class="card">
+            <img src="referencias-visuais/ep01-saopaulo-soturna.jpg" width="960" height="639" loading="lazy" alt="Horizonte noturno e denso de São Paulo visto de terraço próximo à Rua Frei Caneca">
+            <figcaption>
+              São Paulo — horizonte urbano denso/soturno (ref. terraço Ep01)
+              <span class="meta">Autor: Thomas Hobbs · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Sao_Paulo_Skyline_at_night.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep01-asadelta.jpg" width="960" height="720" loading="lazy" alt="Asa-delta em lançamento e voo no Brasil">
+            <figcaption>
+              Asa-delta em lançamento no Brasil (ref. escape do terraço Ep01)
+              <span class="meta">Autor: Jordan Fischer · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Hang_gliding_Brasil.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=lYKkI9bvU_k" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-tokusatsu-museum.jpg" width="480" height="360" loading="lazy" alt="Thumbnail NHK Fascinating Tokusatsu Museum">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=lYKkI9bvU_k" target="_blank" rel="noopener">NHK — Fascinating Tokusatsu Museum (Shinji Higuchi)</a>
+              <span class="meta">YouTube · Miniaturas urbanas ao ar livre e construção prática de monstros.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=Y6DpThbccQU" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-super-sentai.jpg" width="480" height="360" loading="lazy" alt="Thumbnail The Story of The First Super Sentai">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=Y6DpThbccQU" target="_blank" rel="noopener">The Story of The First Super Sentai → Power Rangers</a>
+              <span class="meta">YouTube · Como a filmagem japonesa de trajes e monstros originou Power Rangers.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=bzUsuG3F-Eg" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-superhero-landing.jpg" width="480" height="360" loading="lazy" alt="Thumbnail The Origins of The Super Hero Landing">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=bzUsuG3F-Eg" target="_blank" rel="noopener">The Origins of The Super Hero Landing (Tokusatsu → Marvel/DC)</a>
+              <span class="meta">YouTube · Origem da pose de 3 pontos na aterrissagem de super-heróis.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=N--CCsEdoRQ" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-burnout-office.jpg" width="480" height="360" loading="lazy" alt="Thumbnail Office Movies and Corporate Rebellion">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=N--CCsEdoRQ" target="_blank" rel="noopener">Office Movies and Corporate Rebellion (1999)</a>
+              <span class="meta">YouTube · Estética do burnout em Office Space, The Matrix e Fight Club.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="ep02">
+        <h2>3. Episódio 02 — Portal, Alice no País das Maravilhas, Mata Atlântica e a Capivara Guia</h2>
+        <p><strong>Da escaleta:</strong> Mata Atlântica com onça lambendo as patas, tucano na copa e macaco-prego nos galhos; portal abre, carro cai na trilha irregular (suspensão e freios), correnteza e barro; no banco do copiloto surge a <strong>capivara de chapéu panamá e óculos de grau</strong>; Magaiver cita <cite>Alice no País das Maravilhas</cite> e ouve que está no <em>Mundo Fantástico da Jetour</em>.</p>
+        <ul>
+          <li><strong>Alice no País das Maravilhas (Lewis Carroll, 1865) + Sir John Tenniel:</strong> as xilogravuras originais em domínio público estabelecem o arquétipo do portal, da distorção de escala e do guia animal vestido e pontual (Coelho Branco / Gato de Cheshire), transposto aqui para a fauna brasileira.</li>
+          <li><strong>Estratificação da Mata Atlântica (Relatório 01):</strong> dossel (tucano na luz), transição vertical por cipós (macaco-prego) e sub-bosque/serapilheira em penumbra úmida (onça-pintada). Nenhum parque foi escolhido.</li>
+        </ul>
+
+        <h3>Imagens de referência verificadas (Domínio Público &amp; Wikimedia Commons · Ep02)</h3>
+        <div class="media-grid">
+          <figure class="card portrait">
+            <img src="referencias-visuais/ep02-alice-tenniel-coelho.jpg" width="789" height="1207" loading="lazy" alt="Ilustração original de John Tenniel (1865) do Coelho Branco com colete e relógio">
+            <figcaption>
+              <cite>Alice's Adventures in Wonderland</cite> (1865) — Coelho Branco
+              <span class="meta">Sir John Tenniel · Domínio público · <a href="https://commons.wikimedia.org/wiki/File:Alice_par_John_Tenniel_02.png" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card portrait">
+            <img src="referencias-visuais/ep02-alice-tenniel-cheshire.jpg" width="854" height="1280" loading="lazy" alt="Ilustração original de John Tenniel (1865) de Alice observando o Gato de Cheshire na árvore">
+            <figcaption>
+              <cite>Alice's Adventures in Wonderland</cite> (1865) — Gato de Cheshire
+              <span class="meta">Sir John Tenniel · Domínio público · <a href="https://commons.wikimedia.org/wiki/File:Alice_in_Wonderland_with_Cheshire_Cat.png" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep02-mata-atlantica.jpg" width="960" height="720" loading="lazy" alt="Floresta densa da Mata Atlântica na Serra do Mar paulista">
+            <figcaption>
+              Mata Atlântica — dossel e relevo úmido
+              <span class="meta">Autor: mauro halpern · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Mata_atlantica_Paulista,_com_vista_da_Serra_do_Mar.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep02-capivara.jpg" width="960" height="641" loading="lazy" alt="Capivara Hydrochoerus hydrochaeris em área protegida de São Paulo">
+            <figcaption>
+              Capivara (<cite>Hydrochoerus hydrochaeris</cite>) — base anatômica do guia
+              <span class="meta">Autor: Clodomiro Esteves Junior · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Capivara(Hydrochoerus_hydrochaeris).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep02-onca-pintada.jpg" width="960" height="640" loading="lazy" alt="Onça-pintada Panthera onca no Brasil">
+            <figcaption>
+              Onça-pintada (<cite>Panthera onca</cite>) — estrato inferior / sub-bosque
+              <span class="meta">Autor: Charles J. Sharp · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Rio_Negro_2.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep02-tucano.jpg" width="960" height="640" loading="lazy" alt="Tucano-toco Ramphastos toco no Brasil">
+            <figcaption>
+              Tucano (<cite>Ramphastos toco</cite>) — dossel iluminado
+              <span class="meta">Autor: Giles Laurent · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep02-macaco-prego.jpg" width="960" height="640" loading="lazy" alt="Macaco-prego Sapajus nigritus em fragmento de Mata Atlântica">
+            <figcaption>
+              Macaco-prego (<cite>Sapajus nigritus</cite>) — trânsito entre copa e sub-bosque
+              <span class="meta">Autor: Miguelrangeljr · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Black_robust_capuchin_monkey_13.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="ep03-04">
+        <h2>4. Episódios 03 e 04 — Jornada do Herói, Cratera, T-Rex no Retrovisor e Travessia do Jetour G700</h2>
+        <p><strong>Da escaleta:</strong> Jornada do herói anunciada pela capivara, que some como num passe de mágica; terra abre em cratera com labaredas; salto pela rampa sobre a cratera; fuga em descampado com dinossauros; <strong>Tiranossauro Rex visto no retrovisor</strong>; painel indica 90 cm / 40 min; G700 entra no lago rumo ao casebre na colina.</p>
+        <ul>
+          <li><strong>Jornada do Herói (Joseph Campbell, <cite>The Hero with a Thousand Faces</cite>, 1949):</strong> Mundo Comum soturno (Ep01) → Travessia do Limiar e Mentor (Ep02–03) → Caminho das Provações (Ep03–04) → Recompensa no Refúgio (Ep05) → Retorno Transformado (Ep06).</li>
+          <li><strong>T-Rex no retrovisor (<cite>Jurassic Park</cite>, Steven Spielberg, 1993):</strong> cena do Jeep Wrangler usando a ótica convexa do espelho lateral (<em>"Objects in mirror are closer than they appear"</em>) para gerar pânico claustrofóbico — ponto exato para combinar com <em>speed ramps</em> e multicâmera de Guy Ritchie.</li>
+          <li><strong>Jetour G700 na água (fatos documentados):</strong> profundidade de vau oficial de <strong>900 mm</strong> (brochura Jetour UAE e vídeo oficial Jetour UAE) e travessia real do <strong>Rio Yangtze</strong> em 16 out. 2025 (1.480 m totais / 1,2 km flutuando em 22 min contra corrente de 5–10 km/h, giroscópio 6 eixos).</li>
+        </ul>
+
+        <h3>Imagens e vídeos de referência (Ep03–04)</h3>
+        <div class="media-grid">
+          <figure class="card">
+            <img src="referencias-visuais/ep03-cratera-lava.jpg" width="960" height="720" loading="lazy" alt="Lava incandescente pahoehoe em fissura no vulcão Kilauea">
+            <figcaption>
+              Lava incandescente em solo — textura de fogo e cratera (Ep03–04)
+              <span class="meta">Autor: Rufiyaa · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Pahoehoe_lava_forming_ropy_lava.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <img src="referencias-visuais/ep04-trex.jpg" width="960" height="640" loading="lazy" alt="Esqueleto real de Tyrannosaurus rex Sue no Field Museum de Chicago">
+            <figcaption>
+              <cite>Tyrannosaurus rex</cite> ("Sue", Field Museum) — referência anatômica e de escala
+              <span class="meta">Autor: Jorge Jaramillo · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:SUE-T-REX-FMNH-PR-2081-By-JJxFile.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=XCATugV0UWM" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-jurassic-park-trex.jpg" width="480" height="360" loading="lazy" alt="Thumbnail Jurassic Park Must Go Faster T-Rex Jeep Chase">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=XCATugV0UWM" target="_blank" rel="noopener">Jurassic Park (1993) — "Must Go Faster" (Canal Oficial)</a>
+              <span class="meta">YouTube · Perseguição do T-Rex ao Jeep e enquadramento no retrovisor.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=JHrUV4sZ4yk" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-jetour-g700-wading.jpg" width="480" height="360" loading="lazy" alt="Thumbnail Jetour G700 900 mm water wading capability">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=JHrUV4sZ4yk" target="_blank" rel="noopener">Jetour UAE Oficial — G700 900 mm water wading capability</a>
+              <span class="meta">YouTube · Vídeo oficial do fabricante demonstrando travessia em água.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=GPrHB5Em_oE" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-jetour-g700-yangtze.jpg" width="480" height="360" loading="lazy" alt="Thumbnail New China TV Chery Jetour G700 crossing Yangtze River">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=GPrHB5Em_oE" target="_blank" rel="noopener">New China TV — Travessia real do Rio Yangtze (16 out. 2025)</a>
+              <span class="meta">YouTube · Registro documental do G700 cruzando o rio em Wuhu.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=gRNvUPCETw4" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-g700-yangtze-full.jpg" width="480" height="360" loading="lazy" alt="Thumbnail vídeo completo da travessia do Jetour Zongheng G700 no Yangtze">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=gRNvUPCETw4" target="_blank" rel="noopener">Jetour Zongheng G700 atravessando o Rio Yangtze (vídeo longo)</a>
+              <span class="meta">YouTube · Referência de comportamento na água, exterior e estabilidade.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="ep05">
+        <h2>5. Episódio 05 — Casebre na Colina: Chiaroscuro à Luz de Velas, Contraluz e Voal</h2>
+        <p><strong>Da escaleta:</strong> Casebre no alto da colina, mesa farta, corredores, ambiente cercado por cortinas estilo voal, velas e flores, silhuetas em contraluz.</p>
+        <ul>
+          <li><strong>Referência máxima de luz de velas:</strong> Stanley Kubrick e John Alcott em <cite>Barry Lyndon</cite> (1975), com lente Carl Zeiss Planar 50 mm f/0.7 (NASA) e velas de cera de abelha de pavio duplo (~1.800K–2.000K), criando queda rápida de luz (<em>falloff</em>) e estética pictórica.</li>
+          <li><strong>Técnica contemporânea motivada:</strong> DPs como Gavin Finney (<cite>Wolf Hall</cite>) e Claudio Miranda (<cite>Life of Pi</cite>) combinam chamas práticas com LEDs compactos com gelatina CTO âmbar e efeito trêmulo (<em>flicker</em>) na mesma direção das velas, suavizados por tecido translúcido (voal) em contraluz.</li>
+        </ul>
+
+        <h3>Imagens e vídeos de referência (Ep05)</h3>
+        <div class="media-grid">
+          <figure class="card">
+            <img src="referencias-visuais/ep05-velas-contraluz.jpg" width="960" height="640" loading="lazy" alt="Velas acesas irradiando luz âmbar quente em ambiente escuro">
+            <figcaption>
+              Iluminação quente à luz de velas (1.800K–2.000K) com <em>falloff</em> rápido
+              <span class="meta">Autor: PattayaPatrol · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:DFC_6190_Warm_candlelight_glowing_softly_inside_glass_holders_casting_a_cozy_peaceful_ambiance.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=WOLZMr52Wcc" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-barry-lyndon-velas.jpg" width="480" height="360" loading="lazy" alt="Thumbnail How Kubrick Achieved the Beautiful Cinematography of Barry Lyndon">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=WOLZMr52Wcc" target="_blank" rel="noopener">How Kubrick Achieved the Cinematography of Barry Lyndon</a>
+              <span class="meta">YouTube · Luz de velas real, difusão por janela/papel e Zeiss f/0.7.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=zOZ2rtxMDGo" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-wolf-hall-velas.jpg" width="480" height="360" loading="lazy" alt="Thumbnail Cooke Optics TV Gavin Finney on Wolf Hall Candlelight Secrets">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=zOZ2rtxMDGo" target="_blank" rel="noopener">Cooke Optics TV — Gavin Finney on Wolf Hall (Candlelight Secrets)</a>
+              <span class="meta">YouTube · Direção de fotografia contemporânea à luz de velas.</span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=fn2dBc02c5I" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-claudio-miranda-luz.jpg" width="480" height="360" loading="lazy" alt="Thumbnail Claudio Miranda sobre iluminação noturna orgânica">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=fn2dBc02c5I" target="_blank" rel="noopener">Claudio Miranda — Lentes e luz orgânica em ambientes noturnos</a>
+              <span class="meta">YouTube · Controle de sombras e temperatura quente em interiores.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="ep06">
+        <h2>6. Episódio 06 — Retorno Transformado: São Paulo sob Luz Solar Aberta</h2>
+        <p><strong>Da escaleta:</strong> Despertador toca, Magaiver abre a janela e vê São Paulo com luz solar, pega o G700 na garagem, atravessa a cidade com música <em>upbeat</em> e apresenta o benefício do G700 aos sócios.</p>
+        <p><strong>Contraste fotográfico (Ep01 × Ep06):</strong> em vez do cinza fluorescente e do céu pesado da abertura, a fotografia do amanhecer/sol baixo em São Paulo usa raios rasantes sobre concreto e vidro (Avenida Paulista / arquitetura modernista) para criar volume, calor e alívio imediato.</p>
+
+        <h3>Imagens e vídeos de referência (Ep06)</h3>
+        <div class="media-grid">
+          <figure class="card">
+            <img src="referencias-visuais/ep06-saopaulo-solar.jpg" width="960" height="638" loading="lazy" alt="Avenida Paulista em São Paulo banhada por luz solar dourada">
+            <figcaption>
+              Avenida Paulista sob luz solar rasante — contraste direto com o Ep01
+              <span class="meta">Autor: Wilfredor · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Avenida_Paulista_Sunset.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <figure class="card">
+            <a href="https://www.youtube.com/watch?v=dTkiIiwvL5s" target="_blank" rel="noopener">
+              <img src="referencias-visuais/yt-luz-urbana-manha.jpg" width="480" height="360" loading="lazy" alt="Thumbnail vídeo sobre luz natural matutina em fotografia urbana">
+            </a>
+            <figcaption>
+              <a href="https://www.youtube.com/watch?v=dTkiIiwvL5s" target="_blank" rel="noopener">Luz natural matutina e narrativa visual urbana</a>
+              <span class="meta">YouTube · Uso de luz solar baixa para transformar geometria de concreto.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="lacunas">
+        <h2>7. Conflitos de Fonte e Lacunas Declaradas (Fontes Verídicas)</h2>
+        <div class="nota">
+          <strong>Regra de rigor:</strong> nenhuma especificação abaixo foi inventada. Onde duas fontes divergem, ambas aparecem; onde não há prova documental, a lacuna permanece aberta para decisão criativa ou leitura do material oficial do cliente.
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Tema</th>
+              <th>Estado comprovado / Conflito</th>
+              <th>Lacuna aberta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Potência do Jetour G700</td>
+              <td>Conflito entre fontes: Relatório 01 + Auto Industria citam <strong>904 PS / 665 kW e 1.135 Nm</strong>; CarNewsChina (out. 2025) cita <strong>560 kW / 751–761 hp e 795 Nm</strong>.</td>
+              <td>formato de documento portátil (PDF) oficial <cite>G700_DOMINE_O_CAOS</cite> (62 MB no Drive) ainda não foi lido para cravar a versão exata da campanha no Brasil.</td>
+            </tr>
+            <tr>
+              <td>Salto sobre cratera em chamas (Ep03–04)</td>
+              <td>Nenhuma demonstração real do G700 saltando cratera com fogo existe em fontes automotivas.</td>
+              <td>É efeito puramente narrativo/CGI — não apresentar como teste real do fabricante.</td>
+            </tr>
+            <tr>
+              <td>Whip pan de Guy Ritchie</td>
+              <td>Técnica citada em análises gerais; Phantom 432/1.000 fps e dual-Phantom estão comprovados em fontes técnicas.</td>
+              <td>Sem manual com parâmetros angulares exatos de <em>whip pan</em> nos filmes de Ritchie.</td>
+            </tr>
+            <tr>
+              <td>Voal + velas em contraluz (Ep05)</td>
+              <td>Luz de velas (1.800K–2.000K) e difusão com tecido estão documentadas separadamente.</td>
+              <td>Teste de translucidez do voal com chama real fica a cargo da direção de fotografia.</td>
+            </tr>
+            <tr>
+              <td>Design final do monstro e personagens</td>
+              <td>Referências de estilo (Tsuburaya, Murakami, Jaspion, Super Sentai, DC/Marvel, Tenniel) estão mapeadas.</td>
+              <td>Aparência final de Magaiver, do monstro, da capivara e da mulher do Ep05 não existe na escaleta; aguarda ordem do Mestre para abertura das fichas visuais.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p><strong>Relatórios completos no disco:</strong> <code>pesquisa/deep-research-01.json</code> · <code>pesquisa/deep-research-02-referencias.json</code> · <code>pesquisa/deep-research-02-referencias.md</code> · <code>pesquisa/referencias-visuais/manifesto-referencias.json</code>.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

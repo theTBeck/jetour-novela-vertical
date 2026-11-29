@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>JETOUR Ep05 — Casebre estilo Sul da Sicília na montanha</name>
+    <description>Referência geográfica de vilarejos sicilianos de pedra em encosta (Savoca e Forza d'Agrò) para adaptação do casebre na montanha. Verificado 29 nov 2026.</description>
+
+    <Placemark>
+      <name>Savoca (330 m) — basalto, pedra e telhas sicilianas</name>
+      <description>Fonte: Wikipedia / I Borghi più Belli d'Italia. Coords: 37.95583, 15.33944.</description>
+      <Point>
+        <coordinates>15.33944,37.95583,330</coordinates>
+      </Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Forza d'Agrò (420 m) — crista de montanha, arcos e vista Etna</name>
+      <description>Fonte: Wikipedia / Sicily Day by Day. Coords: 37.917, 15.333.</description>
+      <Point>
+        <coordinates>15.333,37.917,420</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

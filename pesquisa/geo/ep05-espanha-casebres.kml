@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Ep05 — Casebres de pedra na montanha (Espanha)</name>
+    <description>STUDIO PHOTON · Novelas verticais JETOUR · complementar Sicília</description>
+    <Placemark>
+      <name>Fornalutx · Serra de Tramuntana (Mallorca)</name>
+      <description>Pedra aparente + venezianas verdes · 39.783, 2.733</description>
+      <Point><coordinates>2.733,39.783,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Deià · Serra de Tramuntana (Mallorca)</name>
+      <description>Casa de pedra em terraço · 39.750, 2.650</description>
+      <Point><coordinates>2.650,39.750,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Valldemossa · Serra de Tramuntana (Mallorca · 499 m)</name>
+      <description>Vale montanhoso · 39.7116778, 2.6225806</description>
+      <Point><coordinates>2.6225806,39.7116778,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Capileira · Las Alpujarras / Sierra Nevada (1.436 m)</name>
+      <description>Vilarejo escalonado · 36.950, -3.350</description>
+      <Point><coordinates>-3.350,36.950,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Pampaneira · Las Alpujarras / Sierra Nevada (1.060 m)</name>
+      <description>Barranco de Poqueira · 36.933, -3.350</description>
+      <Point><coordinates>-3.350,36.933,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

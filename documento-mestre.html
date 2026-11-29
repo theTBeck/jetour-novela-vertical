@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documento mestre — Novelas verticais JETOUR · STUDIO PHOTON</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <style>
+    :root {
+      --ink: #1a1814;
+      --muted: #5c564c;
+      --line: #d9d3c7;
+      --paper: #f6f3ec;
+      --card: #fffcf7;
+      --accent: #8c3a2f;
+    }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Iowan Old Style", Palatino, "Times New Roman", serif;
+      font-size: 1.03rem;
+      line-height: 1.5;
+    }
+    .site-top {
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 1030;
+    }
+    .brand-kicker {
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font: 0.7rem/1.3 system-ui, sans-serif;
+      color: var(--accent);
+      margin: 0;
+    }
+    .navbar-brand {
+      font-family: Georgia, serif;
+      font-weight: 500;
+      color: var(--ink) !important;
+      letter-spacing: -0.02em;
+    }
+    .navbar .nav-link {
+      font: 0.78rem/1.2 system-ui, sans-serif;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .navbar .nav-link:hover,
+    .navbar .nav-link:focus,
+    .navbar .nav-link[aria-current="true"] {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .mega-menu {
+      width: min(980px, 96vw);
+      padding: 1.25rem 1.5rem;
+      border: 1px solid var(--line);
+      background: var(--card);
+      box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
+    }
+    .mega-menu .mega-title {
+      font: 0.7rem/1.2 system-ui, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .mega-menu a {
+      font: 0.88rem/1.35 system-ui, sans-serif;
+      color: var(--ink);
+      text-decoration: none;
+      display: block;
+      padding: 0.2rem 0;
+    }
+    .mega-menu a:hover,
+    .mega-menu a:focus {
+      color: var(--accent);
+    }
+    .mega-menu .muted {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    main {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 5rem;
+    }
+    section {
+      margin-bottom: 3.75rem;
+      scroll-margin-top: 5.5rem;
+    }
+    article[id] {
+      margin-bottom: 2.75rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 5.5rem;
+    }
+    article[id]:last-of-type {
+      border-bottom: 0;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      margin: 0.35rem 0 0.75rem;
+    }
+    h2 {
+      font-size: 1.6rem;
+      font-weight: 500;
+      margin-bottom: 0.6rem;
+    }
+    h3 {
+      font-size: 1.12rem;
+      font-weight: 500;
+      margin: 1rem 0 0.45rem;
+    }
+    h4 {
+      font: 0.75rem/1.2 system-ui, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin: 1.25rem 0 0.55rem;
+    }
+    .lead-short {
+      max-width: 48rem;
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 1rem;
+    }
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 0.85rem;
+    }
+    .ref-grid.wide {
+      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    }
+    .ref-card {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .ref-card a {
+      display: block;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #e7e1d5;
+    }
+    .ref-card a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .ref-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .ref-card a:hover img,
+    .ref-card a:focus img {
+      transform: scale(1.04);
+    }
+    .ref-card figcaption {
+      font: 0.74rem/1.35 system-ui, sans-serif;
+      color: var(--muted);
+      padding: 0.48rem 0.58rem 0.58rem;
+    }
+    .ref-card figcaption strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .loc-card {
+      margin: 0;
+      padding: 0;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: inherit;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+    }
+    .loc-card img {
+      width: 100%;
+      height: 168px;
+      object-fit: cover;
+      display: block;
+      background: #e7e1d5;
+    }
+    .loc-card span {
+      font: 0.74rem/1.35 system-ui, sans-serif;
+      color: var(--muted);
+      padding: 0.48rem 0.58rem 0.58rem;
+    }
+    .loc-card strong {
+      display: block;
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .loc-card:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    dialog.loc-gallery {
+      width: min(920px, calc(100vw - 1.5rem));
+      max-height: min(90vh, 920px);
+      margin: auto;
+      padding: 0;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+    }
+    dialog.loc-gallery[open] {
+      display: flex;
+      flex-direction: column;
+    }
+    dialog.loc-gallery:modal,
+    .loc-photos {
+      overscroll-behavior: contain;
+    }
+    dialog.loc-gallery::backdrop {
+      background: rgba(26, 24, 20, 0.62);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .loc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--line);
+      background: var(--card);
+    }
+    .loc-head h1 {
+      font-size: 1.15rem;
+      margin: 0;
+    }
+    .loc-head button {
+      font: 0.8rem system-ui, sans-serif;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0.35rem 0.7rem;
+    }
+    .loc-photos {
+      overflow: auto;
+      padding: 0.75rem 0.9rem 1rem;
+    }
+    .loc-photos img {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: #e7e1d5;
+    }
+    .loc-photos figcaption {
+      font: 0.74rem/1.35 system-ui, sans-serif;
+      color: var(--muted);
+      margin: 0.35rem 0 0.95rem;
+    }
+    .ref-card.hero a {
+      aspect-ratio: 1 / 1;
+      max-height: 400px;
+    }
+    .ref-card.portrait a {
+      aspect-ratio: 9 / 16;
+    }
+    .ref-card.portrait img {
+      object-position: center top;
+    }
+    .hero-wrap {
+      max-width: 340px;
+    }
+    .tag-pill {
+      display: inline-block;
+      font: 0.66rem/1 system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.45rem;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--accent);
+      margin-right: 0.35rem;
+      margin-bottom: 0.25rem;
+    }
+    .deepen {
+      margin-top: 0.9rem;
+      font: 0.84rem/1.5 system-ui, sans-serif;
+    }
+    .deepen a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .gate-box {
+      border-left: 3px solid var(--accent);
+      background: var(--card);
+      padding: 1rem 1.2rem;
+    }
+    .ep-label {
+      font: 0.7rem/1 system-ui, sans-serif;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.25rem;
+    }
+    footer.site-foot {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 1.25rem 2.5rem;
+      font: 0.8rem/1.4 system-ui, sans-serif;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 991.98px) {
+      .mega-menu {
+        width: 100%;
+        max-height: 70vh;
+        overflow: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="visually-hidden-focusable btn btn-sm btn-dark m-2" href="#conteudo">Ir ao conteúdo</a>
+
+  <header class="site-top">
+    <div class="container-xl py-2">
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Atualizado 29 nov 2026</p>
+      <nav class="navbar navbar-expand-lg px-0 py-1" aria-label="Principal">
+        <a class="navbar-brand" href="#canone">Documento mestre</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navPrincipal">
+          <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item dropdown position-static">
+              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" id="megaTrigger">
+                Mapa do cânone
+              </button>
+              <div class="dropdown-menu mega-menu mt-0 border-0 rounded-0" aria-labelledby="megaTrigger">
+                <div class="row g-4">
+                  <div class="col-md-3">
+                    <p class="mega-title">Base</p>
+                    <a href="#canone">Cânone</a>
+                    <a href="#job">O job</a>
+                    <a href="#onde">Onde está</a>
+                    <a href="#gate">Gate</a>
+                  </div>
+                  <div class="col-md-3">
+                    <p class="mega-title">Episódios</p>
+                    <a href="#ep01">01 · Faria Lima · Godzilla · Surto</a>
+                    <a href="#ep02">02 · Portal Strange · Floresta</a>
+                    <a href="#ep03">03 · Cratera · Labaredas</a>
+                    <a href="#ep04">04 · Jurassic moderno · Vau</a>
+                    <a href="#ep05">05 · Casebre Sicília · Fotogramas</a>
+                    <a href="#ep06">06 · Faria Lima solar · Reunião</a>
+                  </div>
+                  <div class="col-md-3">
+                    <p class="mega-title">Figuras &amp; Geografia</p>
+                    <a href="#pessoas">Pessoas e fauna</a>
+                    <a href="#lugares">Lugares &amp; KML Earth</a>
+                    <a href="#carro">Carro G700</a>
+                    <a href="#equipe">Equipe</a>
+                  </div>
+                  <div class="col-md-3">
+                    <p class="mega-title">Pesquisa (Neon High)</p>
+                    <a href="#propostas">Propostas de direção</a>
+                    <a href="pesquisa/INDICE-DR05.md">Índice DR05</a>
+                    <a href="pesquisa/deep-research-05-surto-visual.md">DR05 · Surto visual</a>
+                    <a href="pesquisa/deep-research-05-dinos-io-ballo-espanha.md">DR05 · Dinos / Io ballo / Espanha</a>
+                    <a href="pesquisa/deep-research-04-ep01-02.md">DR04 · Ep01–02</a>
+                    <a href="pesquisa/deep-research-04-ep03-05.md">DR04 · Ep03–05</a>
+                    <a href="pesquisa/geo/LINKS-MAPS-EARTH.md">Google Maps / Earth</a>
+                    <a href="pesquisa/geo/ep01-faria-lima-jk.kml">KML Faria Lima / JK</a>
+                    <a href="pesquisa/geo/ep05-sicilia-casebre.kml">KML Sicília</a>
+                    <a href="pesquisa/geo/ep05-espanha-casebres.kml">KML Espanha</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#episodios">Episódios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pessoas">Pessoas</a></li>
+            <li class="nav-item"><a class="nav-link" href="#lugares">Lugares</a></li>
+            <li class="nav-item"><a class="nav-link" href="#propostas">Pesquisa</a></li>
+            <li class="nav-item"><a class="nav-link" href="#carro">G700</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gate">Gate</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="canone">
+      <p class="brand-kicker">Cânone</p>
+      <h1>Novelas verticais JETOUR</h1>
+      <div class="hero-wrap ref-card hero">
+        <a href="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"><img
+            src="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"
+            width="1254"
+            height="1254"
+            alt="Cartaz Jetour G700 Mundos em Aventura"
+            fetchpriority="high"
+            decoding="async"></a>
+        <figcaption><strong>Cartaz oficial do pacote</strong></figcaption>
+      </div>
+    </section>
+
+    <section id="job">
+      <h2>O job</h2>
+    </section>
+
+    <section id="episodios">
+      <h2>Episódios — mapa visual clicável</h2>
+
+      <!-- EPISÓDIO 01 -->
+      <article id="ep01">
+        <p class="ep-label">Episódio 01</p>
+        <h3>Faria Lima / JK · escritório AAA · surto visual · asa-delta · Godzilla moderno + Guy Ritchie</h3>
+
+        <h4>1. Propostas de locação · escritório do CEO</h4>
+        <div class="ref-grid wide">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-b32">
+            <img src="pesquisa/referencias-visuais/ep01-b32-fachada-1.webp" width="1080" height="1920" alt="" loading="eager" decoding="async">
+            <span><strong>Birmann 32</strong>Fachada · Faria Lima 3.732</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-spct">
+            <img src="pesquisa/referencias-visuais/ep01-spct-oficial-7.webp" width="1600" height="1067" alt="" loading="eager" decoding="async">
+            <span><strong>São Paulo Corporate Towers</strong>Fachada · Av. JK 1.909</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-infinity">
+            <img src="pesquisa/referencias-visuais/ep01-infinity-2.jpg" width="1600" height="1200" alt="" loading="eager" decoding="async">
+            <span><strong>Infinity Tower</strong>Fachada · Leopoldo Couto de Magalhães Jr. 700</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-btg">
+            <img src="pesquisa/referencias-visuais/ep01-btg-7.jpg" width="1200" height="1600" alt="" loading="eager" decoding="async">
+            <span><strong>BTG Pactual · Pátio Malzoni</strong>Faria Lima · Perkins+Will</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-siba">
+            <img src="pesquisa/referencias-visuais/ep01-siba-jva15_2.jpg" width="1500" height="1000" alt="" loading="eager" decoding="async">
+            <span><strong>Cobertura SIBA · Nova York</strong>Sede do CEO · terraço em volta do andar</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-1155">
+            <img src="pesquisa/referencias-visuais/ep01-1155-n536.jpg" width="1500" height="1000" alt="" loading="eager" decoding="async">
+            <span><strong>Penthouse 1155 · Nova York</strong>Sala de vidro · terraço de 370 m²</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lume">
+            <img src="pesquisa/referencias-visuais/ep01-lume-1.jpg" width="1200" height="1600" alt="" loading="eager" decoding="async">
+            <span><strong>Lume Haus</strong>Escritório da família · no terraço do prédio</span>
+          </button>
+        </div>
+
+        <dialog id="loc-b32" class="loc-gallery" aria-labelledby="loc-b32-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-b32-title">Birmann 32</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-b32-fachada-1.webp" width="1080" height="1920" alt="Fachada do Birmann 32 com o pavilhão da baleia">
+              <figcaption>Fachada. Vidro transparente, prisma, Faria Lima 3.732.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-b32-torre.webp" width="1080" height="1920" alt="Painel de vidro do Birmann 32 visto de baixo">
+              <figcaption>Painel da fachada. Esquadria e vidro, vistos de baixo.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-birmann32.jpg" width="960" height="640" alt="Birmann 32 na Avenida Faria Lima">
+              <figcaption>A torre no corredor da Faria Lima.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-spct" class="loc-gallery" aria-labelledby="loc-spct-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-spct-title">São Paulo Corporate Towers</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-spct-oficial-7.webp" width="1600" height="1067" alt="Fachada noturna das São Paulo Corporate Towers">
+              <figcaption>Fachada. Torre Norte e Torre Sul, Av. JK 1.909.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-sp-corporate-towers.jpg" width="960" height="640" alt="São Paulo Corporate Towers na Avenida JK">
+              <figcaption>As duas torres a partir da Avenida JK.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-spct-oficial-4.webp" width="1600" height="1067" alt="Entrada de vidro e pátio das Corporate Towers">
+              <figcaption>Entrada. Base de vidro e o pátio entre as torres.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-spct-oficial-8.webp" width="1200" height="1500" alt="Recepção com escadas rolantes">
+              <figcaption>Recepção. Lobby de chegada.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-spct-heliponto.webp" width="1600" height="1200" alt="Heliponto azul na cobertura da Torre Norte">
+              <figcaption>Heliponto. Fica na Torre Norte.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-google-spct-5.jpg" width="1500" height="1000" alt="Sala de reunião do Google na Torre Sul">
+              <figcaption>Google Cloud, Torre Sul. Sala de reunião.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-google-spct-2.jpg" width="1500" height="1000" alt="Padoca do escritório do Google">
+              <figcaption>Google Cloud. A padoca.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-google-spct-4.jpg" width="1500" height="1000" alt="Corredor do Google">
+              <figcaption>Google Cloud. Corredor.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-google-spct-1.jpg" width="1500" height="1000" alt="Hall de um andar do Google">
+              <figcaption>Google Cloud. Hall de um andar.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-google-spct-3.jpg" width="1500" height="1000" alt="Sala de jogos do Google">
+              <figcaption>Google Cloud. Sala de jogos.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-infinity" class="loc-gallery" aria-labelledby="loc-infinity-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-infinity-title">Infinity Tower</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-infinity-2.jpg" width="1600" height="1200" alt="Infinity Tower no eixo da Faria Lima">
+              <figcaption>A torre no eixo da Faria Lima. Rua Leopoldo Couto de Magalhães Jr. 700.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-infinity-1.jpg" width="1200" height="1600" alt="Quina do Infinity Tower com terraços abertos empilhados">
+              <figcaption>Sacadas. Os terraços abertos sobem pela quina do prédio.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-infinity-3.jpg" width="1600" height="1200" alt="Chegada do Infinity com espelho d'água e hall de vidro">
+              <figcaption>Chegada. Espelho d'água e hall de vidro.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-infinity-5.jpg" width="1600" height="1200" alt="Lobby do Infinity com madeira e parede de vidro curva">
+              <figcaption>Lobby. Madeira e parede de vidro curva.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-infinity-6.jpg" width="1600" height="1000" alt="Planta do andar do Infinity com salas de reunião na borda de vidro">
+              <figcaption>O andar. Salas de reunião na borda de vidro.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-btg" class="loc-gallery" aria-labelledby="loc-btg-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-btg-title">BTG Pactual · Pátio Malzoni</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-btg-7.jpg" width="1200" height="1600" alt="Recepção do BTG com o trading floor ao fundo">
+              <figcaption>Recepção. O trading floor fica atrás do vidro.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-btg-3.jpg" width="1600" height="1067" alt="Sala de espera do BTG com sofás e parede de madeira">
+              <figcaption>Sala de espera.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-btg-2.jpg" width="1600" height="1067" alt="Corredor do BTG com elevador e salas de vidro">
+              <figcaption>Corredor e as salas.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-btg-4.jpg" width="1600" height="1067" alt="Escada interna do BTG">
+              <figcaption>Escada interna.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-office-btg-archdaily.jpg" width="1200" height="630" alt="Outro ambiente da sede BTG">
+              <figcaption>Perkins+Will, 2013. A sede ocupa o Pátio Malzoni, na Faria Lima.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-siba" class="loc-gallery" aria-labelledby="loc-siba-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-siba-title">Cobertura SIBA · Nova York</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-siba-jva15_2.jpg" width="1500" height="1000" alt="Terraço da cobertura SIBA com a cidade ao fundo">
+              <figcaption>Terraço. O andar inteiro da sede é cercado por ele.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-siba-jva14.jpg" width="1500" height="1000" alt="Corredor da sede SIBA com a porta aberta para o terraço">
+              <figcaption>Por dentro. A porta abre direto no terraço.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-siba-jva02.jpg" width="1500" height="1000" alt="Recepção da sede SIBA na cobertura">
+              <figcaption>Recepção da sede. SIBA Corp, Diamond District.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-1155" class="loc-gallery" aria-labelledby="loc-1155-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-1155-title">Penthouse 1155 · Nova York</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-1155-n536.jpg" width="1600" height="1067" alt="Sala da cobertura com sofás e o terraço plantado do lado de fora">
+              <figcaption>A sala. Vidro do chão ao teto e o terraço plantado ao lado.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-1155-n539.jpg" width="1600" height="1067" alt="Sala de vidro da cobertura com mesa e a cidade">
+              <figcaption>Sala de vidro. Pé-direito alto, 1155 Avenue of the Americas.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-lume" class="loc-gallery" aria-labelledby="loc-lume-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-lume-title">Lume Haus</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-lume-1.jpg" width="1200" height="1600" alt="Sala de reunião do Lume Haus sob um teto de luz">
+              <figcaption>A sala de reunião. Escritório da família, no terraço de um prédio comercial.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-lume-2.jpg" width="1200" height="1600" alt="Corredor de madeira do Lume Haus até a luz do terraço">
+              <figcaption>O corredor até a luz do terraço.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep01-lume-6.jpg" width="1200" height="1600" alt="Mesa longa e sofá no Lume Haus">
+              <figcaption>A mesa longa.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <h4>2. Surto visual no escritório (cenas reais de filme — sem ensaio de som)</h4>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=iK0-76FChfk" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-wanted.jpg" width="480" height="360" alt="Wanted 2008 — Wesley's Breakdown no escritório" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Wanted (2008)</strong> · chefe invade a mesa / olhos arregalados · Movieclips</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=LPGoELLkEqQ" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-fightclub.jpg" width="480" height="360" alt="Fight Club 1999 — Insomnia Scene na copiadora" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Fight Club (1999)</strong> · congelamento dissociativo na Xerox · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=AD5N-le_1es" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-american-psycho.jpg" width="480" height="360" alt="American Psycho 2000 — Business Cards sala de reunião" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>American Psycho (2000)</strong> · reunião de luxo + closes + suor · Movieclips</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=YMil_OblKD0" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-big-short.jpg" width="480" height="360" alt="The Big Short 2015 — Office Confrontation" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>The Big Short (2015)</strong> · secretária/equipe no vidro · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=UOYi4NzxlhE" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-margin-call.jpg" width="480" height="360" alt="Margin Call 2011 — sala de conselho" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Margin Call (2011)</strong> · boardroom AAA + rosto travado · Movieclips</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=Z0duv3d3M54" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-ted-lasso.jpg" width="480" height="360" alt="Ted Lasso — primeiro ataque de pânico" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Ted Lasso (2020)</strong> · gente falando ao redor / ele congela · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=EjKmKmKmnss" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-the-bear.jpg" width="480" height="360" alt="The Bear — crise de pânico em plano fechado" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>The Bear (2022)</strong> · plano fechado + whip cuts (9:16) · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=anEdRKaWM-I" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-surto-severance-zolly.jpg" width="480" height="360" alt="Severance — dolly zoom no elevador corporativo" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Severance (2022)</strong> · dolly zoom no elevador · YouTube</figcaption>
+          </figure>
+        </div>
+
+        <h4>3. Asa-delta do rooftop</h4>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep01-asadelta.jpg"><img src="pesquisa/referencias-visuais/ep01-asadelta.jpg" width="1600" height="1200" alt="Asa-delta em voo — referência para decolagem de rooftop" loading="eager" decoding="async"></a>
+            <figcaption><strong>Asa-delta de prédio (Utrecht 2017)</strong> · caso real com rampa · NL Times</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=mIIuh3TagL0" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-asadelta-gopro.jpg" width="480" height="360" alt="Asa-delta com câmera GoPro embarcada na barra" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Asa-delta POV na barra</strong> · saída de borda elevada · YouTube</figcaption>
+          </figure>
+        </div>
+
+        <h4>4. Monstro — Godzilla moderno + técnica Guy Ritchie (sem Super Sentai)</h4>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=4adYOnlWYQg" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-gvk-hk-warner.jpg" width="480" height="360" alt="Godzilla vs Kong Hong Kong Battle — ClipZone Warner Bros" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Godzilla vs. Kong · Hong Kong</strong> · torres de vidro + luta na rua · Warner OK BR</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=KIKEHZCL5Nc" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-gvk-hk-movieclips.jpg" width="480" height="360" alt="Godzilla vs Kong Hong Kong Fight Scene Movieclips" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>GvK Hong Kong (Movieclips)</strong> · alternativa OK no Brasil · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=9jBhM0B78-4" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-godzilla-minus-one-ginza.jpg" width="480" height="360" alt="Godzilla Minus One 2023 ataque em Ginza" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Godzilla Minus One (2023)</strong> · Ginza ao nível da rua · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=fFYP8O-YwpE" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-godzilla-2014-bridge.jpg" width="480" height="360" alt="Godzilla 2014 Golden Gate Bridge peso e fumaça" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Godzilla (2014)</strong> · peso gravitacional e poeira · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=RlPwCeRcL0o" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-guy-ritchie-style.jpg" width="480" height="360" alt="How Guy Ritchie Shoots a Film" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Guy Ritchie · ritmo</strong> · speed ramp + whip pan na ação · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=b4O9vZ8O4yE" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-guy-ritchie-sherlock.jpg" width="480" height="360" alt="Guy Ritchie Sherlock Holmes action scenes" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Guy Ritchie · ação</strong> · corte rápido Sherlock · YouTube</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- EPISÓDIO 02 -->
+      <article id="ep02">
+        <p class="ep-label">Episódio 02</p>
+        <h3>Portal Doctor Strange · Floresta Encantada (clima Alice) · Mata Atlântica &amp; fauna</h3>
+
+        <h4>1. Portal circular (Doctor Strange / MCU)</h4>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=HSzx-zryEgM" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-strange-trailer2.jpg" width="480" height="360" alt="Doctor Strange 2016 portal circular sling ring" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Doctor Strange (2016)</strong> · portal circular urbano · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=u6zHXs3m4TU" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-strange-kamartaj.jpg" width="480" height="360" alt="Doctor Strange abertura do portal circular com faíscas" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Abertura do círculo</strong> · faíscas de solda + gravidade · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=4WGMhicoCa8" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-endgame-portals.jpg" width="480" height="360" alt="Avengers Endgame 2019 portais circulares gigantes" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Endgame Portals (2019)</strong> · escala monumental 4K · YouTube</figcaption>
+          </figure>
+        </div>
+
+        <h4>2. Floresta Encantada (clima Alice pós-2000) &amp; Base Mata Atlântica</h4>
+        <div class="ref-grid">
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=woO2dzt2y4o" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-avatar-weta-vfx.jpg" width="480" height="360" alt="Avatar The Way of Water floresta e bioluminescência Weta FX" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Avatar (2022)</strong> · dossel vivo + bioluminescência</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=jVZRnnVSQ8k" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-pans-labyrinth.jpg" width="480" height="360" alt="Pan's Labyrinth floresta mágica de conto sombrio" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Pan's Labyrinth (2006)</strong> · verde saltado no azul-aço</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=28U4LxdkNWI" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-maleficent-moors.jpg" width="480" height="360" alt="Maleficent 2014 floresta mágica dos Moors" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Maleficent (2014)</strong> · Moors (design R. Stromberg)</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=BOIoxfxHry0" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-serra-do-mar-drone.jpg" width="480" height="360" alt="Drone real na Serra do Mar Mata Atlântica SP" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Serra do Mar (SP)</strong> · drone real Mata Atlântica</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=mrk6nrxrevA" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-paranapiacaba-neblina.jpg" width="480" height="360" alt="Neblina na Mata Atlântica em Paranapiacaba SP" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Paranapiacaba (SP)</strong> · mata nebular real</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep02-mata-atlantica.jpg"><img src="pesquisa/referencias-visuais/ep02-mata-atlantica.jpg" width="960" height="720" alt="Mata Atlântica paulista densa" loading="eager" decoding="async"></a>
+            <figcaption><strong>Mata Atlântica</strong> · dossel real</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep02-onca-pintada.jpg"><img src="pesquisa/referencias-visuais/ep02-onca-pintada.jpg" width="960" height="640" alt="Onça-pintada" loading="eager" decoding="async"></a>
+            <figcaption><strong>Onça-pintada</strong> · fauna Ep02</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep02-tucano.jpg"><img src="pesquisa/referencias-visuais/ep02-tucano.jpg" width="960" height="640" alt="Tucano-toco" loading="eager" decoding="async"></a>
+            <figcaption><strong>Tucano</strong> · dossel Ep02</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep02-macaco-prego.jpg"><img src="pesquisa/referencias-visuais/ep02-macaco-prego.jpg" width="960" height="640" alt="Macaco-prego" loading="eager" decoding="async"></a>
+            <figcaption><strong>Macaco-prego</strong> · Ep02</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep02-capivara.jpg"><img src="pesquisa/referencias-visuais/ep02-capivara.jpg" width="960" height="640" alt="Capivara referência natural" loading="eager" decoding="async"></a>
+            <figcaption><strong>Capivara</strong> · guia Ep02–03</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- EPISÓDIO 03 -->
+      <article id="ep03">
+        <p class="ep-label">Episódio 03</p>
+        <h3>Cratera &amp; labaredas · chão abrindo · salto de transição</h3>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=ZbkSsHxS9EM" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-iceland-sundhnukagigar.jpg" width="480" height="360" alt="Drone 4K fissura vulcânica Sundhnúkagígar Islândia" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Islândia 4K · Sundhnúkagígar</strong> · fissura real de lava · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=KJ-dutQXUtg" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-iceland-fpv-lava.jpg" width="480" height="360" alt="Voo FPV 4K atravessando cortina de lava na Islândia" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>FPV atravessando a lava</strong> · movimento p/ transição 9:16 · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=KMJ38FXWxRU" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-fallen-volcano-stampede.jpg" width="480" height="360" alt="Jurassic World Fallen Kingdom Volcano Stampede oficial" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>JW Fallen Kingdom · Volcano Stampede</strong> · erupção + debandada · canal oficial OK BR</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=ojqCGacG900" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-fallen-carnotaurus.jpg" width="480" height="360" alt="Fallen Kingdom Carnotaurus vs Gyrosphere sob vulcão" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Fallen Kingdom · Carnotaurus</strong> · ataque à cabine sob lava · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=S1Kbym7WYzs" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-2012-yellowstone.jpg" width="480" height="360" alt="2012 erupção Yellowstone coluna de fogo e detritos" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>2012 · Yellowstone (2009)</strong> · labareda vertical · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=g3Vv6qFne5Y" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-2012-la-fissure.jpg" width="480" height="360" alt="2012 chão rasgando em fenda sob carros" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>2012 · Fenda sob carros</strong> · abertura do chão · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep03-cratera-lava.jpg"><img src="pesquisa/referencias-visuais/ep03-cratera-lava.jpg" width="960" height="720" alt="Textura de lava pahoehoe incandescente" loading="eager" decoding="async"></a>
+            <figcaption><strong>Textura magma</strong> · underlighting âmbar</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- EPISÓDIO 04 -->
+      <article id="ep04">
+        <p class="ep-label">Episódio 04</p>
+        <h3>Dinossauros modernos · Velociraptors / Atrociraptors · vulcão · performance G700 · vau 90 cm</h3>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=LB-pIDM57Bs" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-raptors-forest.jpg" width="480" height="360" alt="Jurassic World Velociraptors e moto na floresta" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>JW (2015) · Raptors + moto</strong> · matilha na floresta · canal oficial</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=UVivsHahJJ4" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-ambulance-raptors.jpg" width="480" height="360" alt="Jurassic World raptors atacando ambulância" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>JW (2015) · Raptors vs van</strong> · ataque lateral ao veículo · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=qhzLftCWIEU" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-dominion-malta-raptors.jpg" width="480" height="360" alt="Jurassic World Dominion Atrociraptors em Malta" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Dominion · Atrociraptors Malta</strong> · ruas estreitas + veículos · oficial</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=KMJ38FXWxRU" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-fallen-volcano-stampede.jpg" width="480" height="360" alt="Fallen Kingdom volcano stampede" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Fallen Kingdom · Stampede</strong> · vulcão + carros · oficial</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=S1Kbym7WYzs" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-2012-yellowstone.jpg" width="480" height="360" alt="2012 erupção Yellowstone" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>2012 · Yellowstone</strong> · fuga veicular sob erupção · Movieclips</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=HzUVKTlZtWM" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jeep-jurassic.jpg" width="480" height="360" alt="Jeep Jurassic Super Bowl commercial" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Jeep × Jurassic</strong> · SUV saltando / performance · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=pSdCX9Y3Sd8" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jw-rebirth-raft.jpg" width="480" height="360" alt="Jurassic World Rebirth T. rex no rio" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>JW Rebirth (2025)</strong> · T. rex na água [RAFT, NÃO CARRO] · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=JHrUV4sZ4yk" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-jetour-g700-wading.jpg" width="480" height="360" alt="Jetour G700 oficial 900 mm water wading" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>G700 vau 900 mm (Oficial UAE)</strong> · splash + faróis · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/shorts/teAmX7IVI8I" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-g700-yangtze-short.jpg" width="480" height="360" alt="Jetour G700 atravessando Rio Yangtze formato vertical" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>G700 Yangtze (9:16 Short)</strong> · travessia real · YouTube</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- EPISÓDIO 05 -->
+      <article id="ep05">
+        <p class="ep-label">Episódio 05</p>
+        <h3>Casebre Sicília + Espanha · Io ballo da sola · fotogramas de romance</h3>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-bigger-splash.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-bigger-splash.jpg" width="1200" height="630" alt="Fotograma Film-Grab A Bigger Splash 2015 casa no sul da Sicília" loading="eager" decoding="async"></a>
+            <figcaption><strong>A Bigger Splash (2015)</strong> · casa sul da Sicília</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-call-me-by-your-name.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-call-me-by-your-name.jpg" width="1200" height="630" alt="Fotograma Film-Grab Call Me By Your Name 2017 romance italiano" loading="eager" decoding="async"></a>
+            <figcaption><strong>Call Me By Your Name (2017)</strong> · luz quente / two-shots</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-portrait-lady-fire.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-portrait-lady-fire.jpg" width="1200" height="630" alt="Fotograma Film-Grab Portrait of a Lady on Fire 2019 interior à luz de velas" loading="eager" decoding="async"></a>
+            <figcaption><strong>Portrait of a Lady on Fire (2019)</strong> · interiores quentes/velas</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-cold-mountain.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-cold-mountain.jpg" width="1200" height="630" alt="Fotograma Film-Grab Cold Mountain 2003 casa na montanha e romance" loading="eager" decoding="async"></a>
+            <figcaption><strong>Cold Mountain (2003)</strong> · casebre montanha + romance</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-madding-crowd.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-madding-crowd.jpg" width="1200" height="630" alt="Fotograma Film-Grab Far From The Madding Crowd 2015 casa de pedra e casal" loading="eager" decoding="async"></a>
+            <figcaption><strong>Far From The Madding Crowd (2015)</strong> · herói másculo + mulher</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-barry-lyndon.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-barry-lyndon.jpg" width="1200" height="630" alt="Fotograma Film-Grab Barry Lyndon 1975 régua tonal de velas" loading="eager" decoding="async"></a>
+            <figcaption><strong>Barry Lyndon (régua tonal)</strong> · só referência de velas</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-savoca-sicilia.jpg"><img src="pesquisa/referencias-visuais/ep05-savoca-sicilia.jpg" width="960" height="640" alt="Savoca na Sicília a 330 metros de altitude" loading="eager" decoding="async"></a>
+            <figcaption><strong>Savoca · Sicília (330 m)</strong> · pedra + encosta</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-forza-dagro-sicilia.jpg"><img src="pesquisa/referencias-visuais/ep05-forza-dagro-sicilia.jpg" width="960" height="640" alt="Forza d'Agrò na Sicília em crista de montanha" loading="eager" decoding="async"></a>
+            <figcaption><strong>Forza d'Agrò · Sicília (420 m)</strong> · crista de montanha</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fg-stealing-beauty.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-stealing-beauty.jpg" width="1200" height="630" alt="Fotograma Film-Grab Stealing Beauty Io ballo da sola" loading="eager" decoding="async"></a>
+            <figcaption><strong>Io ballo da sola / Stealing Beauty (1996)</strong> · Bertolucci</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=SStzlZz6lxc" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-stealing-beauty-trailer.jpg" width="480" height="360" alt="Stealing Beauty 1996 trailer oficial HanWay" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Stealing Beauty · trailer</strong> · luz dourada Toscana · HanWay</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-fornalutx-esp.jpg"><img src="pesquisa/referencias-visuais/ep05-fornalutx-esp.jpg" width="960" height="720" alt="Fornalutx Mallorca casas de pedra" loading="eager" decoding="async"></a>
+            <figcaption><strong>Fornalutx · Mallorca</strong> · pedra + venezianas</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-deia-stone.jpg"><img src="pesquisa/referencias-visuais/ep05-deia-stone.jpg" width="960" height="720" alt="Deià Mallorca casa de pedra com flores" loading="eager" decoding="async"></a>
+            <figcaption><strong>Deià · Mallorca</strong> · casebre de pedra</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-valldemossa.jpg"><img src="pesquisa/referencias-visuais/ep05-valldemossa.jpg" width="1400" height="937" alt="Valldemossa Mallorca vale montanhoso" loading="eager" decoding="async"></a>
+            <figcaption><strong>Valldemossa · Mallorca (499 m)</strong> · vale de pedra</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-capileira.jpg"><img src="pesquisa/referencias-visuais/ep05-capileira.jpg" width="1400" height="711" alt="Capileira Alpujarras Sierra Nevada" loading="eager" decoding="async"></a>
+            <figcaption><strong>Capileira · Alpujarras (1.436 m)</strong> · Sierra Nevada</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep05-pampaneira.jpg"><img src="pesquisa/referencias-visuais/ep05-pampaneira.jpg" width="1400" height="1036" alt="Pampaneira Alpujarras casas escalonadas" loading="eager" decoding="async"></a>
+            <figcaption><strong>Pampaneira · Alpujarras (1.060 m)</strong> · Barranco Poqueira</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- EPISÓDIO 06 -->
+      <article id="ep06">
+        <p class="ep-label">Episódio 06</p>
+        <h3>São Paulo moderno solar · apartamento · garagem · boardroom · benefício G700</h3>
+        <div class="ref-grid wide">
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep06-onze22-sp.jpg"><img src="pesquisa/referencias-visuais/ep06-onze22-sp.jpg" width="1200" height="630" alt="Edifício Onze22 SP apartamento panorâmico" loading="eager" decoding="async"></a>
+            <figcaption><strong>Onze22 / TRIPTYQUE</strong> · apartamento SP solar</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep06-pavilhao-garagem.jpg"><img src="pesquisa/referencias-visuais/ep06-pavilhao-garagem.jpg" width="1200" height="630" alt="Pavilhão Garagem JRCARQ arquitetura premium" loading="eager" decoding="async"></a>
+            <figcaption><strong>Pavilhão Garagem</strong> · garagem arquitetônica</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep06-boardroom-faria-lima-gk.jpg"><img src="pesquisa/referencias-visuais/ep06-boardroom-faria-lima-gk.jpg" width="1200" height="630" alt="Escritório Faria Lima GK boardroom AAA" loading="eager" decoding="async"></a>
+            <figcaption><strong>Boardroom Faria Lima GK</strong> · reunião de sócios</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=rYv2a_VF328" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/yt-baby-driver-coffee.jpg" width="480" height="360" alt="Baby Driver opening coffee run upbeat" loading="eager" decoding="async">
+            </a>
+            <figcaption><strong>Baby Driver · Coffee Run</strong> · manhã solar upbeat + café · YouTube</figcaption>
+          </figure>
+          <figure class="ref-card">
+            <a href="pesquisa/referencias-visuais/ep01-faria-lima-corredor.jpg"><img src="pesquisa/referencias-visuais/ep01-faria-lima-corredor.jpg" width="960" height="640" alt="Avenida Brigadeiro Faria Lima sob sol" loading="eager" decoding="async"></a>
+            <figcaption><strong>Faria Lima solar</strong> · fachada de vidro à luz do dia</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section id="pessoas">
+      <h2>Pessoas e fauna</h2>
+
+      <h4>1. Cards de estudo v2 — live-action 9:16 (Google AI Studio · Nano Banana Pro)</h4>
+      <div class="ref-grid wide">
+        <figure class="ref-card portrait">
+          <a href="pesquisa/personagens/card-magaiver-02.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/personagens/card-magaiver-02.jpeg" width="768" height="1376" alt="Card v2 Magaiver CEO aventureiro atlético no escritório Faria Lima 9:16" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Magaiver (CEO) · v2</strong> · físico forte/ombros largos, energia aventureira 80/90, camisa de linho arregaçada (mantém até o salto) · <code>gemini-3-pro-image</code></figcaption>
+        </figure>
+        <figure class="ref-card portrait">
+          <a href="pesquisa/personagens/card-capivara-02.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/personagens/card-capivara-02.jpeg" width="768" height="1376" alt="Card v2 Capivara chapéu panamá, óculos e jaqueta exploradora estilo Indiana Jones no SUV 9:16" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Capivara · v2</strong> · chapéu panamá, óculos de grau + jaqueta de couro/cáqui exploradora estilo Indiana Jones no SUV · <code>gemini-3-pro-image</code></figcaption>
+        </figure>
+        <figure class="ref-card portrait">
+          <a href="pesquisa/personagens/card-mulher-casebre-02.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/personagens/card-mulher-casebre-02.jpeg" width="768" height="1376" alt="Card v2 Mulher do casebre estética siciliana na porta de pedra estilo Io ballo da sola 9:16" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Mulher do casebre · v2</strong> · presença siciliana clássica, casarão de pedra + oliveiras em luz dourada (<em>Io ballo da sola</em>) · <code>gemini-3-pro-image</code></figcaption>
+        </figure>
+        <figure class="ref-card portrait">
+          <a href="pesquisa/personagens/card-monstro-kaiju-02.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/personagens/card-monstro-kaiju-02.jpeg" width="768" height="1376" alt="Card v2 Monstro opção A kaiju colossal maior que os prédios soltando raio pela boca 9:16" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Monstro · opção A (Kaiju)</strong> · colosso de outro mundo maior que os prédios, pisando carros e soltando raio pela boca · <code>gemini-3-pro-image</code></figcaption>
+        </figure>
+        <figure class="ref-card portrait">
+          <a href="pesquisa/personagens/card-monstro-cidade-02.jpeg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/personagens/card-monstro-cidade-02.jpeg" width="768" height="1376" alt="Card v2 Monstro opção B colosso feito de arranha-céus, aço e janelas de escritório 9:16" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Monstro · opção B (Cidade Grande)</strong> · titã de arranha-céus, aço e janelas de escritório — a encarnação do estresse urbano · <code>gemini-3-pro-image</code></figcaption>
+        </figure>
+      </div>
+
+      <h4>2. Referências de fauna, pipeline VFX e criaturas (pesquisa)</h4>
+      <div class="ref-grid">
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep02-capivara.jpg"><img src="pesquisa/referencias-visuais/ep02-capivara.jpg" width="960" height="640" alt="Capivara" loading="eager" decoding="async"></a>
+          <figcaption><strong>Capivara</strong> · guia Ep02–03</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=9UofyP_tHu4" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-paddington2-vfx.jpg" width="480" height="360" alt="Paddington 2 VFX Framestore chapéu e pelo" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Capivara CG · pipeline</strong> · Paddington 2 (chapéu + pelo) · Framestore</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep02-onca-pintada.jpg"><img src="pesquisa/referencias-visuais/ep02-onca-pintada.jpg" width="960" height="640" alt="Onça-pintada" loading="eager" decoding="async"></a>
+          <figcaption><strong>Onça-pintada</strong> · Ep02</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=4adYOnlWYQg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-gvk-hk-warner.jpg" width="480" height="360" alt="Godzilla vs Kong Hong Kong monstro moderno" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Monstro</strong> · Godzilla moderno + ritmo Guy Ritchie</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=qhzLftCWIEU" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-jw-dominion-malta-raptors.jpg" width="480" height="360" alt="Atrociraptors Dominion" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Dinossauros</strong> · Velociraptors / Atrociraptors</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="lugares">
+      <h2>Lugares &amp; geografia (Google Maps / Earth)</h2>
+      <div class="ref-grid wide">
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep01-birmann32.jpg"><img src="pesquisa/referencias-visuais/ep01-birmann32.jpg" width="960" height="640" alt="Birmann 32 Faria Lima no Google Earth" loading="eager" decoding="async"></a>
+          <figcaption><strong>Faria Lima × JK (SP)</strong></figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=BOIoxfxHry0" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-serra-do-mar-drone.jpg" width="480" height="360" alt="Mata Atlântica Serra do Mar SP" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Mata Atlântica (Serra do Mar)</strong> · base floresta mágica</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=ZbkSsHxS9EM" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-iceland-sundhnukagigar.jpg" width="480" height="360" alt="Cratera e fissura de lava na Islândia" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Cratera &amp; labaredas</strong> · fissura 4K Islândia</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-savoca-sicilia.jpg"><img src="pesquisa/referencias-visuais/ep05-savoca-sicilia.jpg" width="960" height="640" alt="Savoca na Sicília no Google Earth 3D" loading="eager" decoding="async"></a>
+          <figcaption><strong>Casebre Sicília / montanha</strong></figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep01-sp-corporate-towers.jpg"><img src="pesquisa/referencias-visuais/ep01-sp-corporate-towers.jpg" width="960" height="640" alt="São Paulo Corporate Towers Av. JK no Google Earth" loading="eager" decoding="async"></a>
+          <figcaption><strong>Av. JK · Torres de vidro</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="propostas">
+      <h2>Propostas de direção após a pesquisa</h2>
+      <h4>Locações — a casa e o lugar</h4>
+      <div class="ref-grid wide">
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep01-birmann32.jpg"><img src="pesquisa/referencias-visuais/ep01-birmann32.jpg" width="960" height="640" alt="Birmann 32 na Faria Lima" loading="eager" decoding="async"></a>
+          <figcaption><strong>Faria Lima · Birmann 32</strong> · torre do escritório</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep01-sp-corporate-towers.jpg"><img src="pesquisa/referencias-visuais/ep01-sp-corporate-towers.jpg" width="960" height="640" alt="São Paulo Corporate Towers na JK" loading="eager" decoding="async"></a>
+          <figcaption><strong>Av. JK · torres de vidro</strong> · corredor do monstro</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep01-office-faria-lima-scarpa.jpg"><img src="pesquisa/referencias-visuais/ep01-office-faria-lima-scarpa.jpg" width="1200" height="630" alt="Escritório envidraçado de cobertura na Faria Lima" loading="eager" decoding="async"></a>
+          <figcaption><strong>Escritório de Magaiver</strong> · cobertura de vidro</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-savoca-sicilia.jpg"><img src="pesquisa/referencias-visuais/ep05-savoca-sicilia.jpg" width="960" height="640" alt="Savoca na Sicília" loading="eager" decoding="async"></a>
+          <figcaption><strong>Sicília · Savoca</strong> · vila de pedra na encosta</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-forza-dagro-sicilia.jpg"><img src="pesquisa/referencias-visuais/ep05-forza-dagro-sicilia.jpg" width="960" height="640" alt="Forza d'Agrò na Sicília" loading="eager" decoding="async"></a>
+          <figcaption><strong>Sicília · Forza d'Agrò</strong> · crista de montanha</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-fg-stealing-beauty.jpg"><img src="pesquisa/referencias-visuais/ep05-fg-stealing-beauty.jpg" width="1200" height="630" alt="Casa de pedra em Io ballo da sola" loading="eager" decoding="async"></a>
+          <figcaption><strong>A casa · Io ballo da sola</strong> · pedra, luz dourada</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-fornalutx-esp.jpg"><img src="pesquisa/referencias-visuais/ep05-fornalutx-esp.jpg" width="960" height="720" alt="Fornalutx Mallorca" loading="eager" decoding="async"></a>
+          <figcaption><strong>Espanha · Fornalutx</strong> · casebres de pedra</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-deia-stone.jpg"><img src="pesquisa/referencias-visuais/ep05-deia-stone.jpg" width="960" height="720" alt="Deià casa de pedra" loading="eager" decoding="async"></a>
+          <figcaption><strong>Espanha · Deià</strong> · casa de pedra e flores</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-valldemossa.jpg"><img src="pesquisa/referencias-visuais/ep05-valldemossa.jpg" width="1400" height="937" alt="Valldemossa" loading="eager" decoding="async"></a>
+          <figcaption><strong>Espanha · Valldemossa</strong> · vale de pedra</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-capileira.jpg"><img src="pesquisa/referencias-visuais/ep05-capileira.jpg" width="1400" height="711" alt="Capileira Sierra Nevada" loading="eager" decoding="async"></a>
+          <figcaption><strong>Espanha · Capileira</strong> · serra</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep05-pampaneira.jpg"><img src="pesquisa/referencias-visuais/ep05-pampaneira.jpg" width="1400" height="1036" alt="Pampaneira" loading="eager" decoding="async"></a>
+          <figcaption><strong>Espanha · Pampaneira</strong> · casas na encosta</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep06-onze22-sp.jpg"><img src="pesquisa/referencias-visuais/ep06-onze22-sp.jpg" width="1200" height="630" alt="Apartamento solar em São Paulo" loading="eager" decoding="async"></a>
+          <figcaption><strong>São Paulo · apartamento solar</strong> · Ep06</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep06-pavilhao-garagem.jpg"><img src="pesquisa/referencias-visuais/ep06-pavilhao-garagem.jpg" width="1200" height="630" alt="Garagem arquitetônica" loading="eager" decoding="async"></a>
+          <figcaption><strong>Garagem</strong> · onde o G700 sai de manhã</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/ep06-boardroom-faria-lima-gk.jpg"><img src="pesquisa/referencias-visuais/ep06-boardroom-faria-lima-gk.jpg" width="1200" height="630" alt="Sala de reunião na Faria Lima" loading="eager" decoding="async"></a>
+          <figcaption><strong>Boardroom Faria Lima</strong> · reunião dos sócios</figcaption>
+        </figure>
+      </div>
+      <div class="ref-grid wide">
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=RlPwCeRcL0o" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-guy-ritchie-style.jpg" width="480" height="360" alt="How Guy Ritchie Shoots a Film" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Câmera &amp; ritmo · Guy Ritchie</strong> · speed ramping · YouTube</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=iK0-76FChfk" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-surto-wanted.jpg" width="480" height="360" alt="Wanted breakdown visual no escritório" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Surto visual</strong> · Wanted / escritório · Movieclips</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=HSzx-zryEgM" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-strange-trailer2.jpg" width="480" height="360" alt="Portal Doctor Strange" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Portal 3D + LED no set</strong> · reflexo real na lataria · YouTube</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=4adYOnlWYQg" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-gvk-hk-warner.jpg" width="480" height="360" alt="Godzilla vs Kong Hong Kong" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Monstro urbano</strong> · GvK Hong Kong (OK BR) · Warner</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="carro">
+      <h2>Carro · Jetour G700</h2>
+      <div class="ref-grid wide">
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/g700-oficial-externa.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-externa.jpg" width="1280" height="853" alt="Jetour G700 foto oficial externa Drive cliente" loading="eager" decoding="async"></a>
+          <figcaption><strong>G700 Oficial · Externa</strong></figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/g700-oficial-dinamica.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-dinamica.jpg" width="1280" height="853" alt="Jetour G700 foto oficial dinâmica Drive cliente" loading="eager" decoding="async"></a>
+          <figcaption><strong>G700 Oficial · Dinâmica</strong></figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="pesquisa/referencias-visuais/g700-oficial-painel.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-painel.jpg" width="1280" height="853" alt="Jetour G700 telas e painel HMI Drive cliente" loading="eager" decoding="async"></a>
+          <figcaption><strong>G700 Oficial · Painel / Telas</strong></figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/watch?v=JHrUV4sZ4yk" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-jetour-g700-wading.jpg" width="480" height="360" alt="Jetour G700 900 mm water wading capability" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Vau 900 mm (Oficial UAE)</strong> · YouTube</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="https://www.youtube.com/shorts/teAmX7IVI8I" target="_blank" rel="noopener noreferrer">
+            <img src="pesquisa/referencias-visuais/yt-g700-yangtze-short.jpg" width="480" height="360" alt="Jetour G700 atravessando Rio Yangtze 9:16" loading="eager" decoding="async">
+          </a>
+          <figcaption><strong>Yangtze em 9:16</strong> · versão especial China · YouTube</figcaption>
+        </figure>
+        <figure class="ref-card">
+          <a href="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"><img src="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png" width="1254" height="1254" alt="Cartaz Mundos em Aventura" loading="eager" decoding="async"></a>
+          <figcaption><strong>Cartaz do job</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="onde">
+      <h2>Onde está</h2>
+    </section>
+
+    <section id="equipe">
+      <h2>Equipe</h2>
+    </section>
+
+    <section id="gate">
+      <h2>Gate</h2>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    STUDIO PHOTON · Novelas verticais JETOUR · Documento mestre · 29 nov 2026
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script>
+    (function () {
+      const links = document.querySelectorAll('a[href^="#"]');
+      links.forEach(function (link) {
+        link.addEventListener("click", function () {
+          const menu = document.getElementById("navPrincipal");
+          if (menu && menu.classList.contains("show") && window.bootstrap) {
+            bootstrap.Collapse.getOrCreateInstance(menu).hide();
+          }
+        });
+      });
+      const sections = document.querySelectorAll("main section[id], main article[id]");
+      const navLinks = document.querySelectorAll(".navbar-nav .nav-link[href^='#']");
+      if (!("IntersectionObserver" in window) || !sections.length) return;
+      const map = new Map();
+      navLinks.forEach(function (a) {
+        map.set(a.getAttribute("href").slice(1), a);
+      });
+      const io = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            const id = entry.target.id;
+            navLinks.forEach(function (a) { a.removeAttribute("aria-current"); });
+            const hit = map.get(id) || (id.indexOf("ep") === 0 ? map.get("episodios") : null);
+            if (hit) hit.setAttribute("aria-current", "true");
+          });
+        },
+        { rootMargin: "-35% 0px -55% 0px", threshold: 0.01 }
+      );
+      sections.forEach(function (s) { io.observe(s); });
+    })();
+    (function () {
+      if ("commandForElement" in HTMLButtonElement.prototype) return;
+      document.querySelectorAll('button[command="show-modal"]').forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var dlg = document.getElementById(btn.getAttribute("commandfor"));
+          if (dlg && typeof dlg.showModal === "function" && !dlg.open) dlg.showModal();
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

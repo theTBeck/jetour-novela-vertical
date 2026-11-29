@@ -1,0 +1,27 @@
+Novela Vertical JETOUR
+STUDIO PHOTON — cliente jetour
+Pasta criada em 28 de novembro de 2026.
+
+Este é o projeto da novela vertical. O filme do carro continua na pasta pai
+clients\jetour e não entra aqui. A subpasta Novela Vertical G700 também fica
+de fora: ela pertence ao filme.
+
+Fonte: pasta do Google Drive _NOVELAS IA, de Gustavo Morais
+(gustavocine@gmail.com), compartilhada em 18 de novembro de 2026.
+https://drive.google.com/drive/folders/10iWbRgzNYAdQUlkXH_2NUzlcXA_3_TqC
+
+O que está nesta pasta, para leitura
+- 01 ESCALETA\ESCALETA_JETOUR.txt
+- 01 ESCALETA\ESCALETA_JETOUR.docx
+- 03 IMG\Jetour G700_ Mundos em Aventura.png
+- 04 EXPORT\ESCALETA_JETOUR.pdf
+
+O que continua só no Drive, porque o download daqui para em 10 MB
+- 02 MATERIAL\G700_DOMINE_O_CAOS.url — PDF de 62 MB, 13 de novembro de 2026
+- 05 REFERENCIA CARRO\JETOUR G700 VERT V03.url — mp4, 27 de outubro de 2026, Ali Produções
+- 05 REFERENCIA CARRO\JETOUR G700 HORIZ V03.url — mp4, 27 de outubro de 2026, Ali Produções
+- 05 REFERENCIA CARRO\G700 B-Roll.url — pasta de fotos e vídeos do carro, Ali Produções
+
+A pesquisa no Grok Bot não foi iniciada. Personagem, mundo e locação esperam
+a ordem do Mestre. Os agentes da agência ficam preparados e sem tarefa:
+LINDEZA, KOlho, DoiDONNA e Produtora.
