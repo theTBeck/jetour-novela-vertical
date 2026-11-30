@@ -13,11 +13,12 @@ Não substitui o documento mestre da campanha de apresentação do STUDIO PHOTON
 1. **Stack:** linguagem de marcação de hipertexto (HTML) + folha de estilo em cascata (CSS) + JavaScript. Apresentação com **Bootstrap 5** via CDN. Não carregar Bootstrap e Tailwind no mesmo arquivo (utilitários conflitam).
 2. **Topo:** mega menu no cabeçalho (sticky), com colunas por seção e atalho para cada episódio / bloco de pesquisa.
 3. **Visual primeiro:** imagens embutidas no próprio documento. Texto curto: no máximo 1–3 frases por bloco. Tabelas longas e prosa de relatório ficam fora da leitura principal.
-4. **Imagem clicável:** cada figura abre a **fonte da referência** (página Wikimedia Commons, vídeo YouTube, endereço de página (URL) oficial). `target="_blank"` + `rel="noopener noreferrer"`.
-5. **Aprofundar:** cada seção termina com links curtos para o arquivo de pesquisa (`deep-research-*.json` / `.md`, manifesto, painel auxiliar) — não substituir a imagem por um link só.
-6. **Proveniência:** só entra imagem que está em `pesquisa/referencias-visuais/` (ou pasta de arte do job) e listada no `manifesto-referencias.json`. Sem inventar still de personagem. Lacuna visual = bloco “espera ordem”, não placeholder inventado.
-7. **Performance / a11y:** `alt` descritivo; `width`/`height` nas imagens; `loading="lazy"` fora do primeiro viewport; primeira imagem forte com `fetchpriority="high"`; um único `<nav>` landmark; mega menu com `aria-expanded` / foco visível.
-8. **Gate:** o documento **não** autoriza gerar imagem, gerar vídeo, publicar nem enviar ao cliente. Isso fica explícito na seção Gate.
+4. **Thumbnail clicável — o filme primeiro.** Cada thumbnail abre o **filme daquele cenário**: trailer oficial ou a cena do próprio filme, em nova aba (`target="_blank"` + `rel="noopener noreferrer"`). Ensaio de YouTuber, drone de passeio e vídeo de terceira pessoa não contam como o filme. Se não houver filme daquele mundo, o clique abre a galeria de fotogramas dentro da página. Thumbnail sem clique não entra. O clique é o filme, não uma pilha de frames.
+5. **Filme inteiro, sem fotograma.** A referência de cinema entra pelo filme inteiro, no contexto da obra (trailer oficial ou o filme), e o filme é baixado quando a fonte permitir. É proibido extrair fotogramas, fazer contact sheet, baixar stills em série ou analisar cena a cena por frame, a menos que o Mestre peça fotograma explicitamente naquela mensagem.
+6. **Aprofundar:** cada seção termina com links curtos para o arquivo de pesquisa (`deep-research-*.json` / `.md`, manifesto, painel auxiliar) — não substituir a imagem por um link só.
+7. **Proveniência:** só entra imagem que está em `pesquisa/referencias-visuais/` (ou pasta de arte do job) e listada no `manifesto-referencias.json`. Sem inventar still de personagem. Lacuna visual = bloco “espera ordem”, não placeholder inventado.
+8. **Performance / a11y:** `alt` descritivo; `width`/`height` nas imagens; `loading="lazy"` fora do primeiro viewport; primeira imagem forte com `fetchpriority="high"`; um único `<nav>` landmark; mega menu com `aria-expanded` / foco visível.
+9. **Gate:** o documento **não** autoriza gerar imagem, gerar vídeo, publicar nem enviar ao cliente. Isso fica explícito na seção Gate.
 
 ## Seções mínimas
 
