@@ -6,7 +6,7 @@ Consolidado em 29 nov 2026 (Gemini 4 Neon High). Pesquisa pessoal de projeto —
 |---|---|
 | `deep-research-05-acao-916-elevador.md` | SUV/off-road/salto (*No Time to Die*, *Fall Guy*, *Mad Max*); gramática 9:16 + safe zones; elevador/corredor (*Severance*, *Drive*, *Mr. Robot*) |
 | `deep-research-05-capivara-voal-ep06.md` | Capivara CG (Paddington/Rocket/Better Man); voal/mesa farta (*In the Mood for Love*, *I Am Love*); Ep06 SP solar + boardroom + *Baby Driver* |
-| `deep-research-05-surto-visual.md` | **Surto em IMAGEM** — 11 cenas reais de filme/série (Wanted, Fight Club, American Psycho, Big Short, Margin Call, Ted Lasso, The Bear, Severance, Michael Clayton, Uncut Gems, Succession). Sem ensaio de som. |
+| `deep-research-05-surto-visual.md` | **Surto em IMAGEM.** Galeria do documento: Wanted (crise no cubículo), Fight Club, Ted Lasso, The Bear, Severance. American Psycho, The Big Short e Margin Call saíram da galeria em 29 nov 2026. |
 | `deep-research-05-dinos-io-ballo-espanha.md` | Velociraptors/Atrociraptors + vulcão/stampede + Jeep Jurassic; *Io ballo da sola* / Bertolucci; casebres Espanha (Mallorca + Alpujarras) |
 
 ## Decisões de direção cravadas nesta rodada
