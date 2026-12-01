@@ -14,7 +14,11 @@
     if (el.dataset && el.dataset.loc) return "loc:" + el.dataset.loc;
     if (el.matches("button.loc-card")) return "loc:" + (el.getAttribute("commandfor") || "");
     var img = el.querySelector("img");
-    return img ? "img:" + (img.getAttribute("src") || "") : "";
+    if (img) return "img:" + (img.getAttribute("src") || "");
+    var clip = el.querySelector("video");
+    if (clip && clip.getAttribute("src")) return "vid:" + clip.getAttribute("src");
+    var link = el.querySelector("a[href]");
+    return link ? "vid:" + (link.getAttribute("href") || "") : "";
   }
   function labelFor(el) {
     var cap = el.querySelector("figcaption, span");
@@ -37,6 +41,10 @@
     var link = el.querySelector("a[href]");
     var video = link ? youtubeId(link.href) : "";
     if (video) return { kind: "video", id: video, caption: caption };
+    var clip = el.querySelector("video");
+    var fileSrc = clip ? (clip.getAttribute("src") || "") : "";
+    if (!fileSrc && link && /\.mp4($|\?)/i.test(link.getAttribute("href") || "")) fileSrc = link.getAttribute("href");
+    if (fileSrc) return { kind: "file", src: fileSrc, caption: caption };
     var srcs = [];
     var card = el.querySelector("img");
     if (card && card.getAttribute("src")) srcs.push(card.getAttribute("src"));
@@ -52,7 +60,7 @@
     return { kind: "image", srcs: srcs, caption: caption };
   }
   function ensureThumb(el) {
-    var img = el.querySelector("img");
+    var img = el.querySelector("img, video");
     if (!img || img.closest(".rev-thumb")) return;
     var parent = img.parentElement;
     if (parent && parent.matches("a")) {
@@ -208,6 +216,18 @@
       stage.append(frame);
       return;
     }
+    if (media.kind === "file") {
+      var player = document.createElement("video");
+      player.className = "rev-player";
+      player.controls = true;
+      player.playsInline = true;
+      player.preload = "metadata";
+      player.src = media.src;
+      player.width = 1280;
+      player.height = 720;
+      stage.append(player);
+      return;
+    }
     if (media.srcs.length > 1) {
       var scroller = document.createElement("div");
       scroller.className = "rev-snap";
@@ -255,6 +275,7 @@
     var id = idFor(el);
     var media = mediaFor(el);
     if (media.kind === "video" && !media.id) return;
+    if (media.kind === "file" && !media.src) return;
     if (media.kind === "image" && !media.srcs.length) return;
     currentId = id;
     currentEl = el;
