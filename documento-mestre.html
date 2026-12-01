@@ -84,6 +84,43 @@
       color: var(--muted);
       font-size: 0.78rem;
     }
+    .ep-menu {
+      width: min(880px, 96vw);
+      padding: 1.1rem 1.25rem 1.2rem;
+      border: 1px solid var(--line);
+      background: var(--card);
+      box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
+    }
+    .ep-cols {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem 1.4rem;
+    }
+    .ep-menu a {
+      font: 0.88rem/1.35 system-ui, sans-serif;
+      color: var(--ink);
+      text-decoration: none;
+      display: block;
+      padding: 0.22rem 0;
+    }
+    .ep-menu a.ep-head {
+      font-weight: 600;
+      padding-bottom: 0.35rem;
+      margin-bottom: 0.15rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .ep-menu a.ep-scene {
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding-left: 0.7rem;
+    }
+    .ep-menu a:hover,
+    .ep-menu a:focus {
+      color: var(--accent);
+    }
+    h4[id] {
+      scroll-margin-top: 5.5rem;
+    }
     main {
       max-width: 1140px;
       margin: 0 auto;
@@ -521,10 +558,14 @@
       text-align: center;
     }
     @media (max-width: 991.98px) {
-      .mega-menu {
+      .mega-menu,
+      .ep-menu {
         width: 100%;
         max-height: 70vh;
         overflow: auto;
+      }
+      .ep-cols {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -544,7 +585,7 @@
           <ul class="navbar-nav ms-lg-auto align-items-lg-center gap-lg-1">
             <li class="nav-item dropdown position-static">
               <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" id="megaTrigger">
-                Mapa do cânone
+                Mapa do documento mestre
               </button>
               <div class="dropdown-menu mega-menu mt-0 border-0 rounded-0" aria-labelledby="megaTrigger">
                 <div class="row g-4">
@@ -578,7 +619,37 @@
                 </div>
               </div>
             </li>
-            <li class="nav-item"><a class="nav-link" href="#episodios">Episódios</a></li>
+            <li class="nav-item dropdown" id="epNav">
+              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="epTrigger">
+                Episódios
+              </button>
+              <div class="dropdown-menu dropdown-menu-end ep-menu mt-0 border-0 rounded-0" aria-labelledby="epTrigger">
+                <div class="ep-cols">
+                  <div>
+                    <p class="mega-title">Episódio 01</p>
+                    <a class="ep-head" href="#ep01">Fuga de São Paulo</a>
+                    <a class="ep-scene" href="#ep01-cena-01">Cena 01 · Escritório do CEO</a>
+                    <a class="ep-scene" href="#surto-visual">Cena 02 · Surto visual</a>
+                    <a class="ep-scene" href="#ep01-cena-03">Cena 03 · Asa-delta rooftop</a>
+                    <a class="ep-scene" href="#monstro">Cena 04 · Monstros</a>
+                  </div>
+                  <div>
+                    <p class="mega-title">Episódio 02</p>
+                    <a class="ep-head" href="#ep02">Floresta e a capivara</a>
+                    <a class="ep-scene" href="#ep02-portal">Portal</a>
+                    <a class="ep-scene" href="#ep02-floresta">Floresta encantada</a>
+                  </div>
+                  <div>
+                    <p class="mega-title">Episódios 03 a 06</p>
+                    <a class="ep-head" href="#ep03">03 · Cratera e labaredas</a>
+                    <a class="ep-head" href="#ep04">04 · Dinossauros e o lago</a>
+                    <a class="ep-head" href="#ep05">05 · A casa e a mulher</a>
+                    <a class="ep-head" href="#ep06">06 · São Paulo de manhã</a>
+                    <a href="#episodios">Mapa visual</a>
+                  </div>
+                </div>
+              </div>
+            </li>
             <li class="nav-item"><a class="nav-link" href="#pessoas">Pessoas</a></li>
             <li class="nav-item"><a class="nav-link" href="#carro">G700</a></li>
             <li class="nav-item"><a class="nav-link" href="#gate">Gate</a></li>
@@ -617,7 +688,7 @@
         <h3>Episódio 01 · Fuga de São Paulo</h3>
         <p class="lead-short">Magaiver está em sua sala de trabalho, ele é o CEO de uma grande corporação. Atônito, de olhos arregalados e prestes a ter um burn out, escuta diversos ruídos sonoros, tais como seu celular tocando, o telefone fixo de sua sala tocando, sua secretária afobada lhe alertando que a reunião do conselho começa em 5 minutos. Apesar de todos os estímulos ao redor, Magaiver permanece inerte, imóvel. A secretária o chama mais uma vez, num tom mais alto. Seu chefe desperta do transe, levanta-se e sai do seu escritório passando pelo andar da empresa e alcança o elevador. A secretária vai atrás dele tanto chamar sua atenção, mas sem sucesso. Magaiver, já dentro do elevador, aperta o botão “T”. Está extremamente ansioso, não desgruda os olhos do visor dos andares, coloca a mão na cabeça, passando uma sensação sufocante. Magaiver chega no terração, olha o landscape da cidade, chega próximo ao parapeito fazendo o espectador acreditar que ele pode pular. O CEO se afasta do parapeito, anda de um lado a outro e de repente vê uma asa delta. Sem exitar, ele usa o aparelho para escapar do prédio. Enquanto desce em direção à rua, Magaiver olha para trás, pra tudo o que está abandonando. De repente ele vê um monstro - estilo as criaturas de Jaspion - destruir a cidade. Magaiver aterrissa caindo quase numa pose de super herói. Ele está frente a frente com seu carro, um G700, da Jetour. Todos os ruídos da cidade desaparecem dando lugar a um som mais tranquilo. Esse som tranquilo é quebrado, pois o monstro Jaspion está perto dele. Magaiver entra no carro, acelera, o monstro começa a correr atrás dele. É uma perseguição eletrizante. Usando um dos recursos do carro, de viva voz, Magaiver diz que deseja ir para a Mata Atlântica e imediatamente um portal se abre, o carro passa pelo portal e desaparece, deixando o monstro irritado, rugido feroz. A luz de São Paulo para esse momento é mais soturna.</p>
 
-        <h4>Cena 01 · Escritório do CEO</h4>
+        <h4 id="ep01-cena-01">Cena 01 · Escritório do CEO</h4>
         <p class="lead-short">Magaiver está em sua sala de trabalho, ele é o CEO de uma grande corporação. Atônito, de olhos arregalados e prestes a ter um burn out, escuta diversos ruídos sonoros, tais como seu celular tocando, o telefone fixo de sua sala tocando, sua secretária afobada lhe alertando que a reunião do conselho começa em 5 minutos. Apesar de todos os estímulos ao redor, Magaiver permanece inerte, imóvel. A secretária o chama mais uma vez, num tom mais alto. Seu chefe desperta do transe, levanta-se e sai do seu escritório passando pelo andar da empresa e alcança o elevador. A secretária vai atrás dele tanto chamar sua atenção, mas sem sucesso. Magaiver, já dentro do elevador, aperta o botão “T”. Está extremamente ansioso, não desgruda os olhos do visor dos andares, coloca a mão na cabeça, passando uma sensação sufocante.</p>
         <div class="ref-grid wide">
           <button type="button" class="loc-card" command="show-modal" commandfor="loc-b32">
@@ -1463,7 +1534,7 @@
           </figure>
         </div>
 
-        <h4>Cena 03 · Asa-delta rooftop</h4>
+        <h4 id="ep01-cena-03">Cena 03 · Asa-delta rooftop</h4>
         <p class="lead-short">Magaiver chega no terração, olha o landscape da cidade, chega próximo ao parapeito fazendo o espectador acreditar que ele pode pular. O CEO se afasta do parapeito, anda de um lado a outro e de repente vê uma asa delta. Sem exitar, ele usa o aparelho para escapar do prédio. Enquanto desce em direção à rua, Magaiver olha para trás, pra tudo o que está abandonando.</p>
         <div class="ref-grid wide">
           <figure class="ref-card">
@@ -1570,7 +1641,7 @@
         <h3>Episódio 02 · Floresta e a capivara</h3>
         <p class="lead-short">Começamos o episódio dentro da floresta, revelando uma fauna totalmente distraída. Uma onça lambe as patas, um tucano na copa de uma árvore come frutinhas e um macaco prego pula de galho em galho. De repente o portão se abre, o forte barulho do motor do carro irrompe com a rotina dos animais. O tucano cospe a fruta, o macaco leva um tombo e a onça se treme de medo. Com o portal aberto, o carro sai dele, vemos ao fundo o monstro irritado se aproximando do portal, que se fecha antes dele conseguir passar. O carro cai em uma espécie de trilha irregular e o impacto que ele sofre demonstra que a suspensão do veículo é extremamente potente. Após a queda do carro, Magaiver freia bruscamente - mostramos a potência dos freios em um terreno irregular, olha pra trás e o portal desapareceu. Sente-se aliviado, afinal escapou de um ambiente extremamente claustrofóbico, além de hostil. Magaiver sente que agora é hora de curtir, e como está no meio de uma natureza exuberante nada será capaz de tirar a sua paz. E ele avança com o carro e é surpreendido por uma correnteza que passa no meio da trilha. Sente que o carro não será capaz de cruzar a correnteza, com medo, ele exista. Magaiver escuta uma voz lhe dizendo “os covardes não são capazes de superar desafios, acelere, confie na máquina que você tem na mão". Ele olha pro banco do copiloto e vê uma capivara de chapéu panamá e óculos de grau. Com o susto, Magaiver bora o pé no acelerador e cruza com tranquilidade a correnteza. Ainda assustado, ele vira o volante, derramando em um chão de barro sem que o veículo perca a estabilidade. Magaiver diz para a capivara que se recusa a acreditar que entrou no mundo de “Alice no País das Maravilhas”. A capivara, Magaiver a acompanha. A capivara lhe diz que ele está no “Mundo Fantástico da Jetour”, e a aventura está só começando.</p>
 
-        <h4>Episódio 02 · Portal</h4>
+        <h4 id="ep02-portal">Episódio 02 · Portal</h4>
         <p class="lead-short">Com o portal aberto, o carro sai dele, vemos ao fundo o monstro irritado se aproximando do portal, que se fecha antes dele conseguir passar.</p>
         <div class="ref-grid wide">
           <figure class="ref-card">
@@ -1593,7 +1664,7 @@
           </figure>
         </div>
 
-        <h4>Episódio 02 · Floresta encantada</h4>
+        <h4 id="ep02-floresta">Episódio 02 · Floresta encantada</h4>
         <p class="lead-short">Começamos o episódio dentro da floresta, revelando uma fauna totalmente distraída. Uma onça lambe as patas, um tucano na copa de uma árvore come frutinhas e um macaco prego pula de galho em galho. De repente o portão se abre, o forte barulho do motor do carro irrompe com a rotina dos animais. O tucano cospe a fruta, o macaco leva um tombo e a onça se treme de medo. O carro cai em uma espécie de trilha irregular e o impacto que ele sofre demonstra que a suspensão do veículo é extremamente potente. Após a queda do carro, Magaiver freia bruscamente - mostramos a potência dos freios em um terreno irregular, olha pra trás e o portal desapareceu. Sente-se aliviado, afinal escapou de um ambiente extremamente claustrofóbico, além de hostil. Magaiver sente que agora é hora de curtir, e como está no meio de uma natureza exuberante nada será capaz de tirar a sua paz. E ele avança com o carro e é surpreendido por uma correnteza que passa no meio da trilha. Sente que o carro não será capaz de cruzar a correnteza, com medo, ele exista. Magaiver escuta uma voz lhe dizendo “os covardes não são capazes de superar desafios, acelere, confie na máquina que você tem na mão". Ele olha pro banco do copiloto e vê uma capivara de chapéu panamá e óculos de grau. Com o susto, Magaiver bora o pé no acelerador e cruza com tranquilidade a correnteza. Ainda assustado, ele vira o volante, derramando em um chão de barro sem que o veículo perca a estabilidade. Magaiver diz para a capivara que se recusa a acreditar que entrou no mundo de “Alice no País das Maravilhas”. A capivara, Magaiver a acompanha. A capivara lhe diz que ele está no “Mundo Fantástico da Jetour”, e a aventura está só começando.</p>
         <div class="ref-grid wide">
           <figure class="ref-card">
@@ -1961,7 +2032,8 @@
         });
       });
       const sections = document.querySelectorAll("main section[id], main article[id]");
-      const navLinks = document.querySelectorAll(".navbar-nav .nav-link[href^='#']");
+      const navLinks = document.querySelectorAll(".navbar-nav a.nav-link[href^='#']");
+      const epTrigger = document.getElementById("epTrigger");
       if (!("IntersectionObserver" in window) || !sections.length) return;
       const map = new Map();
       navLinks.forEach(function (a) {
@@ -1973,13 +2045,33 @@
             if (!entry.isIntersecting) return;
             const id = entry.target.id;
             navLinks.forEach(function (a) { a.removeAttribute("aria-current"); });
-            const hit = map.get(id) || (id.indexOf("ep") === 0 ? map.get("episodios") : null);
+            if (epTrigger) epTrigger.removeAttribute("aria-current");
+            const hit = map.get(id);
             if (hit) hit.setAttribute("aria-current", "true");
+            else if (epTrigger && (id === "episodios" || id.indexOf("ep") === 0)) epTrigger.setAttribute("aria-current", "true");
           });
         },
         { rootMargin: "-35% 0px -55% 0px", threshold: 0.01 }
       );
       sections.forEach(function (s) { io.observe(s); });
+    })();
+    (function () {
+      var item = document.getElementById("epNav");
+      var toggle = document.getElementById("epTrigger");
+      if (!item || !toggle || !window.bootstrap) return;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 992px)");
+      var dd = bootstrap.Dropdown.getOrCreateInstance(toggle);
+      function openMenu() { if (fine.matches) dd.show(); }
+      function closeMenu() { if (fine.matches) dd.hide(); }
+      function arm() {
+        item.removeEventListener("pointerenter", openMenu);
+        item.removeEventListener("pointerleave", closeMenu);
+        if (!fine.matches) return;
+        item.addEventListener("pointerenter", openMenu);
+        item.addEventListener("pointerleave", closeMenu);
+      }
+      arm();
+      fine.addEventListener("change", arm);
     })();
     (function () {
       if ("commandForElement" in HTMLButtonElement.prototype) return;
