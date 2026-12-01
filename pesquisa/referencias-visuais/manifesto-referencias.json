@@ -935,6 +935,23 @@
       "width": 960,
       "height": 1100,
       "bytes": 518017
+    },
+    {
+      "file": "yt-c03-batman-wingsuit.jpg",
+      "video_file": "yt-c03-batman-wingsuit.mp4",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-c03-batman-wingsuit.jpg",
+      "video_local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-c03-batman-wingsuit.mp4",
+      "episode": "Ep01",
+      "scene": "Cena 03 · Asa-delta rooftop",
+      "title": "The Batman (2022) — fuga do telhado da delegacia com wingsuit",
+      "video_id": "FhvJffMr_w0",
+      "video_url": "https://www.youtube.com/watch?v=FhvJffMr_w0",
+      "channel": "Batman Movie Scenes",
+      "thumb_url": "https://i.ytimg.com/vi/FhvJffMr_w0/hqdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 21493,
+      "video_bytes": 12132211
     }
   ]
 }
