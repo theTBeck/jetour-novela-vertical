@@ -20,6 +20,7 @@
       font-family: Georgia, "Iowan Old Style", Palatino, "Times New Roman", serif;
       font-size: 1.03rem;
       line-height: 1.5;
+      padding-bottom: 5.5rem;
     }
     .site-top {
       background: var(--card);
@@ -151,20 +152,46 @@
       overflow: hidden;
       background: #e7e1d5;
     }
-    .ref-card a:focus-visible {
+    .ref-card a:focus-visible,
+    .ref-card .rev-open:focus-visible {
       outline: 3px solid var(--accent);
       outline-offset: 2px;
     }
-    .ref-card img {
+    .ref-card .rev-open {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+    .ref-card img,
+    .loc-card img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: transform 0.3s ease;
+      scale: 1;
+      translate: 0;
     }
-    .ref-card a:hover img,
-    .ref-card a:focus img {
-      transform: scale(1.04);
+    .rev-thumb {
+      display: block;
+      overflow: hidden;
+      background: #e7e1d5;
+    }
+    .rev-open {
+      display: block;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+    }
+    .rev-open:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .loc-card .rev-thumb,
+    .loc-card .rev-thumb img {
+      height: 168px;
     }
     .ref-card figcaption {
       font: 0.74rem/1.35 system-ui, sans-serif;
@@ -175,6 +202,177 @@
       color: var(--ink);
       font-weight: 600;
     }
+    .rev-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.6rem;
+      align-items: center;
+      padding: 0.35rem 0.5rem 0.5rem;
+      border-top: 1px solid var(--line);
+      font: 0.72rem/1.3 system-ui, sans-serif;
+    }
+    .rev-box label,
+    .rev-choices label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 0;
+      min-block-size: 44px;
+      cursor: pointer;
+    }
+    .rev-yes { accent-color: #1f6b3a; }
+    .rev-no { accent-color: var(--accent); }
+    .rev-in { outline: 2px solid #1f6b3a; outline-offset: -2px; }
+    .rev-note {
+      flex: 1 1 8rem;
+      min-width: 0;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      padding: 0.2rem 0.4rem;
+    }
+    .rev-out {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+    .rev-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1040;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      padding: 0.55rem 1rem;
+      background: var(--ink);
+      color: var(--paper);
+      font: 0.78rem/1.3 system-ui, sans-serif;
+    }
+    .rev-dock button,
+    .rev-dock label.rev-file {
+      border: 0;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0.28rem 0.6rem;
+      cursor: pointer;
+    }
+    .rev-dock button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .rev-status { margin: 0; }
+    .rev-page {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+      background: #14120f;
+      color: #f6f3ec;
+      translate: 100% 0;
+      scale: 1;
+    }
+    .rev-page[hidden] { display: none; }
+    .rev-page.is-open { translate: 0 0; }
+    .rev-page-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 0.45rem 0.7rem;
+    }
+    .rev-back {
+      min-block-size: 44px;
+      border: 0;
+      background: #f6f3ec;
+      color: #1a1814;
+      padding: 0.35rem 0.85rem;
+      cursor: pointer;
+      scale: 1;
+    }
+    .rev-page-title {
+      margin: 0;
+      font: 1.05rem/1.3 Georgia, serif;
+    }
+    .rev-stage {
+      flex: 1;
+      min-height: 0;
+    }
+    .rev-stage > img,
+    .rev-player {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      object-fit: contain;
+      background: #14120f;
+    }
+    .rev-snap {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-x: contain;
+    }
+    .rev-snap img {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      scroll-snap-align: start;
+      background: #14120f;
+    }
+    .rev-sheet {
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0.75rem 1rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .rev-comment-label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      font: 0.78rem/1.3 system-ui, sans-serif;
+    }
+    .rev-note-lg {
+      width: 100%;
+      min-height: 9rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      font: 1.05rem/1.45 Georgia, serif;
+      padding: 0.7rem 0.8rem;
+      resize: vertical;
+    }
+    .rev-choices { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+    body.rev-lock { overflow: hidden; }
+    @media (prefers-reduced-motion: no-preference) {
+      .rev-page { transition: translate 300ms ease-out; }
+      .ref-card img,
+      .loc-card img,
+      .rev-back { transition: scale 280ms ease-out; }
+      .ref-card:hover img,
+      .ref-card:focus-within img,
+      .loc-card:hover img,
+      .loc-card:focus-visible img { scale: 1.12; }
+      .ref-card:active img,
+      .loc-card:active img { scale: 1.04; }
+      .rev-back:hover { scale: 1.04; }
+      .rev-back:active { scale: 0.97; }
+    }
+    .rev-wrap {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    .rev-wrap .loc-card { border: 0; flex: 1; }
     .loc-card {
       margin: 0;
       padding: 0;
@@ -331,7 +529,7 @@
 
   <header class="site-top">
     <div class="container-xl py-2">
-      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Atualizado 29 nov 2026</p>
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Atualizado 30 nov 2026</p>
       <nav class="navbar navbar-expand-lg px-0 py-1" aria-label="Principal">
         <a class="navbar-brand" href="#canone">Documento mestre</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
@@ -358,7 +556,7 @@
                     <a href="#ep02">02 · Portal Strange · Floresta</a>
                     <a href="#ep03">03 · Cratera · Labaredas</a>
                     <a href="#ep04">04 · Jurassic moderno</a>
-                    <a href="#ep05">05 · Io ballo da sola</a>
+                    <a href="#ep05">05 · Toscana · magic hour</a>
                     <a href="#ep06">06 · São Paulo moderno</a>
                   </div>
                   <div class="col-md-3">
@@ -389,16 +587,7 @@
     <section id="canone">
       <p class="brand-kicker">Cânone</p>
       <h1>Novelas verticais JETOUR</h1>
-      <div class="hero-wrap ref-card hero">
-        <a href="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"><img
-            src="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"
-            width="1254"
-            height="1254"
-            alt="Cartaz Jetour G700 Mundos em Aventura"
-            fetchpriority="high"
-            decoding="async"></a>
-        <figcaption><strong>Cartaz oficial do pacote</strong></figcaption>
-      </div>
+      
     </section>
 
     <section id="job">
@@ -1463,41 +1652,84 @@
       <!-- EPISÓDIO 05 -->
       <article id="ep05">
         <p class="ep-label">Episódio 05</p>
-        <h3>Io ballo da sola · a noite dentro da vila</h3>
+        <h3>Toscana · magic hour · ela se torna o desejo</h3>
+        <p class="lead-short">Magaiver encontra, numa azienda vitivinicola do interior da Toscana — casa medieval restaurada, entre vinhedos —, uma mulher de beleza sem precedentes, com traços do sul da Itália, Sicília e Sardenha. No pôr do sol, a luz entra pelas portas e janelas amplas e ilumina os dois. Ela se torna o amor e o desejo dele.</p>
         <div class="ref-grid wide">
           <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-03.jpg" width="1023" height="434" alt="Sala de pedra da vila em Io ballo da sola" loading="eager" decoding="async">
-            <figcaption><strong>A sala de pedra</strong></figcaption>
+            <button type="button" class="rev-open" command="show-modal" commandfor="ep05-anexos">
+              <img src="pesquisa/referencias-visuais/ep05-anexo-01.jpg" width="500" height="214" alt="Rosto de mulher atrás de um vidro embaçado, lanterna acesa à esquerda" loading="lazy" decoding="async">
+            </button>
+            <figcaption><strong>Fotograma 1</strong> · vidro e lanterna</figcaption>
           </figure>
           <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-05.jpg" width="1023" height="434" alt="Quarto de pedra da vila em Io ballo da sola" loading="eager" decoding="async">
-            <figcaption><strong>O quarto</strong></figcaption>
+            <button type="button" class="rev-open" command="show-modal" commandfor="ep05-anexos">
+              <img src="pesquisa/referencias-visuais/ep05-anexo-02.jpg" width="500" height="214" alt="Mulher de camisola clara sentada na cama, vela e janela de madeira" loading="lazy" decoding="async">
+            </button>
+            <figcaption><strong>Fotograma 2</strong> · a cama e a vela</figcaption>
           </figure>
           <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-01.jpg" width="1023" height="434" alt="Conversa à luz de vela dentro da vila" loading="eager" decoding="async">
-            <figcaption><strong>A vela</strong></figcaption>
+            <button type="button" class="rev-open" command="show-modal" commandfor="ep05-anexos">
+              <img src="pesquisa/referencias-visuais/ep05-anexo-03.jpg" width="500" height="214" alt="Mulher loura com a mão na testa, três velas altas à direita" loading="lazy" decoding="async">
+            </button>
+            <figcaption><strong>Fotograma 3</strong> · a mão e as velas</figcaption>
+          </figure>
+          
+          <figure class="ref-card">
+            <a href="https://www.youtube.com/watch?v=Zd0c9iJwAJo" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/ep05-portrait-lady-fire.jpg" width="480" height="360" alt="Trailer oficial de Portrait of a Lady on Fire, duas mulheres à luz da janela" loading="lazy" decoding="async">
+            </a>
+            <figcaption><cite>Portrait of a Lady on Fire</cite> (2019) · desejo e luz de janela na Bretanha. Cannes, melhor roteiro. Não é a Itália. · trailer oficial</figcaption>
+          </figure>
+          
+          <figure class="ref-card">
+            <a href="https://www.collezionegalleriaborghese.it/en/opere/apollo-and-daphne" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/ep05-bernini-dafne.jpg" width="960" height="688" alt="Bernini, Apolo alcança Dafne enquanto ela se transforma em louro" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Bernini, <cite>Apollo e Dafne</cite>, 1622–1625 · escultura barroca. Galleria Borghese. O desejo não se consuma.</figcaption>
           </figure>
           <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-04.jpg" width="1023" height="434" alt="A mesa da noite em Io ballo da sola" loading="eager" decoding="async">
-            <figcaption><strong>A mesa da noite</strong></figcaption>
+            <a href="https://collections.mfa.org/objects/32592/dance-at-bougival" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/ep05-renoir-bougival.jpg" width="960" height="1822" alt="Renoir, casal dançando ao ar livre em Dance at Bougival, 1883" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Renoir, <cite>Dance at Bougival</cite>, 1883 · impressionismo, casal à luz do dia. MFA Boston. Não é o interior do vinhedo.</figcaption>
           </figure>
           <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-08.jpg" width="1023" height="434" alt="A sala da vila com vinho na noite" loading="eager" decoding="async">
-            <figcaption><strong>A sala</strong></figcaption>
+            <a href="https://www.nasjonalmuseet.no/en/collection/object/NG.M.02812" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/ep05-munch-beijo.jpg" width="960" height="755" alt="Munch, casal se beijando junto à janela, The Kiss, 1892" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Munch, <cite>The Kiss</cite>, 1892 · expressionismo, beijo à janela, noite. Nasjonalmuseet. Não é a magic hour da Toscana.</figcaption>
           </figure>
           <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-06.jpg" width="1023" height="434" alt="A cama, luz quente, em Io ballo da sola" loading="eager" decoding="async">
-            <figcaption><strong>A cama</strong></figcaption>
+            <a href="https://smarthistory.org/caravaggio-calling-of-st-matthew/" target="_blank" rel="noopener noreferrer">
+              <img src="pesquisa/referencias-visuais/ep05-caravaggio-mateus.jpg" width="960" height="907" alt="Caravaggio, A vocação de São Mateus, feixe de luz entrando no quarto escuro, 1599-1600" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Caravaggio, <cite>A vocação de São Mateus</cite>, 1599–1600 · o feixe corta o quarto e acende os rostos. San Luigi dei Francesi. Não é o pôr do sol.</figcaption>
           </figure>
-          <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-02.jpg" width="1023" height="434" alt="O encontro dos dois rostos em Io ballo da sola" loading="eager" decoding="async">
-            <figcaption><strong>O encontro</strong></figcaption>
-          </figure>
-          <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep05-iobalo-07.jpg" width="1023" height="434" alt="Jardim de velas na noite da festa" loading="eager" decoding="async">
-            <figcaption><strong>O jardim de velas</strong></figcaption>
-          </figure>
+          
+          
         </div>
+        <dialog id="ep05-anexos" class="loc-gallery" aria-labelledby="ep05-anexos-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="ep05-anexos-title">Fotogramas do episódio 05</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep05-anexo-01.jpg" width="500" height="214" alt="Rosto de mulher atrás de um vidro embaçado, lanterna acesa à esquerda">
+              <figcaption>Fotograma anexado. Vidro embaçado e lanterna. A obra de origem não foi comprovada.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep05-anexo-02.jpg" width="500" height="214" alt="Mulher de camisola clara sentada na cama, vela e janela de madeira">
+              <figcaption>Fotograma anexado. Cama, vela e janela de madeira.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep05-anexo-03.jpg" width="500" height="214" alt="Mulher loura com a mão na testa, três velas altas à direita">
+              <figcaption>Fotograma anexado. A mão na testa e as velas.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+        <p class="lead-short">Caravaggio dá o feixe no quarto escuro. Não é o pôr do sol toscano sobre os dois amantes.</p>
+        <p class="deepen"><a href="pesquisa/ep05-toscana-fontes.md">Aprofundar · fontes do episódio 05</a></p>
       </article>
 
       <!-- EPISÓDIO 06 -->
@@ -1505,18 +1737,12 @@
         <p class="ep-label">Episódio 06</p>
         <h3>São Paulo moderno · apartamento · garagem</h3>
         <div class="ref-grid wide">
-          <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep06-onze22-sp.jpg" width="1200" height="630" alt="Edifício Onze22, apartamento em São Paulo, TRIPTYQUE" loading="eager" decoding="async">
-            <figcaption><strong>Onze22 · TRIPTYQUE</strong> · apartamento, São Paulo moderno</figcaption>
-          </figure>
+          
           <figure class="ref-card">
             <img src="pesquisa/referencias-visuais/ep06-pavilhao-garagem.jpg" width="1200" height="630" alt="Pavilhão Garagem, arquitetura da garagem" loading="eager" decoding="async">
             <figcaption><strong>Pavilhão Garagem</strong> · a garagem</figcaption>
           </figure>
-          <figure class="ref-card">
-            <img src="pesquisa/referencias-visuais/ep06-boardroom-faria-lima-gk.jpg" width="1200" height="630" alt="Sala de reunião em escritório de São Paulo" loading="eager" decoding="async">
-            <figcaption><strong>Sala de reunião</strong> · São Paulo moderno</figcaption>
-          </figure>
+          
         </div>
       </article>
     </section>
@@ -1540,9 +1766,9 @@
         </figure>
         <figure class="ref-card portrait">
           <a href="pesquisa/personagens/card-mulher-casebre-02.jpeg" target="_blank" rel="noopener noreferrer">
-            <img src="pesquisa/personagens/card-mulher-casebre-02.jpeg" width="768" height="1376" alt="Card v2 Mulher do casebre estética siciliana na porta de pedra estilo Io ballo da sola 9:16" loading="eager" decoding="async">
+            <img src="pesquisa/personagens/card-mulher-casebre-02.jpeg" width="768" height="1376" alt="Card de estudo da mulher, presença do sul da Itália, 9:16" loading="lazy" decoding="async">
           </a>
-          <figcaption><strong>Mulher do casebre · v2</strong> · presença siciliana clássica, casarão de pedra + oliveiras em luz dourada (<em>Io ballo da sola</em>) · <code>gemini-3-pro-image</code></figcaption>
+          <figcaption><strong>A mulher · estudo v2</strong> · beleza do sul da Itália. A direção vigente do episódio 05 é a Toscana na magic hour, não <em>Io ballo da sola</em>. · <code>gemini-3-pro-image</code></figcaption>
         </figure>
         <figure class="ref-card portrait">
           <a href="pesquisa/personagens/card-monstro-kaiju-02.jpeg" target="_blank" rel="noopener noreferrer">
@@ -1564,12 +1790,7 @@
           <a href="pesquisa/referencias-visuais/ep02-capivara.jpg"><img src="pesquisa/referencias-visuais/ep02-capivara.jpg" width="960" height="640" alt="Capivara" loading="eager" decoding="async"></a>
           <figcaption><strong>Capivara</strong> · guia Ep02–03</figcaption>
         </figure>
-        <figure class="ref-card">
-          <a href="https://www.youtube.com/watch?v=9UofyP_tHu4" target="_blank" rel="noopener noreferrer">
-            <img src="pesquisa/referencias-visuais/yt-paddington2-vfx.jpg" width="480" height="360" alt="Paddington 2 VFX Framestore chapéu e pelo" loading="eager" decoding="async">
-          </a>
-          <figcaption><strong>Capivara CG · pipeline</strong> · Paddington 2 (chapéu + pelo) · Framestore</figcaption>
-        </figure>
+        
         <figure class="ref-card">
           <a href="pesquisa/referencias-visuais/ep02-onca-pintada.jpg"><img src="pesquisa/referencias-visuais/ep02-onca-pintada.jpg" width="960" height="640" alt="Onça-pintada" loading="eager" decoding="async"></a>
           <figcaption><strong>Onça-pintada</strong> · Ep02</figcaption>
@@ -1612,22 +1833,14 @@
           <a href="pesquisa/referencias-visuais/g700-oficial-painel.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-painel.jpg" width="1280" height="853" alt="Jetour G700 telas e painel HMI Drive cliente" loading="eager" decoding="async"></a>
           <figcaption><strong>G700 Oficial · Painel / Telas</strong></figcaption>
         </figure>
-        <figure class="ref-card">
-          <a href="https://www.youtube.com/watch?v=JHrUV4sZ4yk" target="_blank" rel="noopener noreferrer">
-            <img src="pesquisa/referencias-visuais/yt-jetour-g700-wading.jpg" width="480" height="360" alt="Jetour G700 900 mm water wading capability" loading="eager" decoding="async">
-          </a>
-          <figcaption><strong>Vau 900 mm (Oficial UAE)</strong> · YouTube</figcaption>
-        </figure>
+        
         <figure class="ref-card">
           <a href="https://www.youtube.com/shorts/teAmX7IVI8I" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/referencias-visuais/yt-g700-yangtze-short.jpg" width="480" height="360" alt="Jetour G700 atravessando Rio Yangtze 9:16" loading="eager" decoding="async">
           </a>
           <figcaption><strong>Yangtze em 9:16</strong> · versão especial China · YouTube</figcaption>
         </figure>
-        <figure class="ref-card">
-          <a href="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"><img src="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png" width="1254" height="1254" alt="Cartaz Mundos em Aventura" loading="eager" decoding="async"></a>
-          <figcaption><strong>Cartaz do job</strong></figcaption>
-        </figure>
+        
       </div>
     </section>
 
@@ -1645,7 +1858,7 @@
   </main>
 
   <footer class="site-foot">
-    STUDIO PHOTON · Novelas verticais JETOUR · Documento mestre · 29 nov 2026
+    STUDIO PHOTON · Novelas verticais JETOUR · Documento mestre · 30 nov 2026
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
@@ -1691,5 +1904,6 @@
       });
     })();
   </script>
+  <script src="revisao/painel.js?v=4"></script>
 </body>
 </html>

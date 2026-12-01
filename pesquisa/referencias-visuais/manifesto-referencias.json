@@ -818,6 +818,123 @@
       "video_url": "https://www.youtube.com/watch?v=teAmX7IVI8I",
       "thumb_url": "https://i.ytimg.com/vi/teAmX7IVI8I/hqdefault.jpg",
       "bytes": 11704
+    },
+    {
+      "file": "ep05-anexo-01.jpg",
+      "episode": "Ep05",
+      "title": "Fotograma anexado pelo Mestre — vidro e lanterna",
+      "width": 500,
+      "height": 214,
+      "bytes": 62911,
+      "note": "Obra de origem não comprovada neste turno."
+    },
+    {
+      "file": "ep05-anexo-02.jpg",
+      "episode": "Ep05",
+      "title": "Fotograma anexado pelo Mestre — cama e vela",
+      "width": 500,
+      "height": 214,
+      "bytes": 71798,
+      "note": "Obra de origem não comprovada neste turno."
+    },
+    {
+      "file": "ep05-anexo-03.jpg",
+      "episode": "Ep05",
+      "title": "Fotograma anexado pelo Mestre — mão e velas",
+      "width": 500,
+      "height": 214,
+      "bytes": 62640,
+      "note": "Obra de origem não comprovada neste turno."
+    },
+    {
+      "file": "ep05-bigger-splash.jpg",
+      "episode": "Ep05",
+      "title": "A Bigger Splash (2015) — trailer oficial Searchlight",
+      "video_id": "eBpvKfMWB-o",
+      "video_url": "https://www.youtube.com/watch?v=eBpvKfMWB-o",
+      "width": 480,
+      "height": 360,
+      "bytes": 26666
+    },
+    {
+      "file": "ep05-portrait-lady-fire.jpg",
+      "episode": "Ep05",
+      "title": "Portrait of a Lady on Fire (2019) — trailer oficial Curzon",
+      "video_id": "Zd0c9iJwAJo",
+      "video_url": "https://www.youtube.com/watch?v=Zd0c9iJwAJo",
+      "width": 480,
+      "height": 360,
+      "bytes": 27790
+    },
+    {
+      "file": "ep05-rembrandt-noiva.jpg",
+      "episode": "Ep05",
+      "title": "Rembrandt, The Jewish Bride, c. 1665–1669, Rijksmuseum SK-C-216",
+      "page_url": "https://www.rijksmuseum.nl/en/collection/object/Isaac-and-Rebecca-Known-as-The-Jewish-Bride--019c1265e6dbf108d4587ab2b7c02c66",
+      "license": "Public domain",
+      "width": 960,
+      "height": 681,
+      "bytes": 242299
+    },
+    {
+      "file": "ep05-renoir-bougival.jpg",
+      "episode": "Ep05",
+      "title": "Renoir, Dance at Bougival, 1883, MFA Boston 37.375",
+      "page_url": "https://collections.mfa.org/objects/32592/dance-at-bougival",
+      "license": "Public domain",
+      "width": 960,
+      "height": 1822,
+      "bytes": 557707
+    },
+    {
+      "file": "ep05-munch-beijo.jpg",
+      "episode": "Ep05",
+      "title": "Munch, The Kiss, 1892, Nasjonalmuseet NG.M.02812",
+      "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02812",
+      "license": "Public domain",
+      "width": 960,
+      "height": 755,
+      "bytes": 273936
+    },
+    {
+      "file": "ep05-bernini-dafne.jpg",
+      "episode": "Ep05",
+      "title": "Bernini, Apollo e Dafne, 1622–1625, Galleria Borghese",
+      "page_url": "https://www.collezionegalleriaborghese.it/en/opere/apollo-and-daphne",
+      "license": "CC BY-SA 4.0",
+      "width": 960,
+      "height": 688,
+      "bytes": 117555
+    },
+    {
+      "file": "ep05-caravaggio-mateus.jpg",
+      "episode": "Ep05",
+      "title": "Caravaggio, A vocação de São Mateus, 1599–1600, San Luigi dei Francesi",
+      "page_url": "https://smarthistory.org/caravaggio-calling-of-st-matthew/",
+      "license": "Public domain",
+      "width": 960,
+      "height": 907,
+      "bytes": 168991
+    },
+    {
+      "file": "ep05-velazquez-meninas.jpg",
+      "episode": "Ep05",
+      "title": "Velázquez, Las Meninas, 1656, Prado",
+      "page_url": "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f",
+      "license": "Public domain",
+      "width": 960,
+      "height": 1105,
+      "bytes": 245273
+    },
+    {
+      "file": "ep05-velazquez-medici.jpg",
+      "episode": "Ep05",
+      "title": "Velázquez, vista do jardim da Villa Medici, Roma, c. 1630, Prado",
+      "page_url": "https://www.museodelprado.es/en/the-collection/art-work/view-of-the-gardens-of-the-villa-medici-rome/9b9584d1-6e48-49e0-9c6a-433fc2e1dbb2",
+      "license": "Public domain",
+      "width": 960,
+      "height": 1100,
+      "bytes": 518017
     }
   ]
 }
