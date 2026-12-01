@@ -5,8 +5,6 @@
   var HEALTH = "http://127.0.0.1:8767/health";
   var REPO = "theTBeck/jetour-novela-vertical";
   var REVIEW_PATH = "revisao/equipe.json";
-  var RAW_REVIEW = "https://raw.githubusercontent.com/" + REPO + "/main/" + REVIEW_PATH;
-  var PAGES_REVIEW = "https://thetbeck.github.io/jetour-novela-vertical/" + REVIEW_PATH;
   var API = "https://api.github.com/repos/" + REPO + "/contents/" + REVIEW_PATH;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
@@ -147,12 +145,9 @@
   var exp = document.createElement("button");
   exp.type = "button";
   exp.textContent = "Exportar revisão";
-  var pub = document.createElement("button");
-  pub.type = "button";
-  pub.textContent = "Publicar revisão";
-  var pull = document.createElement("button");
-  pull.type = "button";
-  pull.textContent = "Importar do Pages";
+  var sync = document.createElement("button");
+  sync.type = "button";
+  sync.textContent = "Sincronizar revisão";
   var tokenInput = document.createElement("input");
   tokenInput.type = "password";
   tokenInput.className = "rev-token";
@@ -161,6 +156,7 @@
   tokenInput.setAttribute("aria-label", "Token do GitHub com escrita no repositório");
   tokenInput.placeholder = "Token do GitHub";
   try { tokenInput.value = localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { /* armazenamento fechado */ }
+  if (tokenInput.value) tokenInput.hidden = true;
   var impLabel = document.createElement("label");
   impLabel.className = "rev-file";
   impLabel.textContent = "Importar revisão";
@@ -169,7 +165,7 @@
   imp.accept = "application/json";
   imp.hidden = true;
   impLabel.append(imp);
-  dock.append(status, cut, exp, pub, pull, tokenInput, impLabel);
+  dock.append(status, cut, exp, sync, tokenInput, impLabel);
   document.body.append(dock);
 
   var cards = [];
@@ -189,7 +185,7 @@
     var n = marked().length;
     status.textContent = n
       ? n + " not approved."
-      : "Nenhum not approved. Publique a revisão para a equipe ler no mesmo documento.";
+      : "Nenhum not approved. Sincronize a revisão para a equipe ver o mesmo documento.";
     cut.disabled = n === 0;
   }
   function paint(id) {
@@ -481,53 +477,40 @@
     } catch (e) { /* armazenamento fechado */ }
     return value;
   }
-  function publishReview() {
+  function syncReview() {
     var token = rememberToken();
     if (!token) {
+      tokenInput.hidden = false;
       status.textContent = "Cole o token do GitHub com permissão de escrita no repositório.";
       tokenInput.focus();
       return;
     }
-    pub.disabled = true;
-    status.textContent = "Publicando a revisão…";
+    sync.disabled = true;
+    status.textContent = "Sincronizando a revisão…";
     readRemote().then(function (remote) {
-      return putRemote(token, mergeReviews(remote.data, load()), remote.sha).then(function (result) {
-        if (result.status !== 409) return result;
+      var merged = mergeReviews(remote.data, load());
+      return putRemote(token, merged, remote.sha).then(function (result) {
+        if (result.status !== 409) return { result: result, merged: merged };
         return readRemote().then(function (again) {
-          return putRemote(token, mergeReviews(again.data, load()), again.sha);
+          var retry = mergeReviews(again.data, load());
+          return putRemote(token, retry, again.sha).then(function (second) {
+            return { result: second, merged: retry };
+          });
         });
       });
-    }).then(function (result) {
-      if (!result.ok) throw new Error((result.body && result.body.message) || "falha");
-      status.textContent = "Revisão publicada. O Pages atualiza em seguida.";
+    }).then(function (out) {
+      if (!out.result.ok) throw new Error((out.result.body && out.result.body.message) || "falha");
+      save(out.merged);
+      try { sessionStorage.setItem("jetour-revisao-sync", "Revisão sincronizada."); } catch (e) { /* armazenamento fechado */ }
+      location.reload();
     }).catch(function () {
-      status.textContent = "A publicação não entrou. Confira o token com permissão Contents de escrita.";
-    }).then(function () {
-      pub.disabled = false;
+      sync.disabled = false;
+      tokenInput.hidden = false;
+      status.textContent = "A sincronização não entrou. Confira o token com permissão Contents de escrita.";
     });
-  }
-  function importUrl(url) {
-    return fetch(url + "?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
-      if (!res.ok) throw new Error(String(res.status));
-      return res.json();
-    });
-  }
-  function importPublished() {
-    pull.disabled = true;
-    status.textContent = "Importando a revisão publicada…";
-    importUrl(RAW_REVIEW).catch(function () { return importUrl(PAGES_REVIEW); })
-      .then(function (incoming) {
-        save(mergeReviews(load(), incoming));
-        location.reload();
-      })
-      .catch(function () {
-        pull.disabled = false;
-        status.textContent = "Ainda não há revisão publicada nesse endereço.";
-      });
   }
   tokenInput.addEventListener("change", rememberToken);
-  pub.addEventListener("click", publishReview);
-  pull.addEventListener("click", importPublished);
+  sync.addEventListener("click", syncReview);
 
   exp.addEventListener("click", function () {
     var blob = new Blob([JSON.stringify(load(), null, 2)], { type: "application/json" });
@@ -575,8 +558,20 @@
         renderQueue();
       });
   });
-  fetch(HEALTH).then(function (res) { return res.json(); }).then(function (body) {
-    if (body && body.ok) status.textContent = status.textContent + " Corte ligado nesta máquina.";
-  }).catch(function () {});
   renderQueue();
+  var synced = "";
+  try {
+    synced = sessionStorage.getItem("jetour-revisao-sync") || "";
+    if (synced) sessionStorage.removeItem("jetour-revisao-sync");
+  } catch (e) { /* armazenamento fechado */ }
+  if (synced) status.textContent = synced;
+  fetch(HEALTH).then(function (res) { return res.json(); }).then(function (body) {
+    if (synced) {
+      status.textContent = synced;
+      return;
+    }
+    if (body && body.ok) status.textContent = status.textContent + " Corte ligado nesta máquina.";
+  }).catch(function () {
+    if (synced) status.textContent = synced;
+  });
 })();
