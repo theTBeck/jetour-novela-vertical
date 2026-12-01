@@ -1,7 +1,13 @@
 (function () {
   var KEY = "jetour-revisao-v1";
+  var TOKEN_KEY = "jetour-revisao-token";
   var APPLY = "http://127.0.0.1:8767/aplicar";
   var HEALTH = "http://127.0.0.1:8767/health";
+  var REPO = "theTBeck/jetour-novela-vertical";
+  var REVIEW_PATH = "revisao/equipe.json";
+  var RAW_REVIEW = "https://raw.githubusercontent.com/" + REPO + "/main/" + REVIEW_PATH;
+  var PAGES_REVIEW = "https://thetbeck.github.io/jetour-novela-vertical/" + REVIEW_PATH;
+  var API = "https://api.github.com/repos/" + REPO + "/contents/" + REVIEW_PATH;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   function load() {
@@ -141,6 +147,20 @@
   var exp = document.createElement("button");
   exp.type = "button";
   exp.textContent = "Exportar revisão";
+  var pub = document.createElement("button");
+  pub.type = "button";
+  pub.textContent = "Publicar revisão";
+  var pull = document.createElement("button");
+  pull.type = "button";
+  pull.textContent = "Importar do Pages";
+  var tokenInput = document.createElement("input");
+  tokenInput.type = "password";
+  tokenInput.className = "rev-token";
+  tokenInput.autocomplete = "off";
+  tokenInput.spellcheck = false;
+  tokenInput.setAttribute("aria-label", "Token do GitHub com escrita no repositório");
+  tokenInput.placeholder = "Token do GitHub";
+  try { tokenInput.value = localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { /* armazenamento fechado */ }
   var impLabel = document.createElement("label");
   impLabel.className = "rev-file";
   impLabel.textContent = "Importar revisão";
@@ -149,7 +169,7 @@
   imp.accept = "application/json";
   imp.hidden = true;
   impLabel.append(imp);
-  dock.append(status, cut, exp, impLabel);
+  dock.append(status, cut, exp, pub, pull, tokenInput, impLabel);
   document.body.append(dock);
 
   var cards = [];
@@ -169,7 +189,7 @@
     var n = marked().length;
     status.textContent = n
       ? n + " not approved."
-      : "Nenhum not approved. O comentário fica neste navegador até a exportação.";
+      : "Nenhum not approved. Publique a revisão para a equipe ler no mesmo documento.";
     cut.disabled = n === 0;
   }
   function paint(id) {
@@ -384,6 +404,130 @@
       else hidePage();
     }
   });
+
+  function reviewRow(row) {
+    var next = {
+      approved: !!(row && row.approved),
+      out: !!(row && row.out),
+      note: row && row.note ? String(row.note) : "",
+      label: row && row.label ? String(row.label) : ""
+    };
+    if (next.approved && next.out) next.approved = false;
+    return next;
+  }
+  function touched(row) {
+    return !!(row && (row.approved || row.out || String(row.note || "").trim()));
+  }
+  function mergeReviews(base, incoming) {
+    var all = {};
+    Object.keys(base || {}).forEach(function (id) {
+      if (id.indexOf("img:") === 0 || id.indexOf("loc:") === 0) all[id] = reviewRow(base[id]);
+    });
+    Object.keys(incoming || {}).forEach(function (id) {
+      if (id.indexOf("img:") !== 0 && id.indexOf("loc:") !== 0) return;
+      if (!touched(incoming[id]) && all[id]) return;
+      var row = reviewRow(incoming[id]);
+      if (!row.label && all[id]) row.label = all[id].label;
+      all[id] = row;
+    });
+    return all;
+  }
+  function encodeJson(obj) {
+    return btoa(unescape(encodeURIComponent(JSON.stringify(obj, null, 2))));
+  }
+  function decodeGitContent(content) {
+    return JSON.parse(decodeURIComponent(escape(atob(String(content).replace(/\s/g, "")))));
+  }
+  function readRemote() {
+    return fetch(API + "?ref=main", {
+      headers: { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2026-03-10" }
+    }).then(function (res) {
+      if (res.status === 404) return { sha: "", data: {} };
+      if (!res.ok) throw new Error("leitura " + res.status);
+      return res.json().then(function (body) {
+        var data = {};
+        if (body && body.content) data = decodeGitContent(body.content);
+        return { sha: (body && body.sha) || "", data: data };
+      });
+    });
+  }
+  function putRemote(token, data, sha) {
+    var payload = {
+      message: "Publica a revisão marcada no documento mestre.",
+      content: encodeJson(data),
+      branch: "main"
+    };
+    if (sha) payload.sha = sha;
+    return fetch(API, {
+      method: "PUT",
+      headers: {
+        Accept: "application/vnd.github+json",
+        Authorization: "Bearer " + token,
+        "Content-Type": "application/json",
+        "X-GitHub-Api-Version": "2026-03-10"
+      },
+      body: JSON.stringify(payload)
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (body) {
+        return { ok: res.ok, status: res.status, body: body };
+      });
+    });
+  }
+  function rememberToken() {
+    var value = tokenInput.value.trim();
+    try {
+      if (value) localStorage.setItem(TOKEN_KEY, value);
+      else localStorage.removeItem(TOKEN_KEY);
+    } catch (e) { /* armazenamento fechado */ }
+    return value;
+  }
+  function publishReview() {
+    var token = rememberToken();
+    if (!token) {
+      status.textContent = "Cole o token do GitHub com permissão de escrita no repositório.";
+      tokenInput.focus();
+      return;
+    }
+    pub.disabled = true;
+    status.textContent = "Publicando a revisão…";
+    readRemote().then(function (remote) {
+      return putRemote(token, mergeReviews(remote.data, load()), remote.sha).then(function (result) {
+        if (result.status !== 409) return result;
+        return readRemote().then(function (again) {
+          return putRemote(token, mergeReviews(again.data, load()), again.sha);
+        });
+      });
+    }).then(function (result) {
+      if (!result.ok) throw new Error((result.body && result.body.message) || "falha");
+      status.textContent = "Revisão publicada. O Pages atualiza em seguida.";
+    }).catch(function () {
+      status.textContent = "A publicação não entrou. Confira o token com permissão Contents de escrita.";
+    }).then(function () {
+      pub.disabled = false;
+    });
+  }
+  function importUrl(url) {
+    return fetch(url + "?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error(String(res.status));
+      return res.json();
+    });
+  }
+  function importPublished() {
+    pull.disabled = true;
+    status.textContent = "Importando a revisão publicada…";
+    importUrl(RAW_REVIEW).catch(function () { return importUrl(PAGES_REVIEW); })
+      .then(function (incoming) {
+        save(mergeReviews(load(), incoming));
+        location.reload();
+      })
+      .catch(function () {
+        pull.disabled = false;
+        status.textContent = "Ainda não há revisão publicada nesse endereço.";
+      });
+  }
+  tokenInput.addEventListener("change", rememberToken);
+  pub.addEventListener("click", publishReview);
+  pull.addEventListener("click", importPublished);
 
   exp.addEventListener("click", function () {
     var blob = new Blob([JSON.stringify(load(), null, 2)], { type: "application/json" });
