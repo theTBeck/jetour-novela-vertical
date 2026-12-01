@@ -1,0 +1,9 @@
+{
+  "name": "jetour-revisao",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": {
+    "bindings": [{ "name": "REVIEW", "class_name": "ReviewRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ReviewRoom"] }]
+}

@@ -1,11 +1,9 @@
 (function () {
   var KEY = "jetour-revisao-v1";
-  var TOKEN_KEY = "jetour-revisao-token";
-  var APPLY = "http://127.0.0.1:8767/aplicar";
-  var HEALTH = "http://127.0.0.1:8767/health";
-  var REPO = "theTBeck/jetour-novela-vertical";
-  var REVIEW_PATH = "revisao/equipe.json";
-  var API = "https://api.github.com/repos/" + REPO + "/contents/" + REVIEW_PATH;
+  var SHARE = "https://jetour-revisao.studio-photon.workers.dev/revisao";
+  var tombs = {};
+  var shareTimer = 0;
+  var sending = false;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   function load() {
@@ -139,33 +137,9 @@
   dock.setAttribute("aria-label", "Revisão do documento");
   var status = document.createElement("p");
   status.className = "rev-status";
-  var cut = document.createElement("button");
-  cut.type = "button";
-  cut.textContent = "Cortar os X e publicar";
-  var exp = document.createElement("button");
-  exp.type = "button";
-  exp.textContent = "Exportar revisão";
-  var sync = document.createElement("button");
-  sync.type = "button";
-  sync.textContent = "Sincronizar revisão";
-  var tokenInput = document.createElement("input");
-  tokenInput.type = "password";
-  tokenInput.className = "rev-token";
-  tokenInput.autocomplete = "off";
-  tokenInput.spellcheck = false;
-  tokenInput.setAttribute("aria-label", "Token do GitHub com escrita no repositório");
-  tokenInput.placeholder = "Token do GitHub";
-  try { tokenInput.value = localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { /* armazenamento fechado */ }
-  if (tokenInput.value) tokenInput.hidden = true;
-  var impLabel = document.createElement("label");
-  impLabel.className = "rev-file";
-  impLabel.textContent = "Importar revisão";
-  var imp = document.createElement("input");
-  imp.type = "file";
-  imp.accept = "application/json";
-  imp.hidden = true;
-  impLabel.append(imp);
-  dock.append(status, cut, exp, sync, tokenInput, impLabel);
+  status.setAttribute("aria-live", "polite");
+  status.textContent = "Lendo a revisão da equipe…";
+  dock.append(status);
   document.body.append(dock);
 
   var cards = [];
@@ -177,16 +151,21 @@
     if (row.approved && row.out) row.approved = false;
     return row;
   }
+  function knownIds() {
+    var ids = {};
+    cards.forEach(function (card) { ids[card.id] = true; });
+    return ids;
+  }
   function marked() {
     var data = load();
-    return Object.keys(data).filter(function (id) { return data[id] && data[id].out; });
+    var ids = knownIds();
+    return Object.keys(data).filter(function (id) { return ids[id] && data[id] && data[id].out; });
   }
   function renderQueue() {
     var n = marked().length;
     status.textContent = n
-      ? n + " not approved."
-      : "Nenhum not approved. Sincronize a revisão para a equipe ver o mesmo documento.";
-    cut.disabled = n === 0;
+      ? n + " not approved. A equipe vê a mesma revisão."
+      : "A equipe vê a mesma revisão.";
   }
   function paint(id) {
     var row = rowOf(id);
@@ -194,7 +173,7 @@
       if (card.id !== id) return;
       card.yes.checked = !!row.approved;
       card.no.checked = !!row.out;
-      card.note.value = row.note || "";
+      if (document.activeElement !== card.note) card.note.value = row.note || "";
       card.host.classList.toggle("rev-in", !!row.approved);
       card.host.classList.toggle("rev-out", !!row.out);
     });
@@ -213,11 +192,22 @@
       else row.approved = false;
     }
     row.label = label;
-    if (!row.approved && !row.out && !String(row.note || "").trim()) delete all[id];
-    else all[id] = row;
+    row.at = Date.now();
+    if (!row.approved && !row.out && !String(row.note || "").trim()) {
+      tombs[id] = { approved: false, out: false, note: "", label: label, at: row.at };
+      delete all[id];
+    } else {
+      delete tombs[id];
+      all[id] = row;
+    }
     save(all);
     paint(id);
     renderQueue();
+    scheduleShare();
+  }
+  function scheduleShare() {
+    window.clearTimeout(shareTimer);
+    shareTimer = window.setTimeout(shareNow, 700);
   }
 
   function fillStage(media) {
@@ -406,172 +396,106 @@
       approved: !!(row && row.approved),
       out: !!(row && row.out),
       note: row && row.note ? String(row.note) : "",
-      label: row && row.label ? String(row.label) : ""
+      label: row && row.label ? String(row.label) : "",
+      at: Number(row && row.at) || 0
     };
     if (next.approved && next.out) next.approved = false;
     return next;
   }
-  function touched(row) {
-    return !!(row && (row.approved || row.out || String(row.note || "").trim()));
-  }
-  function mergeReviews(base, incoming) {
-    var all = {};
-    Object.keys(base || {}).forEach(function (id) {
-      if (id.indexOf("img:") === 0 || id.indexOf("loc:") === 0) all[id] = reviewRow(base[id]);
+  function forgetMissing() {
+    var all = load();
+    var ids = knownIds();
+    var changed = false;
+    Object.keys(all).forEach(function (id) {
+      if (ids[id]) return;
+      delete all[id];
+      changed = true;
     });
-    Object.keys(incoming || {}).forEach(function (id) {
-      if (id.indexOf("img:") !== 0 && id.indexOf("loc:") !== 0) return;
-      if (!touched(incoming[id]) && all[id]) return;
-      var row = reviewRow(incoming[id]);
-      if (!row.label && all[id]) row.label = all[id].label;
-      all[id] = row;
+    if (changed) save(all);
+  }
+  function payload() {
+    var all = load();
+    var ids = knownIds();
+    var out = {};
+    Object.keys(all).forEach(function (id) {
+      if (!ids[id]) return;
+      out[id] = reviewRow(all[id]);
     });
-    return all;
-  }
-  function encodeJson(obj) {
-    return btoa(unescape(encodeURIComponent(JSON.stringify(obj, null, 2))));
-  }
-  function decodeGitContent(content) {
-    return JSON.parse(decodeURIComponent(escape(atob(String(content).replace(/\s/g, "")))));
-  }
-  function readRemote() {
-    return fetch(API + "?ref=main", {
-      headers: { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2026-03-10" }
-    }).then(function (res) {
-      if (res.status === 404) return { sha: "", data: {} };
-      if (!res.ok) throw new Error("leitura " + res.status);
-      return res.json().then(function (body) {
-        var data = {};
-        if (body && body.content) data = decodeGitContent(body.content);
-        return { sha: (body && body.sha) || "", data: data };
-      });
+    Object.keys(tombs).forEach(function (id) {
+      if (ids[id]) out[id] = tombs[id];
     });
+    return out;
   }
-  function putRemote(token, data, sha) {
-    var payload = {
-      message: "Publica a revisão marcada no documento mestre.",
-      content: encodeJson(data),
-      branch: "main"
-    };
-    if (sha) payload.sha = sha;
-    return fetch(API, {
-      method: "PUT",
-      headers: {
-        Accept: "application/vnd.github+json",
-        Authorization: "Bearer " + token,
-        "Content-Type": "application/json",
-        "X-GitHub-Api-Version": "2026-03-10"
-      },
-      body: JSON.stringify(payload)
-    }).then(function (res) {
-      return res.json().catch(function () { return {}; }).then(function (body) {
-        return { ok: res.ok, status: res.status, body: body };
-      });
+  function applyRemote(data) {
+    if (!data || typeof data !== "object") return;
+    var ids = knownIds();
+    var all = load();
+    var changed = false;
+    Object.keys(data).forEach(function (id) {
+      if (!ids[id]) return;
+      var remote = reviewRow(data[id]);
+      var local = all[id];
+      if (local && (local.at || 0) > remote.at) return;
+      if (tombs[id] && tombs[id].at > remote.at) return;
+      if (!remote.approved && !remote.out && !remote.note.trim()) {
+        if (all[id]) {
+          delete all[id];
+          changed = true;
+        }
+        return;
+      }
+      all[id] = remote;
+      changed = true;
     });
+    if (!changed) return;
+    save(all);
+    cards.forEach(function (card) { paint(card.id); });
+    renderQueue();
   }
-  function rememberToken() {
-    var value = tokenInput.value.trim();
-    try {
-      if (value) localStorage.setItem(TOKEN_KEY, value);
-      else localStorage.removeItem(TOKEN_KEY);
-    } catch (e) { /* armazenamento fechado */ }
-    return value;
-  }
-  function syncReview() {
-    var token = rememberToken();
-    if (!token) {
-      tokenInput.hidden = false;
-      status.textContent = "Cole o token do GitHub com permissão de escrita no repositório.";
-      tokenInput.focus();
+  function shareNow() {
+    if (!SHARE) {
+      status.textContent = "A revisão fica nesta tela até o receptor da equipe estar no ar.";
       return;
     }
-    sync.disabled = true;
-    status.textContent = "Sincronizando a revisão…";
-    readRemote().then(function (remote) {
-      var merged = mergeReviews(remote.data, load());
-      return putRemote(token, merged, remote.sha).then(function (result) {
-        if (result.status !== 409) return { result: result, merged: merged };
-        return readRemote().then(function (again) {
-          var retry = mergeReviews(again.data, load());
-          return putRemote(token, retry, again.sha).then(function (second) {
-            return { result: second, merged: retry };
-          });
-        });
+    sending = true;
+    var sentTombs = tombs;
+    fetch(SHARE, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload()),
+      signal: AbortSignal.timeout(8000)
+    }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }).then(function (data) {
+      Object.keys(sentTombs).forEach(function (id) {
+        if (tombs[id] === sentTombs[id]) delete tombs[id];
       });
-    }).then(function (out) {
-      if (!out.result.ok) throw new Error((out.result.body && out.result.body.message) || "falha");
-      save(out.merged);
-      try { sessionStorage.setItem("jetour-revisao-sync", "Revisão sincronizada."); } catch (e) { /* armazenamento fechado */ }
-      location.reload();
+      applyRemote(data);
+      renderQueue();
     }).catch(function () {
-      sync.disabled = false;
-      tokenInput.hidden = false;
-      status.textContent = "A sincronização não entrou. Confira o token com permissão Contents de escrita.";
+      status.textContent = "A revisão ficou nesta tela. O compartilhamento não respondeu.";
+    }).then(function () {
+      sending = false;
     });
   }
-  tokenInput.addEventListener("change", rememberToken);
-  sync.addEventListener("click", syncReview);
-
-  exp.addEventListener("click", function () {
-    var blob = new Blob([JSON.stringify(load(), null, 2)], { type: "application/json" });
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "revisao-jetour.json";
-    a.click();
-    URL.revokeObjectURL(a.href);
-  });
-  imp.addEventListener("change", function () {
-    var file = imp.files && imp.files[0];
-    if (!file) return;
-    file.text().then(function (text) {
-      var incoming = JSON.parse(text);
-      var all = load();
-      Object.keys(incoming).forEach(function (id) {
-        if (id.indexOf("img:") === 0 || id.indexOf("loc:") === 0) all[id] = incoming[id];
-      });
-      save(all);
-      location.reload();
-    }).catch(function () {
-      status.textContent = "O arquivo de revisão não pôde ser lido.";
-    });
-  });
-  cut.addEventListener("click", function () {
-    var ids = marked();
-    if (!ids.length) return;
-    var data = load();
-    var items = ids.map(function (id) { return { id: id, note: (data[id] && data[id].note) || "" }; });
-    cut.disabled = true;
-    status.textContent = "Cortando e publicando…";
-    fetch(APPLY, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ items: items })
-    }).then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
-      .then(function (result) {
-        if (!result.ok) throw new Error((result.body && result.body.error) || "falha");
-        ids.forEach(function (id) { delete data[id]; });
-        save(data);
-        status.textContent = "Publicado: " + (result.body.commit || "") + ". Recarregue a página.";
+  function pull() {
+    if (!SHARE || sending) return;
+    fetch(SHARE, { signal: AbortSignal.timeout(8000) })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        applyRemote(data);
+        renderQueue();
       })
       .catch(function () {
-        status.textContent = "O corte não rodou. Ele só existe nesta máquina, com o servidor de revisão ligado.";
-        renderQueue();
+        status.textContent = "A revisão desta tela está aberta. A equipe ainda não entrou.";
       });
-  });
+  }
+  forgetMissing();
   renderQueue();
-  var synced = "";
-  try {
-    synced = sessionStorage.getItem("jetour-revisao-sync") || "";
-    if (synced) sessionStorage.removeItem("jetour-revisao-sync");
-  } catch (e) { /* armazenamento fechado */ }
-  if (synced) status.textContent = synced;
-  fetch(HEALTH).then(function (res) { return res.json(); }).then(function (body) {
-    if (synced) {
-      status.textContent = synced;
-      return;
-    }
-    if (body && body.ok) status.textContent = status.textContent + " Corte ligado nesta máquina.";
-  }).catch(function () {
-    if (synced) status.textContent = synced;
-  });
+  pull();
+  window.setInterval(pull, 4000);
 })();
