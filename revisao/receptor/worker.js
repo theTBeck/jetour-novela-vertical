@@ -26,11 +26,9 @@ function cleanRow(row) {
   if (!row || typeof row !== "object" || Array.isArray(row)) return null;
   var note = String(row.note || "").slice(0, 2000);
   var label = String(row.label || "").slice(0, 240);
-  var at = Number(row.at);
-  if (!isFinite(at) || at < 0) at = 0;
   var approved = !!row.approved;
   var out = approved ? false : !!row.out;
-  return { approved: approved, out: out, note: note, label: label, at: at };
+  return { approved: approved, out: out, note: note, label: label };
 }
 
 export class ReviewRoom {
@@ -40,10 +38,14 @@ export class ReviewRoom {
 
   async fetch(request) {
     var url = new URL(request.url);
-    if (url.pathname !== "/revisao") return json({ error: "caminho" }, 404);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+    if (url.pathname === "/revisao") {
+      if (request.method === "GET") return json({});
+      return json({ error: "sala nova" }, 410);
+    }
+    if (url.pathname !== "/sala") return json({ error: "caminho" }, 404);
     if (request.method === "GET") {
-      var stored = await this.state.storage.get("review");
+      var stored = await this.state.storage.get("sala");
       return json(stored || {});
     }
     if (request.method !== "PUT") return json({ error: "método" }, 405);
@@ -58,21 +60,16 @@ export class ReviewRoom {
     }
     var keys = Object.keys(incoming);
     if (keys.length > 500) return json({ error: "tamanho" }, 413);
-    var current = (await this.state.storage.get("review")) || {};
+    var current = (await this.state.storage.get("sala")) || {};
     for (var i = 0; i < keys.length; i++) {
       var id = keys[i];
       if (!ID.test(id)) continue;
-      var raw = incoming[id];
-      var row = cleanRow(raw);
+      var row = cleanRow(incoming[id]);
       if (!row) continue;
-      var prev = current[id];
-      if (prev && (prev.at || 0) > row.at) continue;
-      var clearNote = !!(raw && raw.clearNote);
-      if (prev && !row.note.trim() && String(prev.note || "").trim() && !clearNote) row.note = prev.note;
       if (!row.approved && !row.out && !row.note.trim()) delete current[id];
       else current[id] = row;
     }
-    await this.state.storage.put("review", current);
+    await this.state.storage.put("sala", current);
     return json(current);
   }
 }

@@ -1,16 +1,10 @@
 (function () {
-  var KEY = "jetour-revisao-v1";
-  var SHARE = "https://jetour-revisao.studio-photon.workers.dev/revisao";
-  var tombs = {};
+  var SHARE = "https://jetour-revisao.studio-photon.workers.dev/sala";
+  var room = {};
+  var dirty = {};
   var shareTimer = 0;
-  var sending = false;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-  function load() {
-    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
-    catch (e) { return {}; }
-  }
-  function save(data) { localStorage.setItem(KEY, JSON.stringify(data)); }
+  try { localStorage.removeItem("jetour-revisao-v1"); } catch (e) { /* a sala não fica no computador */ }
 
   function idFor(el) {
     if (el.dataset && el.dataset.loc) return "loc:" + el.dataset.loc;
@@ -147,7 +141,7 @@
   var currentEl = null;
 
   function rowOf(id) {
-    var row = load()[id] || { approved: false, out: false, note: "", label: "" };
+    var row = room[id] || { approved: false, out: false, note: "", label: "" };
     if (row.approved && row.out) row.approved = false;
     return row;
   }
@@ -157,9 +151,8 @@
     return ids;
   }
   function marked() {
-    var data = load();
     var ids = knownIds();
-    return Object.keys(data).filter(function (id) { return ids[id] && data[id] && data[id].out; });
+    return Object.keys(room).filter(function (id) { return ids[id] && room[id] && room[id].out; });
   }
   function renderQueue() {
     var n = marked().length;
@@ -184,25 +177,19 @@
     }
   }
   function writeRow(id, label, patch) {
-    var all = load();
-    var row = all[id] || { approved: false, out: false, note: "", label: label };
-    Object.keys(patch).forEach(function (key) { row[key] = patch[key]; });
+    var row = room[id] || { approved: false, out: false, note: "", label: label };
+    Object.keys(patch).forEach(function (key) {
+      if (key === "clearNote") return;
+      row[key] = patch[key];
+    });
     if (row.approved && row.out) {
       if (patch.approved) row.out = false;
       else row.approved = false;
     }
     row.label = label;
-    row.at = Date.now();
-    if (patch.clearNote) row.clearNote = true;
-    else delete row.clearNote;
-    if (!row.approved && !row.out && !String(row.note || "").trim()) {
-      tombs[id] = { approved: false, out: false, note: "", label: label, at: row.at };
-      delete all[id];
-    } else {
-      delete tombs[id];
-      all[id] = row;
-    }
-    save(all);
+    if (!row.approved && !row.out && !String(row.note || "").trim()) delete room[id];
+    else room[id] = row;
+    dirty[id] = (dirty[id] || 0) + 1;
     paint(id);
     renderQueue();
     scheduleShare();
@@ -397,140 +384,73 @@
     }
   });
 
-  function reviewRow(row) {
-    var next = {
-      approved: !!(row && row.approved),
-      out: !!(row && row.out),
-      note: row && row.note ? String(row.note) : "",
-      label: row && row.label ? String(row.label) : "",
-      at: Number(row && row.at) || 0
+  function cardBody(id) {
+    var row = room[id];
+    if (!row) return { approved: false, out: false, note: "", label: "" };
+    var body = {
+      approved: !!row.approved,
+      out: !!row.out,
+      note: String(row.note || ""),
+      label: String(row.label || "")
     };
-    if (row && row.clearNote) next.clearNote = true;
-    if (next.approved && next.out) next.approved = false;
-    return next;
+    if (body.approved && body.out) body.approved = false;
+    return body;
   }
-  function forgetMissing() {
-    var all = load();
-    var ids = knownIds();
-    var changed = false;
-    Object.keys(all).forEach(function (id) {
-      if (ids[id]) return;
-      delete all[id];
-      changed = true;
-    });
-    if (changed) save(all);
-  }
-  function payload() {
-    var all = load();
-    var ids = knownIds();
-    var out = {};
-    Object.keys(all).forEach(function (id) {
-      if (!ids[id]) return;
-      out[id] = reviewRow(all[id]);
-    });
-    Object.keys(tombs).forEach(function (id) {
-      if (ids[id]) out[id] = tombs[id];
-    });
-    return out;
-  }
-  function applyRemote(data) {
+  function applyRoom(data) {
     if (!data || typeof data !== "object") return;
     var ids = knownIds();
-    var all = load();
-    var changed = false;
+    var next = {};
     Object.keys(data).forEach(function (id) {
-      if (!ids[id]) return;
-      var remote = reviewRow(data[id]);
-      var local = all[id];
-      if (local && (local.at || 0) > remote.at) {
-        if (!String(local.note || "").trim() && remote.note.trim()) {
-          local.note = remote.note;
-          all[id] = local;
-          changed = true;
-        }
-        return;
-      }
-      if (tombs[id] && tombs[id].at > remote.at) return;
-      if (!remote.approved && !remote.out && !remote.note.trim()) {
-        if (all[id]) {
-          delete all[id];
-          changed = true;
-        }
-        return;
-      }
-      all[id] = remote;
-      changed = true;
+      if (!ids[id] || dirty[id]) return;
+      next[id] = data[id];
     });
-    if (!changed) return;
-    save(all);
+    Object.keys(dirty).forEach(function (id) {
+      if (room[id]) next[id] = room[id];
+    });
+    room = next;
     cards.forEach(function (card) { paint(card.id); });
     renderQueue();
   }
-  function heldLocal(remote) {
-    var all = load();
-    var ids = knownIds();
-    var held = false;
-    Object.keys(all).forEach(function (id) {
-      if (held || !ids[id]) return;
-      var local = all[id];
-      var other = remote && remote[id];
-      if (!other) {
-        held = true;
-        return;
-      }
-      if ((local.at || 0) <= (Number(other.at) || 0)) return;
-      var localNote = String(local.note || "").trim();
-      var remoteNote = String(other.note || "").trim();
-      if (!localNote && remoteNote && !!local.approved === !!other.approved && !!local.out === !!other.out) return;
-      if (localNote !== remoteNote || !!local.approved !== !!other.approved || !!local.out !== !!other.out) held = true;
-    });
-    return held;
-  }
   function shareNow() {
-    if (!SHARE) {
-      status.textContent = "A revisão fica nesta tela até o receptor da equipe estar no ar.";
-      return;
-    }
-    sending = true;
-    var sentTombs = tombs;
+    var ids = Object.keys(dirty);
+    if (!SHARE || !ids.length) return;
+    var batch = {};
+    var stamp = {};
+    ids.forEach(function (id) {
+      stamp[id] = dirty[id];
+      batch[id] = cardBody(id);
+    });
     fetch(SHARE, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload()),
+      body: JSON.stringify(batch),
       signal: AbortSignal.timeout(8000)
     }).then(function (res) {
       if (!res.ok) throw new Error("HTTP " + res.status);
       return res.json();
     }).then(function (data) {
-      Object.keys(sentTombs).forEach(function (id) {
-        if (tombs[id] === sentTombs[id]) delete tombs[id];
+      ids.forEach(function (id) {
+        if (dirty[id] === stamp[id]) delete dirty[id];
       });
-      applyRemote(data);
-      renderQueue();
+      applyRoom(data);
     }).catch(function () {
       status.textContent = "A revisão ficou nesta tela. O compartilhamento não respondeu.";
-    }).then(function () {
-      sending = false;
     });
   }
   function pull() {
-    if (!SHARE || sending) return;
+    if (!SHARE) return;
     fetch(SHARE, { signal: AbortSignal.timeout(8000) })
       .then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
         return res.json();
       })
       .then(function (data) {
-        applyRemote(data);
-        if (heldLocal(data)) shareNow();
-        else renderQueue();
+        applyRoom(data);
       })
       .catch(function () {
         status.textContent = "A revisão desta tela está aberta. A equipe ainda não entrou.";
-        if (heldLocal(null)) shareNow();
       });
   }
-  forgetMissing();
   renderQueue();
   pull();
   window.setInterval(pull, 4000);
