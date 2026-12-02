@@ -193,6 +193,8 @@
     }
     row.label = label;
     row.at = Date.now();
+    if (patch.clearNote) row.clearNote = true;
+    else delete row.clearNote;
     if (!row.approved && !row.out && !String(row.note || "").trim()) {
       tombs[id] = { approved: false, out: false, note: "", label: label, at: row.at };
       delete all[id];
@@ -340,7 +342,10 @@
     cardNo.input.addEventListener("change", function () {
       commit({ out: cardNo.input.checked, approved: cardNo.input.checked ? false : cardYes.input.checked });
     });
-    note.addEventListener("input", function () { commit({ note: note.value.trim() }); });
+    note.addEventListener("input", function () {
+      var text = note.value.trim();
+      commit({ note: text, clearNote: !text });
+    });
     el.addEventListener("click", function (event) {
       if (event.target.closest(".rev-box")) return;
       var escaleta = el.querySelector("a[href='escaleta-gustavo-morais.html']");
@@ -367,7 +372,8 @@
   });
   bigNote.addEventListener("input", function () {
     if (!currentId || !currentEl) return;
-    writeRow(currentId, labelFor(currentEl), { note: bigNote.value });
+    var text = bigNote.value.trim();
+    writeRow(currentId, labelFor(currentEl), { note: text, clearNote: !text });
   });
   back.addEventListener("click", function () {
     if (history.state && history.state.rev === "jetour-ficha") history.back();
@@ -399,6 +405,7 @@
       label: row && row.label ? String(row.label) : "",
       at: Number(row && row.at) || 0
     };
+    if (row && row.clearNote) next.clearNote = true;
     if (next.approved && next.out) next.approved = false;
     return next;
   }
@@ -435,7 +442,14 @@
       if (!ids[id]) return;
       var remote = reviewRow(data[id]);
       var local = all[id];
-      if (local && (local.at || 0) > remote.at) return;
+      if (local && (local.at || 0) > remote.at) {
+        if (!String(local.note || "").trim() && remote.note.trim()) {
+          local.note = remote.note;
+          all[id] = local;
+          changed = true;
+        }
+        return;
+      }
       if (tombs[id] && tombs[id].at > remote.at) return;
       if (!remote.approved && !remote.out && !remote.note.trim()) {
         if (all[id]) {
@@ -451,6 +465,26 @@
     save(all);
     cards.forEach(function (card) { paint(card.id); });
     renderQueue();
+  }
+  function heldLocal(remote) {
+    var all = load();
+    var ids = knownIds();
+    var held = false;
+    Object.keys(all).forEach(function (id) {
+      if (held || !ids[id]) return;
+      var local = all[id];
+      var other = remote && remote[id];
+      if (!other) {
+        held = true;
+        return;
+      }
+      if ((local.at || 0) <= (Number(other.at) || 0)) return;
+      var localNote = String(local.note || "").trim();
+      var remoteNote = String(other.note || "").trim();
+      if (!localNote && remoteNote && !!local.approved === !!other.approved && !!local.out === !!other.out) return;
+      if (localNote !== remoteNote || !!local.approved !== !!other.approved || !!local.out !== !!other.out) held = true;
+    });
+    return held;
   }
   function shareNow() {
     if (!SHARE) {
@@ -488,10 +522,12 @@
       })
       .then(function (data) {
         applyRemote(data);
-        renderQueue();
+        if (heldLocal(data)) shareNow();
+        else renderQueue();
       })
       .catch(function () {
         status.textContent = "A revisão desta tela está aberta. A equipe ainda não entrou.";
+        if (heldLocal(null)) shareNow();
       });
   }
   forgetMissing();

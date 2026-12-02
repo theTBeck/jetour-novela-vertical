@@ -62,10 +62,13 @@ export class ReviewRoom {
     for (var i = 0; i < keys.length; i++) {
       var id = keys[i];
       if (!ID.test(id)) continue;
-      var row = cleanRow(incoming[id]);
+      var raw = incoming[id];
+      var row = cleanRow(raw);
       if (!row) continue;
       var prev = current[id];
       if (prev && (prev.at || 0) > row.at) continue;
+      var clearNote = !!(raw && raw.clearNote);
+      if (prev && !row.note.trim() && String(prev.note || "").trim() && !clearNote) row.note = prev.note;
       if (!row.approved && !row.out && !row.note.trim()) delete current[id];
       else current[id] = row;
     }
