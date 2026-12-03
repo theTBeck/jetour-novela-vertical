@@ -3,3 +3,9 @@ Desktop.ini
 .DS_Store
 *.env
 .env.*
+
+# gerados localmente
+.wrangler/
+__pycache__/
+# filmes originais das cenas ficam só na máquina (versões leves em referencias-visuais)
+pesquisa/CENA*/*.mp4

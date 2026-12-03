@@ -1,10 +1,14 @@
 (function () {
   var SHARE = "https://jetour-revisao.studio-photon.workers.dev/sala";
+  var NAME_KEY = "jetour-pessoa-v1";
   var room = {};
   var dirty = {};
+  var deltas = {};
   var shareTimer = 0;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var personName = "";
   try { localStorage.removeItem("jetour-revisao-v1"); } catch (e) { /* a sala não fica no computador */ }
+  try { personName = localStorage.getItem(NAME_KEY) || ""; } catch (e2) { /* o nome fica só nesta tela */ }
 
   function idFor(el) {
     if (el.dataset && el.dataset.loc) return "loc:" + el.dataset.loc;
@@ -81,6 +85,12 @@
       opener.append(frame);
     }
   }
+  function personNameNow() {
+    return personName.replace(/\s+/g, " ").trim().slice(0, 80);
+  }
+  function commentId() {
+    return "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+  }
 
   var page = document.createElement("section");
   page.className = "rev-page";
@@ -100,12 +110,22 @@
   stage.className = "rev-stage";
   var sheet = document.createElement("div");
   sheet.className = "rev-sheet";
+  var pageMarks = document.createElement("ul");
+  pageMarks.className = "rev-marks";
+  var pageComments = document.createElement("ul");
+  pageComments.className = "rev-comments";
   var commentLabel = document.createElement("label");
   commentLabel.className = "rev-comment-label";
+  commentLabel.htmlFor = "rev-comentario-pagina";
   commentLabel.append(document.createTextNode("Comentário"));
   var bigNote = document.createElement("textarea");
   bigNote.className = "rev-note-lg";
+  bigNote.id = "rev-comentario-pagina";
   commentLabel.append(bigNote);
+  var publish = document.createElement("button");
+  publish.type = "button";
+  publish.className = "rev-publish";
+  publish.textContent = "Publicar comentário";
   var choices = document.createElement("div");
   choices.className = "rev-choices";
   function choice(className, text) {
@@ -121,7 +141,7 @@
   var yes = choice("rev-yes", "approved");
   var no = choice("rev-no", "not approved");
   choices.append(yes.label, no.label);
-  sheet.append(commentLabel, choices);
+  sheet.append(pageMarks, pageComments, commentLabel, publish, choices);
   page.append(bar, stage, sheet);
   document.body.append(page);
 
@@ -129,70 +149,174 @@
   dock.className = "rev-dock";
   dock.setAttribute("role", "region");
   dock.setAttribute("aria-label", "Revisão do documento");
+  var personLabel = document.createElement("label");
+  personLabel.className = "rev-pessoa";
+  personLabel.htmlFor = "rev-pessoa";
+  personLabel.append(document.createTextNode("Seu nome"));
+  var personHint = document.createElement("span");
+  personHint.id = "rev-pessoa-hint";
+  personHint.textContent = "A marca e o comentário saem com este nome.";
+  var nameInput = document.createElement("input");
+  nameInput.id = "rev-pessoa";
+  nameInput.type = "text";
+  nameInput.autocomplete = "name";
+  nameInput.required = true;
+  nameInput.maxLength = 80;
+  nameInput.setAttribute("aria-describedby", "rev-pessoa-hint");
+  nameInput.value = personName;
+  personLabel.append(personHint, nameInput);
   var status = document.createElement("p");
   status.className = "rev-status";
   status.setAttribute("aria-live", "polite");
   status.textContent = "Lendo a revisão da equipe…";
-  dock.append(status);
+  dock.append(personLabel, status);
   document.body.append(dock);
+  nameInput.addEventListener("input", function () {
+    personName = nameInput.value;
+    try { localStorage.setItem(NAME_KEY, personName); } catch (e) { /* o nome fica só nesta tela */ }
+    if (currentId) paint(currentId);
+  });
 
   var cards = [];
   var currentId = "";
   var currentEl = null;
 
+  function emptyRow(label) {
+    return { label: label || "", people: {}, comments: [] };
+  }
+  function normalizeRow(row, label) {
+    if (!row || typeof row !== "object") return emptyRow(label);
+    if (!row.people && !row.comments && (row.approved !== undefined || row.note !== undefined || row.out !== undefined)) {
+      var legacy = emptyRow(row.label || label);
+      if (row.approved || row.out) legacy.people.Equipe = { approved: !!row.approved, out: !!row.out && !row.approved };
+      if (String(row.note || "").trim()) legacy.comments.push({ id: "legado-equipe", name: "Equipe", text: String(row.note).trim() });
+      return legacy;
+    }
+    var people = {};
+    var source = row.people || {};
+    Object.keys(source).forEach(function (name) {
+      var flags = source[name] || {};
+      people[name] = { approved: !!flags.approved, out: !!flags.out };
+    });
+    var comments = [];
+    (row.comments || []).forEach(function (item) {
+      if (!item || !item.id || !item.name || !item.text) return;
+      comments.push({ id: String(item.id), name: String(item.name), text: String(item.text) });
+    });
+    return { label: String(row.label || label || ""), people: people, comments: comments };
+  }
   function rowOf(id) {
-    var row = room[id] || { approved: false, out: false, note: "", label: "" };
-    if (row.approved && row.out) row.approved = false;
-    return row;
+    return normalizeRow(room[id], "");
   }
   function knownIds() {
     var ids = {};
     cards.forEach(function (card) { ids[card.id] = true; });
     return ids;
   }
-  function marked() {
-    var ids = knownIds();
-    return Object.keys(room).filter(function (id) { return ids[id] && room[id] && room[id].out; });
+  function requireName() {
+    var name = personNameNow();
+    if (name) return name;
+    status.textContent = "Escreva seu nome para a equipe ver a sua marca.";
+    nameInput.focus();
+    return "";
+  }
+  function fillMarks(list, row) {
+    list.replaceChildren();
+    Object.keys(row.people).sort().forEach(function (name) {
+      var flags = row.people[name];
+      var bits = [];
+      if (flags.approved) bits.push("approved");
+      if (flags.out) bits.push("not approved");
+      if (!bits.length) return;
+      var item = document.createElement("li");
+      item.textContent = name + ": " + bits.join(", ");
+      list.append(item);
+    });
+  }
+  function fillComments(list, row) {
+    list.replaceChildren();
+    row.comments.forEach(function (item) {
+      var line = document.createElement("li");
+      var who = document.createElement("strong");
+      who.textContent = item.name;
+      line.append(who, document.createTextNode(": " + item.text));
+      list.append(line);
+    });
   }
   function renderQueue() {
-    var n = marked().length;
+    var n = 0;
+    var ids = knownIds();
+    Object.keys(room).forEach(function (id) {
+      if (!ids[id] || !room[id] || !room[id].people) return;
+      Object.keys(room[id].people).forEach(function (name) {
+        if (room[id].people[name].out) n += 1;
+      });
+    });
     status.textContent = n
       ? n + " not approved. A equipe vê a mesma revisão."
       : "A equipe vê a mesma revisão.";
   }
   function paint(id) {
     var row = rowOf(id);
+    var mine = row.people[personNameNow()] || { approved: false, out: false };
     cards.forEach(function (card) {
       if (card.id !== id) return;
-      card.yes.checked = !!row.approved;
-      card.no.checked = !!row.out;
-      if (document.activeElement !== card.note) card.note.value = row.note || "";
-      card.host.classList.toggle("rev-in", !!row.approved);
-      card.host.classList.toggle("rev-out", !!row.out);
+      card.yes.checked = !!mine.approved;
+      card.no.checked = !!mine.out;
+      fillMarks(card.marks, row);
+      fillComments(card.comments, row);
+      card.host.classList.toggle("rev-in", !!mine.approved);
+      card.host.classList.toggle("rev-out", !!mine.out);
     });
     if (currentId === id) {
-      yes.input.checked = !!row.approved;
-      no.input.checked = !!row.out;
-      if (document.activeElement !== bigNote) bigNote.value = row.note || "";
+      yes.input.checked = !!mine.approved;
+      no.input.checked = !!mine.out;
+      fillMarks(pageMarks, row);
+      fillComments(pageComments, row);
     }
   }
-  function writeRow(id, label, patch) {
-    var row = room[id] || { approved: false, out: false, note: "", label: label };
-    Object.keys(patch).forEach(function (key) {
-      if (key === "clearNote") return;
-      row[key] = patch[key];
-    });
-    if (row.approved && row.out) {
-      if (patch.approved) row.out = false;
-      else row.approved = false;
-    }
-    row.label = label;
-    if (!row.approved && !row.out && !String(row.note || "").trim()) delete room[id];
-    else room[id] = row;
+  function queueDelta(id, label, piece) {
+    var delta = deltas[id] || { label: label, comments: [] };
+    delta.label = label;
+    if (piece.person) delta.person = piece.person;
+    if (piece.comment) delta.comments.push(piece.comment);
+    deltas[id] = delta;
     dirty[id] = (dirty[id] || 0) + 1;
+  }
+  function remember(id, row) {
+    if (!Object.keys(row.people).length && !row.comments.length) delete room[id];
+    else room[id] = row;
+  }
+  function setPerson(id, label, approved, out) {
+    var name = requireName();
+    if (!name) {
+      paint(id);
+      return;
+    }
+    var row = normalizeRow(room[id], label);
+    if (!approved && !out) delete row.people[name];
+    else row.people[name] = { approved: !!approved, out: !!out };
+    row.label = label;
+    remember(id, row);
+    queueDelta(id, label, { person: { name: name, approved: !!approved, out: !!out } });
     paint(id);
     renderQueue();
     scheduleShare();
+  }
+  function addComment(id, label, text) {
+    var name = requireName();
+    var clean = String(text || "").trim().slice(0, 2000);
+    if (!name || !clean) return false;
+    var row = normalizeRow(room[id], label);
+    var comment = { id: commentId(), name: name, text: clean };
+    row.comments.push(comment);
+    row.label = label;
+    room[id] = row;
+    queueDelta(id, label, { comment: comment });
+    paint(id);
+    renderQueue();
+    scheduleShare();
+    return true;
   }
   function scheduleShare() {
     window.clearTimeout(shareTimer);
@@ -245,7 +369,8 @@
   }
   function setBehind(inert) {
     Array.prototype.forEach.call(document.body.children, function (node) {
-      if (node !== page) node.inert = inert;
+      if (node === page || node === dock) return;
+      node.inert = inert;
     });
   }
   function hidePage() {
@@ -276,9 +401,7 @@
     currentEl = el;
     title.textContent = media.caption;
     fillStage(media);
-    bigNote.value = rowOf(id).note || "";
-    yes.input.checked = !!rowOf(id).approved;
-    no.input.checked = !!rowOf(id).out;
+    bigNote.value = "";
     page.hidden = false;
     document.body.classList.add("rev-lock");
     if (motion.matches) page.classList.add("is-open");
@@ -287,12 +410,13 @@
     });
     setBehind(true);
     back.focus();
+    paint(id);
     if (push && !(history.state && history.state.rev === "jetour-ficha" && history.state.id === id)) {
       history.pushState({ rev: "jetour-ficha", id: id }, "", location.href);
     }
   }
 
-  document.querySelectorAll("figure.ref-card, button.loc-card").forEach(function (el) {
+  document.querySelectorAll("figure.ref-card, button.loc-card").forEach(function (el, index) {
     if (el.matches("button.loc-card")) {
       el.dataset.loc = el.getAttribute("commandfor") || "";
       el.removeAttribute("command");
@@ -312,26 +436,44 @@
     box.className = "rev-box";
     var cardYes = choice("rev-yes", "approved");
     var cardNo = choice("rev-no", "not approved");
+    var marks = document.createElement("ul");
+    marks.className = "rev-marks";
+    var comments = document.createElement("ul");
+    comments.className = "rev-comments";
+    var add = document.createElement("div");
+    add.className = "rev-add";
+    var noteLabel = document.createElement("label");
+    var noteId = "rev-comentario-" + index;
+    noteLabel.htmlFor = noteId;
+    noteLabel.textContent = "Comentário";
     var note = document.createElement("input");
     note.type = "text";
-    note.className = "rev-note";
-    note.placeholder = "Comentário";
-    note.setAttribute("aria-label", "Comentário: " + labelFor(el));
-    box.append(cardYes.label, cardNo.label, note);
+    note.id = noteId;
+    note.maxLength = 2000;
+    var send = document.createElement("button");
+    send.type = "button";
+    send.textContent = "Publicar comentário";
+    add.append(noteLabel, note, send);
+    box.append(cardYes.label, cardNo.label, marks, comments, add);
     host.append(box);
-    var card = { id: id, el: el, host: host, yes: cardYes.input, no: cardNo.input, note: note };
+    var card = { id: id, el: el, host: host, yes: cardYes.input, no: cardNo.input, marks: marks, comments: comments };
     cards.push(card);
     paint(id);
-    function commit(patch) { writeRow(id, labelFor(el), patch); }
     cardYes.input.addEventListener("change", function () {
-      commit({ approved: cardYes.input.checked, out: cardYes.input.checked ? false : cardNo.input.checked });
+      setPerson(id, labelFor(el), cardYes.input.checked, cardNo.input.checked);
     });
     cardNo.input.addEventListener("change", function () {
-      commit({ out: cardNo.input.checked, approved: cardNo.input.checked ? false : cardYes.input.checked });
+      setPerson(id, labelFor(el), cardYes.input.checked, cardNo.input.checked);
     });
-    note.addEventListener("input", function () {
-      var text = note.value.trim();
-      commit({ note: text, clearNote: !text });
+    function publishCard() {
+      if (addComment(id, labelFor(el), note.value)) note.value = "";
+    }
+    send.addEventListener("click", publishCard);
+    note.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        publishCard();
+      }
     });
     el.addEventListener("click", function (event) {
       if (event.target.closest(".rev-box")) return;
@@ -345,22 +487,15 @@
 
   yes.input.addEventListener("change", function () {
     if (!currentId || !currentEl) return;
-    writeRow(currentId, labelFor(currentEl), {
-      approved: yes.input.checked,
-      out: yes.input.checked ? false : no.input.checked
-    });
+    setPerson(currentId, labelFor(currentEl), yes.input.checked, no.input.checked);
   });
   no.input.addEventListener("change", function () {
     if (!currentId || !currentEl) return;
-    writeRow(currentId, labelFor(currentEl), {
-      out: no.input.checked,
-      approved: no.input.checked ? false : yes.input.checked
-    });
+    setPerson(currentId, labelFor(currentEl), yes.input.checked, no.input.checked);
   });
-  bigNote.addEventListener("input", function () {
+  publish.addEventListener("click", function () {
     if (!currentId || !currentEl) return;
-    var text = bigNote.value.trim();
-    writeRow(currentId, labelFor(currentEl), { note: text, clearNote: !text });
+    if (addComment(currentId, labelFor(currentEl), bigNote.value)) bigNote.value = "";
   });
   back.addEventListener("click", function () {
     if (history.state && history.state.rev === "jetour-ficha") history.back();
@@ -384,25 +519,13 @@
     }
   });
 
-  function cardBody(id) {
-    var row = room[id];
-    if (!row) return { approved: false, out: false, note: "", label: "" };
-    var body = {
-      approved: !!row.approved,
-      out: !!row.out,
-      note: String(row.note || ""),
-      label: String(row.label || "")
-    };
-    if (body.approved && body.out) body.approved = false;
-    return body;
-  }
   function applyRoom(data) {
     if (!data || typeof data !== "object") return;
     var ids = knownIds();
     var next = {};
     Object.keys(data).forEach(function (id) {
       if (!ids[id] || dirty[id]) return;
-      next[id] = data[id];
+      next[id] = normalizeRow(data[id], data[id].label);
     });
     Object.keys(dirty).forEach(function (id) {
       if (room[id]) next[id] = room[id];
@@ -412,13 +535,17 @@
     renderQueue();
   }
   function shareNow() {
-    var ids = Object.keys(dirty);
+    var ids = Object.keys(deltas);
     if (!SHARE || !ids.length) return;
     var batch = {};
     var stamp = {};
     ids.forEach(function (id) {
       stamp[id] = dirty[id];
-      batch[id] = cardBody(id);
+      batch[id] = {
+        label: deltas[id].label,
+        person: deltas[id].person,
+        comments: deltas[id].comments.slice()
+      };
     });
     fetch(SHARE, {
       method: "PUT",
@@ -430,7 +557,9 @@
       return res.json();
     }).then(function (data) {
       ids.forEach(function (id) {
-        if (dirty[id] === stamp[id]) delete dirty[id];
+        if (dirty[id] !== stamp[id]) return;
+        delete dirty[id];
+        delete deltas[id];
       });
       applyRoom(data);
     }).catch(function () {

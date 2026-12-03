@@ -85,7 +85,9 @@
       font-size: 0.78rem;
     }
     .ep-menu {
-      width: min(880px, 96vw);
+      width: min(960px, 96vw);
+      max-height: 70vh;
+      overflow: auto;
       padding: 1.1rem 1.25rem 1.2rem;
       border: 1px solid var(--line);
       background: var(--card);
@@ -93,7 +95,7 @@
     }
     .ep-cols {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1rem 1.4rem;
     }
     .ep-menu a {
@@ -109,14 +111,46 @@
       margin-bottom: 0.15rem;
       border-bottom: 1px solid var(--line);
     }
-    .ep-menu a.ep-scene {
-      color: var(--muted);
-      font-size: 0.82rem;
-      padding-left: 0.7rem;
+    .ep-scene {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      margin: 0.35rem 0 0.1rem;
+      padding: 0.35rem 0.7rem;
+      min-block-size: 44px;
+      border: 0;
+      border-left: 2px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      font: 600 0.82rem/1.35 system-ui, sans-serif;
+      text-align: start;
+      cursor: pointer;
+    }
+    .ep-scene[aria-expanded="true"] {
+      border-left-color: var(--accent);
+    }
+    .ep-refs {
+      list-style: none;
+      margin: 0 0 0.55rem;
+      padding: 0 0 0 0.7rem;
+    }
+    .ep-refs a {
+      font-size: 0.78rem;
+      padding-left: 0.45rem;
+    }
+    .ep-menu a[aria-current="page"] {
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
     }
     .ep-menu a:hover,
     .ep-menu a:focus {
       color: var(--accent);
+    }
+    .ep-menu a:focus-visible,
+    .ep-scene:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
     }
     h4[id] {
       scroll-margin-top: 5.5rem;
@@ -260,15 +294,41 @@
     }
     .rev-yes { accent-color: #1f6b3a; }
     .rev-no { accent-color: var(--accent); }
-    .rev-in { outline: 2px solid #1f6b3a; outline-offset: -2px; }
-    .rev-note {
-      flex: 1 1 8rem;
+    .rev-in { box-shadow: inset 0 0 0 2px #1f6b3a; }
+    .rev-marks,
+    .rev-comments {
+      flex: 1 1 100%;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .rev-marks li,
+    .rev-comments li {
+      margin: 0.12rem 0;
+    }
+    .rev-add {
+      display: flex;
+      flex: 1 1 100%;
+      gap: 0.35rem;
+      align-items: center;
+    }
+    .rev-add input {
+      flex: 1;
       min-width: 0;
       border: 1px solid var(--line);
       background: #fff;
       color: var(--ink);
       font: inherit;
-      padding: 0.2rem 0.4rem;
+      padding: 0.35rem 0.45rem;
+    }
+    .rev-add button,
+    .rev-publish {
+      min-block-size: 44px;
+      border: 0;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0.35rem 0.7rem;
+      cursor: pointer;
     }
     .rev-out {
       outline: 2px solid var(--accent);
@@ -279,7 +339,7 @@
       left: 0;
       right: 0;
       bottom: 0;
-      z-index: 1040;
+      z-index: 2100;
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
@@ -301,12 +361,21 @@
       opacity: 0.45;
       cursor: not-allowed;
     }
-    .rev-dock input.rev-token {
+    .rev-pessoa {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem 0.6rem;
+    }
+    .rev-pessoa span {
+      flex: 1 1 14rem;
+    }
+    .rev-dock input#rev-pessoa {
       border: 0;
       background: var(--paper);
       color: var(--ink);
-      padding: 0.28rem 0.6rem;
-      min-width: 12rem;
+      padding: 0.35rem 0.55rem;
+      min-width: 10rem;
     }
     .rev-status { margin: 0; }
     .rev-page {
@@ -373,7 +442,7 @@
     .rev-sheet {
       background: var(--paper);
       color: var(--ink);
-      padding: 0.75rem 1rem 1rem;
+      padding: 0.75rem 1rem 4.5rem;
       display: flex;
       flex-direction: column;
       gap: 0.35rem;
@@ -582,7 +651,7 @@
 
   <header class="site-top">
     <div class="container-xl py-2">
-      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Atualizado 30 nov 2026</p>
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Atualizado 2 dez 2026</p>
       <nav class="navbar navbar-expand-lg px-0 py-1" aria-label="Principal">
         <a class="navbar-brand" href="#canone">Documento mestre</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
@@ -627,32 +696,134 @@
               </div>
             </li>
             <li class="nav-item dropdown" id="epNav">
-              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="epTrigger">
+              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="epTrigger" data-bs-auto-close="outside">
                 Episódios
               </button>
               <div class="dropdown-menu dropdown-menu-end ep-menu mt-0 border-0 rounded-0" aria-labelledby="epTrigger">
                 <div class="ep-cols">
                   <div>
-                    <p class="mega-title">Episódio 01</p>
-                    <a class="ep-head" href="#ep01">Fuga de São Paulo</a>
-                    <a class="ep-scene" href="#ep01-cena-01">Cena 01 · Escritório do CEO</a>
-                    <a class="ep-scene" href="#surto-visual">Cena 02 · Surto visual</a>
-                    <a class="ep-scene" href="#ep01-cena-03">Cena 03 · Asa-delta rooftop</a>
-                    <a class="ep-scene" href="#monstro">Cena 04 · Monstros</a>
+                    <a class="ep-head" href="#ep01">Episódio 01 · Fuga de São Paulo</a>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-01">Cena 01 · Escritório do CEO</button>
+                    <ul class="ep-refs" id="refs-ep01-cena-01">
+                      <li><a href="#card-loc-b32">Birmann 32</a></li>
+                      <li><a href="#card-loc-spct">São Paulo Corporate Towers</a></li>
+                      <li><a href="#card-loc-infinity">Infinity Tower</a></li>
+                      <li><a href="#card-loc-btg">BTG Pactual · Pátio Malzoni</a></li>
+                      <li><a href="#card-loc-siba">Cobertura SIBA · Nova York</a></li>
+                      <li><a href="#card-loc-1155">Penthouse 1155 · Nova York</a></li>
+                      <li><a href="#card-loc-lume">Lume Haus</a></li>
+                      <li><a href="#card-loc-venable">Venable</a></li>
+                      <li><a href="#card-loc-lord">Lord Abbett</a></li>
+                      <li><a href="#card-loc-balyasny">Balyasny</a></li>
+                      <li><a href="#card-loc-confidencial">Cliente confidencial</a></li>
+                      <li><a href="#card-loc-sinai">Mount Sinai Downtown</a></li>
+                      <li><a href="#card-loc-lighthouse">The Lighthouse</a></li>
+                      <li><a href="#card-loc-meta-ny">Facebook / Meta</a></li>
+                      <li><a href="#card-loc-letruc">Publicis · Le Truc</a></li>
+                      <li><a href="#card-loc-tiktok">TikTok · Bellevue</a></li>
+                      <li><a href="#card-loc-lobo">Lobo &amp; de Rizzo</a></li>
+                      <li><a href="#card-loc-tec">Tecnologia &amp; cinema</a></li>
+                      <li><a href="#card-loc-pita-google">Google Office · Pitá</a></li>
+                      <li><a href="#card-loc-salma">Salma Tower</a></li>
+                      <li><a href="#card-loc-nine">Nine 3134</a></li>
+                      <li><a href="#card-loc-radisson">Hotel Radisson</a></li>
+                    </ul>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-surto-visual">Cena 02 · Surto visual</button>
+                    <ul class="ep-refs" id="refs-surto-visual">
+                      <li><a href="#card-ref-1">Wanted (2008) · crise no cubículo, antes da virada · mãos na mesa</a></li>
+                      <li><a href="#card-ref-2">Fight Club (1999) · congelamento dissociativo na Xerox · YouTube</a></li>
+                      <li><a href="#card-ref-3">Ted Lasso (2020) · gente falando ao redor / ele congela · YouTube</a></li>
+                      <li><a href="#card-ref-4">The Bear (2022) · plano fechado + whip cuts (9:16) · YouTube</a></li>
+                      <li><a href="#card-ref-5">Severance (2022) · dolly zoom no elevador · YouTube</a></li>
+                    </ul>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-03">Cena 03 · Asa-delta rooftop</button>
+                    <ul class="ep-refs" id="refs-ep01-cena-03">
+                      <li><a href="#card-ref-6">The Batman (2022) · fuga do telhado da delegacia com wingsuit · arquivo local</a></li>
+                      <li><a href="#card-ref-7">Missão Impossível: Protocolo Fantasma (2011) · a escalada do Burj Khalifa · arquivo local</a></li>
+                      <li><a href="#card-ref-8">Batman: O Cavaleiro das Trevas (2008) · o gancho no céu · arquivo local</a></li>
+                      <li><a href="#card-ref-9">Duro de Matar (1988) · o salto do prédio · arquivo local</a></li>
+                      <li><a href="#card-ref-10">Velozes e Furiosos 7 (2015) · os carros entre as torres · arquivo local</a></li>
+                      <li><a href="#card-ref-11">Transformers 3 (2011) · o arranha-céu · arquivo local</a></li>
+                      <li><a href="#card-ref-12">Matrix (1999) · o tiroteio no saguão · arquivo local</a></li>
+                      <li><a href="#card-ref-13">Matrix (1999) · Neo e Trinity resgatam Morpheus · arquivo local</a></li>
+                    </ul>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-monstro">Cena 04 · Monstros</button>
+                    <ul class="ep-refs" id="refs-monstro">
+                      <li><a href="#card-ref-14">Godzilla (2014) · o caos em Chinatown · arquivo local</a></li>
+                      <li><a href="#card-ref-15">Godzilla (2014) · deixem eles lutarem · arquivo local</a></li>
+                      <li><a href="#card-ref-16">Círculo de Fogo (2013) · Gipsy Danger contra Knifehead · arquivo local</a></li>
+                      <li><a href="#card-ref-17">Círculo de Fogo (2013) · a luta nas docas · arquivo local</a></li>
+                      <li><a href="#card-ref-18">Círculo de Fogo (2013) · eu vi tudo · arquivo local</a></li>
+                      <li><a href="#card-ref-19">Transformers (2007) · Prime contra Bonecrusher e a batalha final · arquivo local</a></li>
+                      <li><a href="#card-ref-20">Transformers (2007) · a batalha de Mission City · arquivo local</a></li>
+                    </ul>
                   </div>
                   <div>
-                    <p class="mega-title">Episódio 02</p>
-                    <a class="ep-head" href="#ep02">Floresta e a capivara</a>
-                    <a class="ep-scene" href="#ep02-portal">Portal</a>
-                    <a class="ep-scene" href="#ep02-floresta">Floresta encantada</a>
+                    <a class="ep-head" href="#ep02">Episódio 02 · Floresta e a capivara</a>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep02-portal">Episódio 02 · Portal</button>
+                    <ul class="ep-refs" id="refs-ep02-portal">
+                      <li><a href="#card-ref-21">Doctor Strange (2016) · portal circular urbano · YouTube</a></li>
+                      <li><a href="#card-ref-22">Abertura do círculo · faíscas de solda + gravidade · YouTube</a></li>
+                      <li><a href="#card-ref-23">Endgame Portals (2019) · escala monumental 4K · YouTube</a></li>
+                    </ul>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep02-floresta">Episódio 02 · Floresta encantada</button>
+                    <ul class="ep-refs" id="refs-ep02-floresta">
+                      <li><a href="#card-ref-24">O Labirinto do Fauno (2006) · bosque de pinheiros em Guadarrama, perto de Segóvia. O Fauno é prótese da DDT…</a></li>
+                      <li><a href="#card-ref-25">Maleficent (2014) · os Moors. Pinewood e o campo de Buckinghamshire. Digital Domain e MPC fizeram os ambien…</a></li>
+                      <li><a href="#card-ref-26">Alice no País das Maravilhas (2010) · 90% em fundo verde, o primeiro filme de Burton nesse processo. O bosq…</a></li>
+                      <li><a href="#card-ref-27">Avatar (2009) · a mata de Pandora é ambiente da Weta, selva e bioluminescência. A captura foi em Los Angele…</a></li>
+                      <li><a href="#card-ref-28">Mogli: O Livro da Selva (2016) · tudo em estúdio, em Los Angeles. A selva é da MPC e da Weta. Cerca de mil…</a></li>
+                      <li><a href="#card-ref-29">Annihilation (2018) · a mata da Flórida era densa demais e sem profundidade. Rodaram em Windsor Great Park…</a></li>
+                      <li><a href="#card-ref-30">Jurassic Park (1993) · os exteriores de Isla Nublar são Kauai. A folhagem esconde a mecânica dos animatrôni…</a></li>
+                      <li><a href="#card-ref-31">Jurassic World (2015) · selva filmada em Kauai e Oahu. Dinossauros em CGI da ILM e animatrônicos da Legacy…</a></li>
+                      <li><a href="#card-ref-32">Jurassic World Rebirth (2025) · o máximo em locação na Tailândia, em Krabi, Trang e Phang Nga. O rio do T.…</a></li>
+                    </ul>
                   </div>
                   <div>
-                    <p class="mega-title">Episódios 03 a 06</p>
-                    <a class="ep-head" href="#ep03">03 · Cratera e labaredas</a>
-                    <a class="ep-head" href="#ep04">04 · Dinossauros e o lago</a>
-                    <a class="ep-head" href="#ep05">05 · A casa e a mulher</a>
-                    <a class="ep-head" href="#ep06">06 · São Paulo de manhã</a>
-                    <a href="#episodios">Mapa visual</a>
+                    <a class="ep-head" href="#ep03">Episódio 03 · Cratera e labaredas</a>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep03-cena">Cena · Cratera e labaredas</button>
+                    <ul class="ep-refs" id="refs-ep03-cena">
+                      <li><a href="#card-ref-33">Islândia 4K · Sundhnúkagígar · fissura real de lava · YouTube</a></li>
+                      <li><a href="#card-ref-34">FPV atravessando a lava · movimento p/ transição 9:16 · YouTube</a></li>
+                      <li><a href="#card-ref-35">JW Fallen Kingdom · Volcano Stampede · erupção + debandada · canal oficial OK BR</a></li>
+                      <li><a href="#card-ref-36">Fallen Kingdom · Carnotaurus · ataque à cabine sob lava · YouTube</a></li>
+                      <li><a href="#card-ref-37">2012 · Yellowstone (2009) · labareda vertical · YouTube</a></li>
+                      <li><a href="#card-ref-38">2012 · Fenda sob carros · abertura do chão · YouTube</a></li>
+                      <li><a href="#card-ref-39">Textura magma · underlighting âmbar</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <a class="ep-head" href="#ep04">Episódio 04 · Dinossauros e o lago</a>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep04-cena">Cena · Dinossauros e o lago</button>
+                    <ul class="ep-refs" id="refs-ep04-cena">
+                      <li><a href="#card-ref-40">Jurassic World (2015) · raptors contra o veículo · trailer</a></li>
+                      <li><a href="#card-ref-41">Fallen Kingdom · vulcão e carros · trailer oficial</a></li>
+                      <li><a href="#card-ref-42">2012 · fuga de carro sob a erupção · cena</a></li>
+                      <li><a href="#card-ref-43">Jeep × Jurassic · SUV em performance · filme</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <a class="ep-head" href="#ep05">Episódio 05 · A casa e a mulher</a>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep05-cena">Cena · A casa e a mulher</button>
+                    <ul class="ep-refs" id="refs-ep05-cena">
+                      <li><a href="#card-ref-44">Fotograma 1 · vidro e lanterna</a></li>
+                      <li><a href="#card-ref-45">Fotograma 2 · a cama e a vela</a></li>
+                      <li><a href="#card-ref-46">Fotograma 3 · a mão e as velas</a></li>
+                      <li><a href="#card-ref-47">Portrait of a Lady on Fire (2019) · desejo e luz de janela na Bretanha. Cannes, melhor roteiro. Não é a Itá…</a></li>
+                      <li><a href="#card-ref-48">Bernini, Apollo e Dafne, 1622–1625 · escultura barroca. Galleria Borghese. O desejo não se consuma.</a></li>
+                      <li><a href="#card-ref-49">Renoir, Dance at Bougival, 1883 · impressionismo, casal à luz do dia. MFA Boston. Não é o interior do vinhedo.</a></li>
+                      <li><a href="#card-ref-50">Munch, The Kiss, 1892 · expressionismo, beijo à janela, noite. Nasjonalmuseet. Não é a magic hour da Toscana.</a></li>
+                      <li><a href="#card-ref-51">Caravaggio, A vocação de São Mateus, 1599–1600 · o feixe corta o quarto e acende os rostos. San Luigi dei F…</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <a class="ep-head" href="#ep06">Episódio 06 · São Paulo de manhã</a>
+                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep06-cena">Cena · São Paulo de manhã</button>
+                    <ul class="ep-refs" id="refs-ep06-cena">
+                      <li><a href="#card-loc-ep06-rosewood">Penthouse Rosewood</a></li>
+                      <li><a href="#card-loc-ep06-maluhy">Casa Pelusi</a></li>
+                      <li><a href="#card-loc-ep06-olga">Vista Urbana</a></li>
+                    </ul>
                   </div>
                 </div>
               </div>
@@ -698,91 +869,91 @@
         <h4 id="ep01-cena-01">Cena 01 · Escritório do CEO</h4>
         <p class="lead-short">Magaiver está em sua sala de trabalho, ele é o CEO de uma grande corporação. Atônito, de olhos arregalados e prestes a ter um burn out, escuta diversos ruídos sonoros, tais como seu celular tocando, o telefone fixo de sua sala tocando, sua secretária afobada lhe alertando que a reunião do conselho começa em 5 minutos. Apesar de todos os estímulos ao redor, Magaiver permanece inerte, imóvel. A secretária o chama mais uma vez, num tom mais alto. Seu chefe desperta do transe, levanta-se e sai do seu escritório passando pelo andar da empresa e alcança o elevador. A secretária vai atrás dele tanto chamar sua atenção, mas sem sucesso. Magaiver, já dentro do elevador, aperta o botão “T”. Está extremamente ansioso, não desgruda os olhos do visor dos andares, coloca a mão na cabeça, passando uma sensação sufocante.</p>
         <div class="ref-grid wide">
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-b32">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-b32" id="card-loc-b32">
             <img src="pesquisa/referencias-visuais/ep01-b32-fachada-1.webp" width="1080" height="1920" alt="" loading="eager" decoding="async">
             <span><strong>Birmann 32</strong>Fachada · Faria Lima 3.732</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-spct">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-spct" id="card-loc-spct">
             <img src="pesquisa/referencias-visuais/ep01-spct-oficial-7.webp" width="1600" height="1067" alt="" loading="eager" decoding="async">
             <span><strong>São Paulo Corporate Towers</strong>Fachada · Av. JK 1.909</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-infinity">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-infinity" id="card-loc-infinity">
             <img src="pesquisa/referencias-visuais/ep01-infinity-2.jpg" width="1600" height="1200" alt="" loading="eager" decoding="async">
             <span><strong>Infinity Tower</strong>Fachada · Leopoldo Couto de Magalhães Jr. 700</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-btg">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-btg" id="card-loc-btg">
             <img src="pesquisa/referencias-visuais/ep01-btg-7.jpg" width="1200" height="1600" alt="" loading="eager" decoding="async">
             <span><strong>BTG Pactual · Pátio Malzoni</strong>Faria Lima · Perkins+Will</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-siba">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-siba" id="card-loc-siba">
             <img src="pesquisa/referencias-visuais/ep01-siba-jva15_2.jpg" width="1500" height="1000" alt="" loading="eager" decoding="async">
             <span><strong>Cobertura SIBA · Nova York</strong>Sede do CEO · terraço em volta do andar</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-1155">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-1155" id="card-loc-1155">
             <img src="pesquisa/referencias-visuais/ep01-1155-n536.jpg" width="1500" height="1000" alt="" loading="eager" decoding="async">
             <span><strong>Penthouse 1155 · Nova York</strong>Sala de vidro · terraço de 370 m²</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lume">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lume" id="card-loc-lume">
             <img src="pesquisa/referencias-visuais/ep01-lume-1.jpg" width="1200" height="1600" alt="" loading="eager" decoding="async">
             <span><strong>Lume Haus</strong>Escritório da família · no terraço do prédio</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-venable">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-venable" id="card-loc-venable">
             <img src="pesquisa/referencias-visuais/ep01-jtm-venable.jpg" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Venable</strong>Nova York · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lord">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lord" id="card-loc-lord">
             <img src="pesquisa/referencias-visuais/ep01-jtm-lord.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Lord Abbett</strong>Nova York · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-balyasny">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-balyasny" id="card-loc-balyasny">
             <img src="pesquisa/referencias-visuais/ep01-jtm-balyasny.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Balyasny</strong>Chicago · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-confidencial">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-confidencial" id="card-loc-confidencial">
             <img src="pesquisa/referencias-visuais/ep01-jtm-confidencial.jpg" width="2560" height="1707" alt="" loading="eager" decoding="async">
             <span><strong>Cliente confidencial</strong>Nova York · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-sinai">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-sinai" id="card-loc-sinai">
             <img src="pesquisa/referencias-visuais/ep01-jtm-sinai.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Mount Sinai Downtown</strong>Nova York · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lighthouse">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lighthouse" id="card-loc-lighthouse">
             <img src="pesquisa/referencias-visuais/ep01-jtm-lighthouse.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>The Lighthouse</strong>Los Angeles · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-meta-ny">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-meta-ny" id="card-loc-meta-ny">
             <img src="pesquisa/referencias-visuais/ep01-jtm-meta.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Facebook / Meta</strong>Nova York · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-letruc">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-letruc" id="card-loc-letruc">
             <img src="pesquisa/referencias-visuais/ep01-jtm-letruc.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Publicis · Le Truc</strong>Nova York · JT Magen</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-tiktok">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-tiktok" id="card-loc-tiktok">
             <img src="pesquisa/referencias-visuais/ep01-tiktok-1.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>TikTok · Bellevue</strong>700 Bellevue Way NE · Gensler</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lobo">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lobo" id="card-loc-lobo">
             <img src="pesquisa/referencias-visuais/ep01-lobo-1.jpg" width="1920" height="1200" alt="" loading="eager" decoding="async">
             <span><strong>Lobo &amp; de Rizzo</strong>Rio de Janeiro · sala com o Pão de Açúcar</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-tec">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-tec" id="card-loc-tec">
             <img src="pesquisa/referencias-visuais/ep01-tec-4.jpg" width="1313" height="876" alt="" loading="eager" decoding="async">
             <span><strong>Tecnologia &amp; cinema</strong>Alphaville · Pitá · 2018/2019</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-pita-google">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-pita-google" id="card-loc-pita-google">
             <img src="pesquisa/referencias-visuais/ep01-pita-google-1.jpg" width="2000" height="1125" alt="" loading="eager" decoding="async">
             <span><strong>Google Office · Pitá</strong>São Paulo · 1.450 m² · 2021</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-salma">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-salma" id="card-loc-salma">
             <img src="pesquisa/referencias-visuais/ep01-salma-1.jpg" width="1080" height="1440" alt="" loading="eager" decoding="async">
             <span><strong>Salma Tower</strong>Fachada · Faria Lima · aflalo/gasperini</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-nine">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-nine" id="card-loc-nine">
             <img src="pesquisa/referencias-visuais/ep01-nine-1.jpg" width="1127" height="2000" alt="" loading="eager" decoding="async">
             <span><strong>Nine 3134</strong>Fachada · aflalo/gasperini</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-radisson">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-radisson" id="card-loc-radisson">
             <img src="pesquisa/referencias-visuais/ep01-radisson-1.jpg" width="620" height="849" alt="" loading="eager" decoding="async">
             <span><strong>Hotel Radisson</strong>Fachada · aflalo/gasperini</span>
           </button>
@@ -1509,31 +1680,31 @@
         <h4 id="surto-visual">Cena 02 · Surto visual</h4>
         <p class="lead-short">Atônito, de olhos arregalados e prestes a ter um burn out, escuta diversos ruídos sonoros, tais como seu celular tocando, o telefone fixo de sua sala tocando, sua secretária afobada lhe alertando que a reunião do conselho começa em 5 minutos. Apesar de todos os estímulos ao redor, Magaiver permanece inerte, imóvel.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-1">
             <a href="https://www.youtube.com/watch?v=ivrTw6xGE3c" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-surto-wanted.jpg" width="480" height="360" alt="Wanted 2008 — crise de ansiedade no cubículo, antes da virada" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Wanted (2008)</strong> · crise no cubículo, antes da virada · mãos na mesa</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-2">
             <a href="https://www.youtube.com/watch?v=LPGoELLkEqQ" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-surto-fightclub.jpg" width="480" height="360" alt="Fight Club 1999 — Insomnia Scene na copiadora" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Fight Club (1999)</strong> · congelamento dissociativo na Xerox · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-3">
             <a href="https://www.youtube.com/watch?v=Z0duv3d3M54" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-surto-ted-lasso.jpg" width="480" height="360" alt="Ted Lasso — primeiro ataque de pânico" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Ted Lasso (2020)</strong> · gente falando ao redor / ele congela · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-4">
             <a href="https://www.youtube.com/watch?v=EjKmKmKmnss" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-surto-the-bear.jpg" width="480" height="360" alt="The Bear — crise de pânico em plano fechado" loading="eager" decoding="async">
             </a>
             <figcaption><strong>The Bear (2022)</strong> · plano fechado + whip cuts (9:16) · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-5">
             <a href="https://www.youtube.com/watch?v=anEdRKaWM-I" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-surto-severance-zolly.jpg" width="480" height="360" alt="Severance — dolly zoom no elevador corporativo" loading="eager" decoding="async">
             </a>
@@ -1544,49 +1715,49 @@
         <h4 id="ep01-cena-03">Cena 03 · Asa-delta rooftop</h4>
         <p class="lead-short">Magaiver chega no terração, olha o landscape da cidade, chega próximo ao parapeito fazendo o espectador acreditar que ele pode pular. O CEO se afasta do parapeito, anda de um lado a outro e de repente vê uma asa delta. Sem exitar, ele usa o aparelho para escapar do prédio. Enquanto desce em direção à rua, Magaiver olha para trás, pra tudo o que está abandonando.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-6">
             <a href="pesquisa/referencias-visuais/yt-c03-batman-wingsuit.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-batman-wingsuit.jpg" width="1280" height="720" alt="The Batman 2022, fuga do telhado da delegacia com wingsuit" loading="lazy" decoding="async">
             </a>
             <figcaption><strong>The Batman</strong> (2022) · fuga do telhado da delegacia com wingsuit · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-7">
             <a href="pesquisa/referencias-visuais/yt-c03-mi-burj.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-mi-burj.jpg" width="480" height="360" alt="Missão Impossível: Protocolo Fantasma, a escalada do Burj Khalifa" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Missão Impossível: Protocolo Fantasma</strong> (2011) · a escalada do Burj Khalifa · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-8">
             <a href="pesquisa/referencias-visuais/yt-c03-batman-skyhook.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-batman-skyhook.jpg" width="480" height="360" alt="Batman: O Cavaleiro das Trevas, o gancho no céu" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Batman: O Cavaleiro das Trevas</strong> (2008) · o gancho no céu · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-9">
             <a href="pesquisa/referencias-visuais/yt-c03-diehard-jump.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-diehard-jump.jpg" width="480" height="360" alt="Duro de Matar, o salto do prédio" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Duro de Matar</strong> (1988) · o salto do prédio · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-10">
             <a href="pesquisa/referencias-visuais/yt-c03-furious7.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-furious7.jpg" width="480" height="360" alt="Velozes e Furiosos 7, os carros entre as torres" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Velozes e Furiosos 7</strong> (2015) · os carros entre as torres · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-11">
             <a href="pesquisa/referencias-visuais/yt-c03-tf3-tower.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-tf3-tower.jpg" width="480" height="360" alt="Transformers 3, o arranha-céu" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Transformers 3</strong> (2011) · o arranha-céu · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-12">
             <a href="pesquisa/referencias-visuais/yt-c03-matrix-lobby.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-matrix-lobby.jpg" width="480" height="360" alt="Matrix, o tiroteio no saguão" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Matrix</strong> (1999) · o tiroteio no saguão · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-13">
             <a href="pesquisa/referencias-visuais/yt-c03-matrix-rescue.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c03-matrix-rescue.jpg" width="480" height="360" alt="Matrix, Neo e Trinity resgatam Morpheus" loading="eager" decoding="async">
             </a>
@@ -1597,43 +1768,43 @@
         <h4 id="monstro">Cena 04 · Monstros</h4>
         <p class="lead-short">De repente ele vê um monstro - estilo as criaturas de Jaspion - destruir a cidade. Magaiver aterrissa caindo quase numa pose de super herói. Ele está frente a frente com seu carro, um G700, da Jetour. Todos os ruídos da cidade desaparecem dando lugar a um som mais tranquilo. Esse som tranquilo é quebrado, pois o monstro Jaspion está perto dele. Magaiver entra no carro, acelera, o monstro começa a correr atrás dele. É uma perseguição eletrizante. Usando um dos recursos do carro, de viva voz, Magaiver diz que deseja ir para a Mata Atlântica e imediatamente um portal se abre, o carro passa pelo portal e desaparece, deixando o monstro irritado, rugido feroz.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-14">
             <a href="pesquisa/referencias-visuais/yt-c04-godzilla-chinatown.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-godzilla-chinatown.jpg" width="480" height="360" alt="Godzilla 2014, o caos em Chinatown" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Godzilla</strong> (2014) · o caos em Chinatown · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-15">
             <a href="pesquisa/referencias-visuais/yt-c04-godzilla-fight.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-godzilla-fight.jpg" width="480" height="360" alt="Godzilla 2014, deixem eles lutarem" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Godzilla</strong> (2014) · deixem eles lutarem · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-16">
             <a href="pesquisa/referencias-visuais/yt-c04-pacific-knifehead.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-pacific-knifehead.jpg" width="480" height="360" alt="Círculo de Fogo, Gipsy Danger contra Knifehead" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Círculo de Fogo</strong> (2013) · Gipsy Danger contra Knifehead · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-17">
             <a href="pesquisa/referencias-visuais/yt-c04-pacific-docks.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-pacific-docks.jpg" width="480" height="360" alt="Círculo de Fogo, a luta nas docas" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Círculo de Fogo</strong> (2013) · a luta nas docas · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-18">
             <a href="pesquisa/referencias-visuais/yt-c04-pacific-saw.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-pacific-saw.jpg" width="480" height="360" alt="Círculo de Fogo, eu vi tudo" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Círculo de Fogo</strong> (2013) · eu vi tudo · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-19">
             <a href="pesquisa/referencias-visuais/yt-c04-tf-bonecrusher.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-tf-bonecrusher.jpg" width="480" height="360" alt="Transformers 2007, Prime contra Bonecrusher" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Transformers</strong> (2007) · Prime contra Bonecrusher e a batalha final · arquivo local</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-20">
             <a href="pesquisa/referencias-visuais/yt-c04-tf-mission-city.mp4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-c04-tf-mission-city.jpg" width="480" height="360" alt="Transformers 2007, a batalha de Mission City" loading="eager" decoding="async">
             </a>
@@ -1651,19 +1822,19 @@
         <h4 id="ep02-portal">Episódio 02 · Portal</h4>
         <p class="lead-short">Com o portal aberto, o carro sai dele, vemos ao fundo o monstro irritado se aproximando do portal, que se fecha antes dele conseguir passar.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-21">
             <a href="https://www.youtube.com/watch?v=HSzx-zryEgM" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-strange-trailer2.jpg" width="480" height="360" alt="Doctor Strange 2016 portal circular sling ring" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Doctor Strange (2016)</strong> · portal circular urbano · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-22">
             <a href="https://www.youtube.com/watch?v=u6zHXs3m4TU" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-strange-kamartaj.jpg" width="480" height="360" alt="Doctor Strange abertura do portal circular com faíscas" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Abertura do círculo</strong> · faíscas de solda + gravidade · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-23">
             <a href="https://www.youtube.com/watch?v=4WGMhicoCa8" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-endgame-portals.jpg" width="480" height="360" alt="Avengers Endgame 2019 portais circulares gigantes" loading="eager" decoding="async">
             </a>
@@ -1674,55 +1845,55 @@
         <h4 id="ep02-floresta">Episódio 02 · Floresta encantada</h4>
         <p class="lead-short">Começamos o episódio dentro da floresta, revelando uma fauna totalmente distraída. Uma onça lambe as patas, um tucano na copa de uma árvore come frutinhas e um macaco prego pula de galho em galho. De repente o portão se abre, o forte barulho do motor do carro irrompe com a rotina dos animais. O tucano cospe a fruta, o macaco leva um tombo e a onça se treme de medo. O carro cai em uma espécie de trilha irregular e o impacto que ele sofre demonstra que a suspensão do veículo é extremamente potente. Após a queda do carro, Magaiver freia bruscamente - mostramos a potência dos freios em um terreno irregular, olha pra trás e o portal desapareceu. Sente-se aliviado, afinal escapou de um ambiente extremamente claustrofóbico, além de hostil. Magaiver sente que agora é hora de curtir, e como está no meio de uma natureza exuberante nada será capaz de tirar a sua paz. E ele avança com o carro e é surpreendido por uma correnteza que passa no meio da trilha. Sente que o carro não será capaz de cruzar a correnteza, com medo, ele exista. Magaiver escuta uma voz lhe dizendo “os covardes não são capazes de superar desafios, acelere, confie na máquina que você tem na mão". Ele olha pro banco do copiloto e vê uma capivara de chapéu panamá e óculos de grau. Com o susto, Magaiver bora o pé no acelerador e cruza com tranquilidade a correnteza. Ainda assustado, ele vira o volante, derramando em um chão de barro sem que o veículo perca a estabilidade. Magaiver diz para a capivara que se recusa a acreditar que entrou no mundo de “Alice no País das Maravilhas”. A capivara, Magaiver a acompanha. A capivara lhe diz que ele está no “Mundo Fantástico da Jetour”, e a aventura está só começando.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-24">
             <a href="https://www.youtube.com/watch?v=jVZRnnVSQ8k" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-fauno.jpg" width="1280" height="720" alt="Ofélia diante da árvore oca no bosque de O Labirinto do Fauno" loading="eager" decoding="async">
             </a>
             <figcaption><cite>O Labirinto do Fauno</cite> (2006) · bosque de pinheiros em Guadarrama, perto de Segóvia. O Fauno é prótese da DDT. As pernas de baixo saem no digital. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-25">
             <a href="https://www.youtube.com/watch?v=28U4LxdkNWI" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-maleficent.jpg" width="1280" height="720" alt="Maleficent à frente dos Moors, com árvores, fadas e a floresta feérica" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Maleficent</cite> (2014) · os Moors. Pinewood e o campo de Buckinghamshire. Digital Domain e MPC fizeram os ambientes digitais e as extensões de cenário. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-26">
             <a href="https://www.youtube.com/watch?v=9POCgSRVvf0" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-alice.jpg" width="1280" height="720" alt="O bosque de cogumelos de Alice no País das Maravilhas, 2010" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Alice no País das Maravilhas</cite> (2010) · 90% em fundo verde, o primeiro filme de Burton nesse processo. O bosque é da Sony Pictures Imageworks. O século XIX foi locação na Cornualha. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-27">
             <a href="https://www.youtube.com/watch?v=5PSNL1qE6VY" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-avatar.jpg" width="1280" height="720" alt="Neytiri e Jake dentro da mata de Pandora em Avatar" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Avatar</cite> (2009) · a mata de Pandora é ambiente da Weta, selva e bioluminescência. A captura foi em Los Angeles. O elenco foi ao Havaí para sentir a floresta antes de gravar. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-28">
             <a href="https://www.youtube.com/watch?v=JkzxOTux98o" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-jungle-book.jpg" width="1280" height="720" alt="A árvore e a selva construída de Mogli, O Livro da Selva" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Mogli: O Livro da Selva</cite> (2016) · tudo em estúdio, em Los Angeles. A selva é da MPC e da Weta. Cerca de mil fotos de matas da Índia serviram só de referência. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-29">
             <a href="https://www.youtube.com/watch?v=89OP78l9oF0" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-annihilation.jpg" width="1280" height="720" alt="O grupo atravessa a floresta deformada pelo Shimmer em Annihilation" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Annihilation</cite> (2018) · a mata da Flórida era densa demais e sem profundidade. Rodaram em Windsor Great Park e em Holkham Pines. O Shimmer, que entorta a floresta, é da DNEG e da Milk. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-30">
             <a href="https://www.youtube.com/watch?v=QWBKEmWWL38" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-jurassic-park.jpg" width="1280" height="720" alt="O portão de Jurassic Park com a selva de Kauai ao fundo" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Jurassic Park</cite> (1993) · os exteriores de Isla Nublar são Kauai. A folhagem esconde a mecânica dos animatrônicos. Os dinossauros digitais são da ILM. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-31">
             <a href="https://www.youtube.com/watch?v=RFinNxS5KN4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-jurassic-world.jpg" width="1280" height="720" alt="A selva de Jurassic World com a luz atravessando o dossel" loading="eager" decoding="async">
             </a>
             <figcaption><cite>Jurassic World</cite> (2015) · selva filmada em Kauai e Oahu. Dinossauros em CGI da ILM e animatrônicos da Legacy Effects. · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-32">
             <a href="https://www.youtube.com/watch?v=jan5CFWs9ic" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep02-rebirth.jpg" width="1280" height="720" alt="Penhasco, cachoeira e mata de Jurassic World Rebirth" loading="eager" decoding="async">
             </a>
@@ -1737,43 +1908,43 @@
         <h3>Episódio 03 · Cratera e labaredas</h3>
         <p class="lead-short">Magaiver diz à capivara que só queria fugir da pressão da cidade grande e recebe uma resposta enigmática. Ele já conseguiu o que quer, não importa o que aconteça, o seu melhor amigo agora é o G700, um carro capaz de superar todos os obstáculos, levando-o a uma jornada do herói capaz de Magaiver aprender que não se pode fugir dos problemas, mas isso não quer dizer que ele não possa ter válvulas de escape vez ou outra, e essa válvula está no carro que ele dirige, capaz de levá-lo a um casebre como ele nunca viu antes. A capivara desaparece como num passe de mágica. Magaiver entra no carro, está seguro de si, acelera disposto a seguir em sua aventura. De repente a terra começa a abrir uma cratera, dela vemos algumas labaredas de fogo. Magaiver soa frio e tem um flashback da capivara lhe dizendo que o G700 é o seu melhor amigo. Magaiver prepara o carro, diante dele há uma pequena rampa que pode lhe dar uma propulsão para cruzar a cratera. Ele acelera.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-33">
             <a href="https://www.youtube.com/watch?v=ZbkSsHxS9EM" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-iceland-sundhnukagigar.jpg" width="480" height="360" alt="Drone 4K fissura vulcânica Sundhnúkagígar Islândia" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Islândia 4K · Sundhnúkagígar</strong> · fissura real de lava · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-34">
             <a href="https://www.youtube.com/watch?v=KJ-dutQXUtg" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-iceland-fpv-lava.jpg" width="480" height="360" alt="Voo FPV 4K atravessando cortina de lava na Islândia" loading="eager" decoding="async">
             </a>
             <figcaption><strong>FPV atravessando a lava</strong> · movimento p/ transição 9:16 · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-35">
             <a href="https://www.youtube.com/watch?v=KMJ38FXWxRU" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-jw-fallen-volcano-stampede.jpg" width="480" height="360" alt="Jurassic World Fallen Kingdom Volcano Stampede oficial" loading="eager" decoding="async">
             </a>
             <figcaption><strong>JW Fallen Kingdom · Volcano Stampede</strong> · erupção + debandada · canal oficial OK BR</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-36">
             <a href="https://www.youtube.com/watch?v=ojqCGacG900" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-jw-fallen-carnotaurus.jpg" width="480" height="360" alt="Fallen Kingdom Carnotaurus vs Gyrosphere sob vulcão" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Fallen Kingdom · Carnotaurus</strong> · ataque à cabine sob lava · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-37">
             <a href="https://www.youtube.com/watch?v=S1Kbym7WYzs" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-2012-yellowstone.jpg" width="480" height="360" alt="2012 erupção Yellowstone coluna de fogo e detritos" loading="eager" decoding="async">
             </a>
             <figcaption><strong>2012 · Yellowstone (2009)</strong> · labareda vertical · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-38">
             <a href="https://www.youtube.com/watch?v=g3Vv6qFne5Y" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-2012-la-fissure.jpg" width="480" height="360" alt="2012 chão rasgando em fenda sob carros" loading="eager" decoding="async">
             </a>
             <figcaption><strong>2012 · Fenda sob carros</strong> · abertura do chão · YouTube</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-39">
             <a href="pesquisa/referencias-visuais/ep03-cratera-lava.jpg"><img src="pesquisa/referencias-visuais/ep03-cratera-lava.jpg" width="960" height="720" alt="Textura de lava pahoehoe incandescente" loading="eager" decoding="async"></a>
             <figcaption><strong>Textura magma</strong> · underlighting âmbar</figcaption>
           </figure>
@@ -1786,25 +1957,25 @@
         <h3>Episódio 04 · Dinossauros e o lago</h3>
         <p class="lead-short">O episódio começa com o G700 passando pela rampa e sobrevoando a cratera e passando ileso por ela. Vemos algumas labaredas lambendo o carro, sem causar prejuízo. Desesperado, Magaiver acelera por um descampado e é surpreendido por alguns dinossauros. Ele precisa usar toda a agilidade do carro para desviar os animais gigantes, alguns tentam persegui-lo, sem sucesso. O carro é mais rápido que os dinossauros. Ele consegue fugir dos dinossauros, mas ao se aproximar de um lago ele trava, tem medo de enfiar a máquina na água. Magaiver olha pelo retrovisor, há um tiranossauro rex vindo em sua direção, ele olha adiante e percebe um casebre no alto de uma colina, novamente encara o lago, encara o tiranossauro. Ele aperta um botão no painel que lhe diz “O G700 pode permanecer submerso em trechos alagados com até 90 cm de profundidade por até 40 minutos". A boca do tiranossauro abre e se aproxima do carro. Magaiver acelera e entra no lago.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-40">
             <a href="https://www.youtube.com/watch?v=UVivsHahJJ4" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-jw-ambulance-raptors.jpg" width="480" height="360" alt="Jurassic World raptors atacando ambulância" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Jurassic World (2015)</strong> · raptors contra o veículo · trailer</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-41">
             <a href="https://www.youtube.com/watch?v=KMJ38FXWxRU" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-jw-fallen-volcano-stampede.jpg" width="480" height="360" alt="Fallen Kingdom volcano stampede" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Fallen Kingdom</strong> · vulcão e carros · trailer oficial</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-42">
             <a href="https://www.youtube.com/watch?v=S1Kbym7WYzs" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-2012-yellowstone.jpg" width="480" height="360" alt="2012 erupção Yellowstone" loading="eager" decoding="async">
             </a>
             <figcaption><strong>2012</strong> · fuga de carro sob a erupção · cena</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-43">
             <a href="https://www.youtube.com/watch?v=HzUVKTlZtWM" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-jeep-jurassic.jpg" width="480" height="360" alt="Jeep Jurassic Super Bowl commercial" loading="eager" decoding="async">
             </a>
@@ -1819,51 +1990,51 @@
         <h3>Episódio 05 · A casa e a mulher</h3>
         <p class="lead-short">O G700 atravessa o lago sem o menor problema, enquanto o dinossauro fica para trás. Ao sair da água, Magaiver pega o caminho da colina que o leva até o casebre. Ele estaciona o carro e é recebido por uma mulher linda. Ela lhe diz que toda jornada do herói termina com uma recompensa irresistível. Ambos entram pra dentro da casa. Há uma mesa farta. Magaiver se alimenta e após finalizar a refeição, a mulher começa a cantar uma música sensual que hipnotiza nosso protagonista. A bela vai entrando pelos corredores da casa e entra em um ambiente cercado por cortinas estilo voal, velas e flores. Magaiver passa pelas cortinas. A mulher fecha as cortinas, vemos cenas sensuais em contra luz, os dois dão um beijo.</p>
         <div class="ref-grid wide">
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-44">
             <button type="button" class="rev-open" command="show-modal" commandfor="ep05-anexos">
               <img src="pesquisa/referencias-visuais/ep05-anexo-01.jpg" width="500" height="214" alt="Rosto de mulher atrás de um vidro embaçado, lanterna acesa à esquerda" loading="lazy" decoding="async">
             </button>
             <figcaption><strong>Fotograma 1</strong> · vidro e lanterna</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-45">
             <button type="button" class="rev-open" command="show-modal" commandfor="ep05-anexos">
               <img src="pesquisa/referencias-visuais/ep05-anexo-02.jpg" width="500" height="214" alt="Mulher de camisola clara sentada na cama, vela e janela de madeira" loading="lazy" decoding="async">
             </button>
             <figcaption><strong>Fotograma 2</strong> · a cama e a vela</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-46">
             <button type="button" class="rev-open" command="show-modal" commandfor="ep05-anexos">
               <img src="pesquisa/referencias-visuais/ep05-anexo-03.jpg" width="500" height="214" alt="Mulher loura com a mão na testa, três velas altas à direita" loading="lazy" decoding="async">
             </button>
             <figcaption><strong>Fotograma 3</strong> · a mão e as velas</figcaption>
           </figure>
           
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-47">
             <a href="https://www.youtube.com/watch?v=Zd0c9iJwAJo" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep05-portrait-lady-fire.jpg" width="480" height="360" alt="Trailer oficial de Portrait of a Lady on Fire, duas mulheres à luz da janela" loading="lazy" decoding="async">
             </a>
             <figcaption><cite>Portrait of a Lady on Fire</cite> (2019) · desejo e luz de janela na Bretanha. Cannes, melhor roteiro. Não é a Itália. · trailer oficial</figcaption>
           </figure>
           
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-48">
             <a href="https://www.collezionegalleriaborghese.it/en/opere/apollo-and-daphne" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep05-bernini-dafne.jpg" width="960" height="688" alt="Bernini, Apolo alcança Dafne enquanto ela se transforma em louro" loading="lazy" decoding="async">
             </a>
             <figcaption>Bernini, <cite>Apollo e Dafne</cite>, 1622–1625 · escultura barroca. Galleria Borghese. O desejo não se consuma.</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-49">
             <a href="https://collections.mfa.org/objects/32592/dance-at-bougival" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep05-renoir-bougival.jpg" width="960" height="1822" alt="Renoir, casal dançando ao ar livre em Dance at Bougival, 1883" loading="lazy" decoding="async">
             </a>
             <figcaption>Renoir, <cite>Dance at Bougival</cite>, 1883 · impressionismo, casal à luz do dia. MFA Boston. Não é o interior do vinhedo.</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-50">
             <a href="https://www.nasjonalmuseet.no/en/collection/object/NG.M.02812" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep05-munch-beijo.jpg" width="960" height="755" alt="Munch, casal se beijando junto à janela, The Kiss, 1892" loading="lazy" decoding="async">
             </a>
             <figcaption>Munch, <cite>The Kiss</cite>, 1892 · expressionismo, beijo à janela, noite. Nasjonalmuseet. Não é a magic hour da Toscana.</figcaption>
           </figure>
-          <figure class="ref-card">
+          <figure class="ref-card" id="card-ref-51">
             <a href="https://smarthistory.org/caravaggio-calling-of-st-matthew/" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/ep05-caravaggio-mateus.jpg" width="960" height="907" alt="Caravaggio, A vocação de São Mateus, feixe de luz entrando no quarto escuro, 1599-1600" loading="lazy" decoding="async">
             </a>
@@ -1902,9 +2073,17 @@
         <h3>Episódio 06 · São Paulo de manhã</h3>
         <p class="lead-short">Um despertador toca, Magaiver acorda. Está em sua casa, levanta-se, caminha até a janela e vê a cidade de São Paulo com uma luz solar. Troca de roupa, vai até a garagem, entra em seu G700 e percorre a cidade uma música upbeat, pra cima. Ele chega em sua empresa. Os funcionários perguntam por onde ele andava. Magaiver diz que estava vivendo os momentos mais importantes da sua vida. Pergunta à secretária a agenda do dia. Pega na máquina um copo de café e diz que agora está pronto para todos os desafios. Magaiver entra na sala de reunião, todos os sócios estão presentes. Ele apresenta um novo plano de benefício para os funcionários de alto escalão, todos irão ganhar da empresa um carro G700 da jetour.</p>
         <div class="ref-grid wide">
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-ep06-rosewood">
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-ep06-rosewood" id="card-loc-ep06-rosewood">
             <img src="pesquisa/referencias-visuais/ep06-rosewood-01.jpg" width="2364" height="1576" alt="" loading="eager" decoding="async">
             <span><strong>Penthouse Rosewood</strong>Jean Nouvel e Philippe Starck · a casa</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-ep06-maluhy" id="card-loc-ep06-maluhy">
+            <img src="pesquisa/referencias-visuais/ep06-maluhy-01.jpg" width="1200" height="820" alt="" loading="eager" decoding="async">
+            <span><strong>Casa Pelusi</strong>Carolina Maluhy · a casa</span>
+          </button>
+          <button type="button" class="loc-card" command="show-modal" commandfor="loc-ep06-olga" id="card-loc-ep06-olga">
+            <img src="pesquisa/referencias-visuais/ep06-olga-01.jpg" width="2560" height="1704" alt="" loading="eager" decoding="async">
+            <span><strong>Vista Urbana</strong>Juliana Caescaes · a cobertura</span>
           </button>
         </div>
 
@@ -1984,6 +2163,136 @@
             </figure>
           </div>
         </dialog>
+
+        <dialog id="loc-ep06-maluhy" class="loc-gallery" aria-labelledby="loc-ep06-maluhy-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-ep06-maluhy-title">Casa Pelusi</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-01.jpg" width="1200" height="820" alt="Sala com piano de cauda, janela corrida e a cidade de São Paulo">
+              <figcaption>Sala com piano, a cidade na janela e o jardim no alto. Fotos: Ruy Teixeira, Interni Magazine.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-02.jpg" width="1600" height="1067" alt="Vista da cidade de São Paulo sobre a copa das árvores">
+              <figcaption>A cidade vista da cobertura, com a copa das árvores na frente.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-03.jpg" width="1600" height="1067" alt="Sala e terraço com mesa de tronco e sofás brancos">
+              <figcaption>Sala e terraço, com a mesa de tronco e os sofás brancos.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-04.jpg" width="1200" height="820" alt="Terraço visto de dentro, com poltronas e o jardim na borda">
+              <figcaption>O terraço visto de dentro, com as poltronas e o jardim na borda.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-05.jpg" width="1000" height="1500" alt="Escada de madeira e o terraço com plantas">
+              <figcaption>A escada de madeira e o terraço com as plantas.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-06.jpg" width="1600" height="1067" alt="Dois sofás de madeira no terraço, de frente para as folhas">
+              <figcaption>Dois sofás de madeira no terraço, de frente para as folhas.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-07.jpg" width="800" height="1200" alt="Varanda sob a laje branca, com o jardim e a cidade">
+              <figcaption>A varanda sob a laje branca, com o jardim e a cidade.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-08.jpg" width="787" height="525" alt="Sala vista de cima, com sofá branco e o piano no primeiro plano">
+              <figcaption>A sala vista de cima, com o sofá branco e o piano no primeiro plano.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-09.jpg" width="800" height="1200" alt="Molduras sobrepostas na parede, com a cidade no vidro">
+              <figcaption>Molduras sobrepostas na parede, e a cidade no vidro.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-10.jpg" width="1200" height="820" alt="Mesa de travertino e a cidade na parede de vidro">
+              <figcaption>Mesa de travertino e a cidade na parede de vidro.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-11.jpg" width="800" height="1200" alt="Sala com claraboia, poltrona de couro e neon">
+              <figcaption>Sala com claraboia, poltrona de couro e o neon.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-maluhy-12.jpg" width="800" height="1200" alt="Porta branca, cadeira de tronco e placa de concreto">
+              <figcaption>Porta branca, a cadeira de tronco e a placa de concreto.</figcaption>
+            </figure>
+          </div>
+        </dialog>
+
+        <dialog id="loc-ep06-olga" class="loc-gallery" aria-labelledby="loc-ep06-olga-title" closedby="any">
+          <div class="loc-head">
+            <h1 id="loc-ep06-olga-title">Vista Urbana</h1>
+            <form method="dialog"><button autofocus>Fechar</button></form>
+          </div>
+          <div class="loc-photos">
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-01.jpg" width="2560" height="1704" alt="Piscina da cobertura, espreguiçadeiras e a cidade">
+              <figcaption>A piscina da cobertura, as espreguiçadeiras e a cidade. Projeto: Juliana Caescaes. Fotos: Favaro Jr., Revista Olga.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-02.jpg" width="2560" height="1920" alt="Cobertura vista de cima, com muro verde e os terraços">
+              <figcaption>A cobertura vista de cima, com o muro verde e os terraços.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-03.jpg" width="2560" height="1578" alt="Sala com teto de madeira, estante de vidro e televisão na parede ripada">
+              <figcaption>Sala com teto de madeira, estante de vidro e a televisão na parede ripada.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-04.jpg" width="2560" height="1698" alt="Sofá cinza, varanda e poltrona listrada">
+              <figcaption>O sofá cinza, a varanda e a poltrona listrada.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-05.jpg" width="2560" height="1600" alt="Sala atravessada, com espelho e telas na parede">
+              <figcaption>A sala atravessada, com o espelho e as telas na parede.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-06.jpg" width="1974" height="2560" alt="Poltrona listrada e bola, ao lado do sofá cinza">
+              <figcaption>A poltrona listrada e a bola, ao lado do sofá cinza.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-07.jpg" width="2104" height="2560" alt="Sofá cinza, bar e mesa com cadeiras de couro">
+              <figcaption>O sofá cinza, o bar e a mesa com cadeiras de couro.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-08.jpg" width="2560" height="1706" alt="Mesa de vidro, globos de vidro e três telas">
+              <figcaption>Mesa de vidro, os globos de vidro e as três telas.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-09.jpg" width="2560" height="1614" alt="Cozinha com banquetas de couro e tela na parede">
+              <figcaption>A cozinha com as banquetas de couro e a tela na parede.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-10.jpg" width="1922" height="2560" alt="Mesa, cadeiras de couro e o bar no nicho">
+              <figcaption>A mesa, as cadeiras de couro e o bar no nicho.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-11.jpg" width="1920" height="2560" alt="Ilha da cozinha, com a coifa e as banquetas">
+              <figcaption>A ilha da cozinha, com a coifa e as banquetas.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-12.jpg" width="1638" height="2560" alt="Bar iluminado e lareira de mármore escuro">
+              <figcaption>O bar iluminado e a lareira de mármore escuro.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-13.jpg" width="2560" height="1704" alt="Piscina, escada de mármore e palmeiras">
+              <figcaption>A piscina, a escada de mármore e as palmeiras.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-14.jpg" width="2560" height="1704" alt="Cozinha externa, árvore e a escada da cobertura">
+              <figcaption>A cozinha externa, a árvore e a escada da cobertura.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-15.jpg" width="2560" height="1704" alt="Espreguiçadeiras na beira da piscina, com a cidade atrás">
+              <figcaption>As espreguiçadeiras na beira da piscina, com a cidade atrás.</figcaption>
+            </figure>
+            <figure>
+              <img src="pesquisa/referencias-visuais/ep06-olga-16.jpg" width="2082" height="2560" alt="Poltrona listrada e mesa redonda de madeira">
+              <figcaption>A poltrona listrada e a mesa redonda de madeira.</figcaption>
+            </figure>
+          </div>
+        </dialog>
       </article>
     </section>
 
@@ -1992,31 +2301,31 @@
 
       <h4>1. Cards de estudo v2 — live-action 9:16 (Google AI Studio · Nano Banana Pro)</h4>
       <div class="ref-grid wide">
-        <figure class="ref-card portrait">
+        <figure class="ref-card portrait" id="card-ref-52">
           <a href="pesquisa/personagens/card-magaiver-02.jpeg" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/personagens/card-magaiver-02.jpeg" width="768" height="1376" alt="Card v2 Magaiver CEO aventureiro atlético no escritório Faria Lima 9:16" loading="eager" decoding="async">
           </a>
           <figcaption><strong>Magaiver (CEO) · v2</strong> · físico forte/ombros largos, energia aventureira 80/90, camisa de linho arregaçada (mantém até o salto) · <code>gemini-3-pro-image</code></figcaption>
         </figure>
-        <figure class="ref-card portrait">
+        <figure class="ref-card portrait" id="card-ref-53">
           <a href="pesquisa/personagens/card-capivara-02.jpeg" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/personagens/card-capivara-02.jpeg" width="768" height="1376" alt="Card v2 Capivara chapéu panamá, óculos e jaqueta exploradora estilo Indiana Jones no SUV 9:16" loading="eager" decoding="async">
           </a>
           <figcaption><strong>Capivara · v2</strong> · chapéu panamá, óculos de grau + jaqueta de couro/cáqui exploradora estilo Indiana Jones no SUV · <code>gemini-3-pro-image</code></figcaption>
         </figure>
-        <figure class="ref-card portrait">
+        <figure class="ref-card portrait" id="card-ref-54">
           <a href="pesquisa/personagens/card-mulher-casebre-02.jpeg" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/personagens/card-mulher-casebre-02.jpeg" width="768" height="1376" alt="Card de estudo da mulher, presença do sul da Itália, 9:16" loading="lazy" decoding="async">
           </a>
           <figcaption><strong>A mulher · estudo v2</strong> · beleza do sul da Itália. A direção vigente do episódio 05 é a Toscana na magic hour, não <em>Io ballo da sola</em>. · <code>gemini-3-pro-image</code></figcaption>
         </figure>
-        <figure class="ref-card portrait">
+        <figure class="ref-card portrait" id="card-ref-55">
           <a href="pesquisa/personagens/card-monstro-kaiju-02.jpeg" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/personagens/card-monstro-kaiju-02.jpeg" width="768" height="1376" alt="Card v2 Monstro opção A kaiju colossal maior que os prédios soltando raio pela boca 9:16" loading="eager" decoding="async">
           </a>
           <figcaption><strong>Monstro · opção A (Kaiju)</strong> · colosso de outro mundo maior que os prédios, pisando carros e soltando raio pela boca · <code>gemini-3-pro-image</code></figcaption>
         </figure>
-        <figure class="ref-card portrait">
+        <figure class="ref-card portrait" id="card-ref-56">
           <a href="pesquisa/personagens/card-monstro-cidade-02.jpeg" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/personagens/card-monstro-cidade-02.jpeg" width="768" height="1376" alt="Card v2 Monstro opção B colosso feito de arranha-céus, aço e janelas de escritório 9:16" loading="eager" decoding="async">
           </a>
@@ -2026,22 +2335,22 @@
 
       <h4>2. Referências de fauna, pipeline VFX e criaturas (pesquisa)</h4>
       <div class="ref-grid">
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-57">
           <a href="pesquisa/referencias-visuais/ep02-capivara.jpg"><img src="pesquisa/referencias-visuais/ep02-capivara.jpg" width="960" height="640" alt="Capivara" loading="eager" decoding="async"></a>
           <figcaption><strong>Capivara</strong> · guia Ep02–03</figcaption>
         </figure>
         
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-58">
           <a href="pesquisa/referencias-visuais/ep02-onca-pintada.jpg"><img src="pesquisa/referencias-visuais/ep02-onca-pintada.jpg" width="960" height="640" alt="Onça-pintada" loading="eager" decoding="async"></a>
           <figcaption><strong>Onça-pintada</strong> · Ep02</figcaption>
         </figure>
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-59">
           <a href="https://www.youtube.com/watch?v=4adYOnlWYQg" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/referencias-visuais/yt-gvk-hk-warner.jpg" width="480" height="360" alt="Godzilla vs Kong Hong Kong monstro moderno" loading="eager" decoding="async">
           </a>
           <figcaption><strong>Monstro</strong> · Godzilla moderno · Hong Kong</figcaption>
         </figure>
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-60">
           <a href="https://www.youtube.com/watch?v=qhzLftCWIEU" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/referencias-visuais/yt-jw-dominion-malta-raptors.jpg" width="480" height="360" alt="Atrociraptors Dominion" loading="eager" decoding="async">
           </a>
@@ -2061,20 +2370,20 @@
     <section id="carro">
       <h2>Carro · Jetour G700</h2>
       <div class="ref-grid wide">
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-61">
           <a href="pesquisa/referencias-visuais/g700-oficial-externa.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-externa.jpg" width="1280" height="853" alt="Jetour G700 foto oficial externa Drive cliente" loading="eager" decoding="async"></a>
           <figcaption><strong>G700 Oficial · Externa</strong></figcaption>
         </figure>
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-62">
           <a href="pesquisa/referencias-visuais/g700-oficial-dinamica.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-dinamica.jpg" width="1280" height="853" alt="Jetour G700 foto oficial dinâmica Drive cliente" loading="eager" decoding="async"></a>
           <figcaption><strong>G700 Oficial · Dinâmica</strong></figcaption>
         </figure>
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-63">
           <a href="pesquisa/referencias-visuais/g700-oficial-painel.jpg"><img src="pesquisa/referencias-visuais/g700-oficial-painel.jpg" width="1280" height="853" alt="Jetour G700 telas e painel HMI Drive cliente" loading="eager" decoding="async"></a>
           <figcaption><strong>G700 Oficial · Painel / Telas</strong></figcaption>
         </figure>
         
-        <figure class="ref-card">
+        <figure class="ref-card" id="card-ref-64">
           <a href="https://www.youtube.com/shorts/teAmX7IVI8I" target="_blank" rel="noopener noreferrer">
             <img src="pesquisa/referencias-visuais/yt-g700-yangtze-short.jpg" width="480" height="360" alt="Jetour G700 atravessando Rio Yangtze 9:16" loading="eager" decoding="async">
           </a>
@@ -2165,6 +2474,29 @@
       });
     })();
   </script>
-  <script src="revisao/painel.js?v=12"></script>
+  <script>
+    (function () {
+      document.querySelectorAll(".ep-scene[aria-controls]").forEach(function (btn) {
+        var list = document.getElementById(btn.getAttribute("aria-controls"));
+        if (!list) return;
+        list.hidden = true;
+        btn.setAttribute("aria-expanded", "false");
+        btn.addEventListener("click", function () {
+          var open = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", open ? "false" : "true");
+          list.hidden = open;
+        });
+      });
+      document.querySelectorAll(".ep-refs a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          document.querySelectorAll('.ep-refs a[aria-current="page"]').forEach(function (el) {
+            el.removeAttribute("aria-current");
+          });
+          link.setAttribute("aria-current", "page");
+        });
+      });
+    })();
+  </script>
+  <script src="revisao/painel.js?v=13"></script>
 </body>
 </html>

@@ -3,7 +3,11 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "durable_objects": {
-    "bindings": [{ "name": "REVIEW", "class_name": "ReviewRoom" }]
+    "bindings": [{ "name": "REVIEW", "class_name": "ReviewRoomV3" }]
   },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ReviewRoom"] }]
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["ReviewRoom"] },
+    { "tag": "v2", "new_sqlite_classes": ["ReviewRoomV2"] },
+    { "tag": "v3", "new_sqlite_classes": ["ReviewRoomV3"] }
+  ]
 }
