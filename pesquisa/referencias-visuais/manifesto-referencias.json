@@ -952,6 +952,66 @@
       "height": 720,
       "bytes": 21493,
       "video_bytes": 12132211
+    },
+    {
+      "file": "yt-ep04-jp-gallimimus.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-ep04-jp-gallimimus.jpg",
+      "episode": "Ep04",
+      "scene": "Cena · Dinossauros e o lago",
+      "title": "Jurassic Park (1993) · Gallimimus em debandada — a manada cruza o descampado · cena",
+      "video_id": "lvBmrMEd254",
+      "video_url": "https://www.youtube.com/watch?v=lvBmrMEd254",
+      "channel": "Movieclips",
+      "youtube_title": "Jurassic Park (1993) - They're Flocking This Way Scene",
+      "thumb_url": "https://i.ytimg.com/vi/lvBmrMEd254/hqdefault.jpg",
+      "width": 480,
+      "height": 360,
+      "bytes": 21433
+    },
+    {
+      "file": "yt-ep04-jp-trex-chase.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-ep04-jp-trex-chase.jpg",
+      "episode": "Ep04",
+      "scene": "Cena · Dinossauros e o lago",
+      "title": "Jurassic Park (1993) · T. rex no retrovisor — o jipe acelera com o T. rex atrás · cena oficial",
+      "video_id": "B_ZHnUAXaBI",
+      "video_url": "https://www.youtube.com/watch?v=B_ZHnUAXaBI",
+      "channel": "Jurassic World",
+      "youtube_title": "Jurassic Park | The T. rex Chase In 4k HDR",
+      "thumb_url": "https://i.ytimg.com/vi/B_ZHnUAXaBI/hqdefault.jpg",
+      "width": 480,
+      "height": 360,
+      "bytes": 34760
+    },
+    {
+      "file": "yt-ep04-jw-gyrosphere-waterfall.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-ep04-jw-gyrosphere-waterfall.jpg",
+      "episode": "Ep04",
+      "scene": "Cena · Dinossauros e o lago",
+      "title": "Jurassic World (2015) · girosfera e a cachoeira — o veículo foge do dinossauro pulando na água · cena",
+      "video_id": "APSa9rVGraw",
+      "video_url": "https://www.youtube.com/watch?v=APSa9rVGraw",
+      "channel": "JoBlo Sci-Fi 4K",
+      "youtube_title": "Waterfall Jump! Zach & Gray Flee the Gyrosphere | Jurassic World",
+      "thumb_url": "https://i.ytimg.com/vi/APSa9rVGraw/hqdefault.jpg",
+      "width": 480,
+      "height": 360,
+      "bytes": 50877
+    },
+    {
+      "file": "yt-ep04-rebirth-trex-river.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-ep04-rebirth-trex-river.jpg",
+      "episode": "Ep04",
+      "scene": "Cena · Dinossauros e o lago",
+      "title": "Jurassic World Rebirth (2025) · T. rex no rio — o T. rex entra na água atrás do bote · cena oficial",
+      "video_id": "twq9qQBkvMc",
+      "video_url": "https://www.youtube.com/watch?v=twq9qQBkvMc",
+      "channel": "Jurassic World",
+      "youtube_title": "Jurassic World Rebirth | T. rex Attack on the River",
+      "thumb_url": "https://i.ytimg.com/vi/twq9qQBkvMc/hqdefault.jpg",
+      "width": 480,
+      "height": 360,
+      "bytes": 36072
     }
   ]
 }
