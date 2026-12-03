@@ -1,13 +1,22 @@
 var CORS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, PUT, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Headers": "Content-Type, X-Chave",
   "Access-Control-Allow-Private-Network": "true",
   "Cache-Control": "no-store"
 };
 
-var ID = /^(img|loc|vid):[^\s"]{1,240}$/;
+var ID = /^(img|loc|vid|sec):[^\s"]{1,240}$/;
 var COMMENT_ID = /^c[a-z0-9]{8,48}$/;
+// Só a equipe marca e comenta. "Equipe" fica apenas nas marcas antigas.
+var TEAM = ["Giovanna Postiglione", "Gustavo Morais", "Thiago Beck"];
+
+function sameKey(given, expected) {
+  if (!expected || typeof given !== "string" || given.length !== expected.length) return false;
+  var diff = 0;
+  for (var i = 0; i < given.length; i++) diff |= given.charCodeAt(i) ^ expected.charCodeAt(i);
+  return diff === 0;
+}
 
 function json(data, status) {
   return new Response(JSON.stringify(data), {
@@ -102,11 +111,20 @@ function isEmpty(row) {
 function merge(current, incoming) {
   var base = asStored(current);
   if (!incoming || typeof incoming !== "object" || Array.isArray(incoming)) return base;
-  if (incoming.person || Array.isArray(incoming.comments)) {
+  if (incoming.person || Array.isArray(incoming.comments) || Array.isArray(incoming.remove)) {
     if (incoming.label) base.label = String(incoming.label).slice(0, 240);
+    if (Array.isArray(incoming.remove)) {
+      var by = cleanName(incoming.by);
+      if (TEAM.indexOf(by) >= 0) {
+        var gone = incoming.remove.map(String);
+        base.comments = base.comments.filter(function (item) {
+          return !(item.name === by && gone.indexOf(item.id) >= 0);
+        });
+      }
+    }
     if (incoming.person && typeof incoming.person === "object") {
       var name = cleanName(incoming.person.name);
-      if (name) {
+      if (TEAM.indexOf(name) >= 0) {
         var approved = !!incoming.person.approved;
         var out = !!incoming.person.out;
         if (!approved && !out) delete base.people[name];
@@ -116,32 +134,14 @@ function merge(current, incoming) {
     if (Array.isArray(incoming.comments)) {
       incoming.comments.forEach(function (item) {
         var comment = cleanComment(item);
+        if (comment && TEAM.indexOf(comment.name) < 0) comment = null;
         if (!comment || base.comments.some(function (have) { return have.id === comment.id; })) return;
         if (base.comments.length < 80) base.comments.push(comment);
       });
     }
     return base;
   }
-  if (
-    Object.prototype.hasOwnProperty.call(incoming, "approved") ||
-    Object.prototype.hasOwnProperty.call(incoming, "out") ||
-    Object.prototype.hasOwnProperty.call(incoming, "note")
-  ) {
-    var legacy = fromLegacy(incoming);
-    if (incoming.label) base.label = String(incoming.label).slice(0, 240);
-    if (legacy.people.Equipe) base.people.Equipe = legacy.people.Equipe;
-    else delete base.people.Equipe;
-    if (legacy.comments.length) {
-      var note = legacy.comments[0];
-      var at = -1;
-      base.comments.forEach(function (item, index) {
-        if (item.id === "legado-equipe") at = index;
-      });
-      if (at >= 0) base.comments[at] = note;
-      else if (base.comments.length < 80) base.comments.push(note);
-    }
-    return base;
-  }
+  // O formato antigo, sem nome, não grava mais: cada marca sai com o nome de quem marcou.
   return base;
 }
 
@@ -159,9 +159,29 @@ export class ReviewRoom {}
 
 export class ReviewRoomV2 {}
 
-export class ReviewRoomV3 {
-  constructor(state) {
+export class ReviewRoomV4 {
+  constructor(state, env) {
     this.state = state;
+    this.env = env;
+  }
+
+  async view() {
+    return roomView((await this.state.storage.get("sala")) || {});
+  }
+
+  broadcast(view) {
+    var text = JSON.stringify(view);
+    this.state.getWebSockets().forEach(function (socket) {
+      try { socket.send(text); } catch (err) { /* a tela já fechou */ }
+    });
+  }
+
+  async webSocketMessage(socket, message) {
+    if (message === "ping") socket.send("pong");
+  }
+
+  async webSocketClose(socket, code) {
+    try { socket.close(code === 1005 ? 1000 : code, "fim"); } catch (err) { /* já fechada */ }
   }
 
   async fetch(request) {
@@ -172,11 +192,17 @@ export class ReviewRoomV3 {
       return json({ error: "sala nova" }, 410);
     }
     if (url.pathname !== "/sala") return json({ error: "caminho" }, 404);
-    if (request.method === "GET") {
-      var stored = await this.state.storage.get("sala");
-      return json(roomView(stored || {}));
+    if (request.method === "GET" && request.headers.get("Upgrade") === "websocket") {
+      var pair = new WebSocketPair();
+      this.state.acceptWebSocket(pair[1]);
+      pair[1].send(JSON.stringify(await this.view()));
+      return new Response(null, { status: 101, webSocket: pair[0] });
     }
+    if (request.method === "GET") return json(await this.view());
     if (request.method !== "PUT") return json({ error: "método" }, 405);
+    if (!sameKey(request.headers.get("X-Chave"), this.env.CHAVE_EQUIPE)) {
+      return json({ error: "chave" }, 401);
+    }
     var incoming;
     try {
       incoming = await request.json();
@@ -198,13 +224,19 @@ export class ReviewRoomV3 {
     }
     if (Object.keys(current).length > 500) return json({ error: "tamanho" }, 413);
     await this.state.storage.put("sala", current);
-    return json(roomView(current));
+    var view = roomView(current);
+    this.broadcast(view);
+    return json(view);
   }
 }
 
 export default {
   async fetch(request, env) {
     var id = env.REVIEW.idFromName("equipe");
-    return env.REVIEW.get(id).fetch(request);
+    var res = await env.REVIEW.get(id).fetch(request);
+    if (res.status === 101) return res;
+    var out = new Response(res.body, res);
+    out.headers.set("X-Sala-Versao", "4");
+    return out;
   }
 };

@@ -378,6 +378,38 @@
       min-width: 10rem;
     }
     .rev-status { margin: 0; }
+    .rev-dock select#rev-pessoa {
+      border: 0;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0.35rem 0.55rem;
+      min-width: 12rem;
+      min-block-size: 44px;
+    }
+    .rev-live { font-weight: 600; opacity: 0.75; }
+    .rev-live.is-live { color: #8fd19e; opacity: 1; }
+    .rev-text {
+      margin: 0.4rem 0 1.4rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    .rev-text-title {
+      flex: 1 1 100%;
+      margin: 0;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .rev-drop {
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--accent);
+      font: inherit;
+      padding: 0.1rem 0.45rem;
+      cursor: pointer;
+    }
+    .rev-readonly .rev-add,
+    .rev-readonly .rev-sheet .rev-comment-label,
+    .rev-readonly .rev-publish { display: none; }
     .rev-page {
       position: fixed;
       inset: 0;
@@ -860,7 +892,7 @@
     <section id="job">
       <h2>O job</h2>
       <p>Novela vertical em 6 episódios (9:16) para o JETOUR G700. O CEO Magaiver foge do burnout em São Paulo e atravessa mundos fantásticos no carro. Escaleta de Gustavo Morais, novembro de 2026. Produção: STUDIO PHOTON.</p>
-      <p><a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">Abrir a escaleta</a> · <a href="04%20EXPORT/ESCALETA_JETOUR.pdf" target="_blank" rel="noopener noreferrer">PDF</a></p>
+      <p><a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">Abrir a escaleta</a> · <a href="04%20EXPORT/ESCALETA_JETOUR.pdf" target="_blank" rel="noopener noreferrer">formato de documento portátil (PDF)</a></p>
     </section>
 
     <section id="episodios">
@@ -2547,6 +2579,6 @@
       });
     })();
   </script>
-  <script src="revisao/painel.js?v=13"></script>
+  <script src="revisao/painel.js?v=14"></script>
 </body>
 </html>

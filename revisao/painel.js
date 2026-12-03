@@ -1,14 +1,35 @@
 (function () {
   var SHARE = "https://jetour-revisao.studio-photon.workers.dev/sala";
+  var LIVE = SHARE.replace(/^http/, "ws");
   var NAME_KEY = "jetour-pessoa-v1";
+  var CHAVE_KEY = "jetour-chave-v1";
+  var TEAM = ["Giovanna Postiglione", "Gustavo Morais", "Thiago Beck"];
   var room = {};
   var dirty = {};
   var deltas = {};
   var shareTimer = 0;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   var personName = "";
+  var chave = "";
   try { localStorage.removeItem("jetour-revisao-v1"); } catch (e) { /* a sala não fica no computador */ }
   try { personName = localStorage.getItem(NAME_KEY) || ""; } catch (e2) { /* o nome fica só nesta tela */ }
+  if (TEAM.indexOf(personName) < 0) personName = "";
+  try { chave = localStorage.getItem(CHAVE_KEY) || ""; } catch (e3) { /* a chave fica só nesta tela */ }
+  (function takeKeyFromLink() {
+    var found = "";
+    var hash = location.hash.match(/(?:^#|&)chave=([^&]+)/);
+    if (hash) found = decodeURIComponent(hash[1]);
+    var params = new URLSearchParams(location.search);
+    if (!found && params.get("chave")) found = params.get("chave");
+    if (!found) return;
+    chave = found;
+    try { localStorage.setItem(CHAVE_KEY, chave); } catch (e) { /* a chave fica só nesta tela */ }
+    params.delete("chave");
+    var cleanHash = location.hash.replace(/(^#|&)chave=[^&]+/, "").replace(/^#&/, "#");
+    var query = params.toString();
+    history.replaceState(history.state, "", location.pathname + (query ? "?" + query : "") + (cleanHash === "#" ? "" : cleanHash));
+  })();
+  function canWrite() { return !!chave; }
 
   function idFor(el) {
     if (el.dataset && el.dataset.loc) return "loc:" + el.dataset.loc;
@@ -152,29 +173,39 @@
   var personLabel = document.createElement("label");
   personLabel.className = "rev-pessoa";
   personLabel.htmlFor = "rev-pessoa";
-  personLabel.append(document.createTextNode("Seu nome"));
+  personLabel.append(document.createTextNode("Quem está revisando"));
   var personHint = document.createElement("span");
   personHint.id = "rev-pessoa-hint";
   personHint.textContent = "A marca e o comentário saem com este nome.";
-  var nameInput = document.createElement("input");
+  var nameInput = document.createElement("select");
   nameInput.id = "rev-pessoa";
-  nameInput.type = "text";
-  nameInput.autocomplete = "name";
   nameInput.required = true;
-  nameInput.maxLength = 80;
   nameInput.setAttribute("aria-describedby", "rev-pessoa-hint");
+  var blank = document.createElement("option");
+  blank.value = "";
+  blank.textContent = "Escolha seu nome";
+  nameInput.append(blank);
+  TEAM.forEach(function (name) {
+    var opt = document.createElement("option");
+    opt.value = name;
+    opt.textContent = name;
+    nameInput.append(opt);
+  });
   nameInput.value = personName;
   personLabel.append(personHint, nameInput);
+  var live = document.createElement("span");
+  live.className = "rev-live";
+  live.textContent = "Conectando…";
   var status = document.createElement("p");
   status.className = "rev-status";
   status.setAttribute("aria-live", "polite");
   status.textContent = "Lendo a revisão da equipe…";
-  dock.append(personLabel, status);
+  dock.append(personLabel, live, status);
   document.body.append(dock);
-  nameInput.addEventListener("input", function () {
+  nameInput.addEventListener("change", function () {
     personName = nameInput.value;
     try { localStorage.setItem(NAME_KEY, personName); } catch (e) { /* o nome fica só nesta tela */ }
-    if (currentId) paint(currentId);
+    cards.forEach(function (card) { paint(card.id); });
   });
 
   var cards = [];
@@ -214,9 +245,13 @@
     return ids;
   }
   function requireName() {
+    if (!canWrite()) {
+      status.textContent = "Só leitura. Para marcar e comentar, abra pelo link da equipe.";
+      return "";
+    }
     var name = personNameNow();
-    if (name) return name;
-    status.textContent = "Escreva seu nome para a equipe ver a sua marca.";
+    if (TEAM.indexOf(name) >= 0) return name;
+    status.textContent = "Escolha seu nome no rodapé para a equipe ver a sua marca.";
     nameInput.focus();
     return "";
   }
@@ -233,13 +268,27 @@
       list.append(item);
     });
   }
-  function fillComments(list, row) {
+  function fillComments(list, row, id) {
     list.replaceChildren();
+    var me = personNameNow();
     row.comments.forEach(function (item) {
       var line = document.createElement("li");
       var who = document.createElement("strong");
       who.textContent = item.name;
       line.append(who, document.createTextNode(": " + item.text));
+      if (canWrite() && me && item.name === me) {
+        var drop = document.createElement("button");
+        drop.type = "button";
+        drop.className = "rev-drop";
+        drop.textContent = "Apagar";
+        drop.setAttribute("aria-label", "Apagar o seu comentário: " + item.text.slice(0, 60));
+        drop.addEventListener("click", function (event) {
+          event.preventDefault();
+          event.stopPropagation();
+          removeComment(id, item.id);
+        });
+        line.append(document.createTextNode(" "), drop);
+      }
       list.append(line);
     });
   }
@@ -252,9 +301,10 @@
         if (room[id].people[name].out) n += 1;
       });
     });
-    status.textContent = n
+    var base = n
       ? n + " not approved. A equipe vê a mesma revisão."
       : "A equipe vê a mesma revisão.";
+    status.textContent = canWrite() ? base : base + " Só leitura: para marcar, abra pelo link da equipe.";
   }
   function paint(id) {
     var row = rowOf(id);
@@ -264,7 +314,7 @@
       card.yes.checked = !!mine.approved;
       card.no.checked = !!mine.out;
       fillMarks(card.marks, row);
-      fillComments(card.comments, row);
+      fillComments(card.comments, row, id);
       card.host.classList.toggle("rev-in", !!mine.approved);
       card.host.classList.toggle("rev-out", !!mine.out);
     });
@@ -272,7 +322,7 @@
       yes.input.checked = !!mine.approved;
       no.input.checked = !!mine.out;
       fillMarks(pageMarks, row);
-      fillComments(pageComments, row);
+      fillComments(pageComments, row, id);
     }
   }
   function queueDelta(id, label, piece) {
@@ -280,6 +330,14 @@
     delta.label = label;
     if (piece.person) delta.person = piece.person;
     if (piece.comment) delta.comments.push(piece.comment);
+    if (piece.remove) {
+      var still = delta.comments.filter(function (item) { return item.id !== piece.remove; });
+      if (still.length === delta.comments.length) {
+        delta.remove = (delta.remove || []).concat(piece.remove);
+        delta.by = piece.by;
+      }
+      delta.comments = still;
+    }
     deltas[id] = delta;
     dirty[id] = (dirty[id] || 0) + 1;
   }
@@ -317,6 +375,19 @@
     renderQueue();
     scheduleShare();
     return true;
+  }
+  function removeComment(id, commentKey) {
+    var name = requireName();
+    if (!name) return;
+    var row = normalizeRow(room[id], "");
+    var target = row.comments.filter(function (item) { return item.id === commentKey; })[0];
+    if (!target || target.name !== name) return;
+    row.comments = row.comments.filter(function (item) { return item.id !== commentKey; });
+    remember(id, row);
+    queueDelta(id, row.label, { remove: commentKey, by: name });
+    paint(id);
+    renderQueue();
+    scheduleShare();
   }
   function scheduleShare() {
     window.clearTimeout(shareTimer);
@@ -416,6 +487,80 @@
     }
   }
 
+  function buildBox(id, el, host, getLabel, noteId) {
+    var box = document.createElement("div");
+    box.className = "rev-box";
+    var cardYes = choice("rev-yes", "approved");
+    var cardNo = choice("rev-no", "not approved");
+    var marks = document.createElement("ul");
+    marks.className = "rev-marks";
+    var comments = document.createElement("ul");
+    comments.className = "rev-comments";
+    var add = document.createElement("div");
+    add.className = "rev-add";
+    var noteLabel = document.createElement("label");
+    noteLabel.htmlFor = noteId;
+    noteLabel.textContent = "Comentário";
+    var note = document.createElement("input");
+    note.type = "text";
+    note.id = noteId;
+    note.maxLength = 2000;
+    var send = document.createElement("button");
+    send.type = "button";
+    send.textContent = "Publicar comentário";
+    add.append(noteLabel, note, send);
+    box.append(cardYes.label, cardNo.label, marks, comments, add);
+    var card = { id: id, el: el, host: host, yes: cardYes.input, no: cardNo.input, marks: marks, comments: comments };
+    cards.push(card);
+    cardYes.input.addEventListener("change", function () {
+      setPerson(id, getLabel(), cardYes.input.checked, cardNo.input.checked);
+    });
+    cardNo.input.addEventListener("change", function () {
+      setPerson(id, getLabel(), cardYes.input.checked, cardNo.input.checked);
+    });
+    function publishCard() {
+      if (addComment(id, getLabel(), note.value)) note.value = "";
+    }
+    send.addEventListener("click", publishCard);
+    note.addEventListener("keydown", function (event) {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        publishCard();
+      }
+    });
+    return box;
+  }
+  function textBox(id, label, after) {
+    if (!after || !after.parentNode) return;
+    var box = buildBox(id, null, null, function () { return label; }, "rev-comentario-" + id.replace(/[^a-z0-9]+/gi, "-"));
+    box.classList.add("rev-text");
+    var heading = document.createElement("p");
+    heading.className = "rev-text-title";
+    heading.textContent = "Revisão · " + label;
+    box.prepend(heading);
+    cards[cards.length - 1].host = box;
+    after.parentNode.insertBefore(box, after.nextSibling);
+  }
+  function headingText(node) {
+    return node ? node.textContent.replace(/\s+/g, " ").trim() : "";
+  }
+  function nextLead(node) {
+    var at = node.nextElementSibling;
+    return at && at.matches("p.lead-short") ? at : node;
+  }
+  document.querySelectorAll("main article[id^='ep']").forEach(function (art) {
+    var h3 = art.querySelector("h3");
+    if (h3) textBox("sec:" + art.id, headingText(h3) + " · sinopse", nextLead(h3));
+    art.querySelectorAll("h4[id]").forEach(function (h4) {
+      textBox("sec:" + h4.id, headingText(h4), nextLead(h4));
+    });
+  });
+  ["job", "pessoas", "lugares", "propostas", "carro", "onde", "gate"].forEach(function (key) {
+    var section = document.getElementById(key);
+    if (!section || !section.lastElementChild) return;
+    textBox("sec:" + key, headingText(section.querySelector("h2")), section.lastElementChild);
+  });
+
   document.querySelectorAll("figure.ref-card, button.loc-card").forEach(function (el, index) {
     if (el.matches("button.loc-card")) {
       el.dataset.loc = el.getAttribute("commandfor") || "";
@@ -432,49 +577,9 @@
       el.replaceWith(host);
       host.append(el);
     }
-    var box = document.createElement("div");
-    box.className = "rev-box";
-    var cardYes = choice("rev-yes", "approved");
-    var cardNo = choice("rev-no", "not approved");
-    var marks = document.createElement("ul");
-    marks.className = "rev-marks";
-    var comments = document.createElement("ul");
-    comments.className = "rev-comments";
-    var add = document.createElement("div");
-    add.className = "rev-add";
-    var noteLabel = document.createElement("label");
-    var noteId = "rev-comentario-" + index;
-    noteLabel.htmlFor = noteId;
-    noteLabel.textContent = "Comentário";
-    var note = document.createElement("input");
-    note.type = "text";
-    note.id = noteId;
-    note.maxLength = 2000;
-    var send = document.createElement("button");
-    send.type = "button";
-    send.textContent = "Publicar comentário";
-    add.append(noteLabel, note, send);
-    box.append(cardYes.label, cardNo.label, marks, comments, add);
+    var box = buildBox(id, el, host, function () { return labelFor(el); }, "rev-comentario-" + index);
     host.append(box);
-    var card = { id: id, el: el, host: host, yes: cardYes.input, no: cardNo.input, marks: marks, comments: comments };
-    cards.push(card);
     paint(id);
-    cardYes.input.addEventListener("change", function () {
-      setPerson(id, labelFor(el), cardYes.input.checked, cardNo.input.checked);
-    });
-    cardNo.input.addEventListener("change", function () {
-      setPerson(id, labelFor(el), cardYes.input.checked, cardNo.input.checked);
-    });
-    function publishCard() {
-      if (addComment(id, labelFor(el), note.value)) note.value = "";
-    }
-    send.addEventListener("click", publishCard);
-    note.addEventListener("keydown", function (event) {
-      if (event.key === "Enter") {
-        event.preventDefault();
-        publishCard();
-      }
-    });
     el.addEventListener("click", function (event) {
       if (event.target.closest(".rev-box")) return;
       var escaleta = el.querySelector("a[href='escaleta-gustavo-morais.html']");
@@ -546,13 +651,26 @@
         person: deltas[id].person,
         comments: deltas[id].comments.slice()
       };
+      if (deltas[id].remove) {
+        batch[id].remove = deltas[id].remove.slice();
+        batch[id].by = deltas[id].by;
+      }
     });
     fetch(SHARE, {
       method: "PUT",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "X-Chave": chave },
       body: JSON.stringify(batch),
       signal: AbortSignal.timeout(8000)
     }).then(function (res) {
+      if (res.status === 401) {
+        chave = "";
+        try { localStorage.removeItem(CHAVE_KEY); } catch (e) { /* nada guardado */ }
+        dirty = {};
+        deltas = {};
+        setReadOnly();
+        pull();
+        throw new Error("chave");
+      }
       if (!res.ok) throw new Error("HTTP " + res.status);
       return res.json();
     }).then(function (data) {
@@ -562,9 +680,21 @@
         delete deltas[id];
       });
       applyRoom(data);
-    }).catch(function () {
+    }).catch(function (err) {
+      if (err && err.message === "chave") {
+        status.textContent = "A chave deste link não vale mais. A página ficou só para leitura.";
+        return;
+      }
       status.textContent = "A revisão ficou nesta tela. O compartilhamento não respondeu.";
     });
+  }
+  function setReadOnly() {
+    document.body.classList.toggle("rev-readonly", !canWrite());
+    var off = !canWrite();
+    document.querySelectorAll(".rev-box input, .rev-box button, .rev-sheet input, .rev-sheet textarea, .rev-sheet button, #rev-pessoa").forEach(function (node) {
+      node.disabled = off;
+    });
+    cards.forEach(function (card) { paint(card.id); });
   }
   function pull() {
     if (!SHARE) return;
@@ -580,7 +710,50 @@
         status.textContent = "A revisão desta tela está aberta. A equipe ainda não entrou.";
       });
   }
+  var socket = null;
+  var socketOpen = false;
+  var retry = 1000;
+  var pingTimer = 0;
+  function showLive() {
+    live.textContent = socketOpen ? "● Ao vivo" : "○ Reconectando…";
+    live.classList.toggle("is-live", socketOpen);
+  }
+  function connect() {
+    if (!("WebSocket" in window)) return;
+    if (socket && (socket.readyState === 0 || socket.readyState === 1)) return;
+    try { socket = new WebSocket(LIVE); } catch (e) { return; }
+    socket.addEventListener("open", function () {
+      socketOpen = true;
+      retry = 1000;
+      showLive();
+      window.clearInterval(pingTimer);
+      pingTimer = window.setInterval(function () {
+        if (socket && socket.readyState === 1) socket.send("ping");
+      }, 25000);
+    });
+    socket.addEventListener("message", function (event) {
+      if (event.data === "pong") return;
+      try { applyRoom(JSON.parse(event.data)); } catch (e) { /* mensagem fora do formato */ }
+    });
+    socket.addEventListener("close", function () {
+      socketOpen = false;
+      window.clearInterval(pingTimer);
+      showLive();
+      window.setTimeout(connect, retry);
+      retry = Math.min(retry * 2, 15000);
+    });
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") {
+      connect();
+      pull();
+    }
+  });
+  setReadOnly();
   renderQueue();
   pull();
-  window.setInterval(pull, 4000);
+  connect();
+  showLive();
+  // Sem a conexão ao vivo, a tela ainda busca a sala a cada 4 segundos.
+  window.setInterval(function () { if (!socketOpen) pull(); }, 4000);
 })();
