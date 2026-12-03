@@ -308,12 +308,14 @@
     }
     .rev-add {
       display: flex;
+      flex-wrap: wrap;
       flex: 1 1 100%;
+      min-width: 0;
       gap: 0.35rem;
       align-items: center;
     }
     .rev-add input {
-      flex: 1;
+      flex: 1 1 8rem;
       min-width: 0;
       border: 1px solid var(--line);
       background: #fff;
@@ -407,9 +409,10 @@
       padding: 0.1rem 0.45rem;
       cursor: pointer;
     }
-    .rev-readonly .rev-add,
-    .rev-readonly .rev-sheet .rev-comment-label,
-    .rev-readonly .rev-publish { display: none; }
+    .rev-readonly .rev-add input,
+    .rev-readonly .rev-note-lg { background: #f0ece3; }
+    .rev-readonly .rev-add button,
+    .rev-readonly .rev-publish { opacity: 0.45; cursor: not-allowed; }
     .rev-page {
       position: fixed;
       inset: 0;
@@ -2579,6 +2582,6 @@
       });
     })();
   </script>
-  <script src="revisao/painel.js?v=14"></script>
+  <script src="revisao/painel.js?v=15"></script>
 </body>
 </html>

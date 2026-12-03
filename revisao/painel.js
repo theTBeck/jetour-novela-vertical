@@ -15,7 +15,7 @@
   try { personName = localStorage.getItem(NAME_KEY) || ""; } catch (e2) { /* o nome fica só nesta tela */ }
   if (TEAM.indexOf(personName) < 0) personName = "";
   try { chave = localStorage.getItem(CHAVE_KEY) || ""; } catch (e3) { /* a chave fica só nesta tela */ }
-  (function takeKeyFromLink() {
+  function takeKeyFromLink() {
     var found = "";
     var hash = location.hash.match(/(?:^#|&)chave=([^&]+)/);
     if (hash) found = decodeURIComponent(hash[1]);
@@ -28,7 +28,16 @@
     var cleanHash = location.hash.replace(/(^#|&)chave=[^&]+/, "").replace(/^#&/, "#");
     var query = params.toString();
     history.replaceState(history.state, "", location.pathname + (query ? "?" + query : "") + (cleanHash === "#" ? "" : cleanHash));
-  })();
+    return true;
+  }
+  takeKeyFromLink();
+  // O link da equipe colado numa aba já aberta muda só o "#": a página não recarrega.
+  window.addEventListener("hashchange", function () {
+    if (takeKeyFromLink()) {
+      setReadOnly();
+      renderQueue();
+    }
+  });
   function canWrite() { return !!chave; }
 
   function idFor(el) {
@@ -693,6 +702,9 @@
     var off = !canWrite();
     document.querySelectorAll(".rev-box input, .rev-box button, .rev-sheet input, .rev-sheet textarea, .rev-sheet button, #rev-pessoa").forEach(function (node) {
       node.disabled = off;
+      if (node.matches("input[type='text'], textarea")) {
+        node.placeholder = off ? "Para comentar, abra pelo link da equipe" : "";
+      }
     });
     cards.forEach(function (card) { paint(card.id); });
   }
