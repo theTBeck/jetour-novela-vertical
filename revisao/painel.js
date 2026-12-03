@@ -2,7 +2,6 @@
   var SHARE = "https://jetour-revisao.studio-photon.workers.dev/sala";
   var LIVE = SHARE.replace(/^http/, "ws");
   var NAME_KEY = "jetour-pessoa-v1";
-  var CHAVE_KEY = "jetour-chave-v1";
   var TEAM = ["Giovanna Postiglione", "Gustavo Morais", "Thiago Beck"];
   var room = {};
   var dirty = {};
@@ -10,35 +9,10 @@
   var shareTimer = 0;
   var motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   var personName = "";
-  var chave = "";
   try { localStorage.removeItem("jetour-revisao-v1"); } catch (e) { /* a sala não fica no computador */ }
   try { personName = localStorage.getItem(NAME_KEY) || ""; } catch (e2) { /* o nome fica só nesta tela */ }
   if (TEAM.indexOf(personName) < 0) personName = "";
-  try { chave = localStorage.getItem(CHAVE_KEY) || ""; } catch (e3) { /* a chave fica só nesta tela */ }
-  function takeKeyFromLink() {
-    var found = "";
-    var hash = location.hash.match(/(?:^#|&)chave=([^&]+)/);
-    if (hash) found = decodeURIComponent(hash[1]);
-    var params = new URLSearchParams(location.search);
-    if (!found && params.get("chave")) found = params.get("chave");
-    if (!found) return;
-    chave = found;
-    try { localStorage.setItem(CHAVE_KEY, chave); } catch (e) { /* a chave fica só nesta tela */ }
-    params.delete("chave");
-    var cleanHash = location.hash.replace(/(^#|&)chave=[^&]+/, "").replace(/^#&/, "#");
-    var query = params.toString();
-    history.replaceState(history.state, "", location.pathname + (query ? "?" + query : "") + (cleanHash === "#" ? "" : cleanHash));
-    return true;
-  }
-  takeKeyFromLink();
-  // O link da equipe colado numa aba já aberta muda só o "#": a página não recarrega.
-  window.addEventListener("hashchange", function () {
-    if (takeKeyFromLink()) {
-      setReadOnly();
-      renderQueue();
-    }
-  });
-  function canWrite() { return !!chave; }
+  try { localStorage.removeItem("jetour-chave-v1"); } catch (e3) { /* a chave saiu do documento */ }
 
   function idFor(el) {
     if (el.dataset && el.dataset.loc) return "loc:" + el.dataset.loc;
@@ -254,10 +228,6 @@
     return ids;
   }
   function requireName() {
-    if (!canWrite()) {
-      status.textContent = "Só leitura. Para marcar e comentar, abra pelo link da equipe.";
-      return "";
-    }
     var name = personNameNow();
     if (TEAM.indexOf(name) >= 0) return name;
     status.textContent = "Escolha seu nome no rodapé para a equipe ver a sua marca.";
@@ -285,7 +255,7 @@
       var who = document.createElement("strong");
       who.textContent = item.name;
       line.append(who, document.createTextNode(": " + item.text));
-      if (canWrite() && me && item.name === me) {
+      if (me && item.name === me) {
         var drop = document.createElement("button");
         drop.type = "button";
         drop.className = "rev-drop";
@@ -310,10 +280,9 @@
         if (room[id].people[name].out) n += 1;
       });
     });
-    var base = n
+    status.textContent = n
       ? n + " not approved. A equipe vê a mesma revisão."
       : "A equipe vê a mesma revisão.";
-    status.textContent = canWrite() ? base : base + " Só leitura: para marcar, abra pelo link da equipe.";
   }
   function paint(id) {
     var row = rowOf(id);
@@ -667,19 +636,10 @@
     });
     fetch(SHARE, {
       method: "PUT",
-      headers: { "Content-Type": "application/json", "X-Chave": chave },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify(batch),
       signal: AbortSignal.timeout(8000)
     }).then(function (res) {
-      if (res.status === 401) {
-        chave = "";
-        try { localStorage.removeItem(CHAVE_KEY); } catch (e) { /* nada guardado */ }
-        dirty = {};
-        deltas = {};
-        setReadOnly();
-        pull();
-        throw new Error("chave");
-      }
       if (!res.ok) throw new Error("HTTP " + res.status);
       return res.json();
     }).then(function (data) {
@@ -689,24 +649,9 @@
         delete deltas[id];
       });
       applyRoom(data);
-    }).catch(function (err) {
-      if (err && err.message === "chave") {
-        status.textContent = "A chave deste link não vale mais. A página ficou só para leitura.";
-        return;
-      }
+    }).catch(function () {
       status.textContent = "A revisão ficou nesta tela. O compartilhamento não respondeu.";
     });
-  }
-  function setReadOnly() {
-    document.body.classList.toggle("rev-readonly", !canWrite());
-    var off = !canWrite();
-    document.querySelectorAll(".rev-box input, .rev-box button, .rev-sheet input, .rev-sheet textarea, .rev-sheet button, #rev-pessoa").forEach(function (node) {
-      node.disabled = off;
-      if (node.matches("input[type='text'], textarea")) {
-        node.placeholder = off ? "Para comentar, abra pelo link da equipe" : "";
-      }
-    });
-    cards.forEach(function (card) { paint(card.id); });
   }
   function pull() {
     if (!SHARE) return;
@@ -761,7 +706,6 @@
       pull();
     }
   });
-  setReadOnly();
   renderQueue();
   pull();
   connect();

@@ -10,7 +10,3 @@ __pycache__/
 # filmes originais das cenas ficam só na máquina (versões leves em referencias-visuais)
 pesquisa/CENA*/*.mp4
 
-# chave do link da equipe (segredo da Cloudflare)
-revisao/receptor/.chave-equipe
-# link da equipe com a chave (não publicar)
-revisao/receptor/link-equipe.txt

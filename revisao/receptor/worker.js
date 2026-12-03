@@ -11,13 +11,6 @@ var COMMENT_ID = /^c[a-z0-9]{8,48}$/;
 // Só a equipe marca e comenta. "Equipe" fica apenas nas marcas antigas.
 var TEAM = ["Giovanna Postiglione", "Gustavo Morais", "Thiago Beck"];
 
-function sameKey(given, expected) {
-  if (!expected || typeof given !== "string" || given.length !== expected.length) return false;
-  var diff = 0;
-  for (var i = 0; i < given.length; i++) diff |= given.charCodeAt(i) ^ expected.charCodeAt(i);
-  return diff === 0;
-}
-
 function json(data, status) {
   return new Response(JSON.stringify(data), {
     status: status || 200,
@@ -200,9 +193,6 @@ export class ReviewRoomV4 {
     }
     if (request.method === "GET") return json(await this.view());
     if (request.method !== "PUT") return json({ error: "método" }, 405);
-    if (!sameKey(request.headers.get("X-Chave"), this.env.CHAVE_EQUIPE)) {
-      return json({ error: "chave" }, 401);
-    }
     var incoming;
     try {
       incoming = await request.json();
