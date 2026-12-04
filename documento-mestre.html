@@ -388,6 +388,88 @@
       min-width: 12rem;
       min-block-size: 44px;
     }
+    .rev-dock select#rev-ver {
+      border: 0;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 0.35rem 0.55rem;
+      min-width: 10rem;
+      min-block-size: 44px;
+    }
+    .rev-filter {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 2050;
+      display: flex;
+      flex-direction: column;
+      width: min(26rem, 100%);
+      padding-bottom: 6.5rem;
+      background: var(--card);
+      border-left: 1px solid var(--line);
+      box-shadow: -12px 0 32px rgb(26 24 20 / 0.14);
+      font: 0.85rem/1.4 system-ui, sans-serif;
+    }
+    .rev-filter[hidden] { display: none; }
+    .rev-filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .rev-filter-bar h2 {
+      margin: 0;
+      font: 600 1rem/1.3 Georgia, "Iowan Old Style", serif;
+    }
+    .rev-filter-bar button {
+      min-block-size: 44px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      padding: 0.3rem 0.75rem;
+      cursor: pointer;
+    }
+    .rev-filter-body {
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 0.5rem 1rem 1rem;
+    }
+    .rev-filter-body h3 {
+      margin: 1rem 0 0.4rem;
+      font: 600 0.72rem/1.3 system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .rev-filter-body ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .rev-filter-go {
+      display: block;
+      width: 100%;
+      min-block-size: 44px;
+      margin: 0 0 0.3rem;
+      padding: 0.45rem 0.6rem;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      text-align: left;
+      font: inherit;
+      cursor: pointer;
+    }
+    .rev-filter-go:hover { border-color: var(--ink); }
+    .rev-filter-label { display: block; }
+    .rev-filter-note {
+      display: block;
+      margin-top: 0.2rem;
+      color: var(--muted);
+    }
+    .rev-flash { outline: 3px solid #c9a227; outline-offset: 3px; }
     .rev-live { font-weight: 600; opacity: 0.75; }
     .rev-live.is-live { color: #8fd19e; opacity: 1; }
     .rev-text {
@@ -1923,6 +2005,6 @@
       });
     })();
   </script>
-  <script src="revisao/painel.js?v=16"></script>
+  <script src="revisao/painel.js?v=17"></script>
 </body>
 </html>

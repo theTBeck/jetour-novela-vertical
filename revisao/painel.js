@@ -26,7 +26,13 @@
   }
   function labelFor(el) {
     var cap = el.querySelector("figcaption, span");
-    return cap ? cap.textContent.replace(/\s+/g, " ").trim() : idFor(el);
+    if (!cap) return idFor(el);
+    var strong = cap.querySelector("strong");
+    if (strong && el.matches("button.loc-card")) {
+      var rest = cap.textContent.replace(strong.textContent, "").replace(/\s+/g, " ").trim();
+      return strong.textContent.trim() + (rest ? " · " + rest : "");
+    }
+    return cap.textContent.replace(/\s+/g, " ").trim();
   }
   function youtubeId(href) {
     try {
@@ -183,7 +189,47 @@
   status.className = "rev-status";
   status.setAttribute("aria-live", "polite");
   status.textContent = "Lendo a revisão da equipe…";
-  dock.append(personLabel, live, status);
+  var viewLabel = document.createElement("label");
+  viewLabel.className = "rev-pessoa";
+  viewLabel.htmlFor = "rev-ver";
+  viewLabel.append(document.createTextNode("Ver revisão de"));
+  var viewSelect = document.createElement("select");
+  viewSelect.id = "rev-ver";
+  [["", "Ninguém"], ["*", "Todos"]].concat(TEAM.map(function (n) { return [n, n]; })).forEach(function (pair) {
+    var opt = document.createElement("option");
+    opt.value = pair[0];
+    opt.textContent = pair[1];
+    viewSelect.append(opt);
+  });
+  viewLabel.append(viewSelect);
+  dock.append(personLabel, viewLabel, live, status);
+
+  var filterPanel = document.createElement("aside");
+  filterPanel.className = "rev-filter";
+  filterPanel.hidden = true;
+  filterPanel.setAttribute("aria-labelledby", "rev-filter-title");
+  var filterBar = document.createElement("div");
+  filterBar.className = "rev-filter-bar";
+  var filterTitle = document.createElement("h2");
+  filterTitle.id = "rev-filter-title";
+  var filterClose = document.createElement("button");
+  filterClose.type = "button";
+  filterClose.textContent = "Fechar";
+  filterBar.append(filterTitle, filterClose);
+  var filterBody = document.createElement("div");
+  filterBody.className = "rev-filter-body";
+  filterPanel.append(filterBar, filterBody);
+  document.body.append(filterPanel);
+  viewSelect.addEventListener("change", function () {
+    filterPanel.hidden = !viewSelect.value;
+    renderFilter();
+    if (viewSelect.value) filterClose.focus();
+  });
+  filterClose.addEventListener("click", function () {
+    viewSelect.value = "";
+    filterPanel.hidden = true;
+    viewSelect.focus();
+  });
   document.body.append(dock);
   nameInput.addEventListener("change", function () {
     personName = nameInput.value;
@@ -283,6 +329,84 @@
     status.textContent = n
       ? n + " not approved. A equipe vê a mesma revisão."
       : "A equipe vê a mesma revisão.";
+    renderFilter();
+  }
+  function goToCard(card) {
+    if (window.matchMedia("(max-width: 767px)").matches) {
+      viewSelect.value = "";
+      filterPanel.hidden = true;
+    }
+    var target = card.host || card.el;
+    target.scrollIntoView({ block: "center", behavior: motion.matches ? "auto" : "smooth" });
+    target.classList.remove("rev-flash");
+    void target.offsetWidth;
+    target.classList.add("rev-flash");
+    window.setTimeout(function () { target.classList.remove("rev-flash"); }, 1800);
+  }
+  function renderFilter() {
+    if (!filterPanel || filterPanel.hidden) return;
+    var who = viewSelect.value;
+    filterTitle.textContent = who === "*" ? "Revisão de todos" : "Revisão de " + who;
+    var groups = { approved: [], out: [], comments: [] };
+    var seen = {};
+    var inPageOrder = cards.slice().sort(function (a, b) {
+      var x = a.host || a.el;
+      var y = b.host || b.el;
+      return x.compareDocumentPosition(y) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
+    });
+    inPageOrder.forEach(function (card) {
+      if (seen[card.id]) return;
+      seen[card.id] = true;
+      var row = room[card.id];
+      if (!row) return;
+      row = normalizeRow(row, "");
+      var label = card.el ? labelFor(card.el) : (row.label || card.id);
+      Object.keys(row.people).forEach(function (name) {
+        if (who !== "*" && name !== who) return;
+        var flags = row.people[name];
+        if (flags.approved) groups.approved.push({ card: card, label: label, name: name });
+        if (flags.out) groups.out.push({ card: card, label: label, name: name });
+      });
+      row.comments.forEach(function (item) {
+        if (who !== "*" && item.name !== who) return;
+        groups.comments.push({ card: card, label: label, name: item.name, text: item.text });
+      });
+    });
+    filterBody.replaceChildren();
+    var total = groups.approved.length + groups.out.length + groups.comments.length;
+    if (!total) {
+      var empty = document.createElement("p");
+      empty.textContent = who === "*" ? "Ninguém marcou nem comentou ainda." : who + " ainda não marcou nem comentou.";
+      filterBody.append(empty);
+      return;
+    }
+    [["approved", "Approved"], ["out", "Not approved"], ["comments", "Comentários"]].forEach(function (pair) {
+      var list = groups[pair[0]];
+      if (!list.length) return;
+      var heading = document.createElement("h3");
+      heading.textContent = pair[1] + " · " + list.length;
+      var ul = document.createElement("ul");
+      list.forEach(function (entry) {
+        var li = document.createElement("li");
+        var go = document.createElement("button");
+        go.type = "button";
+        go.className = "rev-filter-go";
+        var what = document.createElement("span");
+        what.className = "rev-filter-label";
+        what.textContent = entry.label;
+        go.append(what);
+        if (who === "*" || entry.text) {
+          var extra = document.createElement("span");
+          extra.className = "rev-filter-note";
+          extra.textContent = (who === "*" ? entry.name : "") + (entry.text ? (who === "*" ? ": " : "") + entry.text : "");
+          go.append(extra);
+        }
+        go.addEventListener("click", function () { goToCard(entry.card); });
+        li.append(go);
+        ul.append(li);
+      });
+      filterBody.append(heading, ul);
+    });
   }
   function paint(id) {
     var row = rowOf(id);
