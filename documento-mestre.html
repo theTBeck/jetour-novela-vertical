@@ -279,9 +279,9 @@
       flex-wrap: wrap;
       gap: 0.35rem 0.6rem;
       align-items: center;
-      padding: 0.35rem 0.5rem 0.5rem;
+      padding: 0.5rem 0.65rem 0.7rem;
       border-top: 1px solid var(--line);
-      font: 0.72rem/1.3 system-ui, sans-serif;
+      font: 0.84rem/1.4 system-ui, sans-serif;
     }
     .rev-box label,
     .rev-choices label {
@@ -302,10 +302,40 @@
       padding: 0;
       list-style: none;
     }
-    .rev-marks li,
-    .rev-comments li {
-      margin: 0.12rem 0;
+    .rev-marks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
     }
+    .rev-marks li {
+      margin: 0;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+    }
+    .rev-marks li.is-yes { background: #e3efe6; color: #1f6b3a; }
+    .rev-marks li.is-no { background: #f5e3df; color: var(--accent); }
+    .rev-comments li {
+      margin: 0.4rem 0 0;
+      padding: 0.45rem 0.6rem;
+      border-left: 3px solid var(--line);
+      background: var(--paper);
+    }
+    .rev-comments li strong {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+    }
+    .rev-comments li p {
+      margin: 0.15rem 0 0;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    .rev-dim { opacity: 0.32; transition: opacity 0.2s; }
+    .rev-dim:hover, .rev-dim:focus-within { opacity: 0.85; }
+    @media (prefers-reduced-motion: reduce) { .rev-dim { transition: none; } }
     .rev-add {
       display: flex;
       flex-wrap: wrap;
@@ -314,8 +344,10 @@
       gap: 0.35rem;
       align-items: center;
     }
-    .rev-add input {
-      flex: 1 1 8rem;
+    .rev-add textarea {
+      flex: 1 1 100%;
+      resize: vertical;
+      min-block-size: 3.2rem;
       min-width: 0;
       border: 1px solid var(--line);
       background: #fff;
@@ -396,80 +428,6 @@
       min-width: 10rem;
       min-block-size: 44px;
     }
-    .rev-filter {
-      position: fixed;
-      top: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 2050;
-      display: flex;
-      flex-direction: column;
-      width: min(26rem, 100%);
-      padding-bottom: 6.5rem;
-      background: var(--card);
-      border-left: 1px solid var(--line);
-      box-shadow: -12px 0 32px rgb(26 24 20 / 0.14);
-      font: 0.85rem/1.4 system-ui, sans-serif;
-    }
-    .rev-filter[hidden] { display: none; }
-    .rev-filter-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 0.75rem 1rem;
-      border-bottom: 1px solid var(--line);
-    }
-    .rev-filter-bar h2 {
-      margin: 0;
-      font: 600 1rem/1.3 Georgia, "Iowan Old Style", serif;
-    }
-    .rev-filter-bar button {
-      min-block-size: 44px;
-      border: 1px solid var(--line);
-      background: transparent;
-      color: var(--ink);
-      padding: 0.3rem 0.75rem;
-      cursor: pointer;
-    }
-    .rev-filter-body {
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      padding: 0.5rem 1rem 1rem;
-    }
-    .rev-filter-body h3 {
-      margin: 1rem 0 0.4rem;
-      font: 600 0.72rem/1.3 system-ui, sans-serif;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    .rev-filter-body ul {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-    .rev-filter-go {
-      display: block;
-      width: 100%;
-      min-block-size: 44px;
-      margin: 0 0 0.3rem;
-      padding: 0.45rem 0.6rem;
-      border: 1px solid var(--line);
-      background: #fff;
-      color: var(--ink);
-      text-align: left;
-      font: inherit;
-      cursor: pointer;
-    }
-    .rev-filter-go:hover { border-color: var(--ink); }
-    .rev-filter-label { display: block; }
-    .rev-filter-note {
-      display: block;
-      margin-top: 0.2rem;
-      color: var(--muted);
-    }
-    .rev-flash { outline: 3px solid #c9a227; outline-offset: 3px; }
     .rev-live { font-weight: 600; opacity: 0.75; }
     .rev-live.is-live { color: #8fd19e; opacity: 1; }
     .rev-text {
@@ -2005,6 +1963,6 @@
       });
     })();
   </script>
-  <script src="revisao/painel.js?v=17"></script>
+  <script src="revisao/painel.js?v=18"></script>
 </body>
 </html>

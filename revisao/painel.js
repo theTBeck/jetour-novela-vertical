@@ -189,46 +189,28 @@
   status.className = "rev-status";
   status.setAttribute("aria-live", "polite");
   status.textContent = "Lendo a revisão da equipe…";
+  var VIEW_KEY = "jetour-ver-v1";
   var viewLabel = document.createElement("label");
   viewLabel.className = "rev-pessoa";
   viewLabel.htmlFor = "rev-ver";
   viewLabel.append(document.createTextNode("Ver revisão de"));
   var viewSelect = document.createElement("select");
   viewSelect.id = "rev-ver";
-  [["", "Ninguém"], ["*", "Todos"]].concat(TEAM.map(function (n) { return [n, n]; })).forEach(function (pair) {
+  [["*", "Todos"]].concat(TEAM.map(function (n) { return [n, n]; })).forEach(function (pair) {
     var opt = document.createElement("option");
     opt.value = pair[0];
     opt.textContent = pair[1];
     viewSelect.append(opt);
   });
+  try { viewSelect.value = localStorage.getItem(VIEW_KEY) || "*"; } catch (e) { viewSelect.value = "*"; }
+  if (!viewSelect.value) viewSelect.value = "*";
   viewLabel.append(viewSelect);
   dock.append(personLabel, viewLabel, live, status);
-
-  var filterPanel = document.createElement("aside");
-  filterPanel.className = "rev-filter";
-  filterPanel.hidden = true;
-  filterPanel.setAttribute("aria-labelledby", "rev-filter-title");
-  var filterBar = document.createElement("div");
-  filterBar.className = "rev-filter-bar";
-  var filterTitle = document.createElement("h2");
-  filterTitle.id = "rev-filter-title";
-  var filterClose = document.createElement("button");
-  filterClose.type = "button";
-  filterClose.textContent = "Fechar";
-  filterBar.append(filterTitle, filterClose);
-  var filterBody = document.createElement("div");
-  filterBody.className = "rev-filter-body";
-  filterPanel.append(filterBar, filterBody);
-  document.body.append(filterPanel);
+  function viewing() { return viewSelect.value || "*"; }
   viewSelect.addEventListener("change", function () {
-    filterPanel.hidden = !viewSelect.value;
-    renderFilter();
-    if (viewSelect.value) filterClose.focus();
-  });
-  filterClose.addEventListener("click", function () {
-    viewSelect.value = "";
-    filterPanel.hidden = true;
-    viewSelect.focus();
+    try { localStorage.setItem(VIEW_KEY, viewing()); } catch (e) { /* a escolha fica só nesta tela */ }
+    cards.forEach(function (card) { paint(card.id); });
+    renderQueue();
   });
   document.body.append(dock);
   nameInput.addEventListener("change", function () {
@@ -280,27 +262,31 @@
     nameInput.focus();
     return "";
   }
-  function fillMarks(list, row) {
+  function fillMarks(list, row, all) {
     list.replaceChildren();
+    var who = all ? "*" : viewing();
     Object.keys(row.people).sort().forEach(function (name) {
+      if (who !== "*" && name !== who) return;
       var flags = row.people[name];
-      var bits = [];
-      if (flags.approved) bits.push("approved");
-      if (flags.out) bits.push("not approved");
-      if (!bits.length) return;
+      if (!flags.approved && !flags.out) return;
       var item = document.createElement("li");
-      item.textContent = name + ": " + bits.join(", ");
+      item.className = flags.approved ? "is-yes" : "is-no";
+      item.textContent = (flags.approved ? "✓ " : "✕ ") + name + " · " + (flags.approved ? "approved" : "not approved");
       list.append(item);
     });
   }
-  function fillComments(list, row, id) {
+  function fillComments(list, row, id, all) {
     list.replaceChildren();
     var me = personNameNow();
+    var view = all ? "*" : viewing();
     row.comments.forEach(function (item) {
+      if (view !== "*" && item.name !== view) return;
       var line = document.createElement("li");
       var who = document.createElement("strong");
       who.textContent = item.name;
-      line.append(who, document.createTextNode(": " + item.text));
+      var said = document.createElement("p");
+      said.textContent = item.text;
+      line.append(who, said);
       if (me && item.name === me) {
         var drop = document.createElement("button");
         drop.type = "button";
@@ -312,7 +298,7 @@
           event.stopPropagation();
           removeComment(id, item.id);
         });
-        line.append(document.createTextNode(" "), drop);
+        who.append(document.createTextNode(" "), drop);
       }
       list.append(line);
     });
@@ -326,91 +312,31 @@
         if (room[id].people[name].out) n += 1;
       });
     });
+    var who = viewing();
+    if (who !== "*") {
+      var yesN = 0, noN = 0, saidN = 0, seen = {};
+      cards.forEach(function (card) {
+        if (seen[card.id] || !room[card.id]) return;
+        seen[card.id] = true;
+        var row = normalizeRow(room[card.id], "");
+        var f = row.people[who];
+        if (f && f.approved) yesN += 1;
+        if (f && f.out) noN += 1;
+        row.comments.forEach(function (c) { if (c.name === who) saidN += 1; });
+      });
+      status.textContent = who + ": " + yesN + " approved, " + noN + " not approved, " + saidN + " comentários. O que não passou por " + who.split(" ")[0] + " fica apagado.";
+      return;
+    }
     status.textContent = n
       ? n + " not approved. A equipe vê a mesma revisão."
       : "A equipe vê a mesma revisão.";
-    renderFilter();
-  }
-  function goToCard(card) {
-    if (window.matchMedia("(max-width: 767px)").matches) {
-      viewSelect.value = "";
-      filterPanel.hidden = true;
-    }
-    var target = card.host || card.el;
-    target.scrollIntoView({ block: "center", behavior: motion.matches ? "auto" : "smooth" });
-    target.classList.remove("rev-flash");
-    void target.offsetWidth;
-    target.classList.add("rev-flash");
-    window.setTimeout(function () { target.classList.remove("rev-flash"); }, 1800);
-  }
-  function renderFilter() {
-    if (!filterPanel || filterPanel.hidden) return;
-    var who = viewSelect.value;
-    filterTitle.textContent = who === "*" ? "Revisão de todos" : "Revisão de " + who;
-    var groups = { approved: [], out: [], comments: [] };
-    var seen = {};
-    var inPageOrder = cards.slice().sort(function (a, b) {
-      var x = a.host || a.el;
-      var y = b.host || b.el;
-      return x.compareDocumentPosition(y) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
-    });
-    inPageOrder.forEach(function (card) {
-      if (seen[card.id]) return;
-      seen[card.id] = true;
-      var row = room[card.id];
-      if (!row) return;
-      row = normalizeRow(row, "");
-      var label = card.el ? labelFor(card.el) : (row.label || card.id);
-      Object.keys(row.people).forEach(function (name) {
-        if (who !== "*" && name !== who) return;
-        var flags = row.people[name];
-        if (flags.approved) groups.approved.push({ card: card, label: label, name: name });
-        if (flags.out) groups.out.push({ card: card, label: label, name: name });
-      });
-      row.comments.forEach(function (item) {
-        if (who !== "*" && item.name !== who) return;
-        groups.comments.push({ card: card, label: label, name: item.name, text: item.text });
-      });
-    });
-    filterBody.replaceChildren();
-    var total = groups.approved.length + groups.out.length + groups.comments.length;
-    if (!total) {
-      var empty = document.createElement("p");
-      empty.textContent = who === "*" ? "Ninguém marcou nem comentou ainda." : who + " ainda não marcou nem comentou.";
-      filterBody.append(empty);
-      return;
-    }
-    [["approved", "Approved"], ["out", "Not approved"], ["comments", "Comentários"]].forEach(function (pair) {
-      var list = groups[pair[0]];
-      if (!list.length) return;
-      var heading = document.createElement("h3");
-      heading.textContent = pair[1] + " · " + list.length;
-      var ul = document.createElement("ul");
-      list.forEach(function (entry) {
-        var li = document.createElement("li");
-        var go = document.createElement("button");
-        go.type = "button";
-        go.className = "rev-filter-go";
-        var what = document.createElement("span");
-        what.className = "rev-filter-label";
-        what.textContent = entry.label;
-        go.append(what);
-        if (who === "*" || entry.text) {
-          var extra = document.createElement("span");
-          extra.className = "rev-filter-note";
-          extra.textContent = (who === "*" ? entry.name : "") + (entry.text ? (who === "*" ? ": " : "") + entry.text : "");
-          go.append(extra);
-        }
-        go.addEventListener("click", function () { goToCard(entry.card); });
-        li.append(go);
-        ul.append(li);
-      });
-      filterBody.append(heading, ul);
-    });
   }
   function paint(id) {
     var row = rowOf(id);
     var mine = row.people[personNameNow()] || { approved: false, out: false };
+    var who = viewing();
+    var touched = who === "*" || !!(row.people[who] && (row.people[who].approved || row.people[who].out)) ||
+      row.comments.some(function (c) { return c.name === who; });
     cards.forEach(function (card) {
       if (card.id !== id) return;
       card.yes.checked = !!mine.approved;
@@ -419,12 +345,13 @@
       fillComments(card.comments, row, id);
       card.host.classList.toggle("rev-in", !!mine.approved);
       card.host.classList.toggle("rev-out", !!mine.out);
+      card.host.classList.toggle("rev-dim", !touched);
     });
     if (currentId === id) {
       yes.input.checked = !!mine.approved;
       no.input.checked = !!mine.out;
-      fillMarks(pageMarks, row);
-      fillComments(pageComments, row, id);
+      fillMarks(pageMarks, row, true);
+      fillComments(pageComments, row, id, true);
     }
   }
   function queueDelta(id, label, piece) {
@@ -603,9 +530,10 @@
     var noteLabel = document.createElement("label");
     noteLabel.htmlFor = noteId;
     noteLabel.textContent = "Comentário";
-    var note = document.createElement("input");
-    note.type = "text";
+    var note = document.createElement("textarea");
+    note.rows = 2;
     note.id = noteId;
+    note.placeholder = "Escreva o comentário. Enter publica; Shift+Enter muda de linha.";
     note.maxLength = 2000;
     var send = document.createElement("button");
     send.type = "button";
@@ -625,7 +553,7 @@
     }
     send.addEventListener("click", publishCard);
     note.addEventListener("keydown", function (event) {
-      if (event.key === "Enter") {
+      if (event.key === "Enter" && !event.shiftKey) {
         event.preventDefault();
         publishCard();
       }
