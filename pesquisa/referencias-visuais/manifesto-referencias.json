@@ -396,6 +396,30 @@
       "episode": "Carro",
       "label": "Jetour G700 Oficial — Telas/Painel HMI (Drive Cliente)",
       "bytes": 233015
+    },
+    {
+      "title": "Uma Longa Jornada (The Longest Ride, 2015) — capa do vídeo no YouTube",
+      "page_url": "https://www.youtube.com/watch?v=BcSRIIXVreQ&t=3622s",
+      "image_url": "https://i.ytimg.com/vi/BcSRIIXVreQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360,
+      "file": "ep05-hora-magica-longa-jornada.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\ep05-hora-magica-longa-jornada.jpg",
+      "episode": "Ep05",
+      "label": "Hora mágica, interior dia: Luke e Sophia na cozinha do rancho, 1:00:22–1:01:30 (canal fds5678)",
+      "bytes": 25016
+    },
+    {
+      "title": "Além da Linha Vermelha (The Thin Red Line, 1998) — capa do vídeo no YouTube",
+      "page_url": "https://www.youtube.com/watch?v=_gvgq_MknT8&t=34s",
+      "image_url": "https://i.ytimg.com/vi/_gvgq_MknT8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720,
+      "file": "ep05-hora-magica-linha-vermelha.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\ep05-hora-magica-linha-vermelha.jpg",
+      "episode": "Ep05",
+      "label": "Hora mágica, interior dia: Bell e Marty em casa, cortina de renda, 0:34–1:11 (canal Film Squirrel)",
+      "bytes": 32201
     }
   ],
   "videos": [

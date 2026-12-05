@@ -50,7 +50,7 @@
     var caption = labelFor(el);
     var link = el.querySelector("a[href]");
     var video = link ? youtubeId(link.href) : "";
-    if (video) return { kind: "video", id: video, caption: caption };
+    if (video) return { kind: "video", id: video, caption: caption, start: el.dataset.start || "", end: el.dataset.end || "" };
     var clip = el.querySelector("video");
     var fileSrc = clip ? (clip.getAttribute("src") || "") : "";
     if (!fileSrc && link && /\.mp4($|\?)/i.test(link.getAttribute("href") || "")) fileSrc = link.getAttribute("href");
@@ -428,7 +428,10 @@
     if (media.kind === "video") {
       var frame = document.createElement("iframe");
       frame.className = "rev-player";
-      frame.src = "https://www.youtube-nocookie.com/embed/" + media.id + "?rel=0";
+      var cut = "";
+      if (/^\d+$/.test(media.start || "")) cut += "&start=" + media.start;
+      if (/^\d+$/.test(media.end || "")) cut += "&end=" + media.end;
+      frame.src = "https://www.youtube-nocookie.com/embed/" + media.id + "?rel=0" + cut;
       frame.title = media.caption;
       frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
       frame.allowFullscreen = true;
