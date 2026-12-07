@@ -10,3 +10,5 @@ __pycache__/
 # filmes originais das cenas ficam só na máquina (versões leves em referencias-visuais)
 pesquisa/CENA*/*.mp4
 
+# vídeos de referência do carro (A Super Máquina, O Cavaleiro Solitário) ficam originais, só na máquina; o DMC aponta para o YouTube
+PERSONAGENS/O CARRO/**/*.mp4
