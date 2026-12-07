@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Escaleta JETOUR — Gustavo Morais · STUDIO PHOTON</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <title>Escaletas JETOUR G700 — versão 1.0 e original · STUDIO PHOTON</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <style>
     :root {
       --ink: #1a1814;
@@ -13,7 +13,9 @@
       --paper: #f6f3ec;
       --card: #fffcf7;
       --accent: #8c3a2f;
+      --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
+    html { scroll-padding-top: 1rem; }
     body {
       background: var(--paper);
       color: var(--ink);
@@ -28,7 +30,7 @@
     .kicker {
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      font: 0.7rem/1.3 system-ui, sans-serif;
+      font: 0.7rem/1.3 var(--sans);
       color: var(--accent);
       margin: 0;
     }
@@ -41,7 +43,7 @@
       font-size: clamp(1.8rem, 4vw, 2.4rem);
       font-weight: 500;
       letter-spacing: -0.03em;
-      margin: 0.4rem 0 0.5rem;
+      margin: 0.4rem 0 1.2rem;
     }
     h2 {
       font-size: 1.15rem;
@@ -49,52 +51,654 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent);
-      margin: 2.2rem 0 0.7rem;
+      margin: 2.6rem 0 0.8rem;
     }
-    p { margin: 0 0 1rem; }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin: 1.8rem 0 0.35rem;
+    }
+    p { margin: 0 0 0.9rem; }
+    a { color: var(--accent); }
     .credit {
       color: var(--muted);
-      font: 0.92rem/1.45 system-ui, sans-serif;
+      font: 0.92rem/1.45 var(--sans);
     }
+
+    /* Troca de versão */
+    .versoes {
+      display: flex;
+      gap: 0.5rem;
+      margin: 0 0 1.6rem;
+      padding: 0.3rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 0.6rem;
+    }
+    .versoes button {
+      flex: 1 1 0;
+      border: 0;
+      border-radius: 0.45rem;
+      background: transparent;
+      color: var(--muted);
+      padding: 0.6rem 0.75rem;
+      font: 600 0.95rem/1.25 var(--sans);
+      text-align: left;
+      cursor: pointer;
+    }
+    .versoes button span {
+      display: block;
+      font-weight: 400;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+    }
+    .versoes button[aria-selected="true"] {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .versoes button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Índice da versão 1.0 */
+    .indice {
+      font: 0.9rem/1.5 var(--sans);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 0.8rem 0;
+      margin: 0 0 1.5rem;
+    }
+    .indice ol { margin: 0; padding-left: 1.2rem; }
+    .indice li { margin: 0.1rem 0; }
+
+    /* Episódios e cenas */
+    .ep { border-top: 2px solid var(--ink); margin-top: 3rem; padding-top: 0.2rem; }
+    .meta {
+      font: 0.9rem/1.5 var(--sans);
+      color: var(--muted);
+    }
+    .narrador {
+      font-style: italic;
+      border-left: 3px solid var(--ink);
+      padding-left: 0.8rem;
+    }
+    .narrador strong { font-style: normal; }
+    .slug {
+      font: 600 0.78rem/1.4 var(--sans);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+    .fala { margin-left: 1.2rem; }
+    .quem {
+      display: block;
+      font: 600 0.78rem/1.4 var(--sans);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .nota {
+      font: 0.86rem/1.45 var(--sans);
+      color: var(--muted);
+      border-left: 2px solid var(--line);
+      padding-left: 0.7rem;
+    }
+    .rotulo {
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.72rem;
+      margin-right: 0.35rem;
+    }
+    .cartela {
+      background: var(--ink);
+      color: var(--paper);
+      font: 0.86rem/1.45 var(--sans);
+      letter-spacing: 0.04em;
+      padding: 0.65rem 0.85rem;
+      border-radius: 0.2rem;
+    }
+    .cartela strong { letter-spacing: 0.1em; text-transform: uppercase; }
+    .gancho {
+      border-left: 3px solid var(--accent);
+      padding-left: 0.8rem;
+    }
+    .gancho-ep {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      padding: 0.8rem 1rem;
+      margin-top: 1.4rem;
+    }
+
+    /* Tabela, listas e fontes */
+    .tabela-wrap { overflow-x: auto; margin: 0 0 1rem; }
+    table.jornada {
+      width: 100%;
+      border-collapse: collapse;
+      font: 0.88rem/1.45 var(--sans);
+      background: var(--card);
+    }
+    table.jornada th, table.jornada td {
+      border: 1px solid var(--line);
+      padding: 0.5rem 0.6rem;
+      vertical-align: top;
+      text-align: left;
+    }
+    table.jornada th { background: var(--paper); font-weight: 600; }
+    ul.estilo li, ol.dragao li { margin-bottom: 0.55rem; }
+    .fontes { font: 0.88rem/1.5 var(--sans); }
+    .fontes li { margin-bottom: 0.35rem; overflow-wrap: anywhere; }
+
     footer {
       border-top: 1px solid var(--line);
       padding: 1.25rem;
       text-align: center;
-      font: 0.8rem/1.4 system-ui, sans-serif;
+      font: 0.8rem/1.4 var(--sans);
       color: var(--muted);
+    }
+    @media print {
+      .versoes { display: none; }
+      [role="tabpanel"][hidden] { display: block !important; }
     }
   </style>
 </head>
 <body>
   <header>
     <div class="container py-3">
-      <p class="kicker">STUDIO PHOTON · JETOUR · arquivo local</p>
+      <p class="kicker">STUDIO PHOTON · JETOUR G700 · arquivo local</p>
     </div>
   </header>
   <main>
-    <p class="kicker">Escaleta</p>
-    <h1>Escaleta JETOUR</h1>
-    <p class="credit">Novela criada e escrita por Gustavo Morais. Nov/2026. +55 11 98693 5146 · @gustavocine · gustavocine@gmail.com. Texto do arquivo local <code>01 ESCALETA/ESCALETA_JETOUR.txt</code>.</p>
+    <p class="kicker">Escaletas</p>
+    <h1>Escaleta JETOUR G700</h1>
 
-    <h2>Episódio 01</h2>
-    <p>Magaiver está em sua sala de trabalho, ele é o CEO de uma grande corporação. Atônito, de olhos arregalados e prestes a ter um burn out, escuta diversos ruídos sonoros, tais como seu celular tocando, o telefone fixo de sua sala tocando, sua secretária afobada lhe alertando que a reunião do conselho começa em 5 minutos. Apesar de todos os estímulos ao redor, Magaiver permanece inerte, imóvel. A secretária o chama mais uma vez, num tom mais alto. Seu chefe desperta do transe, levanta-se e sai do seu escritório passando pelo andar da empresa e alcança o elevador. A secretária vai atrás dele tanto chamar sua atenção, mas sem sucesso. Magaiver, já dentro do elevador, aperta o botão “T”. Está extremamente ansioso, não desgruda os olhos do visor dos andares, coloca a mão na cabeça, passando uma sensação sufocante. Magaiver chega no terração, olha o landscape da cidade, chega próximo ao parapeito fazendo o espectador acreditar que ele pode pular. O CEO se afasta do parapeito, anda de um lado a outro e de repente vê uma asa delta. Sem exitar, ele usa o aparelho para escapar do prédio. Enquanto desce em direção à rua, Magaiver olha para trás, pra tudo o que está abandonando. De repente ele vê um monstro - estilo as criaturas de Jaspion - destruir a cidade. Magaiver aterrissa caindo quase numa pose de super herói. Ele está frente a frente com seu carro, um G700, da Jetour. Todos os ruídos da cidade desaparecem dando lugar a um som mais tranquilo. Esse som tranquilo é quebrado, pois o monstro Jaspion está perto dele. Magaiver entra no carro, acelera, o monstro começa a correr atrás dele. É uma perseguição eletrizante. Usando um dos recursos do carro, de viva voz, Magaiver diz que deseja ir para a Mata Atlântica e imediatamente um portal se abre, o carro passa pelo portal e desaparece, deixando o monstro irritado, rugido feroz.</p>
-    <p>OBS.: A luz de São Paulo para esse momento é mais soturna.</p>
+    <div class="versoes" role="tablist" aria-label="Versões da escaleta">
+      <button type="button" role="tab" id="aba-v1" aria-selected="true" aria-controls="v1">Versão 1.0<span>em uso · dezembro de 2026</span></button>
+      <button type="button" role="tab" id="aba-original" aria-selected="false" aria-controls="original" tabindex="-1">Original<span>Gustavo Morais · novembro de 2026</span></button>
+    </div>
 
-    <h2>Episódio 02</h2>
-    <p>Começamos o episódio dentro da floresta, revelando uma fauna totalmente distraída. Uma onça lambe as patas, um tucano na copa de uma árvore come frutinhas e um macaco prego pula de galho em galho. De repente o portão se abre, o forte barulho do motor do carro irrompe com a rotina dos animais. O tucano cospe a fruta, o macaco leva um tombo e a onça se treme de medo. Com o portal aberto, o carro sai dele, vemos ao fundo o monstro irritado se aproximando do portal, que se fecha antes dele conseguir passar. O carro cai em uma espécie de trilha irregular e o impacto que ele sofre demonstra que a suspensão do veículo é extremamente potente. Após a queda do carro, Magaiver freia bruscamente - mostramos a potência dos freios em um terreno irregular, olha pra trás e o portal desapareceu. Sente-se aliviado, afinal escapou de um ambiente extremamente claustrofóbico, além de hostil. Magaiver sente que agora é hora de curtir, e como está no meio de uma natureza exuberante nada será capaz de tirar a sua paz. E ele avança com o carro e é surpreendido por uma correnteza que passa no meio da trilha. Sente que o carro não será capaz de cruzar a correnteza, com medo, ele exista. Magaiver escuta uma voz lhe dizendo “os covardes não são capazes de superar desafios, acelere, confie na máquina que você tem na mão". Ele olha pro banco do copiloto e vê uma capivara de chapéu panamá e óculos de grau. Com o susto, Magaiver bora o pé no acelerador e cruza com tranquilidade a correnteza. Ainda assustado, ele vira o volante, derramando em um chão de barro sem que o veículo perca a estabilidade. Magaiver diz para a capivara que se recusa a acreditar que entrou no mundo de “Alice no País das Maravilhas”. A capivara, Magaiver a acompanha. A capivara lhe diz que ele está no “Mundo Fantástico da Jetour”, e a aventura está só começando.</p>
+    <!-- ===================== VERSÃO 1.0 ===================== -->
+    <section id="v1" role="tabpanel" aria-labelledby="aba-v1">
+      <p class="kicker">Versão 1.0 · em uso</p>
+      <p class="credit">Dezembro de 2026. Revisão da escaleta original de Gustavo Morais (novembro de 2026), com a ordem nova dos episódios e o texto novo do Episódio 01, da direção. Rascunho no Gemini 4 Neon; revisão de texto STUDIO PHOTON. <a href="#original">Ver a escaleta original</a>.</p>
 
-    <h2>Episódio 03</h2>
-    <p>Magaiver diz à capivara que só queria fugir da pressão da cidade grande e recebe uma resposta enigmática. Ele já conseguiu o que quer, não importa o que aconteça, o seu melhor amigo agora é o G700, um carro capaz de superar todos os obstáculos, levando-o a uma jornada do herói capaz de Magaiver aprender que não se pode fugir dos problemas, mas isso não quer dizer que ele não possa ter válvulas de escape vez ou outra, e essa válvula está no carro que ele dirige, capaz de levá-lo a um casebre como ele nunca viu antes. A capivara desaparece como num passe de mágica. Magaiver entra no carro, está seguro de si, acelera disposto a seguir em sua aventura. De repente a terra começa a abrir uma cratera, dela vemos algumas labaredas de fogo. Magaiver soa frio e tem um flashback da capivara lhe dizendo que o G700 é o seu melhor amigo. Magaiver prepara o carro, diante dele há uma pequena rampa que pode lhe dar uma propulsão para cruzar a cratera. Ele acelera.</p>
+      <nav class="indice" aria-label="Índice da versão 1.0">
+        <ol>
+          <li><a href="#v1-estilo">Tema, estilo e jornada do herói</a></li>
+          <li><a href="#v1-dragao">Ficha do dragão de sete cabeças</a></li>
+          <li><a href="#v1-ep01">Episódio 01 · O surto e a fuga</a></li>
+          <li><a href="#v1-ep02">Episódio 02 · A cratera + portal</a></li>
+          <li><a href="#v1-ep03">Episódio 03 · Os dinossauros + vulcão em erupção</a></li>
+          <li><a href="#v1-ep04">Episódio 04 · A floresta e a capivara</a></li>
+          <li><a href="#v1-ep05">Episódio 05 · O casebre e a mulher sensual</a></li>
+          <li><a href="#v1-ep06">Episódio 06 · O despertar em São Paulo</a></li>
+          <li><a href="#v1-notas">Notas da versão 1.0</a></li>
+          <li><a href="#v1-fontes">Fontes da pesquisa</a></li>
+        </ol>
+      </nav>
 
-    <h2>Episódio 04</h2>
-    <p>O episódio começa com o G700 passando pela rampa e sobrevoando a cratera e passando ileso por ela. Vemos algumas labaredas lambendo o carro, sem causar prejuízo. Desesperado, Magaiver acelera por um descampado e é surpreendido por alguns dinossauros. Ele precisa usar toda a agilidade do carro para desviar os animais gigantes, alguns tentam persegui-lo, sem sucesso. O carro é mais rápido que os dinossauros. Ele consegue fugir dos dinossauros, mas ao se aproximar de um lago ele trava, tem medo de enfiar a máquina na água. Magaiver olha pelo retrovisor, há um tiranossauro rex vindo em sua direção, ele olha adiante e percebe um casebre no alto de uma colina, novamente encara o lago, encara o tiranossauro. Ele aperta um botão no painel que lhe diz “O G700 pode permanecer submerso em trechos alagados com até 90 cm de profundidade por até 40 minutos". A boca do tiranossauro abre e se aproxima do carro. Magaiver acelera e entra no lago.</p>
+      <!-- Tema, estilo e jornada -->
+      <section id="v1-estilo">
+        <h2>Tema, estilo e jornada do herói</h2>
+        <p><strong>Tema</strong> (da escaleta original): não se foge dos problemas, mas dá para ter válvulas de escape de vez em quando. A válvula de Magaiver é o G700, o melhor amigo dele. Ele quer fugir; precisa voltar inteiro.</p>
+        <ul class="estilo">
+          <li><strong>Guy Ritchie.</strong> Na primeira aparição de cada personagem, a imagem congela e entra uma cartela: nome, apelido e uma frase seca. Cortes de salto, falas curtas e afiadas, trilha marcada.</li>
+          <li><strong>Michael Bay.</strong> Câmera baixa que agiganta homem e máquina. Troca constante de tamanho e altura de plano, câmera em lugar inesperado, montagem rápida, efeito prático junto com o digital, som que treme a sala.</li>
+          <li><strong>Godzilla (2014).</strong> O monstro sempre do ponto de vista humano — no vidro, no retrovisor, no vão entre os prédios — e revelado em partes. Força da natureza. O caos gigante preso a um drama pequeno.</li>
+          <li><strong>Mito.</strong> Um narrador com voz de skald, o poeta das sagas nórdicas, abre cada episódio com uma frase épica e uma ironia seca. A escala é a dos deuses do Olimpo e de Asgard; o mito aparece na imagem, nunca em aula.</li>
+          <li><strong>Vertical e horizontal.</strong> O 9:16 ergue torres, pescoços e chamas; o 16:9 abre perseguições, manadas e horizontes.</li>
+          <li><strong>Paleta.</strong> Azul soturno e vermelho-sangue no Episódio 01; brasa e cinza nos Episódios 02 e 03; verde vivo e ouro nos Episódios 04 e 05; sol limpo no Episódio 06.</li>
+          <li><strong>Produto.</strong> O G700 é o corcel que atravessa os mundos. Só entram capacidades que já estão na escaleta.</li>
+        </ul>
+        <div class="tabela-wrap">
+          <table class="jornada">
+            <caption class="visually-hidden">Jornada do herói e camada mítica por episódio</caption>
+            <thead>
+              <tr><th scope="col">Episódio</th><th scope="col">Etapa da jornada do herói</th><th scope="col">Camada mítica</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>01 · O surto e a fuga</td><td>Mundo comum, chamado à aventura, travessia do primeiro limiar</td><td>Sköll, o lobo que alcança o Sol no Ragnarök; o dragão; Sleipnir, o cavalo de Odin; Bifröst, a ponte entre os mundos</td></tr>
+              <tr><td>02 · A cratera + portal</td><td>Barriga da baleia: o mundo desconhecido; primeira prova</td><td>Muspelheim, o reino do fogo, e o gigante Surtr</td></tr>
+              <tr><td>03 · Os dinossauros + vulcão em erupção</td><td>Provas e inimigos; provação suprema, uma morte simbólica</td><td>Tifão sob o Etna; os titãs; o lago de Lerna, porta para o mundo de baixo</td></tr>
+              <tr><td>04 · A floresta e a capivara</td><td>Renascimento; o mentor; a revelação do mundo</td><td>Hermes e Ratatoskr, os mensageiros</td></tr>
+              <tr><td>05 · O casebre e a mulher sensual</td><td>Recompensa; encontro com a deusa</td><td>Calipso, Freyja e o banquete do Valhalla</td></tr>
+              <tr><td>06 · O despertar em São Paulo</td><td>Caminho de volta; retorno com o elixir</td><td>Odisseu volta para casa; o Sol vence o lobo</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-    <h2>Episódio 05</h2>
-    <p>O G700 atravessa o lago sem o menor problema, enquanto o dinossauro fica para trás. Ao sair da água, Magaiver pega o caminho da colina que o leva até o casebre. Ele estaciona o carro e é recebido por uma mulher linda. Ela lhe diz que toda jornada do herói termina com uma recompensa irresistível. Ambos entram pra dentro da casa. Há uma mesa farta. Magaiver se alimenta e após finalizar a refeição, a mulher começa a cantar uma música sensual que hipnotiza nosso protagonista. A bela vai entrando pelos corredores da casa e entra em um ambiente cercado por cortinas estilo voal, velas e flores. Magaiver passa pelas cortinas. A mulher fecha as cortinas, vemos cenas sensuais em contra luz, os dois dão um beijo.</p>
+      <!-- Ficha do dragão -->
+      <section id="v1-dragao">
+        <h2>Ficha do dragão de sete cabeças</h2>
+        <p>Inspirado na Tiamat da cultura pop moderna — só inspiração: o nosso dragão não tem esse nome nem esse desenho. Preto, cabeças escuras, olhos de fogo: o fogo sai de dentro dos olhos. Quase o dobro da altura dos prédios. Abertas, as asas cobrem o céu. Cada cabeça tem chifres, raio e escamas próprios.</p>
+        <ol class="dragao">
+          <li><strong>Soberana</strong> — a do meio, a maior. Chifres: coroa dupla e retorcida, de obsidiana. Ataque: a mordida que parte prédios e um raio de sombra que apaga a luz por onde passa, como o lobo que engole o Sol. Escamas: hexagonais e grossas, preto fosco de piche.</li>
+          <li><strong>Gélida</strong> — a azul de gelo. Chifres: longos e translúcidos, como estalactites. Raio: azul, congela o aço até estilhaçar. Escamas: lisas e cortantes, cor de ardósia, com brilho de vidro.</li>
+          <li><strong>Tempestade</strong> — a laranja de raios. Chifres: ramificados em zigue-zague, como para-raios de cobre queimado. Raio: relâmpagos laranja em vários arcos. Escamas: serrilhadas, cor de carvão, com veios âmbar que pulsam.</li>
+          <li><strong>Fornalha</strong> — a que cospe fogo. Chifres: grossos, curvados para a frente como aríetes rachados. Raio: labaredas que se partem em várias bolas de fogo. Escamas: rocha vulcânica com frestas em brasa.</li>
+          <li><strong>Peçonha</strong> — a do ácido. Chifres: curtos e farpados, inclinados para trás. Raio: jato verde-escuro que derrete vidro e concreto, como o veneno da Hidra. Escamas: miúdas e oleosas, grafite esverdeado.</li>
+          <li><strong>Estrondo</strong> — a do som. Chifres: abertos em leque, como uma caixa de ressonância. Raio: onda sônica violeta que estoura vidraças a quarteirões de distância. Escamas: estriadas em lâminas, cor de chumbo.</li>
+          <li><strong>Vendaval</strong> — a do vento. Chifres: em espiral, como os de um carneiro. Raio: sopro de furacão que arremessa carros e arranca fachadas, como Tifão, o monstro das tempestades. Escamas: finas e em camadas, como penas de ferro.</li>
+        </ol>
+        <p><strong>Corpo.</strong> Pescoços em anéis de placas sobrepostas, cor de ferro queimado, como malha de guerra. Peito em escudos largos de basalto, com sulcos que acendem em brasa quando as cabeças carregam o raio. Costas com cristas de ônix áspero, uma cordilheira negra. Asas de couro preto fosco, com microescamas de carvão e esporões de osso nas pontas. Patas com escamas em cunha, de casca carbonizada. Cauda em anéis de escamas pontudas cor de breu, com lâminas serrilhadas na ponta.</p>
+      </section>
 
-    <h2>Episódio 06</h2>
-    <p>Um despertador toca, Magaiver acorda. Está em sua casa, levanta-se, caminha até a janela e vê a cidade de São Paulo com uma luz solar. Troca de roupa, vai até a garagem, entra em seu G700 e percorre a cidade uma música upbeat, pra cima. Ele chega em sua empresa. Os funcionários perguntam por onde ele andava. Magaiver diz que estava vivendo os momentos mais importantes da sua vida. Pergunta à secretária a agenda do dia. Pega na máquina um copo de café e diz que agora está pronto para todos os desafios. Magaiver entra na sala de reunião, todos os sócios estão presentes. Ele apresenta um novo plano de benefício para os funcionários de alto escalão, todos irão ganhar da empresa um carro G700 da jetour.</p>
+      <!-- ===================== EPISÓDIO 01 ===================== -->
+      <article class="ep" id="v1-ep01">
+        <h2>Episódio 01 · O surto e a fuga</h2>
+        <p class="meta"><strong>Jornada do herói:</strong> mundo comum, chamado à aventura, travessia do primeiro limiar.<br><strong>Camada mítica:</strong> o céu de sangue do Ragnarök, o dragão, Sleipnir e a ponte Bifröst.</p>
+
+        <section id="v1-ep01-cena-01">
+          <h3>Cena 01 · O elevador</h3>
+          <p class="slug">EXT. SÃO PAULO – DIA · INT. ELEVADOR – DIA</p>
+          <p>Luz soturna. Chove, e o céu está coberto de nuvens que espelham um sol quase vermelho-sangue. No horizonte longínquo, a bola de fogo do sol reflete por baixo das nuvens e desenha a chuva que cai sobre a cidade, abafada pelo azul profundo da solidão.</p>
+          <p class="narrador"><strong>Narrador (em off):</strong> “Os antigos diziam que o fim do mundo começa quando o lobo engole o Sol. Em São Paulo, começa dentro de um elevador.”</p>
+          <p class="nota"><span class="rotulo">Direção</span>O 16:9 abre a cidade; o 9:16 sobe pela torre espelhada até o elevador.</p>
+          <p>Dentro de um elevador, MAGAIVER, o fundador e diretor-executivo (CEO) de uma multinacional de tecnologia, encara os números que sobem. O olhar fixo e a respiração curta anunciam um surto de ansiedade e estresse prestes a estourar.</p>
+          <p class="cartela">Congela. <strong>Magaiver</strong> · “O Fundador” · Construiu um império. Esqueceu de construir uma saída.</p>
+          <p class="gancho"><strong>Gancho:</strong> as portas se abrem com um estrondo de metal.</p>
+        </section>
+
+        <section id="v1-ep01-cena-02">
+          <h3>Cena 02 · O corredor</h3>
+          <p class="slug">INT. CORREDOR E ANTESSALA DA EMPRESA – DIA</p>
+          <p>Magaiver anda apressado por um corredor de janelas enormes, pé-direito de 3 metros e decoração de madeira. O efeito é claustrofóbico.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera baixa, travelling frontal rápido. A madeira range como uma jaula.</p>
+          <p>Ele chega a uma grande sala e dá bom-dia à SECRETÁRIA, sentada à mesa. Ela se levanta para falar com ele, carregando o iPad e os óculos pontuais, com gestos apressados.</p>
+          <p class="cartela">Congela. <strong>A secretária</strong> · “O Metrônomo” · Nunca atrasou um segundo. Nunca deixou ninguém respirar.</p>
+          <p>Magaiver não ouve nada. A cada passo dela, ele sente um impacto e começa a tremer; as mãos esfriam, e ele deixa de senti-las.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Cortes de salto no ritmo dos passos: o salto dela, o dedo no iPad, a pupila dele.</p>
+          <p>Ele entra por uma porta. A secretária vai atrás, e outros assistentes o perseguem. O passo acelera, e a sala começa a ficar ainda menor.</p>
+          <p class="gancho"><strong>Gancho:</strong> Magaiver atravessa a última porta e, enfim, consegue entrar na própria sala.</p>
+        </section>
+
+        <section id="v1-ep01-cena-03">
+          <h3>Cena 03 · A sala de 360 graus e o presságio</h3>
+          <p class="slug">INT. SALA DE MAGAIVER – DIA · EXT. SACADA – DIA</p>
+          <p>A sala é enorme e extremamente decorada, com tudo o que o fundador de uma multinacional de tecnologia, do porte de uma Nvidia, tem no escritório. Uma sacada de 20 metros quadrados, com vista de 360 graus para toda a cidade de São Paulo: de um lado, a Torre do Banespa e todo o Elevado correndo até a Avenida Francisco Matarazzo; do outro, a Avenida Paulista seguindo no sentido de Pinheiros pela Avenida Doutor Arnaldo.</p>
+          <p>Magaiver desaba na poltrona. O surto toma conta, e ele não consegue se controlar: a respiração muda, o coração dispara. A secretária entra digitando no iPad. Cada toque de tecla é um pulso que aumenta a crise, até ele não conseguir mais respirar.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Montagem acelerada: o dedo na tela, a veia no pescoço.</p>
+          <p>Ele se levanta e vai até a sacada atrás de ar. No horizonte longínquo, um monstro cobre os céus. Primeiro, um reflexo no vidro; depois, uma sombra entre as torres; então, ele inteiro: um dragão gigante de sete cabeças e escamas pretas, de olhos de fogo, cada cabeça soltando um tipo de raio. As asas abertas cobrem o céu.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Revelação em partes, à Godzilla (2014), sempre do ponto de vista de Magaiver.</p>
+          <p>A Soberana, a cabeça do meio, abre a boca para o sol vermelho e cospe o raio de sombra. Por um instante, o sol escurece, como num eclipse.</p>
+          <p class="cartela">Congela. <strong>O dragão de sete cabeças</strong> · “O Ragnarök” · Não marcou reunião. Veio encerrar o trimestre.</p>
+          <p class="gancho"><strong>Gancho:</strong> o dragão cruza os olhos com Magaiver e vira na direção do prédio dele.</p>
+        </section>
+
+        <section id="v1-ep01-cena-04">
+          <h3>Cena 04 · A queda da torre</h3>
+          <p class="slug">EXT. AVENIDAS E TORRE DE MAGAIVER – DIA · INT. SALA DE MAGAIVER – DIA</p>
+          <p>O dragão avança com voracidade e destrói tudo o que encontra pela frente. É imenso, quase o dobro da altura dos prédios, e as cabeças comem tudo o que veem.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera baixa na avenida: a pata desce sobre os carros. Som que treme a sala.</p>
+          <p>Em segundos, ele chega à torre. Três cabeças atacam o prédio por baixo; a quarta e a quinta, o meio. A Soberana entra pela janela da sala, tentando devorar o nosso herói.</p>
+          <p>Magaiver puxa a secretária e salta pelo vidro, para ela não ser devorada. O prédio desaba em várias partes. Os dois deslizam pela fachada de vidro inclinada, entre executivos, assistentes, mesas e computadores que voam em volta.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera girando em volta da queda; destroços em câmera lenta, cortados por impacto seco. Referência: <em>Transformers 3</em> (2011), o prédio que tomba com gente deslizando no vidro.</p>
+          <p class="gancho"><strong>Gancho:</strong> uma das cabeças atravessa o prédio de um lado a outro e sai bem na frente de Magaiver, de boca aberta.</p>
+        </section>
+
+        <section id="v1-ep01-cena-05">
+          <h3>Cena 05 · Por dentro da torre</h3>
+          <p class="slug">INT. ESCRITÓRIOS EM DESABAMENTO – DIA · INT. ESTACIONAMENTO – DIA</p>
+          <p>A boca quase o devora. Magaiver salta e cai para dentro do prédio que está sendo destruído. Agora desliza por dentro dos escritórios, desviando de mesas e impressoras.</p>
+          <p>Ele vê colegas deslizando e estica a mão para ajudá-los. Não alcança.</p>
+          <p>O prédio, apertado e partido pelo dragão, encosta no prédio ao lado. Magaiver desliza de um para o outro e cai dentro do estacionamento.</p>
+          <p>No escuro, um carro buzina duas vezes e pisca os faróis para ele. É o G700 dele, à espera, como o cavalo de Odin espera o cavaleiro.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera rente ao chão, deslizando até a frente do carro.</p>
+          <p class="cartela">Congela. <strong>Jetour G700</strong> · “Sleipnir” · O único amigo que não pede relatório às nove da manhã.</p>
+          <p class="gancho"><strong>Gancho:</strong> Magaiver corre para o carro. Acima dele, o teto do estacionamento racha.</p>
+        </section>
+
+        <section id="v1-ep01-cena-06">
+          <h3>Cena 06 · Salto entre os prédios</h3>
+          <p class="slug">INT. G700 – DIA · EXT. TOPO DOS PRÉDIOS – DIA</p>
+          <p>Magaiver entra no carro, dá a partida e acelera o mais rápido que pode. Ele só quer sobreviver.</p>
+          <p>As cabeças e o corpo inteiro do dragão já atacam o prédio onde ele está. O G700 salta pela borda do estacionamento, onde a mureta já caiu, direto para o prédio vizinho.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera presa na roda e plano aéreo do salto. Referência: <em>Velozes e Furiosos 7</em> (2015), o salto entre as torres.</p>
+          <p>Três cabeças o perseguem de prédio em prédio — a Soberana, a Gélida e a Tempestade —, congelando marquises e explodindo antenas. Ele segue acelerando e saltando de prédio em prédio até chegar ao chão.</p>
+          <p class="gancho"><strong>Gancho:</strong> as rodas tocam o asfalto. No retrovisor, as sete cabeças descem atrás dele.</p>
+        </section>
+
+        <section id="v1-ep01-cena-07">
+          <h3>Cena 07 · A rampa de fogo e o portal</h3>
+          <p class="slug">EXT. AVENIDAS DE SÃO PAULO – DIA · INT. G700 – DIA</p>
+          <p>A fuga é impressionante. A cidade está destruída, e as explosões acontecem cada vez mais perto do nosso herói. O dragão desce com todas as cabeças, tentando comer o carro, e chega mais perto a cada bocada.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Pelo retrovisor, o olho de fogo enche o quadro.</p>
+          <p>A rua explode e o carro quase perde o controle. A Soberana dá uma mordida que quase acerta o G700 e o nosso herói. Mas é a Fornalha que cospe a labareda: várias bolas de fogo explodem a rua, e o concreto se levanta, formando uma rampa.</p>
+          <p>O G700 reconhece o terreno e avisa Magaiver do perigo. Ele pisa com tudo. No display, a rota recalculada acha uma brecha no meio do desastre, e a rampa se abre com lava explodindo em volta.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Referências: <em>2012</em> (2009), Yellowstone e a fenda que engole os carros; <em>The Batman</em> (2022), o salto do Batmóvel pelas chamas.</p>
+          <p>A toda velocidade, o G700 voa e ganha uma altura considerável. Magaiver vê um portal se abrir exatamente onde ele vai aterrissar: um anel de arco-íris com as bordas em chamas, a ponte entre os mundos.</p>
+          <p>Magaiver atravessa o portal vendo, atrás, o dragão e a cidade.</p>
+        </section>
+        <p class="gancho-ep"><strong>Gancho do episódio:</strong> no retrovisor, a Soberana se lança atrás do carro, direto para o portal. Corte seco para o preto.</p>
+      </article>
+
+      <!-- ===================== EPISÓDIO 02 ===================== -->
+      <article class="ep" id="v1-ep02">
+        <h2>Episódio 02 · A cratera + portal</h2>
+        <p class="meta"><strong>Jornada do herói:</strong> barriga da baleia, o mundo desconhecido; a primeira prova.<br><strong>Camada mítica:</strong> Muspelheim, o reino do fogo guardado pelo gigante Surtr, onde o mundo começou e onde vai acabar.</p>
+        <p><strong>Abertura (0 a 10 segundos):</strong> o G700 cai de um rasgo de fogo no céu cinzento e bate na terra negra. Atrás dele, a boca da Soberana atravessa o anel de luz.</p>
+        <p class="narrador"><strong>Narrador:</strong> “Quem foge do inferno de concreto esquece que os deuses guardam infernos bem mais antigos. Bem-vindo a Muspelheim, executivo.”</p>
+
+        <section id="v1-ep02-cena-01">
+          <h3>Cena 01 · O outro lado do portal</h3>
+          <p class="slug">EXT. TRILHA DE TERRA QUEIMADA – DIA</p>
+          <p>O G700 sai do portal e cai numa trilha irregular de terra queimada e pedra negra. A cinza sobe; a suspensão segura o impacto.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera no chão, terra na lente. O grave da suspensão trabalhando.</p>
+          <p>No retrovisor, a Soberana enfia o focinho no portal, rugindo. O portal se fecha com um estalo dourado, um segundo antes de ela passar.</p>
+          <p>Uma curva de pedras afiadas surge à frente. Magaiver pisa no freio. No terreno irregular, os freios seguram o G700 a um palmo do barranco. Ele olha para trás: o portal sumiu.</p>
+          <p class="gancho"><strong>Gancho:</strong> silêncio total.</p>
+        </section>
+
+        <section id="v1-ep02-cena-02">
+          <h3>Cena 02 · O alívio</h3>
+          <p class="slug">INT. G700 – DIA · EXT. PLANÍCIE DE CINZAS – DIA</p>
+          <p>Nenhuma notificação, nenhum passo de salto alto, nenhum telefone. Magaiver solta o ar como quem volta à tona. Escapou de um lugar claustrofóbico e hostil. Agora é hora de curtir.</p>
+          <p>Lá fora, só pedra fumegante e cinza.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Não faço ideia de onde estou. Mas ninguém está me cobrando planilha.</p>
+          <p>Ele liga o som e segue pela trilha.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Cortes de salto suaves: o rosto dele relaxando, o G700 cortando a fumaça rasteira.</p>
+          <p class="gancho"><strong>Gancho:</strong> o volante treme na mão dele.</p>
+        </section>
+
+        <section id="v1-ep02-cena-03">
+          <h3>Cena 03 · A cratera</h3>
+          <p class="slug">EXT. CRATERA EM CHAMAS – DIA · INT. G700 – DIA</p>
+          <p>O chão se rasga à frente, de um lado ao outro. Abre-se uma cratera, e labaredas sobem do fundo. Na coluna de fogo, por um instante, a silhueta de um gigante com uma espada em chamas: Surtr, o guardião de Muspelheim.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Imagem-assinatura: aparece e some no calor. O 16:9 abre o abismo; o 9:16 leva o fogo até o topo do quadro.</p>
+          <p>Magaiver engata a ré. A borda atrás do carro cede e cai no vazio: não há volta.</p>
+          <p>À frente, na beira do abismo, uma pequena rampa de pedra aponta para a outra margem. Ele mede a distância e aperta o volante. Sua frio.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Tá bom, garoto. Mostra para que a gente veio.</p>
+        </section>
+        <p class="gancho-ep"><strong>Gancho do episódio:</strong> com a terra desabando atrás das rodas, Magaiver acelera direto para a beira da cratera.</p>
+      </article>
+
+      <!-- ===================== EPISÓDIO 03 ===================== -->
+      <article class="ep" id="v1-ep03">
+        <h2>Episódio 03 · Os dinossauros + vulcão em erupção</h2>
+        <p class="meta"><strong>Jornada do herói:</strong> provas e inimigos; a provação suprema, a travessia do lago, uma morte simbólica.<br><strong>Camada mítica:</strong> o vulcão é Tifão, que Zeus enterrou sob o Etna; os dinossauros são titãs de um mundo anterior aos deuses; o lago é como o de Lerna, uma porta para o mundo de baixo.</p>
+        <p><strong>Abertura (0 a 10 segundos):</strong> em câmera lenta, o G700 cruza o céu de brasas sobre a cratera, e as línguas de fogo passam raspando pelo carro.</p>
+        <p class="narrador"><strong>Narrador:</strong> “Os gregos contam que Zeus enterrou Tifão, o monstro de muitas cabeças, debaixo de uma montanha de fogo. Ninguém avisou a montanha para ficar quieta hoje.”</p>
+
+        <section id="v1-ep03-cena-01">
+          <h3>Cena 01 · O salto</h3>
+          <p class="slug">EXT. CRATERA E OUTRA MARGEM – DIA</p>
+          <p>O G700 sobe a rampa de pedra e voa sobre a cratera. Labaredas lambem o carro sem causar dano.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera presa na lateral; o abismo em chamas gira lá embaixo.</p>
+          <p>As quatro rodas tocam a outra margem. Poeira. O carro se firma. Magaiver solta um grito curto.</p>
+          <p class="gancho"><strong>Gancho:</strong> o chão volta a tremer.</p>
+        </section>
+
+        <section id="v1-ep03-cena-02">
+          <h3>Cena 02 · O vulcão e os titãs</h3>
+          <p class="slug">EXT. DESCAMPADO VULCÂNICO – DIA · INT. G700 – DIA</p>
+          <p>Primeiro, as pedras pulam na trilha; depois, uma sombra cobre o carro. No horizonte, um vulcão entra em erupção, cuspindo rochas em brasa e uma muralha de cinza.</p>
+          <p>Fugindo da lava, uma manada de dinossauros invade o descampado, como titãs de uma era esquecida. Patas colossais afundam o chão ao lado do G700.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Revelação em partes. O 16:9 abre a manada; o 9:16 sobe pelo pescoço dos gigantes.</p>
+          <p>Magaiver usa toda a agilidade do carro para costurar entre caudas, troncos e pedras em brasa. Alguns dinossauros tentam persegui-lo; o carro é mais rápido.</p>
+          <p class="gancho"><strong>Gancho:</strong> a trilha acaba de repente na beira de um lago escuro.</p>
+        </section>
+
+        <section id="v1-ep03-cena-03">
+          <h3>Cena 03 · O lago e o tiranossauro</h3>
+          <p class="slug">EXT. MARGEM DO LAGO – DIA · INT. G700 – DIA</p>
+          <p>Magaiver freia e trava. Tem medo de enfiar a máquina na água.</p>
+          <p>Pelo retrovisor: um tiranossauro rex vem direto para o carro, com o vulcão cuspindo fogo ao fundo. O rugido faz o vidro vibrar.</p>
+          <p class="nota"><span class="rotulo">Direção</span>O monstro sempre pelo retrovisor, à Godzilla (2014).</p>
+          <p>Ele aperta um botão no painel. Na tela: <em>“O G700 pode permanecer submerso em trechos alagados com até 90 cm de profundidade por até 40 minutos.”</em></p>
+          <p>A boca do tiranossauro se abre e chega perto. Magaiver respira fundo e encara a água escura.</p>
+        </section>
+        <p class="gancho-ep"><strong>Gancho do episódio:</strong> os dentes se fecham no ar onde o carro estava. Magaiver acelera e entra no lago.</p>
+      </article>
+
+      <!-- ===================== EPISÓDIO 04 ===================== -->
+      <article class="ep" id="v1-ep04">
+        <h2>Episódio 04 · A floresta e a capivara</h2>
+        <p class="meta"><strong>Jornada do herói:</strong> renascimento; o encontro com o mentor; a revelação do mundo.<br><strong>Camada mítica:</strong> a capivara é Hermes, o mensageiro dos deuses e guia dos viajantes (o chapéu panamá é o petaso dele), e Ratatoskr, o roedor que sobe e desce a árvore do mundo levando recados entre a águia no topo e o dragão nas raízes.</p>
+        <p><strong>Abertura (0 a 10 segundos):</strong> silêncio dourado na Mata Atlântica. Um tucano mastiga uma frutinha na copa, até o lago explodir em espuma com o ronco do G700.</p>
+        <p class="narrador"><strong>Narrador:</strong> “Os deuses raramente mandam mensageiros com trombetas. Às vezes, o mensageiro do Olimpo usa chapéu panamá e não tem paciência nenhuma para drama.”</p>
+
+        <section id="v1-ep04-cena-01">
+          <h3>Cena 01 · Mata Atlântica</h3>
+          <p class="slug">EXT. MATA ATLÂNTICA, MARGEM DO LAGO – DIA</p>
+          <p>A floresta está distraída. Uma onça lambe as patas sobre uma pedra, um tucano come frutinhas na copa e um macaco-prego pula de galho em galho.</p>
+          <p>De repente, o G700 emerge da água com o motor roncando. O tucano cospe a fruta, o macaco leva um tombo e a onça treme de medo.</p>
+          <p>O carro sobe a margem. Magaiver baixa o vidro, sente o cheiro de mato molhado e sorri: depois do fogo e dos monstros, a Mata Atlântica.</p>
+          <p class="gancho"><strong>Gancho:</strong> logo adiante, o barulho de muita água.</p>
+        </section>
+
+        <section id="v1-ep04-cena-02">
+          <h3>Cena 02 · A correnteza</h3>
+          <p class="slug">EXT. TRILHA DE BARRO E CORRENTEZA – DIA · INT. G700 – DIA</p>
+          <p>Uma correnteza forte corta a trilha. Água parada é uma coisa; correnteza batendo nas pedras é outra. Magaiver para. Hesita.</p>
+          <p class="fala"><span class="quem">Voz (do banco do copiloto)</span>Os covardes não são capazes de superar desafios. Acelere, confie na máquina que você tem na mão.</p>
+          <p>Ele vira o rosto. No banco do copiloto, sentada com postura impecável, uma CAPIVARA de chapéu panamá e óculos de grau.</p>
+          <p class="cartela">Congela. <strong>A capivara</strong> · “A Mensageira” · Meio Hermes, meio roedor da árvore do mundo. Zero paciência para covardes.</p>
+          <p>Com o susto, Magaiver afunda o pé. O G700 cruza a correnteza com tranquilidade, vira na lama e derrapa no barro sem perder a estabilidade.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera baixa recebendo o jato de lama.</p>
+          <p class="gancho"><strong>Gancho:</strong> o carro para numa clareira. A capivara ajeita os óculos.</p>
+        </section>
+
+        <section id="v1-ep04-cena-03">
+          <h3>Cena 03 · O Mundo Fantástico da Jetour</h3>
+          <p class="slug">INT. G700 – FIM DE TARDE · EXT. CLAREIRA – FIM DE TARDE</p>
+          <p class="fala"><span class="quem">Magaiver</span>Eu me recuso a acreditar que entrei no mundo de “Alice no País das Maravilhas”.</p>
+          <p class="fala"><span class="quem">Capivara</span>Alice é amadora. Você está no Mundo Fantástico da Jetour. E a aventura está só começando.</p>
+          <p class="fala"><span class="quem">Magaiver</span>E você é o quê?</p>
+          <p class="fala"><span class="quem">Capivara</span>Mensageira. Subo e desço a árvore do mundo levando fofoca da águia, lá em cima, para o dragão, lá embaixo.</p>
+          <p>Magaiver baixa a guarda e confessa que só queria fugir da pressão da cidade grande. A capivara responde, enigmática: não se foge dos problemas, mas dá para ter válvulas de escape de vez em quando.</p>
+          <p>Ela aponta o painel com a pata. A válvula dele é o G700, o melhor amigo dele, capaz de levá-lo a um casebre como ele nunca viu.</p>
+          <p>Magaiver pisca. O banco do copiloto está vazio. Sobre o assento, só ficou o chapéu panamá.</p>
+        </section>
+        <p class="gancho-ep"><strong>Gancho do episódio:</strong> no alto de uma colina coberta de névoa dourada, o sol baixo acende a janela de um casebre.</p>
+      </article>
+
+      <!-- ===================== EPISÓDIO 05 ===================== -->
+      <article class="ep" id="v1-ep05">
+        <h2>Episódio 05 · O casebre e a mulher sensual</h2>
+        <p class="meta"><strong>Jornada do herói:</strong> a recompensa; o encontro com a deusa.<br><strong>Camada mítica:</strong> a mulher é Calipso, a ninfa que reteve Odisseu na ilha de Ogígia, e Freyja, a deusa nórdica do amor. A mesa farta é um banquete digno do Valhalla.</p>
+        <p><strong>Abertura (0 a 10 segundos):</strong> o G700 rompe a névoa dourada no alto da colina, com o sol baixo atrás. Uma porta de madeira se abre: uma silhueta em contraluz.</p>
+        <p class="narrador"><strong>Narrador:</strong> “Depois da batalha, o guerreiro merece o banquete do Valhalla. E todo viajante sabe: o canto de uma deusa é mais perigoso do que qualquer dragão.”</p>
+
+        <section id="v1-ep05-cena-01">
+          <h3>Cena 01 · A colina</h3>
+          <p class="slug">EXT. COLINA E VARANDA DO CASEBRE – HORA MÁGICA</p>
+          <p>O G700 vence a última curva e para diante do casebre, banhado pela luz dourada do sol baixo. Magaiver desce do carro, enfim sem pressa.</p>
+          <p>A porta se abre. Uma MULHER linda o recebe, de olhar magnético, com o sol baixo dourando o rosto dela.</p>
+          <p class="cartela">Congela. <strong>A mulher</strong> · “Calipso” · Faz qualquer herói esquecer o caminho de casa. E a agenda das nove.</p>
+          <p class="fala"><span class="quem">Mulher</span>Toda jornada do herói termina com uma recompensa irresistível.</p>
+          <p class="gancho"><strong>Gancho:</strong> ela abre passagem. Lá de dentro, o cheiro de comida.</p>
+        </section>
+
+        <section id="v1-ep05-cena-02">
+          <h3>Cena 02 · A mesa farta</h3>
+          <p class="slug">INT. SALA DO CASEBRE – HORA MÁGICA</p>
+          <p>Os dois entram num salão cortado pelos feixes dourados do sol baixo, que entram pelas janelas. No centro, uma mesa farta, digna do Valhalla: frutas, pães, taças, pratos fumegantes e velas acesas.</p>
+          <p>Magaiver come como quem lembra, enfim, que tem um corpo. Ela o observa, entre a ternura e o mistério.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Montagem sensorial: taças, chamas de vela, olhares.</p>
+          <p>Ele pousa os talheres. O silêncio pesa. A mulher começa a cantar uma música sensual e grave, que hipnotiza o nosso herói.</p>
+          <p class="gancho"><strong>Gancho:</strong> ainda cantando, ela se levanta e caminha para o corredor.</p>
+        </section>
+
+        <section id="v1-ep05-cena-03">
+          <h3>Cena 03 · As cortinas</h3>
+          <p class="slug">INT. CORREDORES E QUARTO DO CASEBRE – HORA MÁGICA</p>
+          <p>Ela segue pelos corredores da casa, olhando por cima do ombro. Hipnotizado, Magaiver vai atrás, como Odisseu atrás de um encanto antigo.</p>
+          <p>Os dois chegam a um ambiente cercado por cortinas de voal, velas e flores. Magaiver passa pelas cortinas. Ela as fecha.</p>
+          <p>Em contraluz, com o sol baixo atravessando o voal, as silhuetas se aproximam em cenas sensuais, até o beijo.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Contraluz que funciona no 9:16 e no 16:9.</p>
+        </section>
+        <p class="gancho-ep"><strong>Gancho do episódio:</strong> no meio do beijo, um alarme distante começa a tocar. A luz dourada treme e se desfaz.</p>
+      </article>
+
+      <!-- ===================== EPISÓDIO 06 ===================== -->
+      <article class="ep" id="v1-ep06">
+        <h2>Episódio 06 · O despertar em São Paulo</h2>
+        <p class="meta"><strong>Jornada do herói:</strong> o caminho de volta; o retorno com o elixir, o benefício que o herói traz para os outros.<br><strong>Camada mítica:</strong> Odisseu volta para casa; o Sol venceu o lobo.</p>
+        <p><strong>Abertura (0 a 10 segundos):</strong> o alarme do beijo vira o bip seco de um despertador. Uma cortina se abre: São Paulo radiante, sem nuvem de sangue.</p>
+        <p class="narrador"><strong>Narrador:</strong> “O lobo perdeu a caçada, e o Sol nasceu inteiro. Já o herói que só queria fugir voltou — pontual, pela primeira vez na vida.”</p>
+
+        <section id="v1-ep06-cena-01">
+          <h3>Cena 01 · O despertar</h3>
+          <p class="slug">INT. QUARTO DE MAGAIVER – MANHÃ</p>
+          <p>Luz de São Paulo solar. O alarme é o despertador ao lado da cama. Magaiver abre os olhos, desliga e respira fundo, sem aperto no peito.</p>
+          <p>Ele vai até a janela. São Paulo brilha intacta, banhada de sol. Nenhum prédio partido, nenhuma cinza, nenhum dragão.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Espelho do Episódio 01: o mesmo horizonte, agora solar.</p>
+          <p class="gancho"><strong>Gancho:</strong> ele pega a chave do carro.</p>
+        </section>
+
+        <section id="v1-ep06-cena-02">
+          <h3>Cena 02 · A cidade</h3>
+          <p class="slug">INT. GARAGEM – MANHÃ · EXT. AVENIDAS DE SÃO PAULO – MANHÃ</p>
+          <p>Cortes rápidos: punho da camisa, sapato, porta. Magaiver troca de roupa com uma calma nova e desce à garagem.</p>
+          <p>O G700 buzina duas vezes e pisca os faróis para ele, como no dia do dragão. Magaiver para. Sorri.</p>
+          <p>No banco do copiloto, um chapéu panamá. Ele não toca. Dá a partida.</p>
+          <p>Ele cruza a cidade ao som de uma música animada, com o sorriso de quem sabe um segredo que São Paulo inteira ignora.</p>
+          <p class="gancho"><strong>Gancho:</strong> a torre da empresa surge no para-brisa.</p>
+        </section>
+
+        <section id="v1-ep06-cena-03">
+          <h3>Cena 03 · A empresa</h3>
+          <p class="slug">INT. CORREDOR E ANTESSALA DA EMPRESA – DIA</p>
+          <p>O mesmo corredor de madeira do Episódio 01, agora amplo, leve, cheio de luz. Os funcionários perguntam por onde ele andava.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Estava vivendo os momentos mais importantes da minha vida.</p>
+          <p>Na antessala, a secretária está na mesa dela, com o iPad e os óculos. Magaiver a olha um instante a mais, sem dizer nada.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Me passa a agenda do dia?</p>
+          <p>Ele pega um café na máquina, dá um gole e olha o escritório em movimento.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Agora estou pronto para todos os desafios.</p>
+          <p class="gancho"><strong>Gancho:</strong> a porta da sala do conselho se abre.</p>
+        </section>
+
+        <section id="v1-ep06-cena-04">
+          <h3>Cena 04 · O conselho</h3>
+          <p class="slug">INT. SALA DO CONSELHO – DIA</p>
+          <p>Todos os sócios estão presentes. Magaiver entra sereno. No telão, a silhueta do G700.</p>
+          <p class="nota"><span class="rotulo">Direção</span>Câmera baixa circulando Magaiver e os sócios: elegância de empresa, escala de épico.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Ninguém foge dos problemas. Mas quem constrói um império precisa de uma válvula de escape à altura. A partir de hoje, cada funcionário do alto escalão ganha um G700 da Jetour.</p>
+          <p>Os sócios se entreolham e aplaudem.</p>
+          <p>Magaiver vai até a janela. O céu está limpo. Por uma fração de segundo, um brilho de arco-íris cruza uma nuvem, como a ponte entre os mundos.</p>
+          <p class="fala"><span class="quem">Magaiver</span>Senhores, a aventura está só começando.</p>
+        </section>
+        <p class="gancho-ep"><strong>Gancho final:</strong> a chave do G700 no bolso de Magaiver. A próxima travessia está a um acelerador de distância.</p>
+      </article>
+
+      <!-- Notas e fontes -->
+      <section id="v1-notas">
+        <h2>Notas da versão 1.0</h2>
+        <ul>
+          <li>O Episódio 01 segue o texto novo da direção, batida por batida, dividido em sete cenas.</li>
+          <li>Entraram nesta versão: o narrador com voz de skald, as cartelas de apresentação, um gancho no fim de cada cena e de cada episódio, a ficha do dragão, a camada mítica nórdica e greco-romana e a jornada do herói em seis etapas.</li>
+          <li>Continuidade: a buzina dupla e os faróis do G700 no estacionamento (Episódio 01) se repetem na garagem (Episódio 06); o chapéu panamá fica no banco (Episódio 04) e reaparece no G700, em São Paulo (Episódio 06).</li>
+          <li>Produto: só entram capacidades que já estavam na escaleta — suspensão, freios, estabilidade no barro, travessia de trechos alagados com a frase do painel, buzina e faróis, aviso de terreno e rota recalculada no display. Nenhuma ficha técnica foi inventada.</li>
+          <li>Marcas: o iPad da secretária e a Nvidia, como medida do porte da empresa, vêm do texto da direção; a empresa de Magaiver não leva nome de empresa real.</li>
+          <li>Tiamat é só fonte de inspiração. O dragão tem desenho próprio: preto, cabeças escuras, olhos de fogo, chifres diferentes em cada cabeça e escamas diferentes em cada parte do corpo.</li>
+        </ul>
+      </section>
+
+      <section id="v1-fontes">
+        <h2>Fontes da pesquisa</h2>
+        <p class="credit">Páginas consultadas em dezembro de 2026.</p>
+        <ul class="fontes">
+          <li>Guy Ritchie: “The Art of Filmmaking: Guy Ritchie Style”, Rishab Tiwari, Medium. <a href="https://medium.com/@rishab.tiwari7/the-art-of-filmmaking-guy-ritchie-style-1214d4edffb1" target="_blank" rel="noopener noreferrer">medium.com</a></li>
+          <li>Michael Bay: “What is Bayhem? Michael Bay Directing Style Explained”, StudioBinder. <a href="https://www.studiobinder.com/blog/what-is-bayhem-michael-bay-directing-style/" target="_blank" rel="noopener noreferrer">studiobinder.com</a></li>
+          <li>Michael Bay: “Taking Bayhem to the Limit: 6 Underground”, American Society of Cinematographers. <a href="https://theasc.com/article/taking-bayhem-to-the-limit-6-underground/" target="_blank" rel="noopener noreferrer">theasc.com</a></li>
+          <li>Godzilla (2014): “How Gareth Edwards’ Godzilla Demonstrates Point of View”, Kennedy London, Medium. <a href="https://medium.com/pop-off/how-gareth-edwards-godzilla-demonstrates-point-of-view-6ae67d45f976" target="_blank" rel="noopener noreferrer">medium.com</a></li>
+          <li>Jornada do herói: “Hero’s journey”, Wikipedia. <a href="https://en.wikipedia.org/wiki/Hero%27s_journey" target="_blank" rel="noopener noreferrer">en.wikipedia.org</a></li>
+          <li>Tiamat: Britannica <a href="https://www.britannica.com/topic/Tiamat" target="_blank" rel="noopener noreferrer">britannica.com</a> · “Tiamat (Dungeons &amp; Dragons)”, Wikipedia <a href="https://en.wikipedia.org/wiki/Tiamat_(Dungeons_%26_Dragons)" target="_blank" rel="noopener noreferrer">en.wikipedia.org</a></li>
+          <li>Mitos nórdicos, Wikipedia: <a href="https://en.wikipedia.org/wiki/Sk%C3%B6ll" target="_blank" rel="noopener noreferrer">Sköll</a> · <a href="https://en.wikipedia.org/wiki/Sleipnir" target="_blank" rel="noopener noreferrer">Sleipnir</a> · <a href="https://en.wikipedia.org/wiki/Bifr%C3%B6st" target="_blank" rel="noopener noreferrer">Bifröst</a> · <a href="https://en.wikipedia.org/wiki/Muspelheim" target="_blank" rel="noopener noreferrer">Muspelheim</a> · <a href="https://en.wikipedia.org/wiki/Ratatoskr" target="_blank" rel="noopener noreferrer">Ratatoskr</a></li>
+          <li>Freyja e os deuses nórdicos: “Norse Mythology: Gods, Worlds, Stories”, Jennifer Eremeeva. <a href="https://jennifereremeeva.com/norse-mythology-gods-worlds-stories/" target="_blank" rel="noopener noreferrer">jennifereremeeva.com</a></li>
+          <li>Mitos gregos, Wikipedia: <a href="https://en.wikipedia.org/wiki/Typhon" target="_blank" rel="noopener noreferrer">Tifão</a> · <a href="https://en.wikipedia.org/wiki/Lernaean_Hydra" target="_blank" rel="noopener noreferrer">Hidra de Lerna</a> · <a href="https://en.wikipedia.org/wiki/Hermes" target="_blank" rel="noopener noreferrer">Hermes</a> · <a href="https://en.wikipedia.org/wiki/Ogygia" target="_blank" rel="noopener noreferrer">Ogígia (Calipso)</a></li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- ===================== ORIGINAL ===================== -->
+    <section id="original" role="tabpanel" aria-labelledby="aba-original">
+      <p class="kicker">Escaleta original</p>
+      <p class="credit">Novela criada e escrita por Gustavo Morais. Nov/2026. +55 11 98693 5146 · @gustavocine · gustavocine@gmail.com. Texto do arquivo local <code>01 ESCALETA/ESCALETA_JETOUR.txt</code>, sem alteração. <a href="04%20EXPORT/ESCALETA_JETOUR.pdf" target="_blank" rel="noopener noreferrer">Formato de documento portátil (PDF)</a>.</p>
+
+      <h2>Episódio 01</h2>
+      <p>Magaiver está em sua sala de trabalho, ele é o CEO de uma grande corporação. Atônito, de olhos arregalados e prestes a ter um burn out, escuta diversos ruídos sonoros, tais como seu celular tocando, o telefone fixo de sua sala tocando, sua secretária afobada lhe alertando que a reunião do conselho começa em 5 minutos. Apesar de todos os estímulos ao redor, Magaiver permanece inerte, imóvel. A secretária o chama mais uma vez, num tom mais alto. Seu chefe desperta do transe, levanta-se e sai do seu escritório passando pelo andar da empresa e alcança o elevador. A secretária vai atrás dele tanto chamar sua atenção, mas sem sucesso. Magaiver, já dentro do elevador, aperta o botão “T”. Está extremamente ansioso, não desgruda os olhos do visor dos andares, coloca a mão na cabeça, passando uma sensação sufocante. Magaiver chega no terração, olha o landscape da cidade, chega próximo ao parapeito fazendo o espectador acreditar que ele pode pular. O CEO se afasta do parapeito, anda de um lado a outro e de repente vê uma asa delta. Sem exitar, ele usa o aparelho para escapar do prédio. Enquanto desce em direção à rua, Magaiver olha para trás, pra tudo o que está abandonando. De repente ele vê um monstro - estilo as criaturas de Jaspion - destruir a cidade. Magaiver aterrissa caindo quase numa pose de super herói. Ele está frente a frente com seu carro, um G700, da Jetour. Todos os ruídos da cidade desaparecem dando lugar a um som mais tranquilo. Esse som tranquilo é quebrado, pois o monstro Jaspion está perto dele. Magaiver entra no carro, acelera, o monstro começa a correr atrás dele. É uma perseguição eletrizante. Usando um dos recursos do carro, de viva voz, Magaiver diz que deseja ir para a Mata Atlântica e imediatamente um portal se abre, o carro passa pelo portal e desaparece, deixando o monstro irritado, rugido feroz.</p>
+      <p>OBS.: A luz de São Paulo para esse momento é mais soturna.</p>
+
+      <h2>Episódio 02</h2>
+      <p>Começamos o episódio dentro da floresta, revelando uma fauna totalmente distraída. Uma onça lambe as patas, um tucano na copa de uma árvore come frutinhas e um macaco prego pula de galho em galho. De repente o portão se abre, o forte barulho do motor do carro irrompe com a rotina dos animais. O tucano cospe a fruta, o macaco leva um tombo e a onça se treme de medo. Com o portal aberto, o carro sai dele, vemos ao fundo o monstro irritado se aproximando do portal, que se fecha antes dele conseguir passar. O carro cai em uma espécie de trilha irregular e o impacto que ele sofre demonstra que a suspensão do veículo é extremamente potente. Após a queda do carro, Magaiver freia bruscamente - mostramos a potência dos freios em um terreno irregular, olha pra trás e o portal desapareceu. Sente-se aliviado, afinal escapou de um ambiente extremamente claustrofóbico, além de hostil. Magaiver sente que agora é hora de curtir, e como está no meio de uma natureza exuberante nada será capaz de tirar a sua paz. E ele avança com o carro e é surpreendido por uma correnteza que passa no meio da trilha. Sente que o carro não será capaz de cruzar a correnteza, com medo, ele exista. Magaiver escuta uma voz lhe dizendo “os covardes não são capazes de superar desafios, acelere, confie na máquina que você tem na mão". Ele olha pro banco do copiloto e vê uma capivara de chapéu panamá e óculos de grau. Com o susto, Magaiver bora o pé no acelerador e cruza com tranquilidade a correnteza. Ainda assustado, ele vira o volante, derramando em um chão de barro sem que o veículo perca a estabilidade. Magaiver diz para a capivara que se recusa a acreditar que entrou no mundo de “Alice no País das Maravilhas”. A capivara, Magaiver a acompanha. A capivara lhe diz que ele está no “Mundo Fantástico da Jetour”, e a aventura está só começando.</p>
+
+      <h2>Episódio 03</h2>
+      <p>Magaiver diz à capivara que só queria fugir da pressão da cidade grande e recebe uma resposta enigmática. Ele já conseguiu o que quer, não importa o que aconteça, o seu melhor amigo agora é o G700, um carro capaz de superar todos os obstáculos, levando-o a uma jornada do herói capaz de Magaiver aprender que não se pode fugir dos problemas, mas isso não quer dizer que ele não possa ter válvulas de escape vez ou outra, e essa válvula está no carro que ele dirige, capaz de levá-lo a um casebre como ele nunca viu antes. A capivara desaparece como num passe de mágica. Magaiver entra no carro, está seguro de si, acelera disposto a seguir em sua aventura. De repente a terra começa a abrir uma cratera, dela vemos algumas labaredas de fogo. Magaiver soa frio e tem um flashback da capivara lhe dizendo que o G700 é o seu melhor amigo. Magaiver prepara o carro, diante dele há uma pequena rampa que pode lhe dar uma propulsão para cruzar a cratera. Ele acelera.</p>
+
+      <h2>Episódio 04</h2>
+      <p>O episódio começa com o G700 passando pela rampa e sobrevoando a cratera e passando ileso por ela. Vemos algumas labaredas lambendo o carro, sem causar prejuízo. Desesperado, Magaiver acelera por um descampado e é surpreendido por alguns dinossauros. Ele precisa usar toda a agilidade do carro para desviar os animais gigantes, alguns tentam persegui-lo, sem sucesso. O carro é mais rápido que os dinossauros. Ele consegue fugir dos dinossauros, mas ao se aproximar de um lago ele trava, tem medo de enfiar a máquina na água. Magaiver olha pelo retrovisor, há um tiranossauro rex vindo em sua direção, ele olha adiante e percebe um casebre no alto de uma colina, novamente encara o lago, encara o tiranossauro. Ele aperta um botão no painel que lhe diz “O G700 pode permanecer submerso em trechos alagados com até 90 cm de profundidade por até 40 minutos". A boca do tiranossauro abre e se aproxima do carro. Magaiver acelera e entra no lago.</p>
+
+      <h2>Episódio 05</h2>
+      <p>O G700 atravessa o lago sem o menor problema, enquanto o dinossauro fica para trás. Ao sair da água, Magaiver pega o caminho da colina que o leva até o casebre. Ele estaciona o carro e é recebido por uma mulher linda. Ela lhe diz que toda jornada do herói termina com uma recompensa irresistível. Ambos entram pra dentro da casa. Há uma mesa farta. Magaiver se alimenta e após finalizar a refeição, a mulher começa a cantar uma música sensual que hipnotiza nosso protagonista. A bela vai entrando pelos corredores da casa e entra em um ambiente cercado por cortinas estilo voal, velas e flores. Magaiver passa pelas cortinas. A mulher fecha as cortinas, vemos cenas sensuais em contra luz, os dois dão um beijo.</p>
+
+      <h2>Episódio 06</h2>
+      <p>Um despertador toca, Magaiver acorda. Está em sua casa, levanta-se, caminha até a janela e vê a cidade de São Paulo com uma luz solar. Troca de roupa, vai até a garagem, entra em seu G700 e percorre a cidade uma música upbeat, pra cima. Ele chega em sua empresa. Os funcionários perguntam por onde ele andava. Magaiver diz que estava vivendo os momentos mais importantes da sua vida. Pergunta à secretária a agenda do dia. Pega na máquina um copo de café e diz que agora está pronto para todos os desafios. Magaiver entra na sala de reunião, todos os sócios estão presentes. Ele apresenta um novo plano de benefício para os funcionários de alto escalão, todos irão ganhar da empresa um carro G700 da jetour.</p>
+    </section>
   </main>
-  <footer>STUDIO PHOTON · escaleta de Gustavo Morais · página local, sem Google Drive</footer>
+  <footer>STUDIO PHOTON · escaletas JETOUR G700 · versão 1.0 em uso e original de Gustavo Morais · página local</footer>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      var panels = tabs.map(function (tab) { return document.getElementById(tab.getAttribute("aria-controls")); });
+      var bar = document.querySelector(".versoes");
+
+      function select(index, focus) {
+        tabs.forEach(function (tab, i) {
+          var on = i === index;
+          tab.setAttribute("aria-selected", on ? "true" : "false");
+          tab.tabIndex = on ? 0 : -1;
+          panels[i].hidden = !on;
+        });
+        if (focus) tabs[index].focus();
+      }
+
+      function target() {
+        var id = decodeURIComponent(location.hash.slice(1));
+        return id ? document.getElementById(id) : null;
+      }
+
+      function panelIndexOf(el) {
+        for (var i = 0; i < panels.length; i++) {
+          if (el && panels[i].contains(el)) return i;
+        }
+        return 0;
+      }
+
+      function sync() {
+        var el = target();
+        select(panelIndexOf(el), false);
+        if (!el) return;
+        if (panels.indexOf(el) !== -1) bar.scrollIntoView();
+        else el.scrollIntoView();
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () {
+          select(i, false);
+          history.replaceState(null, "", "#" + panels[i].id);
+        });
+        tab.addEventListener("keydown", function (event) {
+          var n = tabs.length;
+          var to = null;
+          if (event.key === "ArrowRight") to = (i + 1) % n;
+          else if (event.key === "ArrowLeft") to = (i - 1 + n) % n;
+          else if (event.key === "Home") to = 0;
+          else if (event.key === "End") to = n - 1;
+          if (to === null) return;
+          event.preventDefault();
+          select(to, true);
+          history.replaceState(null, "", "#" + panels[to].id);
+        });
+      });
+
+      window.addEventListener("hashchange", sync);
+      sync();
+    })();
+  </script>
 </body>
 </html>
