@@ -213,6 +213,11 @@
     renderQueue();
   });
   document.body.append(dock);
+  function syncDockHeight() {
+    document.documentElement.style.setProperty("--rev-dock-h", dock.offsetHeight + "px");
+  }
+  syncDockHeight();
+  if ("ResizeObserver" in window) new ResizeObserver(syncDockHeight).observe(dock);
   nameInput.addEventListener("change", function () {
     personName = nameInput.value;
     try { localStorage.setItem(NAME_KEY, personName); } catch (e) { /* o nome fica só nesta tela */ }
@@ -339,10 +344,9 @@
       row.comments.some(function (c) { return c.name === who; });
     cards.forEach(function (card) {
       if (card.id !== id) return;
-      card.yes.checked = !!mine.approved;
-      card.no.checked = !!mine.out;
       fillMarks(card.marks, row);
-      fillComments(card.comments, row, id);
+      var said = row.comments.filter(function (c) { return who === "*" || c.name === who; }).length;
+      card.count.textContent = said ? said + (said === 1 ? " comentário" : " comentários") : "";
       card.host.classList.toggle("rev-in", !!mine.approved);
       card.host.classList.toggle("rev-out", !!mine.out);
       card.host.classList.toggle("rev-dim", !touched);
@@ -519,80 +523,28 @@
     }
   }
 
-  function buildBox(id, el, host, getLabel, noteId) {
-    var box = document.createElement("div");
+  function buildBox(id, el, host, getLabel) {
+    var box = document.createElement("button");
+    box.type = "button";
     box.className = "rev-box";
-    var cardYes = choice("rev-yes", "approved");
-    var cardNo = choice("rev-no", "not approved");
+    box.setAttribute("aria-label", "Revisar: " + getLabel());
     var marks = document.createElement("ul");
     marks.className = "rev-marks";
-    var comments = document.createElement("ul");
-    comments.className = "rev-comments";
-    var add = document.createElement("div");
-    add.className = "rev-add";
-    var noteLabel = document.createElement("label");
-    noteLabel.htmlFor = noteId;
-    noteLabel.textContent = "Comentário";
-    var note = document.createElement("textarea");
-    note.rows = 2;
-    note.id = noteId;
-    note.placeholder = "Escreva o comentário. Enter publica; Shift+Enter muda de linha.";
-    note.maxLength = 2000;
-    var send = document.createElement("button");
-    send.type = "button";
-    send.textContent = "Publicar comentário";
-    add.append(noteLabel, note, send);
-    box.append(cardYes.label, cardNo.label, marks, comments, add);
-    var card = { id: id, el: el, host: host, yes: cardYes.input, no: cardNo.input, marks: marks, comments: comments };
+    var count = document.createElement("span");
+    count.className = "rev-count";
+    var cue = document.createElement("span");
+    cue.className = "rev-cue";
+    cue.textContent = "Revisar";
+    box.append(marks, count, cue);
+    box.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      openFrom(el, true);
+    });
+    var card = { id: id, el: el, host: host, marks: marks, count: count };
     cards.push(card);
-    cardYes.input.addEventListener("change", function () {
-      setPerson(id, getLabel(), cardYes.input.checked, cardNo.input.checked);
-    });
-    cardNo.input.addEventListener("change", function () {
-      setPerson(id, getLabel(), cardYes.input.checked, cardNo.input.checked);
-    });
-    function publishCard() {
-      if (addComment(id, getLabel(), note.value)) note.value = "";
-    }
-    send.addEventListener("click", publishCard);
-    note.addEventListener("keydown", function (event) {
-      if (event.key === "Enter" && !event.shiftKey) {
-        event.preventDefault();
-        publishCard();
-      }
-    });
     return box;
   }
-  function textBox(id, label, after) {
-    if (!after || !after.parentNode) return;
-    var box = buildBox(id, null, null, function () { return label; }, "rev-comentario-" + id.replace(/[^a-z0-9]+/gi, "-"));
-    box.classList.add("rev-text");
-    var heading = document.createElement("p");
-    heading.className = "rev-text-title";
-    heading.textContent = "Revisão · " + label;
-    box.prepend(heading);
-    cards[cards.length - 1].host = box;
-    after.parentNode.insertBefore(box, after.nextSibling);
-  }
-  function headingText(node) {
-    return node ? node.textContent.replace(/\s+/g, " ").trim() : "";
-  }
-  function nextLead(node) {
-    var at = node.nextElementSibling;
-    return at && at.matches("p.lead-short") ? at : node;
-  }
-  document.querySelectorAll("main article[id^='ep']").forEach(function (art) {
-    var h3 = art.querySelector("h3");
-    if (h3) textBox("sec:" + art.id, headingText(h3) + " · sinopse", nextLead(h3));
-    art.querySelectorAll("h4[id]").forEach(function (h4) {
-      textBox("sec:" + h4.id, headingText(h4), nextLead(h4));
-    });
-  });
-  ["job", "pessoas", "lugares", "propostas", "carro", "onde", "gate"].forEach(function (key) {
-    var section = document.getElementById(key);
-    if (!section || !section.lastElementChild) return;
-    textBox("sec:" + key, headingText(section.querySelector("h2")), section.lastElementChild);
-  });
 
   document.querySelectorAll("figure.ref-card, button.loc-card").forEach(function (el, index) {
     if (el.matches("button.loc-card")) {
@@ -610,11 +562,10 @@
       el.replaceWith(host);
       host.append(el);
     }
-    var box = buildBox(id, el, host, function () { return labelFor(el); }, "rev-comentario-" + index);
+    var box = buildBox(id, el, host, function () { return labelFor(el); });
     host.append(box);
     paint(id);
     el.addEventListener("click", function (event) {
-      if (event.target.closest(".rev-box")) return;
       var escaleta = el.querySelector("a[href='escaleta-gustavo-morais.html']");
       if (escaleta && escaleta.contains(event.target)) return;
       event.preventDefault();
