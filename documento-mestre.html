@@ -734,6 +734,13 @@
       object-fit: cover;
       object-position: center top;
     }
+    .char-grid.land {
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    }
+    .char-grid.land img {
+      aspect-ratio: 16 / 9;
+      object-position: center;
+    }
     .ref-card.hero a {
       aspect-ratio: 1 / 1;
       max-height: 400px;
@@ -2004,29 +2011,102 @@
         </div>
       </dialog>
 
-      <h4>2. Cards de estudo v2 — live-action 9:16 (Google AI Studio · Nano Banana Pro)</h4>
+      <h4 id="mulher-casa">2. A mulher da casa na montanha · episódio 05 — duas opções de vestido (Google AI Studio · Nano Banana Pro)</h4>
+      <p class="lead-short">Rosto da referência do episódio 05, olhos azuis claros e pele morena de sol. Corpo de 23 anos: físico de bailarina de jazz com musculação, curvas definidas. Figurino: o vestido solto de linho, refeito com corte de alta costura. Clique para ver os bustos e as duas opções de vestido.</p>
       <div class="ref-grid wide">
-        <figure class="ref-card portrait" id="card-ref-53">
-          <a href="pesquisa/personagens/card-capivara-02.jpeg" target="_blank" rel="noopener noreferrer">
-            <img src="pesquisa/personagens/card-capivara-02.jpeg" width="768" height="1376" alt="Card v2 Capivara chapéu panamá, óculos e jaqueta exploradora estilo Indiana Jones no SUV 9:16" loading="eager" decoding="async">
-          </a>
-          <figcaption><strong>Capivara · v2</strong> · chapéu panamá, óculos de grau + jaqueta de couro/cáqui exploradora estilo Indiana Jones no SUV · <code>gemini-3-pro-image</code></figcaption>
-        </figure>
-        <figure class="ref-card portrait" id="card-ref-54">
-          <a href="pesquisa/personagens/card-mulher-casebre-02.jpeg" target="_blank" rel="noopener noreferrer">
-            <img src="pesquisa/personagens/card-mulher-casebre-02.jpeg" width="768" height="1376" alt="Card de estudo da mulher, presença do sul da Itália, 9:16" loading="lazy" decoding="async">
-          </a>
-          <figcaption><strong>A mulher · estudo v2</strong> · beleza do sul da Itália. A direção vigente do episódio 05 é a Toscana na magic hour, não <em>Io ballo da sola</em>. · <code>gemini-3-pro-image</code></figcaption>
-        </figure>
+        <button type="button" class="loc-card char" command="show-modal" commandfor="loc-mulher-casa" id="card-loc-mulher-casa">
+          <img src="PERSONAGENS/MULHER DA CABANA/opcoes/mulher-casa-montanha-capa.jpg" width="1544" height="1000" alt="" loading="lazy" decoding="async">
+          <span><strong>A mulher da casa na montanha · vestidos A e B</strong>6 imagens · bustos dos dois lados · A linho alta costura e B seda terracota</span>
+        </button>
       </div>
+      <dialog id="loc-mulher-casa" class="loc-gallery" aria-labelledby="loc-mulher-casa-title" closedby="any">
+        <div class="loc-head">
+          <h1 id="loc-mulher-casa-title">A mulher da casa na montanha · vestidos A e B</h1>
+          <form method="dialog"><button autofocus>Fechar</button></form>
+        </div>
+        <div class="loc-photos">
+            <h2 class="char-group">Busto · corpo aprovado</h2>
+            <p class="char-lead">Fundo cinza, contraluz e luz de preenchimento a 3/4 da lente. Detalhe de olhos, pele, cabelo, sobrancelhas e boca.</p>
+            <div class="char-grid">
+              <figure>
+                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-esquerda.jpeg" width="768" height="1376" alt="A mulher da casa na montanha: busto virado para a esquerda" loading="lazy" decoding="async"></a>
+                <figcaption>Busto · virada para a esquerda</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-direita.jpeg" width="768" height="1376" alt="A mulher da casa na montanha: busto virado para a direita" loading="lazy" decoding="async"></a>
+                <figcaption>Busto · virada para a direita</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Vestido A · linho alta costura</h2>
+            <p class="char-lead">Linho marfim com faixa terracota amarrada na cintura, decote drapeado e saia em pétala com fenda.</p>
+            <div class="char-grid">
+              <figure>
+                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-esquerda.jpeg" width="768" height="1376" alt="A mulher da casa na montanha, vestido A · linho alta costura: corpo inteiro virado para a esquerda" loading="lazy" decoding="async"></a>
+                <figcaption>Corpo inteiro · virada para a esquerda</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-direita.jpeg" width="768" height="1376" alt="A mulher da casa na montanha, vestido A · linho alta costura: corpo inteiro virado para a direita" loading="lazy" decoding="async"></a>
+                <figcaption>Corpo inteiro · virada para a direita</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Vestido B · seda terracota grega</h2>
+            <p class="char-lead">Seda e linho terracota de um ombro só, plissado no busto, cintura franzida e barra assimétrica.</p>
+            <div class="char-grid">
+              <figure>
+                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-esquerda.jpeg" width="768" height="1376" alt="A mulher da casa na montanha, vestido B · seda terracota: corpo inteiro virado para a esquerda" loading="lazy" decoding="async"></a>
+                <figcaption>Corpo inteiro · virada para a esquerda</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-direita.jpeg" width="768" height="1376" alt="A mulher da casa na montanha, vestido B · seda terracota: corpo inteiro virado para a direita" loading="lazy" decoding="async"></a>
+                <figcaption>Corpo inteiro · virada para a direita</figcaption>
+              </figure>
+            </div>
+        </div>
+      </dialog>
 
-      <h4>3. Referências de fauna, pipeline VFX e criaturas (pesquisa)</h4>
+      <h4 id="capivara">3. Capivara · a Mensageira — personagem fechada</h4>
+      <p class="lead-short">Guia de Magaiver nos episódios 02 e 03. Chapéu panamá de palha com fita de couro, óculos redondos de aro dourado, jaqueta de couro exploradora sobre camisa cáqui e alça de lona. Clique para ver a capivara no carro, o busto e o corpo inteiro dos dois lados.</p>
+      <div class="ref-grid wide">
+        <button type="button" class="loc-card char" command="show-modal" commandfor="loc-capivara" id="card-loc-capivara">
+          <img src="PERSONAGENS/CAPIVARA/capivara-capa.jpg" width="1544" height="1000" alt="" loading="lazy" decoding="async">
+          <span><strong>Capivara · a Mensageira</strong>4 imagens · no carro, busto e corpo inteiro dos dois lados</span>
+        </button>
+      </div>
+      <dialog id="loc-capivara" class="loc-gallery" aria-labelledby="loc-capivara-title" closedby="any">
+        <div class="loc-head">
+          <h1 id="loc-capivara-title">Capivara · a Mensageira</h1>
+          <form method="dialog"><button autofocus>Fechar</button></form>
+        </div>
+        <div class="loc-photos">
+            <h2 class="char-group">No carro</h2>
+            <p class="char-lead">No banco do copiloto do G700, na floresta.</p>
+            <div class="char-grid">
+              <figure>
+                <a href="PERSONAGENS/CAPIVARA/capivara-v02.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/capivara-v02.jpeg" width="768" height="1376" alt="Capivara de chapéu panamá, óculos e jaqueta de couro no banco do copiloto" loading="lazy" decoding="async"></a>
+                <figcaption>No banco do copiloto</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Cor · pelo e figurino</h2>
+            <p class="char-lead">Pelo castanho-avermelhado, palha clara, aro dourado, couro marrom gasto e cáqui.</p>
+            <div class="char-grid land">
+              <figure>
+                <a href="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-busto-cor.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-busto-cor.jpeg" width="1376" height="768" alt="Capivara em cor: busto" loading="lazy" decoding="async"></a>
+                <figcaption>Busto</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-direita.jpeg" width="1376" height="768" alt="Capivara em cor: corpo inteiro, virada para a direita" loading="lazy" decoding="async"></a>
+                <figcaption>Corpo inteiro · direita</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-esquerda.jpeg" width="1376" height="768" alt="Capivara em cor: corpo inteiro, virada para a esquerda" loading="lazy" decoding="async"></a>
+                <figcaption>Corpo inteiro · esquerda</figcaption>
+              </figure>
+            </div>
+        </div>
+      </dialog>
+
+      <h4>4. Referências de fauna, pipeline VFX e criaturas (pesquisa)</h4>
       <div class="ref-grid">
-        <figure class="ref-card" id="card-ref-57">
-          <a href="pesquisa/referencias-visuais/ep02-capivara.jpg"><img src="pesquisa/referencias-visuais/ep02-capivara.jpg" width="960" height="640" alt="Capivara" loading="eager" decoding="async"></a>
-          <figcaption><strong>Capivara</strong> · guia Ep02–03</figcaption>
-        </figure>
-        
         <figure class="ref-card" id="card-ref-58">
           <a href="pesquisa/referencias-visuais/ep02-onca-pintada.jpg"><img src="pesquisa/referencias-visuais/ep02-onca-pintada.jpg" width="960" height="640" alt="Onça-pintada" loading="eager" decoding="async"></a>
           <figcaption><strong>Onça-pintada</strong> · Ep02</figcaption>
@@ -2087,7 +2167,7 @@
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
         <li>Coordenadas e KML: <a href="pesquisa/geo/LINKS-MAPS-EARTH.md" target="_blank" rel="noopener noreferrer">pesquisa/geo</a></li>
         <li>Escaletas: <a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">versão 1.0 e original</a> · texto original em <code>01 ESCALETA/</code> · cartaz: <code>03 IMG/</code> · PDF: <code>04 EXPORT/</code></li>
-        <li>Personagens: <code>PERSONAGENS/</code> (Magaiver e o monstro)</li>
+        <li>Personagens: <code>PERSONAGENS/</code> (Magaiver, a mulher da casa na montanha, a capivara e o monstro)</li>
         <li>Material pesado do cliente (PDF G700, filmes Ali Produções): só no Drive _NOVELAS IA</li>
         <li>Link da equipe: <a href="https://thetbeck.github.io/jetour-novela-vertical/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></li>
       </ul>
