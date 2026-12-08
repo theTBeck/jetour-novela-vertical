@@ -2619,8 +2619,8 @@
    "aplica": [
     "Cabeça 1 (quatro chifres)",
     "Cabeça 2 (dois chifres para trás)",
-    "Cabeças 5 e 6 (um chifre cada)",
-    "Cabeça 9 (chifre curvo)",
+    "Cabeça 5 (um chifre)",
+    "Cabeça 7 (chifre curvo)",
     "ferrão da cauda 1 (coroa)"
    ],
    "arquivo": "chapas/C02.jpg",
@@ -2647,7 +2647,7 @@
    "aplica": [
     "Cabeça 1 (presas longas)",
     "Cabeça 2 (dentes serrilhados)",
-    "Cabeça 9 (presas irregulares)"
+    "Cabeça 7 (presas irregulares)"
    ],
    "arquivo": "chapas/C03.jpg",
    "largura": 1408,
@@ -2703,8 +2703,8 @@
     "pescoço da Cabeça 1",
     "costelas e flancos",
     "pernas",
-    "bolsa da garganta da Cabeça 9",
-    "bulbo do ferrão da cauda 9"
+    "bolsa da garganta da Cabeça 7",
+    "bulbo do ferrão da cauda 7"
    ],
    "arquivo": "chapas/C05.jpg",
    "largura": 1024,
@@ -2730,7 +2730,7 @@
    "aplica": [
     "Cabeça 1 (queixo e papada)",
     "Cabeça 2 (barba curta)",
-    "Cabeça 9 (papada)"
+    "Cabeça 7 (papada)"
    ],
    "arquivo": "chapas/C06.jpg",
    "largura": 1194,
@@ -2782,7 +2782,7 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "olhos das nove cabeças (fenda na Cabeça 4; redondos nas Cabeças 7 e 8)"
+    "olhos das sete cabeças (fenda na Cabeça 4; redondos na Cabeça 6)"
    ],
    "arquivo": "chapas/C08.jpg",
    "largura": 1024,
@@ -2883,8 +2883,8 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "bicos das Cabeças 5 e 6",
-    "ferrões-gancho das caudas 5 e 6"
+    "bicos da Cabeça 5",
+    "ferrões-gancho da cauda 5"
    ],
    "arquivo": "chapas/C12.jpg",
    "largura": 1024,
@@ -2908,8 +2908,8 @@
    "rodada": 1,
    "tipo": "superficie",
    "aplica": [
-    "pescoços das Cabeças 5 e 6",
-    "caudas 5 e 6",
+    "pescoços da Cabeça 5",
+    "cauda 5",
     "dobras das juntas"
    ],
    "arquivo": "chapas/C13.jpg",
@@ -2936,9 +2936,9 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "crista da Cabeça 7",
-    "fileiras de espinhos da cauda 7",
-    "leque do ferrão da cauda 7"
+    "crista da Cabeça 6",
+    "fileiras de espinhos da cauda 6",
+    "leque do ferrão da cauda 6"
    ],
    "arquivo": "chapas/C14.jpg",
    "largura": 1251,
@@ -2962,8 +2962,8 @@
    "rodada": 1,
    "tipo": "superficie",
    "aplica": [
-    "Cabeças 7 e 8",
-    "caudas 7 e 8"
+    "Cabeça 6",
+    "cauda 6"
    ],
    "arquivo": "chapas/C15.jpg",
    "largura": 1024,
@@ -2987,9 +2987,8 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "Cabeça 7 (língua longa)",
-    "Cabeça 8 (língua pendente)",
-    "ferrão bifurcado da cauda 8"
+    "Cabeça 6 (língua longa e pendente)",
+    "ferrão bifurcado da cauda 6"
    ],
    "arquivo": "chapas/C16.jpg",
    "largura": 1264,
@@ -3013,8 +3012,8 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "Cabeças 7 e 8",
-    "dentes finos das Cabeças 5 e 6"
+    "Cabeça 6",
+    "dentes finos da Cabeça 5"
    ],
    "arquivo": "chapas/C17.jpg",
    "largura": 1344,
@@ -3038,9 +3037,9 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "Cabeça 8",
-    "espinhos laterais da cauda 8",
-    "sobrancelhas espinhosas da Cabeça 9"
+    "Cabeça 6",
+    "espinhos laterais da cauda 6",
+    "sobrancelhas espinhosas da Cabeça 7"
    ],
    "arquivo": "chapas/C18.jpg",
    "largura": 1692,
@@ -3064,8 +3063,8 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "barba da Cabeça 8",
-    "fios dérmicos da cauda 8"
+    "barba da Cabeça 6",
+    "fios dérmicos da cauda 6"
    ],
    "arquivo": "chapas/C19.jpg",
    "largura": 1195,
@@ -3089,9 +3088,9 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "crista da Cabeça 9",
-    "espinhos de babado da cauda 9",
-    "leque do ferrão da cauda 9"
+    "crista da Cabeça 7",
+    "espinhos de babado da cauda 7",
+    "leque do ferrão da cauda 7"
    ],
    "arquivo": "chapas/C20.jpg",
    "largura": 920,
@@ -3115,8 +3114,8 @@
    "rodada": 1,
    "tipo": "peca",
    "aplica": [
-    "bolsa da garganta da Cabeça 9",
-    "bulbo do ferrão da cauda 9"
+    "bolsa da garganta da Cabeça 7",
+    "bulbo do ferrão da cauda 7"
    ],
    "arquivo": "chapas/C21.jpg",
    "largura": 1024,
@@ -3140,9 +3139,9 @@
    "rodada": 1,
    "tipo": "superficie",
    "aplica": [
-    "pescoço em U da Cabeça 9",
-    "cauda 9",
-    "bulbo do ferrão da cauda 9"
+    "pescoço em U da Cabeça 7",
+    "cauda 7",
+    "bulbo do ferrão da cauda 7"
    ],
    "arquivo": "chapas/C22.jpg",
    "largura": 1024,
@@ -3224,7 +3223,7 @@
    "tipo": "peca",
    "aplica": [
     "crista da coluna",
-    "fileiras de espinhos lascados das nove caudas"
+    "fileiras de espinhos lascados das sete caudas"
    ],
    "arquivo": "chapas/C25.jpg",
    "largura": 1408,
@@ -3520,7 +3519,7 @@
    "tipo": "peca",
    "aplica": [
     "ferrão-lança da cauda 2",
-    "ferrão bifurcado da cauda 8"
+    "ferrão bifurcado da cauda 6"
    ],
    "arquivo": "chapas/C36.jpg",
    "largura": 1408,
@@ -3598,9 +3597,9 @@
    "rodada": 7,
    "tipo": "peca",
    "aplica": [
-    "ferrões-gancho das caudas 5 e 6",
-    "agulha central do ferrão da cauda 7",
-    "base do bulbo da cauda 9"
+    "ferrões-gancho da cauda 5",
+    "agulha central do ferrão da cauda 6",
+    "base do bulbo da cauda 7"
    ],
    "arquivo": "chapas/C39.jpg",
    "largura": 1088,
@@ -3626,7 +3625,7 @@
    "rodada": 7,
    "tipo": "peca",
    "aplica": [
-    "bulbo de veneno do ferrão da cauda 9"
+    "bulbo de veneno do ferrão da cauda 7"
    ],
    "arquivo": "chapas/C40.jpg",
    "largura": 1223,
@@ -3648,5 +3647,6 @@
    "variantes_descartadas": 0
   }
  },
- "sistema_chapas": "You are a texture artist building a photographic texture bank for a CG creature (a nine-headed dragon). You receive real reference photographs. Recreate ONLY the requested material or anatomical part as a clean production plate, faithful to the real photographs: the same real colors, the same real scale and density of features, the same real wear (grooves, cracks, chips, scratches, pores, veins, moisture). Never stylize, never add fantasy features, never add text, labels, logos, watermarks or borders. Razor-sharp focus everywhere, high-frequency micro-detail, photographic realism. Square 1:1 image."
+ "sistema_chapas": "You are a texture artist building a photographic texture bank for a CG creature (a nine-headed dragon). You receive real reference photographs. Recreate ONLY the requested material or anatomical part as a clean production plate, faithful to the real photographs: the same real colors, the same real scale and density of features, the same real wear (grooves, cracks, chips, scratches, pores, veins, moisture). Never stylize, never add fantasy features, never add text, labels, logos, watermarks or borders. Razor-sharp focus everywhere, high-frequency micro-detail, photographic realism. Square 1:1 image.",
+ "numeracao": "Sete cabeças e sete caudas (decisão do Mestre, 08/12/2026). Campo 'aplica' renumerado de 9 para 7: 1-4 iguais; 5 e 6 viram 5; 7 e 8 viram 6; 9 vira 7. 'sistema_chapas' guarda o pedido original enviado ao modelo, que falava em nove cabeças."
 }
