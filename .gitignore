@@ -16,3 +16,5 @@ PERSONAGENS/O MONSTRO/texturas/fontes-reais/originais/
 pesquisa/monstro-texturas/candidatos/thumbs/
 # saídas brutas do Nano Banana Pro (variantes); a chapa aprovada fica em texturas/chapas/<ID>.jpg
 PERSONAGENS/O MONSTRO/texturas/chapas/_bruto/
+# vídeos de referência do carro (A Super Máquina, O Cavaleiro Solitário) ficam originais, só na máquina; o DMC aponta para o YouTube
+PERSONAGENS/O CARRO/**/*.mp4
