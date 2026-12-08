@@ -21,3 +21,6 @@ PERSONAGENS/O CARRO/**/*.mp4
 
 # saídas brutas da cor do dragão (variantes, recortes e pranchas); as aprovadas ficam em aprovados/cor/
 PERSONAGENS/O MONSTRO/cor/
+
+# trabalho da remoção dos chifres laterais (variantes, máscaras, comparações); as aprovadas ficam em aprovados/ultimos-aprovados/
+PERSONAGENS/O MONSTRO/sem-chifres/
