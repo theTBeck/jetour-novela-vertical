@@ -1,20 +1,15 @@
-"""Monta no documento mestre (DMC) o personagem O Monstro, com todo o banco de texturas dentro do card.
+"""Põe o banco de texturas do dragão dentro do card do Dragão da Jetour (#dragao) no documento mestre (DMC).
 
 Lê o manifesto das texturas (fontes reais, recortes e chapas) e os elementos da diretiva, gera
-cópias leves para a página e escreve o item #monstro entre marcadores, para rodar de novo
-sem duplicar nada:
+cópias leves para a página e escreve, entre marcadores, para rodar de novo sem duplicar nada:
 
   CSS      /* monstro: banco de texturas */ ... /* monstro: fim */
-  item     <!-- monstro:inicio --> ... <!-- monstro:fim -->   (em Pessoas e fauna, antes das referências de fauna)
-  menu     link "O Monstro" na coluna Figuras & Geografia
+  diálogo  <!-- dragao-texturas:inicio --> ... <!-- dragao-texturas:fim -->
+           dentro de <dialog id="loc-dragao">, depois das esculturas aprovadas
+  card     contagem de imagens do card do dragão
   onde     caminho das texturas + manifesto
-  gate     o que ainda espera ordem
-  data     "Atualizado <hoje>" no topo
 
-A página mostra um card só, como os outros personagens: o busto de argila aprovado. O diálogo
-desse card guarda toda a pesquisa: a argila, cada chapa com a foto real inteira e o recorte de
-onde saiu (crédito e licença), o mapa das caudas, os créditos e os links da pesquisa. A ficha
-de revisão mostra essas imagens em sequência.
+O card e as esculturas aprovadas do DMC não mudam: o banco entra depois delas, no mesmo diálogo.
 
 Uso: python -I dmc_monstro.py
 """
@@ -47,17 +42,17 @@ fontes = manif.get("fontes", {})
 nomes = {x["id"]: x["nome"] for x in elementos}
 
 RODADAS = {
-    1: ("Rodada 1 · cabeças e pescoços", "As nove cabeças e os nove pescoços."),
+    1: ("Rodada 1 · sete cabeças e pescoços", "As sete cabeças e os sete pescoços."),
     2: ("Rodada 2 · corpo alongado", "Tronco no estilo Caraxes."),
     3: ("Rodada 3 · armadura, chifres e pelos", "Placas de osso, chifres dos ombros, cerdas, crina e o tufo do peito."),
     4: ("Rodada 4 · pernas e garras", "Pés traseiros e talões das mãos."),
     5: ("Rodada 5 · asas", "Membrana, cicatrizes e o esporão do punho."),
-    6: ("Rodada 6 · nove caudas", "Cada cauda veste a textura do pescoço correspondente: nenhuma chapa nova."),
-    7: ("Rodada 7 · nove ferrões", "As pontas das caudas."),
+    6: ("Rodada 6 · sete caudas", "Cada cauda veste a textura do pescoço correspondente: nenhuma chapa nova."),
+    7: ("Rodada 7 · sete ferrões", "As pontas das sete caudas."),
 }
 NOME_CAUDA = {
-    "cauda 1": "Cauda 1", "cauda 2": "Cauda 2", "cauda 3": "Cauda 3", "cauda 4": "Cauda 4",
-    "caudas 5 e 6": "Caudas 5 e 6", "cauda 7": "Cauda 7", "cauda 8": "Cauda 8", "cauda 9": "Cauda 9",
+    "cauda 1": "Cauda 1", "cauda 2": "Cauda 2", "cauda 3": "Cauda 3", "cauda 4": "Cauda 4", "cauda 5": "Cauda 5",
+    "cauda 6": "Cauda 6", "cauda 7": "Cauda 7",
     "raízes das caudas": "Raízes das caudas",
 }
 ARGILA_FOTOS = [
@@ -198,16 +193,11 @@ def elemento(el):
 
 
 def secao():
-    # argila aprovada: abre o diálogo e é o thumbnail do personagem
-    corpo = (f'{IND}<h2 class="char-group">Argila aprovada</h2>\n'
-             f'{IND}<p class="char-lead">A escultura é a base: as chapas vestem esta forma, sem mudar silhueta nem pose.</p>\n'
-             f'{IND}<div class="char-grid land">\n')
-    for arq, alt, leg in ARGILA_FOTOS:
-        p = ARGILA / arq
-        w, h = tamanho(p)
-        corpo += figura(url(p), url(p), w, h, f"O Monstro em argila: {alt}", e(leg), "", IND + "  ")
-    corpo += f"{IND}</div>\n"
-    n_imgs = len(ARGILA_FOTOS)
+    corpo = (f'{IND}<h2 class="char-group" id="dragao-texturas">Banco de texturas</h2>\n'
+             f'{IND}<p class="char-lead">As chapas vestem a escultura aprovada, sem mudar silhueta nem pose. '
+             f'Cada chapa foi feita no Nano Banana Pro a partir de uma foto real do animal ou do objeto inteiro '
+             f'(Wikimedia Commons).</p>\n')
+    n_imgs = 0
 
     por_rodada = {}
     for el in elementos:
@@ -219,7 +209,7 @@ def secao():
             todas = [c for lst in caudas.values() for c in lst]
             if not all(c in chapas for c in todas):
                 continue
-            corpo += (f'{IND}<h2 class="char-group" id="monstro-r6">{e(titulo)}</h2>\n'
+            corpo += (f'{IND}<h2 class="char-group" id="dragao-r6">{e(titulo)}</h2>\n'
                       f'{IND}<p class="char-lead">{e(sub)}</p>\n')
             for chave, lst in caudas.items():
                 corpo += (f'{IND}<p class="tex-nome"><strong>{e(NOME_CAUDA.get(chave, chave))}</strong> · {e(" + ".join(lst))}</p>\n'
@@ -234,7 +224,7 @@ def secao():
         if not els:
             continue
         n = len(els)
-        corpo += (f'{IND}<h2 class="char-group" id="monstro-r{num}">{e(titulo)}</h2>\n'
+        corpo += (f'{IND}<h2 class="char-group" id="dragao-r{num}">{e(titulo)}</h2>\n'
                   f'{IND}<p class="char-lead">{n} chapa{"s" if n > 1 else ""}. {e(sub)} '
                   f'Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>\n')
         for el in els:
@@ -265,20 +255,8 @@ def secao():
               f'<a href="{url(BASE / "elementos.json")}" target="_blank" rel="noopener noreferrer">elementos da diretiva</a></p>\n')
 
     n_chapas = sum(len(v) for v in por_rodada.values())
-    lead = (f"Dragão de nove cabeças da JETOUR, esculpido em argila e aprovado. Clique para ver a argila e todo o "
-            f"banco de texturas: {n_chapas} chapas feitas no Nano Banana Pro a partir de {len(usadas)} fotos reais do "
-            f"animal ou do objeto inteiro (Wikimedia Commons, com autor e licença), cada uma com a foto e o recorte de onde saiu.")
-    w0, h0 = tamanho(ARGILA / ARGILA_FOTOS[0][0])
-    out = ["      <!-- monstro:inicio -->\n",
-           '      <h4 id="monstro">4. O Monstro · dragão de nove cabeças — argila aprovada e banco de texturas</h4>\n',
-           f'      <p class="lead-short">{e(lead)}</p>\n',
-           '      <div class="ref-grid wide">\n',
-           card("loc-monstro", url(ARGILA / ARGILA_FOTOS[0][0]), w0, h0, "O Monstro · dragão de nove cabeças",
-                f"{n_imgs} imagens · argila aprovada, {n_chapas} chapas de textura e as fotos reais de origem"),
-           "      </div>\n",
-           dialogo("loc-monstro", "O Monstro · dragão de nove cabeças", corpo),
-           "      <!-- monstro:fim -->\n"]
-    return "".join(out), n_chapas, len(usadas)
+    bloco = f"{IND}<!-- dragao-texturas:inicio -->\n{corpo}{IND}<!-- dragao-texturas:fim -->\n"
+    return bloco, n_chapas, len(usadas), n_imgs
 
 
 CSS = """    /* monstro: banco de texturas */
@@ -346,44 +324,48 @@ CSS = """    /* monstro: banco de texturas */
 
 def main():
     doc = DMC.read_text(encoding="utf-8")
-    sec, n_chapas, n_fotos = secao()
+    bloco, n_chapas, n_fotos, n_imgs = secao()
 
     if "/* monstro: banco de texturas */" in doc:
         doc = re.sub(r"    /\* monstro: banco de texturas \*/.*?/\* monstro: fim \*/\n", lambda m: CSS, doc, flags=re.S)
     else:
+        assert "  </style>\n</head>" in doc, "não achei o fim do <style>"
         doc = doc.replace("  </style>\n</head>", CSS + "  </style>\n</head>", 1)
 
-    if "<!-- monstro:inicio -->" in doc:
-        doc = re.sub(r"      <!-- monstro:inicio -->\n.*?<!-- monstro:fim -->\n", lambda m: sec, doc, flags=re.S)
+    ini = doc.index('<dialog id="loc-dragao"')
+    fim = doc.index("</dialog>", ini)
+    trecho = doc[ini:fim]
+    if "<!-- dragao-texturas:inicio -->" in trecho:
+        trecho = re.sub(r"[ ]*<!-- dragao-texturas:inicio -->\n.*?<!-- dragao-texturas:fim -->\n",
+                        lambda m: bloco, trecho, flags=re.S)
     else:
-        alvo = "      <h4>4. Referências de fauna, pipeline VFX e criaturas (pesquisa)</h4>\n"
-        assert alvo in doc, "não achei o item 4 de referências de fauna"
-        doc = doc.replace(alvo, sec + "\n" + alvo.replace("<h4>4. ", "<h4>5. "), 1)
+        fecha = "        </div>\n      "
+        assert trecho.endswith(fecha), "fim do diálogo do dragão mudou"
+        trecho = trecho[: -len(fecha)] + bloco + fecha
+    doc = doc[:ini] + trecho + doc[fim:]
 
-    doc = doc.replace('<a href="#monstro">O Monstro · texturas</a>', '<a href="#monstro">O Monstro</a>')
-    if 'href="#monstro"' not in doc:
-        doc = doc.replace('<a href="#pessoas">Pessoas e fauna</a>\n',
-                          '<a href="#pessoas">Pessoas e fauna</a>\n'
-                          '                    <a href="#monstro">O Monstro</a>\n', 1)
+    n_esc = len(re.findall(r"<figure", trecho.split("<!-- dragao-texturas:inicio -->")[0]))
+    doc = re.sub(r'(id="card-loc-dragao">.*?<span><strong>O Dragão da Jetour</strong>)[^<]*(</span>)',
+                 lambda m: (f"{m.group(1)}{n_esc + n_imgs} imagens · {n_esc} esculturas de argila e "
+                            f"{n_chapas} chapas de textura com as fotos reais de origem{m.group(2)}"),
+                 doc, count=1, flags=re.S)
+    doc = doc.replace('<h4 id="dragao">5. O Dragão da Jetour — esculturas de argila aprovadas</h4>',
+                      '<h4 id="dragao">5. O Dragão da Jetour — esculturas de argila aprovadas e banco de texturas</h4>', 1)
+    lead_add = (f" Dentro do card também está o banco de texturas: {n_chapas} chapas feitas a partir de "
+                f"{n_fotos} fotos reais, cada uma com a foto e o recorte de onde saiu.")
+    if "Dentro do card também está o banco de texturas" not in doc:
+        doc = re.sub(r'(<h4 id="dragao">.*?<p class="lead-short">.*?em argila cinza\.)(</p>)',
+                     lambda m: m.group(1) + lead_add + m.group(2), doc, count=1, flags=re.S)
 
-    antigo = "<li>Personagens: <code>PERSONAGENS/</code> (Magaiver, a mulher da casa na montanha, a capivara e o monstro)</li>"
+    antigo = "<li>Personagens: <code>PERSONAGENS/</code> (Magaiver, Malena, a capivara e o dragão)</li>"
     if antigo in doc:
-        doc = doc.replace(antigo, antigo[:-5] + " · texturas do monstro em <code>PERSONAGENS/O MONSTRO/texturas/</code> "
+        doc = doc.replace(antigo, antigo[:-5] + " · texturas do dragão em <code>PERSONAGENS/O MONSTRO/texturas/</code> "
                           f'(<a href="{url(TEX / "manifesto-texturas.json")}" target="_blank" rel="noopener noreferrer">manifesto</a>) '
                           "e pesquisa em <code>pesquisa/monstro-texturas/</code></li>", 1)
 
-    item = ("        <li>Monstro: o banco de texturas está pronto. Vestir a argila com as chapas, "
-            "e a rodada 8 da diretiva (pose, câmera, luz e fundo), esperam ordem.</li>\n")
-    if "<li>Monstro:" not in doc:
-        doc = doc.replace("        <li>Atores, locação final e casting: esperam ordem.</li>\n",
-                          "        <li>Atores, locação final e casting: esperam ordem.</li>\n" + item, 1)
-
-    hoje = date.today()
-    doc = re.sub(r"(STUDIO PHOTON · Atualizado )\d{1,2} \w{3} \d{4}",
-                 lambda m: f"{m.group(1)}{hoje.day} {MESES[hoje.month - 1]} {hoje.year}", doc, count=1)
-
-    DMC.write_text(doc, encoding="utf-8")
-    print(f"DMC atualizado: {n_chapas} chapas, {n_fotos} fotos reais, {len(list(WEB.glob('*.jpg')))} cópias leves")
+    with open(DMC, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(doc)
+    print(f"DMC atualizado: {n_chapas} chapas, {n_fotos} fotos reais, {n_esc + n_imgs} imagens no card")
 
 
 if __name__ == "__main__":

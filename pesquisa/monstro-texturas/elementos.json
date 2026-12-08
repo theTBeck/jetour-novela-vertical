@@ -1,13 +1,13 @@
 {
  "fonte_prompt": "MASTER DIRECTIVE FOR NANO BANANA PRO (Gemini Carbon) — STEP 1 a STEP 8",
  "rodadas": {
-  "1": "STEP 1 · Busto: as nove cabeças e os nove pescoços (preservar 1:1)",
+  "1": "STEP 1 · Busto: as sete cabeças e os sete pescoços (preservar 1:1)",
   "2": "STEP 2 · Corpo alongado no estilo Caraxes",
   "3": "STEP 3 · Armadura de osso, chifres dos ombros, pelos e barbas",
   "4": "STEP 4 · Quatro pernas e garras",
   "5": "STEP 5 · Braços-asa e asas três vezes maiores que o corpo",
-  "6": "STEP 6 · Nove caudas com a textura do pescoço correspondente",
-  "7": "STEP 7 · Nove ferrões nas pontas das caudas",
+  "6": "STEP 6 · Sete caudas com a textura do pescoço correspondente",
+  "7": "STEP 7 · Sete ferrões nas pontas das caudas",
   "8": "STEP 8 · Pose, câmera, luz e fundo"
  },
  "elementos": [
@@ -38,8 +38,8 @@
    "aplica": [
     "Cabeça 1 (quatro chifres)",
     "Cabeça 2 (dois chifres para trás)",
-    "Cabeças 5 e 6 (um chifre cada)",
-    "Cabeça 9 (chifre curvo)",
+    "Cabeça 5 (um chifre cada)",
+    "Cabeça 7 (chifre curvo)",
     "ferrão da cauda 1 (coroa)"
    ],
    "sujeito": "íbex-dos-alpes (Capra ibex), chifres do macho",
@@ -59,7 +59,7 @@
    "aplica": [
     "Cabeça 1 (presas longas)",
     "Cabeça 2 (dentes serrilhados)",
-    "Cabeça 9 (presas irregulares)"
+    "Cabeça 7 (presas irregulares)"
    ],
    "sujeito": "crocodilo (dentes) e hipopótamo (presa canina)",
    "buscas": [
@@ -98,8 +98,8 @@
     "pescoço da Cabeça 1",
     "costelas e flancos",
     "pernas",
-    "bolsa da garganta da Cabeça 9",
-    "bulbo do ferrão da cauda 9"
+    "bolsa da garganta da Cabeça 7",
+    "bulbo do ferrão da cauda 7"
    ],
    "sujeito": "cavalo puro-sangue depois da corrida (Equus caballus)",
    "buscas": [
@@ -119,7 +119,7 @@
    "aplica": [
     "Cabeça 1 (queixo e papada)",
     "Cabeça 2 (barba curta)",
-    "Cabeça 9 (papada)"
+    "Cabeça 7 (papada)"
    ],
    "sujeito": "dragão-barbudo (Pogona vitticeps)",
    "buscas": [
@@ -155,7 +155,7 @@
    "nome": "Olho reptiliano afundado com pálpebra escamosa",
    "tipo": "peca",
    "aplica": [
-    "olhos das nove cabeças (fenda na Cabeça 4; redondos nas Cabeças 7 e 8)"
+    "olhos das sete cabeças (fenda na Cabeça 4; redondos na Cabeça 6)"
    ],
    "sujeito": "crocodilo-do-nilo (olho) e varano",
    "buscas": [
@@ -230,8 +230,8 @@
    "nome": "Bico em gancho com gume gasto e sulcado",
    "tipo": "peca",
    "aplica": [
-    "bicos das Cabeças 5 e 6",
-    "ferrões-gancho das caudas 5 e 6"
+    "bicos da Cabeça 5",
+    "ferrões-gancho da cauda 5"
    ],
    "sujeito": "águia-de-cabeça-branca (Haliaeetus leucocephalus) e harpia (Harpia harpyja)",
    "buscas": [
@@ -248,8 +248,8 @@
    "nome": "Couro enrugado, gasto, com veias finas",
    "tipo": "superficie",
    "aplica": [
-    "pescoços das Cabeças 5 e 6",
-    "caudas 5 e 6",
+    "pescoços da Cabeça 5",
+    "cauda 5",
     "dobras das juntas"
    ],
    "sujeito": "elefante-africano (Loxodonta africana)",
@@ -267,9 +267,9 @@
    "nome": "Espinhos-agulha em crista",
    "tipo": "peca",
    "aplica": [
-    "crista da Cabeça 7",
-    "fileiras de espinhos da cauda 7",
-    "leque do ferrão da cauda 7"
+    "crista da Cabeça 6",
+    "fileiras de espinhos da cauda 6",
+    "leque do ferrão da cauda 6"
    ],
    "sujeito": "porco-espinho-de-crista (Hystrix cristata)",
    "buscas": [
@@ -286,8 +286,8 @@
    "nome": "Pele com poros redondos e crateras",
    "tipo": "superficie",
    "aplica": [
-    "Cabeças 7 e 8",
-    "caudas 7 e 8"
+    "Cabeça 6",
+    "cauda 6"
    ],
    "sujeito": "sapo-cururu (Rhinella marina), glândulas paratoides",
    "buscas": [
@@ -304,9 +304,9 @@
    "nome": "Língua bífida",
    "tipo": "peca",
    "aplica": [
-    "Cabeça 7 (língua longa)",
-    "Cabeça 8 (língua pendente)",
-    "ferrão bifurcado da cauda 8"
+    "Cabeça 6 (língua longa)",
+    "Cabeça 6 (língua pendente)",
+    "ferrão bifurcado da cauda 6"
    ],
    "sujeito": "varano-d'água (Varanus salvator)",
    "buscas": [
@@ -323,8 +323,8 @@
    "nome": "Dentes-agulha",
    "tipo": "peca",
    "aplica": [
-    "Cabeças 7 e 8",
-    "dentes finos das Cabeças 5 e 6"
+    "Cabeça 6",
+    "dentes finos da Cabeça 5"
    ],
    "sujeito": "gavial (Gavialis gangeticus)",
    "buscas": [
@@ -341,9 +341,9 @@
    "nome": "Espinhos radiais de bochecha e crânio",
    "tipo": "peca",
    "aplica": [
-    "Cabeça 8",
-    "espinhos laterais da cauda 8",
-    "sobrancelhas espinhosas da Cabeça 9"
+    "Cabeça 6",
+    "espinhos laterais da cauda 6",
+    "sobrancelhas espinhosas da Cabeça 7"
    ],
    "sujeito": "lagarto-chifrudo (Phrynosoma cornutum)",
    "buscas": [
@@ -360,8 +360,8 @@
    "nome": "Barba de barbilhões carnosos e fios fibrosos",
    "tipo": "peca",
    "aplica": [
-    "barba da Cabeça 8",
-    "fios dérmicos da cauda 8"
+    "barba da Cabeça 6",
+    "fios dérmicos da cauda 6"
    ],
    "sujeito": "tubarão-tapete-franjado (Eucrossorhinus dasypogon)",
    "buscas": [
@@ -378,9 +378,9 @@
    "nome": "Crista em leque de espinhos",
    "tipo": "peca",
    "aplica": [
-    "crista da Cabeça 9",
-    "espinhos de babado da cauda 9",
-    "leque do ferrão da cauda 9"
+    "crista da Cabeça 7",
+    "espinhos de babado da cauda 7",
+    "leque do ferrão da cauda 7"
    ],
    "sujeito": "lagarto-de-gola (Chlamydosaurus kingii) e iguana-verde (Iguana iguana)",
    "buscas": [
@@ -397,8 +397,8 @@
    "nome": "Saco gular inchado com veias",
    "tipo": "peca",
    "aplica": [
-    "bolsa da garganta da Cabeça 9",
-    "bulbo do ferrão da cauda 9"
+    "bolsa da garganta da Cabeça 7",
+    "bulbo do ferrão da cauda 7"
    ],
    "sujeito": "tesourão (Fregata magnificens), bolsa gular do macho",
    "buscas": [
@@ -415,9 +415,9 @@
    "nome": "Pele perlada verrugosa",
    "tipo": "superficie",
    "aplica": [
-    "pescoço em U da Cabeça 9",
-    "cauda 9",
-    "bulbo do ferrão da cauda 9"
+    "pescoço em U da Cabeça 7",
+    "cauda 7",
+    "bulbo do ferrão da cauda 7"
    ],
    "sujeito": "monstro-de-gila (Heloderma suspectum)",
    "buscas": [
@@ -474,7 +474,7 @@
    "tipo": "peca",
    "aplica": [
     "crista da coluna",
-    "fileiras de espinhos lascados das nove caudas"
+    "fileiras de espinhos lascados das sete caudas"
    ],
    "sujeito": "crocodilo-de-água-salgada (Crocodylus porosus), escudos da cauda",
    "buscas": [
@@ -671,7 +671,7 @@
    "tipo": "peca",
    "aplica": [
     "ferrão-lança da cauda 2",
-    "ferrão bifurcado da cauda 8"
+    "ferrão bifurcado da cauda 6"
    ],
    "sujeito": "arraia (família Dasyatidae), ferrão da cauda",
    "buscas": [
@@ -722,9 +722,9 @@
    "nome": "Ferrão de escorpião (télson e acúleo)",
    "tipo": "peca",
    "aplica": [
-    "ferrões-gancho das caudas 5 e 6",
-    "agulha central do ferrão da cauda 7",
-    "base do bulbo da cauda 9"
+    "ferrões-gancho da cauda 5",
+    "agulha central do ferrão da cauda 6",
+    "base do bulbo da cauda 7"
    ],
    "sujeito": "escorpião-imperador (Pandinus imperator)",
    "buscas": [
@@ -741,7 +741,7 @@
    "nome": "Bulbo inflado coberto de espinhos",
    "tipo": "peca",
    "aplica": [
-    "bulbo de veneno do ferrão da cauda 9"
+    "bulbo de veneno do ferrão da cauda 7"
    ],
    "sujeito": "baiacu-de-espinho (Diodon holocanthus) inflado",
    "buscas": [
@@ -770,20 +770,17 @@
    "C11",
    "C25"
   ],
-  "caudas 5 e 6": [
+  "cauda 5": [
    "C13",
    "C02"
   ],
-  "cauda 7": [
+  "cauda 6": [
    "C15",
-   "C14"
-  ],
-  "cauda 8": [
-   "C15",
+   "C14",
    "C18",
    "C19"
   ],
-  "cauda 9": [
+  "cauda 7": [
    "C22",
    "C20",
    "C05"

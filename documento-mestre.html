@@ -807,6 +807,66 @@
         grid-template-columns: 1fr;
       }
     }
+    /* monstro: banco de texturas */
+    .tex-nome {
+      font: 0.84rem/1.45 system-ui, sans-serif;
+      color: var(--muted);
+      margin: 1.1rem 0 0.45rem;
+    }
+    .tex-nome strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .tex-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 2fr);
+      gap: 0.6rem;
+      align-items: start;
+      margin-bottom: 0.4rem;
+    }
+    .tex-fontes {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.6rem;
+    }
+    .tex-item figure,
+    .tex-map figure { margin: 0; }
+    .tex-item img,
+    .tex-map img {
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+    .tex-item .tex-foto img { object-fit: contain; }
+    .loc-photos .tex-item figcaption,
+    .loc-photos .tex-map figcaption { margin-bottom: 0; }
+    .tex-map {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 0.6rem;
+      margin-bottom: 0.4rem;
+    }
+    .tex-creditos {
+      font: 0.78rem/1.45 system-ui, sans-serif;
+      color: var(--muted);
+      margin: 0.4rem 0 0.6rem;
+    }
+    .tex-creditos summary {
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .tex-creditos ol {
+      columns: 2 22rem;
+      margin: 0.6rem 0 0;
+      padding-left: 1.6rem;
+    }
+    .tex-creditos li {
+      break-inside: avoid;
+      margin-bottom: 0.2rem;
+    }
+    @media (max-width: 575.98px) {
+      .tex-item { grid-template-columns: 1fr; }
+    }
+    /* monstro: fim */
   </style>
 </head>
 <body>
@@ -2205,12 +2265,12 @@
         </div>
       </dialog>
 
-      <h4 id="dragao">5. O Dragão da Jetour — esculturas de argila aprovadas</h4>
-      <p class="lead-short">O dragão de sete cabeças que derruba a torre de Magaiver no episódio 01. Cada cabeça tem um desenho, entre elas a cabeça de pedra que escorre. Asas de morcego e cauda com seis pontas. Clique para ver o busto das sete cabeças e o corpo inteiro dos dois lados, em argila cinza.</p>
+      <h4 id="dragao">5. O Dragão da Jetour — esculturas de argila aprovadas e banco de texturas</h4>
+      <p class="lead-short">O dragão de sete cabeças que derruba a torre de Magaiver no episódio 01. Cada cabeça tem um desenho, entre elas a cabeça de pedra que escorre. Asas de morcego e sete caudas, cada uma com o ferrão do seu pescoço. Clique para ver o busto das sete cabeças e o corpo inteiro dos dois lados, em argila cinza. Dentro do card também está o banco de texturas: 40 chapas feitas a partir de 68 fotos reais, cada uma com a foto e o recorte de onde saiu.</p>
       <div class="ref-grid wide">
         <button type="button" class="loc-card char" command="show-modal" commandfor="loc-dragao" id="card-loc-dragao">
           <img src="PERSONAGENS/O MONSTRO/dragao-jetour-capa.jpg?v=20261207b" width="1544" height="1000" alt="" loading="lazy" decoding="async">
-          <span><strong>O Dragão da Jetour</strong>3 imagens · argila cinza · busto das sete cabeças e corpo inteiro dos dois lados</span>
+          <span><strong>O Dragão da Jetour</strong>179 imagens · 3 esculturas de argila e 40 chapas de textura com as fotos reais de origem</span>
         </button>
       </div>
       <dialog id="loc-dragao" class="loc-gallery" aria-labelledby="loc-dragao-title" closedby="any">
@@ -2235,6 +2295,1099 @@
                 <figcaption>Corpo inteiro · esquerda</figcaption>
               </figure>
             </div>
+            <!-- dragao-texturas:inicio -->
+            <h2 class="char-group" id="dragao-texturas">Banco de texturas</h2>
+            <p class="char-lead">As chapas vestem a escultura aprovada, sem mudar silhueta nem pose. Cada chapa foi feita no Nano Banana Pro a partir de uma foto real do animal ou do objeto inteiro (Wikimedia Commons).</p>
+            <h2 class="char-group" id="dragao-r1">Rodada 1 · sete cabeças e pescoços</h2>
+            <p class="char-lead">22 chapas. As sete cabeças e os sete pescoços. Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>
+            <p class="tex-nome"><strong>C01 · Escamas-osteodermo em paralelepípedo</strong> · Cabeça 1 e pescoço, costas do corpo, cauda 1 · foto real: crocodilo-do-nilo, dorso</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C01.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C01.jpg" width="1024" height="1024" alt="Chapa C01: Escamas-osteodermo em paralelepípedo" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C01</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C01-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C01-2.jpg" width="1280" height="854" alt="Foto real inteira: Cocodrilo del Nilo (Crocodylus niloticus), reserva natural Masái Mara, Kenia, 2024-05-20, DD 70" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Diego Delso · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Cocodrilo_del_Nilo_(Crocodylus_niloticus),_reserva_natural_Mas%C3%A1i_Mara,_Kenia,_2024-05-20,_DD_70.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C01-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C01-2.jpg" width="1280" height="926" alt="Recorte da foto real: cobblestone-like bony dorsal scutes (osteoderms) with keels, cracks and worn edges" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1521×1100 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C02 · Chifres de coroa com anéis de crescimento</strong> · Cabeça 1, Cabeça 2, Cabeça 5, Cabeça 7, ferrão da cauda 1 · foto real: íbex-dos-alpes, chifres do macho</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C02.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C02.jpg" width="1024" height="559" alt="Chapa C02: Chifres de coroa com anéis de crescimento" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C02</strong> · Nano Banana Pro · 1408×768 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C02-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C02-8.jpg" width="1280" height="854" alt="Foto real inteira: Zoo des Marécottes - Bouquetin (4)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Christian David · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Zoo_des_Mar%C3%A9cottes_-_Bouquetin_(4).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C02-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C02-8.jpg" width="1280" height="939" alt="Recorte da foto real: massive curved horn with deep transverse growth ridges (annuli), longitudinal cracks and a blunted worn tip" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 3354×2462 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C03 · Presas sulcadas com pontas lascadas</strong> · Cabeça 1, Cabeça 2, Cabeça 7 · foto real: crocodilo e hipopótamo</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C03.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C03.jpg" width="1024" height="559" alt="Chapa C03: Presas sulcadas com pontas lascadas" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C03</strong> · Nano Banana Pro · 1408×768 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C03-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C03-5.jpg" width="1280" height="854" alt="Foto real inteira: Hul - Crocodylus porosus - 2" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Emőke Dénes · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Hul_-_Crocodylus_porosus_-_2.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C03-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C03-5.jpg" width="1280" height="318" alt="Recorte da foto real: long conical fangs with longitudinal grooves, worn enamel and chipped tips" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 4330×1077 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C03-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C03-6.jpg" width="1280" height="854" alt="Foto real inteira: Crocodile teeth (3934658995)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Sander van der Wel from Netherlands · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Crocodile_teeth_(3934658995).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C03-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C03-6.jpg" width="1280" height="646" alt="Recorte da foto real: long conical fangs with longitudinal grooves, worn enamel and chipped tips" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1502×758 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C04 · Placas ventrais sulcadas (garganta e barriga)</strong> · garganta da Cabeça 1, placas horizontais da barriga · foto real: serpente, escamas ventrais</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C04.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C04.jpg" width="1024" height="1024" alt="Chapa C04: Placas ventrais sulcadas (garganta e barriga)" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C04</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C04-26.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C04-26.jpg" width="1280" height="960" alt="Foto real inteira: Heterodon platirhinos 2" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Benny Mazur from Toledo, OH · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Heterodon_platirhinos_2.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C04-26.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C04-26.jpg" width="394" height="803" alt="Recorte da foto real: narrow horizontal ventral plates (scutes) with grooves between them" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 394×803 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C04-29.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C04-29.jpg" width="1280" height="960" alt="Foto real inteira: Grass Snake (Natrix natrix helvetica) playing dead (13991854787)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Bernard DUPONT from FRANCE · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Grass_Snake_(Natrix_natrix_helvetica)_playing_dead_(13991854787).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C04-29.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C04-29.jpg" width="208" height="390" alt="Recorte da foto real: narrow horizontal ventral plates (scutes) with grooves between them" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 208×390 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C05 · Veias saltadas e ramificadas</strong> · pescoço da Cabeça 1, costelas e flancos, pernas, bolsa da garganta da Cabeça 7, bulbo do ferrão da cauda 7 · foto real: cavalo puro-sangue depois da corrida</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C05.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C05.jpg" width="1024" height="1024" alt="Chapa C05: Veias saltadas e ramificadas" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C05</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C05-21.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C05-21.jpg" width="1280" height="854" alt="Foto real inteira: Wrinkled hand - DSC01563" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Daderot · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Wrinkled_hand_-_DSC01563.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C05-21.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C05-21.jpg" width="1280" height="1028" alt="Recorte da foto real: raised branching superficial veins under thin skin" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2273×1825 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C06 · Barba espinhosa de queixo e papada</strong> · Cabeça 1, Cabeça 2, Cabeça 7 · foto real: dragão-barbudo</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C06.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C06.jpg" width="1024" height="768" alt="Chapa C06: Barba espinhosa de queixo e papada" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C06</strong> · Nano Banana Pro · 1194×896 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C06-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C06-3.jpg" width="1280" height="961" alt="Foto real inteira: Osnabrück - Zoo - Pogona vitticeps 01" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Basotxerri · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Osnabr%C3%BCck_-_Zoo_-_Pogona_vitticeps_01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C06-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C06-3.jpg" width="1280" height="1166" alt="Recorte da foto real: spiky beard of conical spiny scales under the jaw and jowls" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1855×1690 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C07 · Escamas carenadas sobrepostas em diagonal</strong> · Cabeça 2 e pescoço, cauda 2, ferrão da cauda 2 · foto real: víbora-do-gabão e cascavel</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C07.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C07.jpg" width="1024" height="1024" alt="Chapa C07: Escamas carenadas sobrepostas em diagonal" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C07</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C07-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C07-8.jpg" width="1280" height="930" alt="Foto real inteira: Keeled Scales on skin of Puff Adder IMG 0875" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · JonRichfield · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Keeled_Scales_on_skin_of_Puff_Adder_IMG_0875.JPG" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C07-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C07-8.jpg" width="1280" height="1026" alt="Recorte da foto real: overlapping keeled scales arranged in diagonal rows" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2228×1787 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C07-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C07-1.jpg" width="1280" height="854" alt="Foto real inteira: Bitis gabonica - Wilhelma 01" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · H. Zell · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Bitis_gabonica_-_Wilhelma_01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C07-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C07-1.jpg" width="1113" height="717" alt="Recorte da foto real: overlapping keeled scales arranged in diagonal rows" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1113×717 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C08 · Olho reptiliano afundado com pálpebra escamosa</strong> · olhos das sete cabeças · foto real: crocodilo-do-nilo e varano</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C08.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C08.jpg" width="1024" height="1024" alt="Chapa C08: Olho reptiliano afundado com pálpebra escamosa" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C08</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C08-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C08-8.jpg" width="1280" height="1019" alt="Foto real inteira: Crocodylus porosus - Eye - Wilhelma 01" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · H. Zell · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Eye_-_Wilhelma_01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C08-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C08-8.jpg" width="1280" height="1230" alt="Recorte da foto real: sunken reptilian eye with vertical pupil, scaly eyelids and a heavy wrinkled brow ridge" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2035×1956 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C08-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C08-6.jpg" width="1280" height="854" alt="Foto real inteira: Crocodile Eye (36253507600)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Alessandro Traini · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Crocodile_Eye_(36253507600).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C08-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C08-6.jpg" width="1280" height="593" alt="Recorte da foto real: sunken reptilian eye with vertical pupil, scaly eyelids and a heavy wrinkled brow ridge" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1382×640 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C09 · Basalto e granito fraturados</strong> · Cabeça 3 e pescoço de lajes, cauda 3, ferrão-maça da cauda 3 · foto real: basalto colunar e granito</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C09.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C09.jpg" width="1024" height="1024" alt="Chapa C09: Basalto e granito fraturados" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C09</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C09-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C09-3.jpg" width="1280" height="960" alt="Foto real inteira: Gletsjerpad naar de Morteratschgletsjer 12-09-2019. (d.j.b) 28" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Dominicus Johannes Bergsma · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Gletsjerpad_naar_de_Morteratschgletsjer_12-09-2019._(d.j.b)_28.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C09-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C09-3.jpg" width="1267" height="1210" alt="Recorte da foto real: fractured basalt and granite blocks with deep fissures and eroded edges" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1267×1210 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C09-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C09-4.jpg" width="1280" height="854" alt="Foto real inteira: Giant&#x27;s Causeway Basalt Formation (12299309106)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Tony Webster from Portland, Oregon, United States · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_Basalt_Formation_(12299309106).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C09-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C09-4.jpg" width="1280" height="854" alt="Recorte da foto real: fractured basalt and granite blocks with deep fissures and eroded edges" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 3840×2560 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C10 · Gotejos de lava petrificada</strong> · barba de pedra da Cabeça 3, gotejos do ferrão-maça da cauda 3 · foto real: estalactites de lava em tubo de lava</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C10.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C10.jpg" width="1024" height="682" alt="Chapa C10: Gotejos de lava petrificada" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C10</strong> · Nano Banana Pro · 1264×842 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C10-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C10-6.jpg" width="1280" height="854" alt="Foto real inteira: Lava stalactites in Komakado Kazaana Cave" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · さかおり · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Lava_stalactites_in_Komakado_Kazaana_Cave.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C10-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C10-6.jpg" width="1280" height="924" alt="Recorte da foto real: petrified lava drips hanging like stalactites" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2554×1843 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C10-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C10-7.jpg" width="1280" height="854" alt="Foto real inteira: Lava Stalactites in Maui" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Ryan Lackey (octal on Flickr) · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Lava_Stalactites_in_Maui.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C10-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C10-7.jpg" width="1280" height="854" alt="Recorte da foto real: petrified lava drips hanging like stalactites" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 3840×2560 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C11 · Placas de aço forjado martelado</strong> · Cabeça 4 e pescoço de placas-lâmina, cauda 4, ferrão-lâmina da cauda 4 · foto real: armadura de placas medieval e aço forjado à mão</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C11.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C11.jpg" width="1024" height="1024" alt="Chapa C11: Placas de aço forjado martelado" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C11</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C11-9.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C11-9.jpg" width="1280" height="954" alt="Foto real inteira: Helmet for a Harquebusier MET DP320314" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Royal Workshops at Greenwich · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Helmet_for_a_Harquebusier_MET_DP320314.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C11-9.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C11-9.jpg" width="1280" height="904" alt="Recorte da foto real: angular hammered forged-steel plates with hammer facets, battle scratches and dents" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1321×933 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C11-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C11-2.jpg" width="1280" height="720" alt="Foto real inteira: Masashi Kokuen Kiritsuke Petty 135mm (2026)-104A7479" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Frank Schulenburg · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Masashi_Kokuen_Kiritsuke_Petty_135mm_(2026)-104A7479.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C11-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C11-2.jpg" width="1280" height="374" alt="Recorte da foto real: angular hammered forged-steel plates with hammer facets, battle scratches and dents" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1997×583 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C12 · Bico em gancho com gume gasto e sulcado</strong> · bicos da Cabeça 5, ferrões-gancho da cauda 5 · foto real: águia-de-cabeça-branca e harpia</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C12.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C12.jpg" width="1024" height="1024" alt="Chapa C12: Bico em gancho com gume gasto e sulcado" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C12</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C12-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C12-2.jpg" width="1280" height="1280" alt="Foto real inteira: Bald Eagle Head sq" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Martin Falbisoner · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Bald_Eagle_Head_sq.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C12-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C12-2.jpg" width="945" height="690" alt="Recorte da foto real: hooked raptor beak keratin with worn grooved cutting edges" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 945×690 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C13 · Couro enrugado, gasto, com veias finas</strong> · pescoços da Cabeça 5, cauda 5, dobras das juntas · foto real: elefante-africano</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C13.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C13.jpg" width="1024" height="1024" alt="Chapa C13: Couro enrugado, gasto, com veias finas" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C13</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C13-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C13-3.jpg" width="1280" height="1280" alt="Foto real inteira: Elefante africano de sabana (Loxodonta africana), parque nacional de Amboseli, Kenia, 2024-05-22, DD 07" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Diego Delso · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Elefante_africano_de_sabana_(Loxodonta_africana),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_07.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C13-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C13-3.jpg" width="557" height="691" alt="Recorte da foto real: tight, worn, deeply wrinkled leathery hide with fine veins" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 557×691 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C13-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C13-6.jpg" width="1280" height="854" alt="Foto real inteira: 101 African bush elephant face close-up in Etosha National Park Photo by Giles Laurent" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Giles Laurent · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:101_African_bush_elephant_face_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C13-6.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C13-6.jpg" width="1280" height="854" alt="Recorte da foto real: tight, worn, deeply wrinkled leathery hide with fine veins" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1996×1331 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C14 · Espinhos-agulha em crista</strong> · crista da Cabeça 6, fileiras de espinhos da cauda 6, leque do ferrão da cauda 6 · foto real: porco-espinho-de-crista</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C14.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C14.jpg" width="1024" height="681" alt="Chapa C14: Espinhos-agulha em crista" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C14</strong> · Nano Banana Pro · 1251×832 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C14-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C14-4.jpg" width="1280" height="851" alt="Foto real inteira: Indian crested porcupine, SajjanGarh Biological Park, Udaipur, 20191208 1348 7590" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Jakub Hałun · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine,_SajjanGarh_Biological_Park,_Udaipur,_20191208_1348_7590.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C14-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C14-4.jpg" width="1280" height="978" alt="Recorte da foto real: long banded needle quills" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1805×1379 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C15 · Pele com poros redondos e crateras</strong> · Cabeça 6, cauda 6 · foto real: sapo-cururu, glândulas paratoides</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C15.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C15.jpg" width="1024" height="1024" alt="Chapa C15: Pele com poros redondos e crateras" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C15</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C15-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C15-5.jpg" width="1280" height="931" alt="Foto real inteira: Cane Toad (Bufo marinus or Rhinella marina) (20417741674)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Under the same moon... · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Cane_Toad_(Bufo_marinus_or_Rhinella_marina)_(20417741674).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C15-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C15-5.jpg" width="1152" height="699" alt="Recorte da foto real: worn skin riddled with round pores and craters (parotoid gland pores)" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1152×699 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C16 · Língua bífida</strong> · Cabeça 6, ferrão bifurcado da cauda 6 · foto real: varano-d&#x27;água</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C16.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C16.jpg" width="1024" height="683" alt="Chapa C16: Língua bífida" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C16</strong> · Nano Banana Pro · 1264×843 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C16-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C16-1.jpg" width="1280" height="854" alt="Foto real inteira: Bengal monitor at Anawilundawa Bird Sanctuary - (A Mischievous Grin)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Senthi Aathavan Senthilverl · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Bengal_monitor_at_Anawilundawa_Bird_Sanctuary_-_(A_Mischievous_Grin).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C16-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C16-1.jpg" width="1280" height="1102" alt="Recorte da foto real: long forked tongue, wet, with fine papillae" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2027×1746 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C17 · Dentes-agulha</strong> · Cabeça 6, dentes finos da Cabeça 5 · foto real: gavial</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C17.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C17.jpg" width="1024" height="609" alt="Chapa C17: Dentes-agulha" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C17</strong> · Nano Banana Pro · 1344×799 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C17-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C17-1.jpg" width="1280" height="854" alt="Foto real inteira: Gharial (Gavialis gangeticus) female head" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Charles J. Sharp · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female_head.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C17-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C17-1.jpg" width="1280" height="761" alt="Recorte da foto real: rows of needle-like interlocking teeth" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1643×977 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C18 · Espinhos radiais de bochecha e crânio</strong> · Cabeça 6, espinhos laterais da cauda 6, sobrancelhas espinhosas da Cabeça 7 · foto real: lagarto-chifrudo</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C18.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C18.jpg" width="1024" height="378" alt="Chapa C18: Espinhos radiais de bochecha e crânio" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C18</strong> · Nano Banana Pro · 1692×624 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C18-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C18-1.jpg" width="1280" height="853" alt="Foto real inteira: Phrynosoma hernandesi (Calibas)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Calibas · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Phrynosoma_hernandesi_(Calibas).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C18-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C18-1.jpg" width="1280" height="1111" alt="Recorte da foto real: radiating cheek and skull spines" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1534×1331 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C18-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C18-2.jpg" width="1280" height="965" alt="Foto real inteira: Thorny devil pale" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · KeresH · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Thorny_devil_pale.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C18-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C18-2.jpg" width="1280" height="472" alt="Recorte da foto real: radiating cheek and skull spines" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1510×557 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C19 · Barba de barbilhões carnosos e fios fibrosos</strong> · barba da Cabeça 6, fios dérmicos da cauda 6 · foto real: tubarão-tapete-franjado</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C19.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C19.jpg" width="1024" height="768" alt="Chapa C19: Barba de barbilhões carnosos e fios fibrosos" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C19</strong> · Nano Banana Pro · 1195×896 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C19-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C19-2.jpg" width="1280" height="960" alt="Foto real inteira: Tasselled wobbegong (Eucrossorhinus dasypogon) - 49929002423" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Rickard Zerpe · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Tasselled_wobbegong_(Eucrossorhinus_dasypogon)_-_49929002423.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C19-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C19-2.jpg" width="1280" height="310" alt="Recorte da foto real: beard of long fleshy branching dermal lobes, barbels and fibrous tendrils" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2392×579 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C20 · Crista em leque de espinhos</strong> · crista da Cabeça 7, espinhos de babado da cauda 7, leque do ferrão da cauda 7 · foto real: lagarto-de-gola e iguana-verde</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C20.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C20.jpg" width="818" height="1024" alt="Chapa C20: Crista em leque de espinhos" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C20</strong> · Nano Banana Pro · 920×1152 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C20-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C20-2.jpg" width="1280" height="854" alt="Foto real inteira: Frill-necked Lizard (Chlamydosaurus kingii) (8692607976)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Matt from Melbourne, Australia · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Frill-necked_Lizard_(Chlamydosaurus_kingii)_(8692607976).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C20-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C20-2.jpg" width="1280" height="978" alt="Recorte da foto real: tall fan-shaped frill and crest of spikes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1997×1526 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C20-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C20-1.jpg" width="1280" height="910" alt="Foto real inteira: Iguana iguana Portoviejo 04" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Cayambe · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Iguana_iguana_Portoviejo_04.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C20-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C20-1.jpg" width="1022" height="1280" alt="Recorte da foto real: tall fan-shaped frill and crest of spikes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1728×2165 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C21 · Saco gular inchado com veias</strong> · bolsa da garganta da Cabeça 7, bulbo do ferrão da cauda 7 · foto real: tesourão, bolsa gular do macho</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C21.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C21.jpg" width="993" height="1024" alt="Chapa C21: Saco gular inchado com veias" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C21</strong> · Nano Banana Pro · 1024×1056 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C21-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C21-3.jpg" width="1280" height="694" alt="Foto real inteira: Magnificent Frigatebird at the Galapagos" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Julian Hammer · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Magnificent_Frigatebird_at_the_Galapagos.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C21-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C21-3.jpg" width="833" height="859" alt="Recorte da foto real: swollen veined throat sac skin" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 833×859 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C22 · Pele perlada verrugosa</strong> · pescoço em U da Cabeça 7, cauda 7, bulbo do ferrão da cauda 7 · foto real: monstro-de-gila</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C22.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C22.jpg" width="1024" height="1024" alt="Chapa C22: Pele perlada verrugosa" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C22</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C22-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C22-2.jpg" width="1280" height="854" alt="Foto real inteira: RETICULATE GILA MONSTER (Heloderma suspectum suspectum) (5-17-11) patagonia lake, scc, az -04 (5731530095)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · ALAN SCHMIERER · CC0 · <a href="https://commons.wikimedia.org/wiki/File:RETICULATE_GILA_MONSTER_(Heloderma_suspectum_suspectum)_(5-17-11)_patagonia_lake,_scc,_az_-04_(5731530095).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C22-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C22-2.jpg" width="537" height="460" alt="Recorte da foto real: worn beaded warty skin made of bead-like scales" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 537×460 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <h2 class="char-group" id="dragao-r2">Rodada 2 · corpo alongado</h2>
+            <p class="char-lead">3 chapas. Tronco no estilo Caraxes. Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>
+            <p class="tex-nome"><strong>C23 · Escamas em seixo dos flancos</strong> · flancos do torso, transição das costas para os flancos, pernas · foto real: dragão-de-komodo</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C23.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C23.jpg" width="1024" height="1024" alt="Chapa C23: Escamas em seixo dos flancos" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C23</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C23-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C23-5.jpg" width="1280" height="685" alt="Foto real inteira: At Chester Zoo 2023 019 - Komodo Dragon (cropped)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:At_Chester_Zoo_2023_019_-_Komodo_Dragon_(cropped).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C23-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C23-5.jpg" width="845" height="390" alt="Recorte da foto real: small pebbled scales on the flanks" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 845×390 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C23-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C23-8.jpg" width="1280" height="892" alt="Foto real inteira: Komodo dragon (Varanus komodoensis) 4" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Charles J. Sharp · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis)_4.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C23-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C23-8.jpg" width="442" height="669" alt="Recorte da foto real: small pebbled scales on the flanks" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 442×669 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C24 · Dobras de pele nas articulações</strong> · ombros, cotovelos e joelhos, punhos, base das caudas · foto real: rinoceronte-indiano</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C24.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C24.jpg" width="1024" height="1024" alt="Chapa C24: Dobras de pele nas articulações" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C24</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C24-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C24-8.jpg" width="1280" height="1102" alt="Foto real inteira: Indian rhinoceros (Rhinoceros unicornis) 2" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Charles J. Sharp · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_2.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C24-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C24-8.jpg" width="1065" height="1280" alt="Recorte da foto real: creased worn skin folds at the joints" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1191×1431 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C24-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C24-2.jpg" width="1280" height="854" alt="Foto real inteira: Indian rhinoceros (Rhinoceros unicornis) 4" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Charles J. Sharp · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_4.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C24-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C24-2.jpg" width="615" height="862" alt="Recorte da foto real: creased worn skin folds at the joints" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 615×862 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C25 · Crista dorsal de espinhos rachados e quebrados</strong> · crista da coluna, fileiras de espinhos lascados das sete caudas · foto real: crocodilo-de-água-salgada, escudos da cauda</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C25.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C25.jpg" width="1024" height="559" alt="Chapa C25: Crista dorsal de espinhos rachados e quebrados" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C25</strong> · Nano Banana Pro · 1408×768 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C25-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C25-1.jpg" width="1280" height="857" alt="Foto real inteira: Tail of Saltie in Yellow Water Billabong" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Pc-espe · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Tail_of_Saltie_in_Yellow_Water_Billabong.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C25-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C25-1.jpg" width="1280" height="847" alt="Recorte da foto real: dorsal crest of tall keeled scutes, cracked and unevenly broken" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2066×1367 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C25-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C25-3.jpg" width="1280" height="824" alt="Foto real inteira: Last sight of the tail of a Morelet&#x27;s Crocodile (Crocodylus moreletii) big male going to the water - Chiapas 2020" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Bernard DUPONT · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Last_sight_of_the_tail_of_a_Morelet%27s_Crocodile_(Crocodylus_moreletii)_big_male_going_to_the_water_-_Chiapas_2020.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C25-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C25-3.jpg" width="1280" height="226" alt="Recorte da foto real: dorsal crest of tall keeled scutes, cracked and unevenly broken" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2292×405 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <h2 class="char-group" id="dragao-r3">Rodada 3 · armadura, chifres e pelos</h2>
+            <p class="char-lead">5 chapas. Placas de osso, chifres dos ombros, cerdas, crina e o tufo do peito. Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>
+            <p class="tex-nome"><strong>C26 · Osso intemperizado (armadura do peito)</strong> · placas de osso do esterno e do alto da barriga, parte óssea dos talões, chifres das asas · foto real: crânio bovino e osso de baleia curtidos pelo tempo</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C26.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C26.jpg" width="1024" height="1024" alt="Chapa C26: Osso intemperizado (armadura do peito)" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C26</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C26-39.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C26-39.jpg" width="1280" height="854" alt="Foto real inteira: Weathered Buffalo Skull Lupande Zambia Jul23 A7C 06119" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · This Photo was taken by Timothy A. Gonsalves. Feel free t… · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Weathered_Buffalo_Skull_Lupande_Zambia_Jul23_A7C_06119.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C26-39.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C26-39.jpg" width="1280" height="691" alt="Recorte da foto real: porous weathered bone with fissures, growth striations, flaking layers and chipped borders" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 3034×1639 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C26-9.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C26-9.jpg" width="1280" height="857" alt="Foto real inteira: Dromedary Camel (Camelus dromedarius) (4355606704)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Dallas Krentzel · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Dromedary_Camel_(Camelus_dromedarius)_(4355606704).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C26-9.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C26-9.jpg" width="1280" height="764" alt="Recorte da foto real: porous weathered bone with fissures, growth striations, flaking layers and chipped borders" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1421×848 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C27 · Chifres dos ombros gastos, com pontas quebradas</strong> · tufos de chifres sobre os ombros, chifres dos punhos das asas · foto real: carneiro-selvagem, macho velho</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C27.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C27.jpg" width="1024" height="618" alt="Chapa C27: Chifres dos ombros gastos, com pontas quebradas" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C27</strong> · Nano Banana Pro · 1326×800 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C27-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C27-3.jpg" width="1280" height="854" alt="Foto real inteira: Bighorn Sheep Ram (49728462866)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · USFWS Mountain Prairie · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Bighorn_Sheep_Ram_(49728462866).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C27-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C27-3.jpg" width="1280" height="1059" alt="Recorte da foto real: old massive horns with deep annular grooves, splits and broomed broken tips" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1482×1226 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C27-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C27-7.jpg" width="1280" height="854" alt="Foto real inteira: Bighorn Sheep Ram (49727912608)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · USFWS Mountain-Prairie · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Bighorn_Sheep_Ram_(49727912608).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C27-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C27-7.jpg" width="1280" height="772" alt="Recorte da foto real: old massive horns with deep annular grooves, splits and broomed broken tips" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2012×1214 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C28 · Cerdas duras e emaranhadas</strong> · tufos entre os espinhos dorsais, cotovelos e joelhos, raízes das caudas · foto real: javali</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C28.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C28.jpg" width="1024" height="1024" alt="Chapa C28: Cerdas duras e emaranhadas" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C28</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C28-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C28-7.jpg" width="1280" height="777" alt="Foto real inteira: Facocero común (Phacochoerus africanus), parque nacional de Zambeze, Zimbabue, 2018-07-28, DD 01" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Diego Delso · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Facocero_com%C3%BAn_(Phacochoerus_africanus),_parque_nacional_de_Zambeze,_Zimbabue,_2018-07-28,_DD_01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C28-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C28-7.jpg" width="660" height="675" alt="Recorte da foto real: coarse stiff matted bristles" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 660×675 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C28-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C28-4.jpg" width="1280" height="768" alt="Foto real inteira: Wild Boar Habbitat 2" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Richard Bartz, Munich Makro Freak · CC BY-SA 2.5 · <a href="https://commons.wikimedia.org/wiki/File:Wild_Boar_Habbitat_2.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C28-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C28-4.jpg" width="1201" height="954" alt="Recorte da foto real: coarse stiff matted bristles" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1201×954 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C29 · Crina longa e gasta</strong> · crina ao longo da coluna, atrás dos ombros · foto real: iaque e bisão</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C29.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C29.jpg" width="1024" height="1024" alt="Chapa C29: Crina longa e gasta" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C29</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C29-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C29-3.jpg" width="1280" height="854" alt="Foto real inteira: Yak, (Bos grunniens), D35 7598 01" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · ADARSHluck · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Yak,_(Bos_grunniens),_D35_7598_01.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C29-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C29-3.jpg" width="656" height="884" alt="Recorte da foto real: long weathered mane-like hair strands" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 656×884 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C29-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C29-1.jpg" width="1280" height="854" alt="Foto real inteira: Yaks on Manali, Himachal Pradesh" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Shameer Thajudeen · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Yaks_on_Manali,_Himachal_Pradesh.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C29-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C29-1.jpg" width="999" height="781" alt="Recorte da foto real: long weathered mane-like hair strands" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 999×781 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C30 · Tufo fibroso tipo barba no peito</strong> · tufo sob a junção do peito com a garganta · foto real: peru-selvagem, a barba do peito</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C30.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C30.jpg" width="300" height="1024" alt="Chapa C30: Tufo fibroso tipo barba no peito" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C30</strong> · Nano Banana Pro · 560×1910 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C30-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C30-1.jpg" width="1280" height="1280" alt="Foto real inteira: Male wild turkey (Meleagris gallopavo) strutting" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Frank Schulenburg · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Male_wild_turkey_(Meleagris_gallopavo)_strutting.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C30-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C30-1.jpg" width="238" height="722" alt="Recorte da foto real: fibrous beard-like tuft of bristle filaments hanging from the chest" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 238×722 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C30-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C30-7.jpg" width="1280" height="854" alt="Foto real inteira: 20260428 tom wild turkey matthaei botanical gardens PD08952" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Paul Danese · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C30-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C30-7.jpg" width="192" height="655" alt="Recorte da foto real: fibrous beard-like tuft of bristle filaments hanging from the chest" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 192×655 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <h2 class="char-group" id="dragao-r4">Rodada 4 · pernas e garras</h2>
+            <p class="char-lead">2 chapas. Pés traseiros e talões das mãos. Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>
+            <p class="tex-nome"><strong>C31 · Garras do pé curvas e sulcadas</strong> · pés traseiros de quatro dedos · foto real: casuar e dragão-de-komodo</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C31.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C31.jpg" width="1024" height="768" alt="Chapa C31: Garras do pé curvas e sulcadas" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C31</strong> · Nano Banana Pro · 1195×896 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C31-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C31-5.jpg" width="1280" height="960" alt="Foto real inteira: Varan komodský (Varanus komodoensis) - ZOO Plzeň 03" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Vachovec1 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Varan_komodsk%C3%BD_(Varanus_komodoensis)_-_ZOO_Plze%C5%88_03.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C31-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C31-5.jpg" width="1280" height="1065" alt="Recorte da foto real: heavy curved claws with grooved surfaces and worn tips on scaly toes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 3226×2684 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C31-19.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C31-19.jpg" width="1280" height="849" alt="Foto real inteira: KomodoDragon Beauty&amp;The Beast" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Danadi Sutjianto · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:KomodoDragon_Beauty%26The_Beast.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C31-19.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C31-19.jpg" width="1280" height="756" alt="Recorte da foto real: heavy curved claws with grooved surfaces and worn tips on scaly toes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1766×1043 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C32 · Talões gigantes das mãos</strong> · mãos dianteiras, dedos ossudos · foto real: tamanduá-bandeira</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C32.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C32.jpg" width="1024" height="1023" alt="Chapa C32: Talões gigantes das mãos" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C32</strong> · Nano Banana Pro · 1025×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C32-17.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C32-17.jpg" width="1280" height="854" alt="Foto real inteira: Giant armadillo (Priodontes maximus), Natural History Museum, London, Mammals Gallery" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · John Cummings · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Giant_armadillo_(Priodontes_maximus),_Natural_History_Museum,_London,_Mammals_Gallery.JPG" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C32-17.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C32-17.jpg" width="922" height="921" alt="Recorte da foto real: gigantic keratin talons with deep longitudinal grooves, lateral chips, cracks and flattened worn tips" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 922×921 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C32-9.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C32-9.jpg" width="1280" height="1082" alt="Foto real inteira: Anteater claws (7963947066)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Lukas Large from Stourbridge, United Kingdom · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Anteater_claws_(7963947066).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C32-9.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C32-9.jpg" width="1280" height="909" alt="Recorte da foto real: gigantic keratin talons with deep longitudinal grooves, lateral chips, cracks and flattened worn tips" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1314×933 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <h2 class="char-group" id="dragao-r5">Rodada 5 · asas</h2>
+            <p class="char-lead">3 chapas. Membrana, cicatrizes e o esporão do punho. Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>
+            <p class="tex-nome"><strong>C33 · Membrana da asa com rede de veias</strong> · as duas asas, aletas das pernas traseiras · foto real: raposa-voadora</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C33.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C33.jpg" width="1024" height="1024" alt="Chapa C33: Membrana da asa com rede de veias" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C33</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C33-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C33-8.jpg" width="1280" height="854" alt="Foto real inteira: Examining a bat wing (53380232789)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · BLM Oregon &amp; Washington · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Examining_a_bat_wing_(53380232789).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C33-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C33-8.jpg" width="1280" height="862" alt="Recorte da foto real: thin stretched leathery wing membrane with raised branching veins and tension wrinkles" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2092×1408 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C33-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C33-1.jpg" width="854" height="1280" alt="Foto real inteira: 047 Indian flying fox in Keoladeo National Park Photo by Giles Laurent" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Giles Laurent · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C33-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C33-1.jpg" width="900" height="1280" alt="Recorte da foto real: thin stretched leathery wing membrane with raised branching veins and tension wrinkles" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1782×2535 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C34 · Cicatrizes, rasgos e furos na membrana</strong> · as duas asas · foto real: morcego com asa danificada</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C34.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C34.jpg" width="1024" height="1024" alt="Chapa C34: Cicatrizes, rasgos e furos na membrana" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C34</strong> · Nano Banana Pro · 1024×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C34-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C34-2.jpg" width="1280" height="854" alt="Foto real inteira: Wing damage (6022370711)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · U.S. Fish and Wildlife Service Southeast Region · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Wing_damage_(6022370711).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C34-2.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C34-2.jpg" width="538" height="435" alt="Recorte da foto real: wing membrane with old scars, healed rips and ragged holes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 538×435 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C34-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C34-3.jpg" width="1280" height="854" alt="Foto real inteira: Meredith Hoggatt checks a bat for wing damage (41891746731)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · USFWS/Southeast · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Meredith_Hoggatt_checks_a_bat_for_wing_damage_(41891746731).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C34-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C34-3.jpg" width="499" height="256" alt="Recorte da foto real: wing membrane with old scars, healed rips and ragged holes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 499×256 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C35 · Esporão ósseo do punho da asa</strong> · punhos das asas, pontas dos dedos das asas · foto real: ganso-de-esporão e quero-quero</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C35.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C35.jpg" width="1024" height="559" alt="Chapa C35: Esporão ósseo do punho da asa" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C35</strong> · Nano Banana Pro · 1408×768 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C35-11.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C35-11.jpg" width="1280" height="854" alt="Foto real inteira: 088 Southern screamer in flight in Encontro das Águas State Park Photo by Giles Laurent" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Giles Laurent · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:088_Southern_screamer_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C35-11.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C35-11.jpg" width="231" height="256" alt="Recorte da foto real: sharp grooved bony spur on the wing wrist" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 231×256 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C35-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C35-1.jpg" width="1280" height="1280" alt="Foto real inteira: Spur-winged lapwing (Vanellus spinosus) in flight" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Charles J. Sharp · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_(Vanellus_spinosus)_in_flight.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C35-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C35-1.jpg" width="475" height="500" alt="Recorte da foto real: sharp grooved bony spur on the wing wrist" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 475×500 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <h2 class="char-group" id="dragao-r6">Rodada 6 · sete caudas</h2>
+            <p class="char-lead">Cada cauda veste a textura do pescoço correspondente: nenhuma chapa nova.</p>
+            <p class="tex-nome"><strong>Cauda 1</strong> · C01 + C25</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C01.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C01.jpg" width="1024" height="1024" alt="Chapa C01: Escamas-osteodermo em paralelepípedo" loading="lazy" decoding="async"></a>
+                <figcaption>C01 · Escamas-osteodermo em paralelepípedo</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C25.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C25.jpg" width="1024" height="559" alt="Chapa C25: Crista dorsal de espinhos rachados e quebrados" loading="lazy" decoding="async"></a>
+                <figcaption>C25 · Crista dorsal de espinhos rachados e quebrados</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Cauda 2</strong> · C07 + C25</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C07.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C07.jpg" width="1024" height="1024" alt="Chapa C07: Escamas carenadas sobrepostas em diagonal" loading="lazy" decoding="async"></a>
+                <figcaption>C07 · Escamas carenadas sobrepostas em diagonal</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C25.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C25.jpg" width="1024" height="559" alt="Chapa C25: Crista dorsal de espinhos rachados e quebrados" loading="lazy" decoding="async"></a>
+                <figcaption>C25 · Crista dorsal de espinhos rachados e quebrados</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Cauda 3</strong> · C09 + C10</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C09.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C09.jpg" width="1024" height="1024" alt="Chapa C09: Basalto e granito fraturados" loading="lazy" decoding="async"></a>
+                <figcaption>C09 · Basalto e granito fraturados</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C10.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C10.jpg" width="1024" height="682" alt="Chapa C10: Gotejos de lava petrificada" loading="lazy" decoding="async"></a>
+                <figcaption>C10 · Gotejos de lava petrificada</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Cauda 4</strong> · C11 + C25</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C11.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C11.jpg" width="1024" height="1024" alt="Chapa C11: Placas de aço forjado martelado" loading="lazy" decoding="async"></a>
+                <figcaption>C11 · Placas de aço forjado martelado</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C25.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C25.jpg" width="1024" height="559" alt="Chapa C25: Crista dorsal de espinhos rachados e quebrados" loading="lazy" decoding="async"></a>
+                <figcaption>C25 · Crista dorsal de espinhos rachados e quebrados</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Cauda 5</strong> · C13 + C02</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C13.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C13.jpg" width="1024" height="1024" alt="Chapa C13: Couro enrugado, gasto, com veias finas" loading="lazy" decoding="async"></a>
+                <figcaption>C13 · Couro enrugado, gasto, com veias finas</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C02.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C02.jpg" width="1024" height="559" alt="Chapa C02: Chifres de coroa com anéis de crescimento" loading="lazy" decoding="async"></a>
+                <figcaption>C02 · Chifres de coroa com anéis de crescimento</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Cauda 6</strong> · C15 + C14 + C18 + C19</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C15.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C15.jpg" width="1024" height="1024" alt="Chapa C15: Pele com poros redondos e crateras" loading="lazy" decoding="async"></a>
+                <figcaption>C15 · Pele com poros redondos e crateras</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C14.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C14.jpg" width="1024" height="681" alt="Chapa C14: Espinhos-agulha em crista" loading="lazy" decoding="async"></a>
+                <figcaption>C14 · Espinhos-agulha em crista</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C18.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C18.jpg" width="1024" height="378" alt="Chapa C18: Espinhos radiais de bochecha e crânio" loading="lazy" decoding="async"></a>
+                <figcaption>C18 · Espinhos radiais de bochecha e crânio</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C19.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C19.jpg" width="1024" height="768" alt="Chapa C19: Barba de barbilhões carnosos e fios fibrosos" loading="lazy" decoding="async"></a>
+                <figcaption>C19 · Barba de barbilhões carnosos e fios fibrosos</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Cauda 7</strong> · C22 + C20 + C05</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C22.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C22.jpg" width="1024" height="1024" alt="Chapa C22: Pele perlada verrugosa" loading="lazy" decoding="async"></a>
+                <figcaption>C22 · Pele perlada verrugosa</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C20.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C20.jpg" width="818" height="1024" alt="Chapa C20: Crista em leque de espinhos" loading="lazy" decoding="async"></a>
+                <figcaption>C20 · Crista em leque de espinhos</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C05.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C05.jpg" width="1024" height="1024" alt="Chapa C05: Veias saltadas e ramificadas" loading="lazy" decoding="async"></a>
+                <figcaption>C05 · Veias saltadas e ramificadas</figcaption>
+              </figure>
+            </div>
+            <p class="tex-nome"><strong>Raízes das caudas</strong> · C28</p>
+            <div class="tex-map">
+              <figure>
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C28.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C28.jpg" width="1024" height="1024" alt="Chapa C28: Cerdas duras e emaranhadas" loading="lazy" decoding="async"></a>
+                <figcaption>C28 · Cerdas duras e emaranhadas</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group" id="dragao-r7">Rodada 7 · sete ferrões</h2>
+            <p class="char-lead">5 chapas. As pontas das sete caudas. Em cada linha: a chapa, a foto real inteira e o recorte de onde ela saiu.</p>
+            <p class="tex-nome"><strong>C36 · Ferrão serrilhado de arraia</strong> · ferrão-lança da cauda 2, ferrão bifurcado da cauda 6 · foto real: arraia, ferrão da cauda</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C36.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C36.jpg" width="1024" height="559" alt="Chapa C36: Ferrão serrilhado de arraia" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C36</strong> · Nano Banana Pro · 1408×768 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C36-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C36-1.jpg" width="1280" height="854" alt="Foto real inteira: アカエイの尾の棘" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Ffish.asia · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%82%AB%E3%82%A8%E3%82%A4%E3%81%AE%E5%B0%BE%E3%81%AE%E6%A3%98.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C36-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C36-1.jpg" width="1280" height="476" alt="Recorte da foto real: serrated venomous spine with back-swept barbs" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1651×614 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C36-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C36-5.jpg" width="1280" height="854" alt="Foto real inteira: Barb, worked (AM 1933.379-4)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · autor no Commons · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Barb,_worked_(AM_1933.379-4).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C36-5.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C36-5.jpg" width="1280" height="146" alt="Recorte da foto real: serrated venomous spine with back-swept barbs" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2688×308 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C37 · Esfera de pedra rachada</strong> · maça-bola de demolição da cauda 3 · foto real: Pedras de Moeraki</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C37.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C37.jpg" width="1024" height="559" alt="Chapa C37: Esfera de pedra rachada" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C37</strong> · Nano Banana Pro · 1408×768 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C37-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C37-7.jpg" width="1280" height="685" alt="Foto real inteira: Moeraki Boulders-Nueva Zelanda04" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Diego Delso · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Moeraki_Boulders-Nueva_Zelanda04.JPG" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C37-7.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C37-7.jpg" width="1280" height="1078" alt="Recorte da foto real: colossal spherical cracked stone with eroded craters" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1401×1180 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C37-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C37-8.jpg" width="1280" height="854" alt="Foto real inteira: 00 1669 Moeraki Boulders on Koekohe Bay (New Zealand, Otago Region)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · W. Bulach · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:00_1669_Moeraki_Boulders_on_Koekohe_Bay_(New_Zealand,_Otago_Region).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C37-8.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C37-8.jpg" width="1280" height="991" alt="Recorte da foto real: colossal spherical cracked stone with eroded craters" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2396×1856 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C38 · Lâmina de machado forjado</strong> · lâmina-guilhotina da cauda 4 · foto real: machado barbado viquingue</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C38.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C38.jpg" width="1024" height="1016" alt="Chapa C38: Lâmina de machado forjado" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C38</strong> · Nano Banana Pro · 1032×1024 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C38-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C38-3.jpg" width="1280" height="850" alt="Foto real inteira: Axe (6908981377)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · The Swedish History Museum, Stockholm from Sweden · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Axe_(6908981377).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C38-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C38-3.jpg" width="1280" height="903" alt="Recorte da foto real: forged steel axe blade with nicked cutting edge and impact grooves" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 2377×1678 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C38-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C38-1.jpg" width="1280" height="854" alt="Foto real inteira: Viking axhead (28997767928)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Thomas Quine · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Viking_axhead_(28997767928).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C38-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C38-1.jpg" width="1280" height="1270" alt="Recorte da foto real: forged steel axe blade with nicked cutting edge and impact grooves" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1740×1726 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C39 · Ferrão de escorpião (télson e acúleo)</strong> · ferrões-gancho da cauda 5, agulha central do ferrão da cauda 6, base do bulbo da cauda 7 · foto real: escorpião-imperador</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C39.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C39.jpg" width="1024" height="919" alt="Chapa C39: Ferrão de escorpião (télson e acúleo)" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C39</strong> · Nano Banana Pro · 1088×976 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C39-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C39-1.jpg" width="1280" height="960" alt="Foto real inteira: Pandinus imperator 2009 G1" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · George Chernilevsky · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Pandinus_imperator_2009_G1.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C39-1.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C39-1.jpg" width="691" height="389" alt="Recorte da foto real: scorpion telson vesicle with a hooked aculeus stinger" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 691×389 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C39-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C39-4.jpg" width="1280" height="960" alt="Foto real inteira: Unidentified Heterometrus species - Scorpion at Peravoor (2)" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Vinayaraj · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Unidentified_Heterometrus_species_-_Scorpion_at_Peravoor_(2).jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C39-4.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C39-4.jpg" width="1280" height="1148" alt="Recorte da foto real: scorpion telson vesicle with a hooked aculeus stinger" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1352×1213 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="tex-nome"><strong>C40 · Bulbo inflado coberto de espinhos</strong> · bulbo de veneno do ferrão da cauda 7 · foto real: baiacu-de-espinho inflado</p>
+            <div class="tex-item">
+              <figure class="tex-chapa">
+                <a href="PERSONAGENS/O%20MONSTRO/texturas/chapas/C40.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/chapa-C40.jpg" width="1024" height="723" alt="Chapa C40: Bulbo inflado coberto de espinhos" loading="lazy" decoding="async"></a>
+                <figcaption><strong>Chapa C40</strong> · Nano Banana Pro · 1223×864 px</figcaption>
+              </figure>
+              <div class="tex-fontes">
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C40-13.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C40-13.jpg" width="1280" height="786" alt="Foto real inteira: Sphoeroides nephelus (southern pufferfish) (Tampa Bay, Florida, USA) 3" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · James St. John · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Sphoeroides_nephelus_(southern_pufferfish)_(Tampa_Bay,_Florida,_USA)_3.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C40-13.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C40-13.jpg" width="1279" height="1277" alt="Recorte da foto real: swollen bulb covered in spikes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 1279×1277 px da foto original</figcaption>
+                </figure>
+                <figure class="tex-foto">
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/fontes-reais/C40-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/foto-C40-3.jpg" width="1280" height="854" alt="Foto real inteira: Pez erizo de espinas largas (Diodon holocanthus), islas Ad Dimaniyat, Omán, 2024-08-14, DD 62" loading="lazy" decoding="async"></a>
+                  <figcaption>Foto real inteira · Diego Delso · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Pez_erizo_de_espinas_largas_(Diodon_holocanthus),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-14,_DD_62.jpg" target="_blank" rel="noopener noreferrer">Commons</a></figcaption>
+                </figure>
+                <figure>
+                  <a href="PERSONAGENS/O%20MONSTRO/texturas/recortes/C40-3.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O%20MONSTRO/texturas/web/recorte-C40-3.jpg" width="960" height="678" alt="Recorte da foto real: swollen bulb covered in spikes" loading="lazy" decoding="async"></a>
+                  <figcaption>Recorte · 960×678 px da foto original</figcaption>
+                </figure>
+              </div>
+            </div>
+            <h2 class="char-group">Créditos e pesquisa</h2>
+            <details class="tex-creditos">
+              <summary>68 fotos reais · Wikimedia Commons · autor e licença</summary>
+              <ol>
+                <li>C01 · <a href="https://commons.wikimedia.org/wiki/File:Cocodrilo_del_Nilo_(Crocodylus_niloticus),_reserva_natural_Mas%C3%A1i_Mara,_Kenia,_2024-05-20,_DD_70.jpg" target="_blank" rel="noopener noreferrer">Cocodrilo del Nilo (Crocodylus niloticus), reserva natural Masái Mara…</a> · Diego Delso · CC BY-SA 4.0</li>
+                <li>C02 · <a href="https://commons.wikimedia.org/wiki/File:Zoo_des_Mar%C3%A9cottes_-_Bouquetin_(4).jpg" target="_blank" rel="noopener noreferrer">Zoo des Marécottes - Bouquetin (4)</a> · Christian David · CC BY-SA 4.0</li>
+                <li>C03 · <a href="https://commons.wikimedia.org/wiki/File:Hul_-_Crocodylus_porosus_-_2.jpg" target="_blank" rel="noopener noreferrer">Hul - Crocodylus porosus - 2</a> · Emőke Dénes · CC BY-SA 4.0</li>
+                <li>C03 · <a href="https://commons.wikimedia.org/wiki/File:Crocodile_teeth_(3934658995).jpg" target="_blank" rel="noopener noreferrer">Crocodile teeth (3934658995)</a> · Sander van der Wel from Netherlands · CC BY-SA 2.0</li>
+                <li>C04 · <a href="https://commons.wikimedia.org/wiki/File:Heterodon_platirhinos_2.jpg" target="_blank" rel="noopener noreferrer">Heterodon platirhinos 2</a> · Benny Mazur from Toledo, OH · CC BY 2.0</li>
+                <li>C04 · <a href="https://commons.wikimedia.org/wiki/File:Grass_Snake_(Natrix_natrix_helvetica)_playing_dead_(13991854787).jpg" target="_blank" rel="noopener noreferrer">Grass Snake (Natrix natrix helvetica) playing dead (13991854787)</a> · Bernard DUPONT from FRANCE · CC BY-SA 2.0</li>
+                <li>C05 · <a href="https://commons.wikimedia.org/wiki/File:Wrinkled_hand_-_DSC01563.jpg" target="_blank" rel="noopener noreferrer">Wrinkled hand - DSC01563</a> · Daderot · CC0</li>
+                <li>C06 · <a href="https://commons.wikimedia.org/wiki/File:Osnabr%C3%BCck_-_Zoo_-_Pogona_vitticeps_01.jpg" target="_blank" rel="noopener noreferrer">Osnabrück - Zoo - Pogona vitticeps 01</a> · Basotxerri · CC BY-SA 4.0</li>
+                <li>C07 · <a href="https://commons.wikimedia.org/wiki/File:Keeled_Scales_on_skin_of_Puff_Adder_IMG_0875.JPG" target="_blank" rel="noopener noreferrer">Keeled Scales on skin of Puff Adder IMG 0875</a> · JonRichfield · CC BY-SA 3.0</li>
+                <li>C07 · <a href="https://commons.wikimedia.org/wiki/File:Bitis_gabonica_-_Wilhelma_01.jpg" target="_blank" rel="noopener noreferrer">Bitis gabonica - Wilhelma 01</a> · H. Zell · CC BY-SA 3.0</li>
+                <li>C08 · <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Eye_-_Wilhelma_01.jpg" target="_blank" rel="noopener noreferrer">Crocodylus porosus - Eye - Wilhelma 01</a> · H. Zell · CC BY-SA 3.0</li>
+                <li>C08 · <a href="https://commons.wikimedia.org/wiki/File:Crocodile_Eye_(36253507600).jpg" target="_blank" rel="noopener noreferrer">Crocodile Eye (36253507600)</a> · Alessandro Traini · CC BY 2.0</li>
+                <li>C09 · <a href="https://commons.wikimedia.org/wiki/File:Gletsjerpad_naar_de_Morteratschgletsjer_12-09-2019._(d.j.b)_28.jpg" target="_blank" rel="noopener noreferrer">Gletsjerpad naar de Morteratschgletsjer 12-09-2019. (d.j.b) 28</a> · Dominicus Johannes Bergsma · CC BY-SA 4.0</li>
+                <li>C09 · <a href="https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_Basalt_Formation_(12299309106).jpg" target="_blank" rel="noopener noreferrer">Giant&#x27;s Causeway Basalt Formation (12299309106)</a> · Tony Webster from Portland, Oregon, United States · CC BY 2.0</li>
+                <li>C10 · <a href="https://commons.wikimedia.org/wiki/File:Lava_stalactites_in_Komakado_Kazaana_Cave.jpg" target="_blank" rel="noopener noreferrer">Lava stalactites in Komakado Kazaana Cave</a> · さかおり · CC BY-SA 4.0</li>
+                <li>C10 · <a href="https://commons.wikimedia.org/wiki/File:Lava_Stalactites_in_Maui.jpg" target="_blank" rel="noopener noreferrer">Lava Stalactites in Maui</a> · Ryan Lackey (octal on Flickr) · CC BY 2.0</li>
+                <li>C11 · <a href="https://commons.wikimedia.org/wiki/File:Helmet_for_a_Harquebusier_MET_DP320314.jpg" target="_blank" rel="noopener noreferrer">Helmet for a Harquebusier MET DP320314</a> · Royal Workshops at Greenwich · CC0</li>
+                <li>C11 · <a href="https://commons.wikimedia.org/wiki/File:Masashi_Kokuen_Kiritsuke_Petty_135mm_(2026)-104A7479.jpg" target="_blank" rel="noopener noreferrer">Masashi Kokuen Kiritsuke Petty 135mm (2026)-104A7479</a> · Frank Schulenburg · CC BY-SA 4.0</li>
+                <li>C12 · <a href="https://commons.wikimedia.org/wiki/File:Bald_Eagle_Head_sq.jpg" target="_blank" rel="noopener noreferrer">Bald Eagle Head sq</a> · Martin Falbisoner · CC BY-SA 3.0</li>
+                <li>C13 · <a href="https://commons.wikimedia.org/wiki/File:Elefante_africano_de_sabana_(Loxodonta_africana),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_07.jpg" target="_blank" rel="noopener noreferrer">Elefante africano de sabana (Loxodonta africana), parque nacional de …</a> · Diego Delso · CC BY-SA 4.0</li>
+                <li>C13 · <a href="https://commons.wikimedia.org/wiki/File:101_African_bush_elephant_face_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener noreferrer">101 African bush elephant face close-up in Etosha National Park Photo…</a> · Giles Laurent · CC BY-SA 4.0</li>
+                <li>C14 · <a href="https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine,_SajjanGarh_Biological_Park,_Udaipur,_20191208_1348_7590.jpg" target="_blank" rel="noopener noreferrer">Indian crested porcupine, SajjanGarh Biological Park, Udaipur, 201912…</a> · Jakub Hałun · CC BY-SA 4.0</li>
+                <li>C15 · <a href="https://commons.wikimedia.org/wiki/File:Cane_Toad_(Bufo_marinus_or_Rhinella_marina)_(20417741674).jpg" target="_blank" rel="noopener noreferrer">Cane Toad (Bufo marinus or Rhinella marina) (20417741674)</a> · Under the same moon... · CC BY 2.0</li>
+                <li>C16 · <a href="https://commons.wikimedia.org/wiki/File:Bengal_monitor_at_Anawilundawa_Bird_Sanctuary_-_(A_Mischievous_Grin).jpg" target="_blank" rel="noopener noreferrer">Bengal monitor at Anawilundawa Bird Sanctuary - (A Mischievous Grin)</a> · Senthi Aathavan Senthilverl · CC BY-SA 4.0</li>
+                <li>C17 · <a href="https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female_head.jpg" target="_blank" rel="noopener noreferrer">Gharial (Gavialis gangeticus) female head</a> · Charles J. Sharp · CC BY-SA 4.0</li>
+                <li>C18 · <a href="https://commons.wikimedia.org/wiki/File:Phrynosoma_hernandesi_(Calibas).jpg" target="_blank" rel="noopener noreferrer">Phrynosoma hernandesi (Calibas)</a> · Calibas · CC BY-SA 3.0</li>
+                <li>C18 · <a href="https://commons.wikimedia.org/wiki/File:Thorny_devil_pale.jpg" target="_blank" rel="noopener noreferrer">Thorny devil pale</a> · KeresH · CC BY-SA 4.0</li>
+                <li>C19 · <a href="https://commons.wikimedia.org/wiki/File:Tasselled_wobbegong_(Eucrossorhinus_dasypogon)_-_49929002423.jpg" target="_blank" rel="noopener noreferrer">Tasselled wobbegong (Eucrossorhinus dasypogon) - 49929002423</a> · Rickard Zerpe · CC BY 2.0</li>
+                <li>C20 · <a href="https://commons.wikimedia.org/wiki/File:Frill-necked_Lizard_(Chlamydosaurus_kingii)_(8692607976).jpg" target="_blank" rel="noopener noreferrer">Frill-necked Lizard (Chlamydosaurus kingii) (8692607976)</a> · Matt from Melbourne, Australia · CC BY 2.0</li>
+                <li>C20 · <a href="https://commons.wikimedia.org/wiki/File:Iguana_iguana_Portoviejo_04.jpg" target="_blank" rel="noopener noreferrer">Iguana iguana Portoviejo 04</a> · Cayambe · CC BY-SA 3.0</li>
+                <li>C21 · <a href="https://commons.wikimedia.org/wiki/File:Magnificent_Frigatebird_at_the_Galapagos.jpg" target="_blank" rel="noopener noreferrer">Magnificent Frigatebird at the Galapagos</a> · Julian Hammer · CC BY-SA 3.0</li>
+                <li>C22 · <a href="https://commons.wikimedia.org/wiki/File:RETICULATE_GILA_MONSTER_(Heloderma_suspectum_suspectum)_(5-17-11)_patagonia_lake,_scc,_az_-04_(5731530095).jpg" target="_blank" rel="noopener noreferrer">RETICULATE GILA MONSTER (Heloderma suspectum suspectum) (5-17-11) pat…</a> · ALAN SCHMIERER · CC0</li>
+                <li>C23 · <a href="https://commons.wikimedia.org/wiki/File:At_Chester_Zoo_2023_019_-_Komodo_Dragon_(cropped).jpg" target="_blank" rel="noopener noreferrer">At Chester Zoo 2023 019 - Komodo Dragon (cropped)</a> · Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0</li>
+                <li>C23 · <a href="https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis)_4.jpg" target="_blank" rel="noopener noreferrer">Komodo dragon (Varanus komodoensis) 4</a> · Charles J. Sharp · CC BY-SA 4.0</li>
+                <li>C24 · <a href="https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_2.jpg" target="_blank" rel="noopener noreferrer">Indian rhinoceros (Rhinoceros unicornis) 2</a> · Charles J. Sharp · CC BY-SA 4.0</li>
+                <li>C24 · <a href="https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_4.jpg" target="_blank" rel="noopener noreferrer">Indian rhinoceros (Rhinoceros unicornis) 4</a> · Charles J. Sharp · CC BY-SA 4.0</li>
+                <li>C25 · <a href="https://commons.wikimedia.org/wiki/File:Tail_of_Saltie_in_Yellow_Water_Billabong.jpg" target="_blank" rel="noopener noreferrer">Tail of Saltie in Yellow Water Billabong</a> · Pc-espe · CC BY-SA 3.0</li>
+                <li>C25 · <a href="https://commons.wikimedia.org/wiki/File:Last_sight_of_the_tail_of_a_Morelet%27s_Crocodile_(Crocodylus_moreletii)_big_male_going_to_the_water_-_Chiapas_2020.jpg" target="_blank" rel="noopener noreferrer">Last sight of the tail of a Morelet&#x27;s Crocodile (Crocodylus moreletii…</a> · Bernard DUPONT · CC BY-SA 2.0</li>
+                <li>C26 · <a href="https://commons.wikimedia.org/wiki/File:Weathered_Buffalo_Skull_Lupande_Zambia_Jul23_A7C_06119.jpg" target="_blank" rel="noopener noreferrer">Weathered Buffalo Skull Lupande Zambia Jul23 A7C 06119</a> · This Photo was taken by Timothy A. Gonsalves. Feel free t… · CC BY-SA 4.0</li>
+                <li>C26 · <a href="https://commons.wikimedia.org/wiki/File:Dromedary_Camel_(Camelus_dromedarius)_(4355606704).jpg" target="_blank" rel="noopener noreferrer">Dromedary Camel (Camelus dromedarius) (4355606704)</a> · Dallas Krentzel · CC BY 2.0</li>
+                <li>C27 · <a href="https://commons.wikimedia.org/wiki/File:Bighorn_Sheep_Ram_(49728462866).jpg" target="_blank" rel="noopener noreferrer">Bighorn Sheep Ram (49728462866)</a> · USFWS Mountain Prairie · Public domain</li>
+                <li>C27 · <a href="https://commons.wikimedia.org/wiki/File:Bighorn_Sheep_Ram_(49727912608).jpg" target="_blank" rel="noopener noreferrer">Bighorn Sheep Ram (49727912608)</a> · USFWS Mountain-Prairie · Public domain</li>
+                <li>C28 · <a href="https://commons.wikimedia.org/wiki/File:Facocero_com%C3%BAn_(Phacochoerus_africanus),_parque_nacional_de_Zambeze,_Zimbabue,_2018-07-28,_DD_01.jpg" target="_blank" rel="noopener noreferrer">Facocero común (Phacochoerus africanus), parque nacional de Zambeze, …</a> · Diego Delso · CC BY-SA 4.0</li>
+                <li>C28 · <a href="https://commons.wikimedia.org/wiki/File:Wild_Boar_Habbitat_2.jpg" target="_blank" rel="noopener noreferrer">Wild Boar Habbitat 2</a> · Richard Bartz, Munich Makro Freak · CC BY-SA 2.5</li>
+                <li>C29 · <a href="https://commons.wikimedia.org/wiki/File:Yak,_(Bos_grunniens),_D35_7598_01.jpg" target="_blank" rel="noopener noreferrer">Yak, (Bos grunniens), D35 7598 01</a> · ADARSHluck · CC BY-SA 4.0</li>
+                <li>C29 · <a href="https://commons.wikimedia.org/wiki/File:Yaks_on_Manali,_Himachal_Pradesh.jpg" target="_blank" rel="noopener noreferrer">Yaks on Manali, Himachal Pradesh</a> · Shameer Thajudeen · CC BY-SA 4.0</li>
+                <li>C30 · <a href="https://commons.wikimedia.org/wiki/File:Male_wild_turkey_(Meleagris_gallopavo)_strutting.jpg" target="_blank" rel="noopener noreferrer">Male wild turkey (Meleagris gallopavo) strutting</a> · Frank Schulenburg · CC BY-SA 4.0</li>
+                <li>C30 · <a href="https://commons.wikimedia.org/wiki/File:20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg" target="_blank" rel="noopener noreferrer">20260428 tom wild turkey matthaei botanical gardens PD08952</a> · Paul Danese · CC BY-SA 4.0</li>
+                <li>C31 · <a href="https://commons.wikimedia.org/wiki/File:Varan_komodsk%C3%BD_(Varanus_komodoensis)_-_ZOO_Plze%C5%88_03.jpg" target="_blank" rel="noopener noreferrer">Varan komodský (Varanus komodoensis) - ZOO Plzeň 03</a> · Vachovec1 · CC BY-SA 4.0</li>
+                <li>C31 · <a href="https://commons.wikimedia.org/wiki/File:KomodoDragon_Beauty%26The_Beast.jpg" target="_blank" rel="noopener noreferrer">KomodoDragon Beauty&amp;The Beast</a> · Danadi Sutjianto · CC BY-SA 4.0</li>
+                <li>C32 · <a href="https://commons.wikimedia.org/wiki/File:Giant_armadillo_(Priodontes_maximus),_Natural_History_Museum,_London,_Mammals_Gallery.JPG" target="_blank" rel="noopener noreferrer">Giant armadillo (Priodontes maximus), Natural History Museum, London,…</a> · John Cummings · CC BY-SA 3.0</li>
+                <li>C32 · <a href="https://commons.wikimedia.org/wiki/File:Anteater_claws_(7963947066).jpg" target="_blank" rel="noopener noreferrer">Anteater claws (7963947066)</a> · Lukas Large from Stourbridge, United Kingdom · CC BY-SA 2.0</li>
+                <li>C33 · <a href="https://commons.wikimedia.org/wiki/File:Examining_a_bat_wing_(53380232789).jpg" target="_blank" rel="noopener noreferrer">Examining a bat wing (53380232789)</a> · BLM Oregon &amp; Washington · Public domain</li>
+                <li>C33 · <a href="https://commons.wikimedia.org/wiki/File:047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener noreferrer">047 Indian flying fox in Keoladeo National Park Photo by Giles Laurent</a> · Giles Laurent · CC BY-SA 4.0</li>
+                <li>C34 · <a href="https://commons.wikimedia.org/wiki/File:Wing_damage_(6022370711).jpg" target="_blank" rel="noopener noreferrer">Wing damage (6022370711)</a> · U.S. Fish and Wildlife Service Southeast Region · Public domain</li>
+                <li>C34 · <a href="https://commons.wikimedia.org/wiki/File:Meredith_Hoggatt_checks_a_bat_for_wing_damage_(41891746731).jpg" target="_blank" rel="noopener noreferrer">Meredith Hoggatt checks a bat for wing damage (41891746731)</a> · USFWS/Southeast · Public domain</li>
+                <li>C35 · <a href="https://commons.wikimedia.org/wiki/File:088_Southern_screamer_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg" target="_blank" rel="noopener noreferrer">088 Southern screamer in flight in Encontro das Águas State Park Phot…</a> · Giles Laurent · CC BY-SA 4.0</li>
+                <li>C35 · <a href="https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_(Vanellus_spinosus)_in_flight.jpg" target="_blank" rel="noopener noreferrer">Spur-winged lapwing (Vanellus spinosus) in flight</a> · Charles J. Sharp · CC BY-SA 4.0</li>
+                <li>C36 · <a href="https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%82%AB%E3%82%A8%E3%82%A4%E3%81%AE%E5%B0%BE%E3%81%AE%E6%A3%98.jpg" target="_blank" rel="noopener noreferrer">アカエイの尾の棘</a> · Ffish.asia · CC BY 4.0</li>
+                <li>C36 · <a href="https://commons.wikimedia.org/wiki/File:Barb,_worked_(AM_1933.379-4).jpg" target="_blank" rel="noopener noreferrer">Barb, worked (AM 1933.379-4)</a> · autor no Commons · CC BY 4.0</li>
+                <li>C37 · <a href="https://commons.wikimedia.org/wiki/File:Moeraki_Boulders-Nueva_Zelanda04.JPG" target="_blank" rel="noopener noreferrer">Moeraki Boulders-Nueva Zelanda04</a> · Diego Delso · CC BY-SA 3.0</li>
+                <li>C37 · <a href="https://commons.wikimedia.org/wiki/File:00_1669_Moeraki_Boulders_on_Koekohe_Bay_(New_Zealand,_Otago_Region).jpg" target="_blank" rel="noopener noreferrer">00 1669 Moeraki Boulders on Koekohe Bay (New Zealand, Otago Region)</a> · W. Bulach · CC BY-SA 4.0</li>
+                <li>C38 · <a href="https://commons.wikimedia.org/wiki/File:Axe_(6908981377).jpg" target="_blank" rel="noopener noreferrer">Axe (6908981377)</a> · The Swedish History Museum, Stockholm from Sweden · CC BY 2.0</li>
+                <li>C38 · <a href="https://commons.wikimedia.org/wiki/File:Viking_axhead_(28997767928).jpg" target="_blank" rel="noopener noreferrer">Viking axhead (28997767928)</a> · Thomas Quine · CC BY 2.0</li>
+                <li>C39 · <a href="https://commons.wikimedia.org/wiki/File:Pandinus_imperator_2009_G1.jpg" target="_blank" rel="noopener noreferrer">Pandinus imperator 2009 G1</a> · George Chernilevsky · Public domain</li>
+                <li>C39 · <a href="https://commons.wikimedia.org/wiki/File:Unidentified_Heterometrus_species_-_Scorpion_at_Peravoor_(2).jpg" target="_blank" rel="noopener noreferrer">Unidentified Heterometrus species - Scorpion at Peravoor (2)</a> · Vinayaraj · CC BY-SA 4.0</li>
+                <li>C40 · <a href="https://commons.wikimedia.org/wiki/File:Sphoeroides_nephelus_(southern_pufferfish)_(Tampa_Bay,_Florida,_USA)_3.jpg" target="_blank" rel="noopener noreferrer">Sphoeroides nephelus (southern pufferfish) (Tampa Bay, Florida, USA) 3</a> · James St. John · CC BY 2.0</li>
+                <li>C40 · <a href="https://commons.wikimedia.org/wiki/File:Pez_erizo_de_espinas_largas_(Diodon_holocanthus),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-14,_DD_62.jpg" target="_blank" rel="noopener noreferrer">Pez erizo de espinas largas (Diodon holocanthus), islas Ad Dimaniyat,…</a> · Diego Delso · CC BY-SA 4.0</li>
+              </ol>
+            </details>
+            <p class="deepen"><a href="pesquisa/monstro-texturas/deep-research-texturas.md" target="_blank" rel="noopener noreferrer">Aprofundar · pesquisa das texturas</a> · <a href="PERSONAGENS/O%20MONSTRO/texturas/manifesto-texturas.json" target="_blank" rel="noopener noreferrer">manifesto (fontes, licenças, pedidos)</a> · <a href="pesquisa/monstro-texturas/prompts-chapas.json" target="_blank" rel="noopener noreferrer">pedidos ao Nano Banana Pro</a> · <a href="pesquisa/monstro-texturas/elementos.json" target="_blank" rel="noopener noreferrer">elementos da diretiva</a></p>
+            <!-- dragao-texturas:fim -->
         </div>
       </dialog>
 
@@ -2257,7 +3410,7 @@
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
         <li>Coordenadas e KML: <a href="pesquisa/geo/LINKS-MAPS-EARTH.md" target="_blank" rel="noopener noreferrer">pesquisa/geo</a></li>
         <li>Escaletas: <a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">versão 1.0 e original</a> · versão 1.0 no <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs</a> (qualquer pessoa com o link edita) e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · texto original em <code>01 ESCALETA/</code> · cartaz: <code>03 IMG/</code> · PDF: <code>04 EXPORT/</code></li>
-        <li>Personagens: <code>PERSONAGENS/</code> (Magaiver, Malena, a capivara e o dragão)</li>
+        <li>Personagens: <code>PERSONAGENS/</code> (Magaiver, Malena, a capivara e o dragão) · texturas do dragão em <code>PERSONAGENS/O MONSTRO/texturas/</code> (<a href="PERSONAGENS/O%20MONSTRO/texturas/manifesto-texturas.json" target="_blank" rel="noopener noreferrer">manifesto</a>) e pesquisa em <code>pesquisa/monstro-texturas/</code></li>
         <li>Material pesado do cliente (PDF G700, filmes Ali Produções): só no Drive _NOVELAS IA</li>
         <li>Link da equipe: <a href="https://thetbeck.github.io/jetour-novela-vertical/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></li>
       </ul>
