@@ -1,0 +1,795 @@
+{
+ "fonte_prompt": "MASTER DIRECTIVE FOR NANO BANANA PRO (Gemini Carbon) — STEP 1 a STEP 8",
+ "rodadas": {
+  "1": "STEP 1 · Busto: as nove cabeças e os nove pescoços (preservar 1:1)",
+  "2": "STEP 2 · Corpo alongado no estilo Caraxes",
+  "3": "STEP 3 · Armadura de osso, chifres dos ombros, pelos e barbas",
+  "4": "STEP 4 · Quatro pernas e garras",
+  "5": "STEP 5 · Braços-asa e asas três vezes maiores que o corpo",
+  "6": "STEP 6 · Nove caudas com a textura do pescoço correspondente",
+  "7": "STEP 7 · Nove ferrões nas pontas das caudas",
+  "8": "STEP 8 · Pose, câmera, luz e fundo"
+ },
+ "elementos": [
+  {
+   "id": "C01",
+   "rodada": 1,
+   "nome": "Escamas-osteodermo em paralelepípedo",
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 1 (rei central) e pescoço",
+    "costas do corpo",
+    "cauda 1"
+   ],
+   "sujeito": "crocodilo-do-nilo (Crocodylus niloticus), dorso",
+   "buscas": [
+    "Crocodylus niloticus",
+    "Nile crocodile back",
+    "crocodile osteoderms",
+    "Alligator mississippiensis back"
+   ],
+   "extrair": "cobblestone-like bony dorsal scutes (osteoderms) with keels, cracks and worn edges"
+  },
+  {
+   "id": "C02",
+   "rodada": 1,
+   "nome": "Chifres de coroa com anéis de crescimento",
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 1 (quatro chifres)",
+    "Cabeça 2 (dois chifres para trás)",
+    "Cabeças 5 e 6 (um chifre cada)",
+    "Cabeça 9 (chifre curvo)",
+    "ferrão da cauda 1 (coroa)"
+   ],
+   "sujeito": "íbex-dos-alpes (Capra ibex), chifres do macho",
+   "buscas": [
+    "Capra ibex male",
+    "Alpine ibex horns",
+    "Capra falconeri horns",
+    "Siberian ibex horns"
+   ],
+   "extrair": "massive curved horn with deep transverse growth ridges (annuli), longitudinal cracks and a blunted worn tip"
+  },
+  {
+   "id": "C03",
+   "rodada": 1,
+   "nome": "Presas sulcadas com pontas lascadas",
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 1 (presas longas)",
+    "Cabeça 2 (dentes serrilhados)",
+    "Cabeça 9 (presas irregulares)"
+   ],
+   "sujeito": "crocodilo (dentes) e hipopótamo (presa canina)",
+   "buscas": [
+    "crocodile teeth",
+    "Crocodylus porosus teeth",
+    "Hippopotamus amphibius teeth",
+    "hippopotamus canine tooth"
+   ],
+   "extrair": "long conical fangs with longitudinal grooves, worn enamel and chipped tips"
+  },
+  {
+   "id": "C04",
+   "rodada": 1,
+   "nome": "Placas ventrais sulcadas (garganta e barriga)",
+   "tipo": "superficie",
+   "aplica": [
+    "garganta da Cabeça 1",
+    "placas horizontais da barriga"
+   ],
+   "sujeito": "serpente, escamas ventrais (píton, Python bivittatus)",
+   "buscas": [
+    "snake belly",
+    "snake ventral scales",
+    "Pantherophis guttatus belly",
+    "Natrix natrix belly",
+    "snake underside"
+   ],
+   "extrair": "narrow horizontal ventral plates (scutes) with grooves between them"
+  },
+  {
+   "id": "C05",
+   "rodada": 1,
+   "nome": "Veias saltadas e ramificadas",
+   "tipo": "superficie",
+   "aplica": [
+    "pescoço da Cabeça 1",
+    "costelas e flancos",
+    "pernas",
+    "bolsa da garganta da Cabeça 9",
+    "bulbo do ferrão da cauda 9"
+   ],
+   "sujeito": "cavalo puro-sangue depois da corrida (Equus caballus)",
+   "buscas": [
+    "Arabian horse head veins",
+    "horse face veins",
+    "Dorsal venous network of hand",
+    "forearm veins",
+    "racehorse veins"
+   ],
+   "extrair": "raised branching superficial veins under thin skin"
+  },
+  {
+   "id": "C06",
+   "rodada": 1,
+   "nome": "Barba espinhosa de queixo e papada",
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 1 (queixo e papada)",
+    "Cabeça 2 (barba curta)",
+    "Cabeça 9 (papada)"
+   ],
+   "sujeito": "dragão-barbudo (Pogona vitticeps)",
+   "buscas": [
+    "Pogona vitticeps",
+    "bearded dragon beard",
+    "Pogona barbata",
+    "Pogona vitticeps head"
+   ],
+   "extrair": "spiky beard of conical spiny scales under the jaw and jowls"
+  },
+  {
+   "id": "C07",
+   "rodada": 1,
+   "nome": "Escamas carenadas sobrepostas em diagonal",
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 2 e pescoço",
+    "cauda 2",
+    "ferrão da cauda 2"
+   ],
+   "sujeito": "víbora-do-gabão (Bitis gabonica) e cascavel (Crotalus)",
+   "buscas": [
+    "Bitis gabonica",
+    "keeled scales",
+    "Crotalus horridus",
+    "Bitis arietans scales"
+   ],
+   "extrair": "overlapping keeled scales arranged in diagonal rows"
+  },
+  {
+   "id": "C08",
+   "rodada": 1,
+   "nome": "Olho reptiliano afundado com pálpebra escamosa",
+   "tipo": "peca",
+   "aplica": [
+    "olhos das nove cabeças (fenda na Cabeça 4; redondos nas Cabeças 7 e 8)"
+   ],
+   "sujeito": "crocodilo-do-nilo (olho) e varano",
+   "buscas": [
+    "crocodile eye",
+    "Crocodylus niloticus eye",
+    "Varanus komodoensis eye",
+    "alligator eye"
+   ],
+   "extrair": "sunken reptilian eye with vertical pupil, scaly eyelids and a heavy wrinkled brow ridge"
+  },
+  {
+   "id": "C09",
+   "rodada": 1,
+   "nome": "Basalto e granito fraturados",
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 3 e pescoço de lajes",
+    "cauda 3",
+    "ferrão-maça da cauda 3"
+   ],
+   "sujeito": "basalto colunar (Calçada dos Gigantes, Irlanda do Norte) e granito",
+   "buscas": [
+    "Giant's Causeway basalt",
+    "columnar basalt",
+    "basalt columns",
+    "granite weathering"
+   ],
+   "extrair": "fractured basalt and granite blocks with deep fissures and eroded edges"
+  },
+  {
+   "id": "C10",
+   "rodada": 1,
+   "nome": "Gotejos de lava petrificada",
+   "tipo": "peca",
+   "aplica": [
+    "barba de pedra da Cabeça 3",
+    "gotejos do ferrão-maça da cauda 3"
+   ],
+   "sujeito": "estalactites de lava em tubo de lava",
+   "buscas": [
+    "lava stalactite",
+    "lavacicles",
+    "lava tube stalactites",
+    "Raufarhólshellir",
+    "Kazumura Cave"
+   ],
+   "extrair": "petrified lava drips hanging like stalactites"
+  },
+  {
+   "id": "C11",
+   "rodada": 1,
+   "nome": "Placas de aço forjado martelado",
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 4 e pescoço de placas-lâmina",
+    "cauda 4",
+    "ferrão-lâmina da cauda 4"
+   ],
+   "sujeito": "armadura de placas medieval (acervo de museu) e aço forjado à mão",
+   "buscas": [
+    "hammered steel",
+    "Gothic plate armour",
+    "breastplate armour",
+    "forged steel",
+    "blacksmith forging"
+   ],
+   "extrair": "angular hammered forged-steel plates with hammer facets, battle scratches and dents"
+  },
+  {
+   "id": "C12",
+   "rodada": 1,
+   "nome": "Bico em gancho com gume gasto e sulcado",
+   "tipo": "peca",
+   "aplica": [
+    "bicos das Cabeças 5 e 6",
+    "ferrões-gancho das caudas 5 e 6"
+   ],
+   "sujeito": "águia-de-cabeça-branca (Haliaeetus leucocephalus) e harpia (Harpia harpyja)",
+   "buscas": [
+    "Haliaeetus leucocephalus head",
+    "bald eagle head",
+    "Harpia harpyja",
+    "Aquila chrysaetos head"
+   ],
+   "extrair": "hooked raptor beak keratin with worn grooved cutting edges"
+  },
+  {
+   "id": "C13",
+   "rodada": 1,
+   "nome": "Couro enrugado, gasto, com veias finas",
+   "tipo": "superficie",
+   "aplica": [
+    "pescoços das Cabeças 5 e 6",
+    "caudas 5 e 6",
+    "dobras das juntas"
+   ],
+   "sujeito": "elefante-africano (Loxodonta africana)",
+   "buscas": [
+    "Loxodonta africana",
+    "African elephant skin",
+    "elephant skin",
+    "elephant wrinkles"
+   ],
+   "extrair": "tight, worn, deeply wrinkled leathery hide with fine veins"
+  },
+  {
+   "id": "C14",
+   "rodada": 1,
+   "nome": "Espinhos-agulha em crista",
+   "tipo": "peca",
+   "aplica": [
+    "crista da Cabeça 7",
+    "fileiras de espinhos da cauda 7",
+    "leque do ferrão da cauda 7"
+   ],
+   "sujeito": "porco-espinho-de-crista (Hystrix cristata)",
+   "buscas": [
+    "Hystrix cristata",
+    "crested porcupine",
+    "porcupine quills",
+    "Hystrix africaeaustralis"
+   ],
+   "extrair": "long banded needle quills"
+  },
+  {
+   "id": "C15",
+   "rodada": 1,
+   "nome": "Pele com poros redondos e crateras",
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeças 7 e 8",
+    "caudas 7 e 8"
+   ],
+   "sujeito": "sapo-cururu (Rhinella marina), glândulas paratoides",
+   "buscas": [
+    "Rhinella marina",
+    "cane toad",
+    "Rhinella marina parotoid",
+    "Bufo bufo skin"
+   ],
+   "extrair": "worn skin riddled with round pores and craters (parotoid gland pores)"
+  },
+  {
+   "id": "C16",
+   "rodada": 1,
+   "nome": "Língua bífida",
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 7 (língua longa)",
+    "Cabeça 8 (língua pendente)",
+    "ferrão bifurcado da cauda 8"
+   ],
+   "sujeito": "varano-d'água (Varanus salvator)",
+   "buscas": [
+    "Varanus salvator tongue",
+    "monitor lizard tongue",
+    "Varanus tongue",
+    "forked tongue"
+   ],
+   "extrair": "long forked tongue, wet, with fine papillae"
+  },
+  {
+   "id": "C17",
+   "rodada": 1,
+   "nome": "Dentes-agulha",
+   "tipo": "peca",
+   "aplica": [
+    "Cabeças 7 e 8",
+    "dentes finos das Cabeças 5 e 6"
+   ],
+   "sujeito": "gavial (Gavialis gangeticus)",
+   "buscas": [
+    "Gavialis gangeticus",
+    "gharial teeth",
+    "gharial head",
+    "Tomistoma schlegelii"
+   ],
+   "extrair": "rows of needle-like interlocking teeth"
+  },
+  {
+   "id": "C18",
+   "rodada": 1,
+   "nome": "Espinhos radiais de bochecha e crânio",
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 8",
+    "espinhos laterais da cauda 8",
+    "sobrancelhas espinhosas da Cabeça 9"
+   ],
+   "sujeito": "lagarto-chifrudo (Phrynosoma cornutum)",
+   "buscas": [
+    "Phrynosoma cornutum",
+    "horned lizard",
+    "Phrynosoma solare",
+    "Moloch horridus"
+   ],
+   "extrair": "radiating cheek and skull spines"
+  },
+  {
+   "id": "C19",
+   "rodada": 1,
+   "nome": "Barba de barbilhões carnosos e fios fibrosos",
+   "tipo": "peca",
+   "aplica": [
+    "barba da Cabeça 8",
+    "fios dérmicos da cauda 8"
+   ],
+   "sujeito": "tubarão-tapete-franjado (Eucrossorhinus dasypogon)",
+   "buscas": [
+    "Eucrossorhinus dasypogon",
+    "tasselled wobbegong",
+    "Chelus fimbriata",
+    "catfish barbels"
+   ],
+   "extrair": "beard of long fleshy branching dermal lobes, barbels and fibrous tendrils"
+  },
+  {
+   "id": "C20",
+   "rodada": 1,
+   "nome": "Crista em leque de espinhos",
+   "tipo": "peca",
+   "aplica": [
+    "crista da Cabeça 9",
+    "espinhos de babado da cauda 9",
+    "leque do ferrão da cauda 9"
+   ],
+   "sujeito": "lagarto-de-gola (Chlamydosaurus kingii) e iguana-verde (Iguana iguana)",
+   "buscas": [
+    "Chlamydosaurus kingii",
+    "frilled lizard",
+    "Iguana iguana dorsal crest",
+    "Iguana iguana spines"
+   ],
+   "extrair": "tall fan-shaped frill and crest of spikes"
+  },
+  {
+   "id": "C21",
+   "rodada": 1,
+   "nome": "Saco gular inchado com veias",
+   "tipo": "peca",
+   "aplica": [
+    "bolsa da garganta da Cabeça 9",
+    "bulbo do ferrão da cauda 9"
+   ],
+   "sujeito": "tesourão (Fregata magnificens), bolsa gular do macho",
+   "buscas": [
+    "Fregata magnificens gular sac",
+    "frigatebird inflated pouch",
+    "Fregata minor gular sac",
+    "frigatebird courtship display"
+   ],
+   "extrair": "swollen veined throat sac skin"
+  },
+  {
+   "id": "C22",
+   "rodada": 1,
+   "nome": "Pele perlada verrugosa",
+   "tipo": "superficie",
+   "aplica": [
+    "pescoço em U da Cabeça 9",
+    "cauda 9",
+    "bulbo do ferrão da cauda 9"
+   ],
+   "sujeito": "monstro-de-gila (Heloderma suspectum)",
+   "buscas": [
+    "Heloderma suspectum",
+    "Gila monster",
+    "Heloderma horridum",
+    "Heloderma skin"
+   ],
+   "extrair": "worn beaded warty skin made of bead-like scales"
+  },
+  {
+   "id": "C23",
+   "rodada": 2,
+   "nome": "Escamas em seixo dos flancos",
+   "tipo": "superficie",
+   "aplica": [
+    "flancos do torso",
+    "transição das costas para os flancos",
+    "pernas"
+   ],
+   "sujeito": "dragão-de-komodo (Varanus komodoensis)",
+   "buscas": [
+    "Varanus komodoensis",
+    "Komodo dragon skin",
+    "Komodo dragon",
+    "Varanus komodoensis scales"
+   ],
+   "extrair": "small pebbled scales on the flanks"
+  },
+  {
+   "id": "C24",
+   "rodada": 2,
+   "nome": "Dobras de pele nas articulações",
+   "tipo": "superficie",
+   "aplica": [
+    "ombros",
+    "cotovelos e joelhos",
+    "punhos",
+    "base das caudas"
+   ],
+   "sujeito": "rinoceronte-indiano (Rhinoceros unicornis)",
+   "buscas": [
+    "Rhinoceros unicornis",
+    "Indian rhinoceros skin",
+    "rhinoceros skin",
+    "Rhinoceros unicornis skin folds"
+   ],
+   "extrair": "creased worn skin folds at the joints"
+  },
+  {
+   "id": "C25",
+   "rodada": 2,
+   "nome": "Crista dorsal de espinhos rachados e quebrados",
+   "tipo": "peca",
+   "aplica": [
+    "crista da coluna",
+    "fileiras de espinhos lascados das nove caudas"
+   ],
+   "sujeito": "crocodilo-de-água-salgada (Crocodylus porosus), escudos da cauda",
+   "buscas": [
+    "Crocodylus porosus tail",
+    "crocodile tail",
+    "alligator tail scutes",
+    "crocodile tail crest"
+   ],
+   "extrair": "dorsal crest of tall keeled scutes, cracked and unevenly broken"
+  },
+  {
+   "id": "C26",
+   "rodada": 3,
+   "nome": "Osso intemperizado (armadura do peito)",
+   "tipo": "superficie",
+   "aplica": [
+    "placas de osso do esterno e do alto da barriga",
+    "parte óssea dos talões",
+    "chifres das asas"
+   ],
+   "sujeito": "crânio bovino e osso de baleia curtidos pelo tempo",
+   "buscas": [
+    "weathered bone",
+    "bleached cattle skull",
+    "whale bone weathered",
+    "bone weathering"
+   ],
+   "extrair": "porous weathered bone with fissures, growth striations, flaking layers and chipped borders"
+  },
+  {
+   "id": "C27",
+   "rodada": 3,
+   "nome": "Chifres dos ombros gastos, com pontas quebradas",
+   "tipo": "peca",
+   "aplica": [
+    "tufos de chifres sobre os ombros",
+    "chifres dos punhos das asas"
+   ],
+   "sujeito": "carneiro-selvagem (Ovis canadensis), macho velho",
+   "buscas": [
+    "Ovis canadensis ram",
+    "bighorn sheep ram",
+    "bighorn ram horns",
+    "Ovis ammon horns"
+   ],
+   "extrair": "old massive horns with deep annular grooves, splits and broomed broken tips"
+  },
+  {
+   "id": "C28",
+   "rodada": 3,
+   "nome": "Cerdas duras e emaranhadas",
+   "tipo": "superficie",
+   "aplica": [
+    "tufos entre os espinhos dorsais",
+    "cotovelos e joelhos",
+    "raízes das caudas"
+   ],
+   "sujeito": "javali (Sus scrofa)",
+   "buscas": [
+    "Sus scrofa",
+    "wild boar fur",
+    "wild boar",
+    "Phacochoerus africanus"
+   ],
+   "extrair": "coarse stiff matted bristles"
+  },
+  {
+   "id": "C29",
+   "rodada": 3,
+   "nome": "Crina longa e gasta",
+   "tipo": "superficie",
+   "aplica": [
+    "crina ao longo da coluna",
+    "atrás dos ombros"
+   ],
+   "sujeito": "iaque (Bos grunniens) e bisão (Bison bison)",
+   "buscas": [
+    "Bos grunniens",
+    "yak",
+    "Bison bison mane",
+    "Highland cattle"
+   ],
+   "extrair": "long weathered mane-like hair strands"
+  },
+  {
+   "id": "C30",
+   "rodada": 3,
+   "nome": "Tufo fibroso tipo barba no peito",
+   "tipo": "peca",
+   "aplica": [
+    "tufo sob a junção do peito com a garganta"
+   ],
+   "sujeito": "peru-selvagem (Meleagris gallopavo), a barba do peito",
+   "buscas": [
+    "Meleagris gallopavo male",
+    "wild turkey beard",
+    "wild turkey",
+    "turkey beard"
+   ],
+   "extrair": "fibrous beard-like tuft of bristle filaments hanging from the chest"
+  },
+  {
+   "id": "C31",
+   "rodada": 4,
+   "nome": "Garras do pé curvas e sulcadas",
+   "tipo": "peca",
+   "aplica": [
+    "pés traseiros de quatro dedos"
+   ],
+   "sujeito": "casuar (Casuarius casuarius) e dragão-de-komodo",
+   "buscas": [
+    "Casuarius casuarius foot",
+    "cassowary foot",
+    "cassowary feet",
+    "Varanus komodoensis foot"
+   ],
+   "extrair": "heavy curved claws with grooved surfaces and worn tips on scaly toes"
+  },
+  {
+   "id": "C32",
+   "rodada": 4,
+   "nome": "Talões gigantes das mãos",
+   "tipo": "peca",
+   "aplica": [
+    "mãos dianteiras (talões cravados no chão)",
+    "dedos ossudos"
+   ],
+   "sujeito": "tamanduá-bandeira (Myrmecophaga tridactyla)",
+   "buscas": [
+    "Myrmecophaga tridactyla claws",
+    "giant anteater claws",
+    "Myrmecophaga tridactyla",
+    "Priodontes maximus"
+   ],
+   "extrair": "gigantic keratin talons with deep longitudinal grooves, lateral chips, cracks and flattened worn tips"
+  },
+  {
+   "id": "C33",
+   "rodada": 5,
+   "nome": "Membrana da asa com rede de veias",
+   "tipo": "superficie",
+   "aplica": [
+    "as duas asas",
+    "aletas das pernas traseiras"
+   ],
+   "sujeito": "raposa-voadora (Pteropus)",
+   "buscas": [
+    "Pteropus wing",
+    "flying fox wing",
+    "bat wing membrane",
+    "bat wing veins"
+   ],
+   "extrair": "thin stretched leathery wing membrane with raised branching veins and tension wrinkles"
+  },
+  {
+   "id": "C34",
+   "rodada": 5,
+   "nome": "Cicatrizes, rasgos e furos na membrana",
+   "tipo": "superficie",
+   "aplica": [
+    "as duas asas"
+   ],
+   "sujeito": "morcego com asa danificada (síndrome do nariz branco)",
+   "buscas": [
+    "white-nose syndrome wing damage",
+    "bat wing damage",
+    "bat wing holes",
+    "white-nose syndrome"
+   ],
+   "extrair": "wing membrane with old scars, healed rips and ragged holes"
+  },
+  {
+   "id": "C35",
+   "rodada": 5,
+   "nome": "Esporão ósseo do punho da asa",
+   "tipo": "peca",
+   "aplica": [
+    "punhos das asas",
+    "pontas dos dedos das asas"
+   ],
+   "sujeito": "ganso-de-esporão (Plectropterus gambensis) e quero-quero (Vanellus chilensis)",
+   "buscas": [
+    "Plectropterus gambensis",
+    "spur-winged goose",
+    "Vanellus chilensis spur",
+    "wing spur"
+   ],
+   "extrair": "sharp grooved bony spur on the wing wrist"
+  },
+  {
+   "id": "C36",
+   "rodada": 7,
+   "nome": "Ferrão serrilhado de arraia",
+   "tipo": "peca",
+   "aplica": [
+    "ferrão-lança da cauda 2",
+    "ferrão bifurcado da cauda 8"
+   ],
+   "sujeito": "arraia (família Dasyatidae), ferrão da cauda",
+   "buscas": [
+    "stingray spine",
+    "stingray barb",
+    "stingray sting",
+    "Dasyatis spine"
+   ],
+   "extrair": "serrated venomous spine with back-swept barbs"
+  },
+  {
+   "id": "C37",
+   "rodada": 7,
+   "nome": "Esfera de pedra rachada",
+   "tipo": "peca",
+   "aplica": [
+    "maça-bola de demolição da cauda 3"
+   ],
+   "sujeito": "Pedras de Moeraki (concreções, Nova Zelândia)",
+   "buscas": [
+    "Moeraki Boulders",
+    "Moeraki boulder",
+    "septarian concretion",
+    "volcanic bomb"
+   ],
+   "extrair": "colossal spherical cracked stone with eroded craters"
+  },
+  {
+   "id": "C38",
+   "rodada": 7,
+   "nome": "Lâmina de machado forjado",
+   "tipo": "peca",
+   "aplica": [
+    "lâmina-guilhotina da cauda 4"
+   ],
+   "sujeito": "machado barbado viquingue (acervo de museu)",
+   "buscas": [
+    "bearded axe",
+    "Viking axe head",
+    "medieval axe head",
+    "axe head museum"
+   ],
+   "extrair": "forged steel axe blade with nicked cutting edge and impact grooves"
+  },
+  {
+   "id": "C39",
+   "rodada": 7,
+   "nome": "Ferrão de escorpião (télson e acúleo)",
+   "tipo": "peca",
+   "aplica": [
+    "ferrões-gancho das caudas 5 e 6",
+    "agulha central do ferrão da cauda 7",
+    "base do bulbo da cauda 9"
+   ],
+   "sujeito": "escorpião-imperador (Pandinus imperator)",
+   "buscas": [
+    "Pandinus imperator",
+    "scorpion telson",
+    "scorpion stinger",
+    "Hadrurus arizonensis"
+   ],
+   "extrair": "scorpion telson vesicle with a hooked aculeus stinger"
+  },
+  {
+   "id": "C40",
+   "rodada": 7,
+   "nome": "Bulbo inflado coberto de espinhos",
+   "tipo": "peca",
+   "aplica": [
+    "bulbo de veneno do ferrão da cauda 9"
+   ],
+   "sujeito": "baiacu-de-espinho (Diodon holocanthus) inflado",
+   "buscas": [
+    "Diodon holocanthus",
+    "porcupinefish inflated",
+    "Diodon hystrix",
+    "inflated porcupinefish"
+   ],
+   "extrair": "swollen bulb covered in spikes"
+  }
+ ],
+ "caudas_sem_chapa_nova": {
+  "cauda 1": [
+   "C01",
+   "C25"
+  ],
+  "cauda 2": [
+   "C07",
+   "C25"
+  ],
+  "cauda 3": [
+   "C09",
+   "C10"
+  ],
+  "cauda 4": [
+   "C11",
+   "C25"
+  ],
+  "caudas 5 e 6": [
+   "C13",
+   "C02"
+  ],
+  "cauda 7": [
+   "C15",
+   "C14"
+  ],
+  "cauda 8": [
+   "C15",
+   "C18",
+   "C19"
+  ],
+  "cauda 9": [
+   "C22",
+   "C20",
+   "C05"
+  ],
+  "raízes das caudas": [
+   "C28"
+  ]
+ }
+}

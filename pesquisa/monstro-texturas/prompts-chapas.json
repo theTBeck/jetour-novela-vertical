@@ -1,0 +1,401 @@
+{
+ "modelo": "gemini-3-pro-image-preview",
+ "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+ "sistema": "You are a texture artist building a photographic texture bank for a CG creature (a nine-headed dragon). You receive real reference photographs. Recreate ONLY the requested material or anatomical part as a clean production plate, faithful to the real photographs: the same real colors, the same real scale and density of features, the same real wear (grooves, cracks, chips, scratches, pores, veins, moisture). Never stylize, never add fantasy features, never add text, labels, logos, watermarks or borders. Razor-sharp focus everywhere, high-frequency micro-detail, photographic realism. Square 1:1 image.",
+ "enquadramentos": {
+  "superficie": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.",
+  "superficie-pedra": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background.",
+  "superficie-aco": "SURFACE PLATE: the material fills the entire square frame edge to edge with no white margin and no visible plate edges at the border, seen straight on (orthographic), soft even diffuse light with no cast shadows, no vignetting, no depth-of-field blur, no background.",
+  "peca": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; where the part grows from the body, cut it cleanly at its base.",
+  "peca-base": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.",
+  "peca-solta": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.",
+  "peca-quadro": "SPECIMEN PLATE: the part alone as an isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.",
+  "estudo": "SPECIMEN PLATE: isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.",
+  "olho": "EYE STUDY PLATE: the eye and its surrounding scaly skin fill the entire square frame edge to edge, seen straight on, soft even light, sharp focus everywhere, no background."
+ },
+ "nota": "pedido enviado = enquadramento + texto + entradas, separados por linha em branco; arquivos na ordem enviada (recorte = recorte nativo reduzido a 2048 px; web = foto inteira de 1600 px)",
+ "chapas": {
+  "C01": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C01-2",
+    "web:C01-2"
+   ],
+   "texto": "Nile crocodile dorsal osteoderms (back scutes). Keep the cobblestone layout of bony scutes, the raised keel on each scute, the deep grooves between them, hairline cracks, worn and chipped scute edges, dried mud in the crevices and the real olive, grey and brown colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real surface; the last image is the whole animal, for context only."
+  },
+  "C02": {
+   "enquadramento": "peca",
+   "arquivos": [
+    "recorte:C02-8",
+    "web:C02-8"
+   ],
+   "texto": "One complete Alpine ibex horn. Keep the deep transverse growth ridges (annuli) and the grooves between them, fine longitudinal cracks and splits, scuffed matte keratin, the darker base, and the blunted worn tip, with the real colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real part; the last image is the whole animal, for context only."
+  },
+  "C03": {
+   "enquadramento": "peca",
+   "arquivos": [
+    "recorte:C03-5",
+    "recorte:C03-6",
+    "web:C03-5"
+   ],
+   "texto": "A short section of crocodile jaw: four long conical fangs rising from the wet gum line. Keep the fine longitudinal grooves and striations of the enamel, the worn yellowed and stained enamel, one chipped broken tip, small cracks near the tips, and the real tooth and gum colors.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real crocodile teeth (a skull and a living animal); the last image is the whole skull, for context only."
+  },
+  "C04": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C04-26",
+    "recorte:C04-29",
+    "web:C04-26"
+   ],
+   "texto": "Snake ventral scutes (belly plates). Keep the narrow horizontal plates stacked like ribs, the grooves between each plate, the glossy but worn keratin with fine scratches, the real checkered cream, grey and black colors and a light trace of moisture. Lay the plates as straight horizontal rows across the whole frame.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real snake bellies (a hognose snake and a grass snake playing dead); the last image is the whole hognose snake, for context only."
+  },
+  "C05": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C05-21",
+    "web:C05-21"
+   ],
+   "texto": "Raised branching superficial veins under thin, wrinkled, worn skin. Keep the bulging veins that fork and branch across the frame, the variation in vein thickness, the fine crisscross wrinkles, skin pores and creases around them, with soft low-angle light that reveals the relief without hard shadows, and the real colors.",
+   "entradas": "Image 1 is a native-resolution crop of the back of a real old hand; the last image is the whole hand, for context only."
+  },
+  "C06": {
+   "enquadramento": "peca",
+   "arquivos": [
+    "recorte:C06-3",
+    "web:C06-3"
+   ],
+   "texto": "Bearded dragon throat beard: rows of conical spiny scales under the jaw and along the jowls. Frame tightly so the spiny beard fills the frame; everything outside the beard is the plain mid-grey background. Keep the real spike length, spacing, the dry scaly skin between spikes and the real colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real head and beard; the last image is the whole animal, for context only."
+  },
+  "C07": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C07-8",
+    "recorte:C07-1",
+    "web:C07-1"
+   ],
+   "texto": "Overlapping keeled scales of a viper in diagonal rows. Keep the raised central keel on every scale, the overlap of each scale over the next, the diagonal row direction, the dusty matte surface, and the real pattern colors.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real viper skin (puff adder and Gaboon viper); the last image is the whole Gaboon viper, for context only."
+  },
+  "C08": {
+   "enquadramento": "olho",
+   "arquivos": [
+    "recorte:C08-8",
+    "recorte:C08-6"
+   ],
+   "texto": "A sunken reptilian crocodile eye with a vertical slit pupil, deep inside its socket, with thick scaly upper and lower eyelids and the heavy wrinkled brow ridge of knobbly scales above it. Keep the real golden-olive iris with its fine dark veining, the wet reflection on the eye, the wrinkles and scales around the socket and the real dark grey-brown colors.",
+   "entradas": "Image 1 is a native-resolution crop of a real saltwater crocodile eye; image 2 is a second real crocodile eye with its brow ridge."
+  },
+  "C09": {
+   "enquadramento": "superficie-pedra",
+   "arquivos": [
+    "recorte:C09-3",
+    "recorte:C09-4"
+   ],
+   "texto": "Fractured basalt and granite. Keep the blocky fracture faces, the deep fissures between blocks, the eroded rounded edges, mineral grains, bare stone, and the real dark grey, brown and speckled colors. Mix the angular granite fracture faces of image 1 with the cracked polygonal basalt blocks of image 2.",
+   "entradas": "Image 1 is a native-resolution crop of real fractured granite; image 2 is the real basalt of the Giant's Causeway."
+  },
+  "C10": {
+   "enquadramento": "peca-solta",
+   "arquivos": [
+    "recorte:C10-6",
+    "recorte:C10-7"
+   ],
+   "texto": "Petrified lava drips hanging like stalactites, shown as one hanging cluster broken off a piece of cave ceiling. Keep the drip shapes of different lengths, the glassy runny tips, the rough clinker surface, the oxidized reddish and dark grey colors.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real lava stalactites in two lava caves."
+  },
+  "C11": {
+   "enquadramento": "superficie-aco",
+   "arquivos": [
+    "recorte:C11-9",
+    "recorte:C11-2"
+   ],
+   "texto": "Overlapping forged-steel lames: long horizontal steel bands stacked down the whole frame like the neck guard of an armor helmet, each band overlapping the one below it with a slightly rolled lower edge. Every band is covered with irregular hammer facets and dents, fine battle scratches, pitting, dark forge scale in the hollows and worn bright steel on the high points, exactly like the real photographs. Plain worn steel only: no etched floral ornament, no gold, no regular rivet pattern.",
+   "entradas": "Image 1 is a native-resolution crop of real steel armor lames; image 2 is the real hammered forge-scale surface of a hand-forged blade."
+  },
+  "C12": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C12-2",
+    "web:C12-2"
+   ],
+   "texto": "A raptor beak alone (bald eagle), seen from the side, cut cleanly at the base of the beak and the cere. Keep the strong downward hook, the worn and slightly grooved cutting edges (tomia), the fine growth lines, scuffs and tiny chips of the keratin, the nostril in the cere, and the real yellow colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real beak; the last image is the whole eagle head, for context only."
+  },
+  "C13": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C13-3",
+    "recorte:C13-6",
+    "web:C13-3"
+   ],
+   "texto": "Elephant hide: tight, worn, deeply wrinkled leathery skin with a network of creases and fine veins. Keep the real crease depth and pattern, the cracked dry surface, the sparse bristles and the real grey-brown colors with dried mud.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real African elephant skin (face and trunk); the last image is the whole elephant head, for context only."
+  },
+  "C14": {
+   "enquadramento": "peca-solta",
+   "arquivos": [
+    "recorte:C14-4",
+    "web:C14-4"
+   ],
+   "texto": "A fan of long porcupine needle quills, shown as a loose spread bunch with their bases together. Keep the black and white banding, the sharp tips, the fine longitudinal striations and the slight curves of each quill, with the real colors. No animal.",
+   "entradas": "Image 1 is a native-resolution crop of the real quills; the last image is the whole porcupine, for context only."
+  },
+  "C15": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C15-5",
+    "web:C15-5"
+   ],
+   "texto": "Cane toad skin riddled with round pores and craters (parotoid gland pores and warts). Keep the real pore sizes and spacing, the open crater-like pores, the raised warts, the dry bumpy texture and the real olive, brown and cream colors.",
+   "entradas": "Image 1 is a native-resolution crop of real cane toad skin; the last image is the whole toad, for context only."
+  },
+  "C16": {
+   "enquadramento": "peca",
+   "arquivos": [
+    "recorte:C16-1",
+    "web:C16-1"
+   ],
+   "texto": "A long forked monitor-lizard tongue alone, fully extended, cut cleanly where it leaves the mouth. Keep the deep fork with two long tines, the wet glistening surface, the fine papillae and the real dark grey, purple and pink colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real tongue; the last image is the whole lizard, for context only."
+  },
+  "C17": {
+   "enquadramento": "peca-quadro",
+   "arquivos": [
+    "recorte:C17-1",
+    "web:C17-1"
+   ],
+   "texto": "A row of needle-like interlocking gharial teeth along the long narrow jaws, seen from the side, framed so the teeth fill the frame; everything outside the jaws is the plain mid-grey background. Keep the slender sharp teeth, their interlocking pattern, the worn enamel, the scaly jaw edge and the real colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real jaws; the last image is the whole head, for context only."
+  },
+  "C18": {
+   "enquadramento": "estudo",
+   "arquivos": [
+    "recorte:C18-1",
+    "recorte:C18-2"
+   ],
+   "texto": "Radiating horned-lizard spines: the crown of sharp conical skull and cheek horns fanning outward from the back and sides of the head, seen from above and behind, framed so the radiating spines fill the frame; everything outside is the plain mid-grey background. Keep the conical spine shape, the rough scaly bases, the worn tips, the small spiky scales between them (like the thorny devil spines in image 2) and the real sandy brown colors.",
+   "entradas": "Image 1 is a native-resolution crop of a real horned lizard head; image 2 is a real thorny devil with its spines."
+  },
+  "C19": {
+   "enquadramento": "peca-quadro",
+   "arquivos": [
+    "recorte:C19-2",
+    "web:C19-2"
+   ],
+   "texto": "A beard of fleshy branching dermal lobes and fibrous barbels from a tasselled wobbegong shark, framed so the fringe fills the frame and hangs downward like a beard; everything outside is the plain mid-grey background. Keep the branching tassels, the fleshy wet texture, the fine fibrous tips and the real mottled colors.",
+   "entradas": "Image 1 is a native-resolution crop of the real tassel fringe; the last image is the whole shark head, for context only."
+  },
+  "C20": {
+   "enquadramento": "peca-quadro",
+   "arquivos": [
+    "recorte:C20-2",
+    "recorte:C20-1"
+   ],
+   "texto": "A tall fan-shaped frill of spikes: the open neck frill of a frill-necked lizard (radiating spines inside a thin stretched membrane, with a spiky scalloped edge) and, as a second study beside it, a short stretch of tall iguana crest spikes. Keep the radiating spines, the thin stretched skin, the scale texture, the tall crest spikes and the real colors. Frill and crest only, no lizard body or head.",
+   "entradas": "Image 1 is a native-resolution crop of a real frill-necked lizard; image 2 is a real iguana crest."
+  },
+  "C21": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C21-3",
+    "web:C21-3"
+   ],
+   "texto": "A swollen inflated throat sac (frigatebird gular pouch) alone, cut cleanly where it joins the throat, no bird, no feathers, no beak. Keep the taut shiny skin, the fine network of veins, creases and tiny wrinkles across it, the slightly paler stretched areas and the real deep red color.",
+   "entradas": "Image 1 is a native-resolution crop of the real inflated sac; the last image is the whole bird, for context only."
+  },
+  "C22": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C22-2",
+    "web:C22-2"
+   ],
+   "texto": "Gila monster beaded warty skin. Keep the rounded bead-like scales in rows, their worn tops, the fine gaps between beads and the real black and pink-orange pattern.",
+   "entradas": "Image 1 is a native-resolution crop of real Gila monster skin; the last image is the whole lizard, for context only."
+  },
+  "C23": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C23-5",
+    "recorte:C23-8",
+    "web:C23-8"
+   ],
+   "texto": "Komodo dragon flank skin: small rounded pebble-like scales packed edge to edge in irregular rows, each scale slightly domed with a dull worn top, separated by fine dark creases. Keep the real scale size and density, the mottled dusty grey-brown, ochre and dark olive colors, dried dust and dirt caught in the creases and a few faint healed scratches.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real Komodo dragon flank skin; the last image is the whole animal, for context only."
+  },
+  "C24": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C24-8",
+    "recorte:C24-2",
+    "web:C24-8"
+   ],
+   "texto": "Indian rhinoceros joint skin: thick armor-like hide where two plates meet, with one deep curving fold crossing the frame and smaller creases branching from it. Both sides of the fold are covered with raised round tubercles like rivet heads; keep the cracked dry surface between them, the worn polished high points, dust and dried mud in the creases and the real grey-brown and pinkish-tan colors.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real Indian rhinoceros skin folds (neck and shoulder); the last image is the whole animal, for context only."
+  },
+  "C25": {
+   "enquadramento": "peca-quadro",
+   "arquivos": [
+    "recorte:C25-1",
+    "recorte:C25-3",
+    "web:C25-1"
+   ],
+   "texto": "A straight section of a dorsal crest seen from the side: one row of tall, triangular keeled scutes standing up from a strip of scaly tail skin, as on a crocodile tail. Keep the scutes at irregular heights, several of them cracked and unevenly broken off with jagged tops, chipped edges, the ridged keratin texture, and the real wet dark olive, black and grey colors with dried mud and algae stains. Crest and its strip of skin only: no water, no animal.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real crocodile tail crests (saltwater and Morelet's crocodile); the last image is the whole tail, for context only."
+  },
+  "C27": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C27-3",
+    "recorte:C27-7",
+    "web:C27-3"
+   ],
+   "texto": "One massive curled horn of an old bighorn ram, alone, cut cleanly at its base. Keep the heavy spiral curl, the deep annular growth ridges, longitudinal splits and cracks along the keratin, the broomed tip (worn, broken and frayed), scuffs and chips, dirt in the grooves, and the real tan, honey and dark brown colors. No head, no fur.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real bighorn ram horns; the last image is the whole ram, for context only."
+  },
+  "C29": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C29-3",
+    "recorte:C29-1",
+    "web:C29-3"
+   ],
+   "texto": "Long weathered mane hair: long coarse yak hair hanging straight down the whole frame in heavy locks, tangled and matted in places, with dry split ends, dust and bits of dry grass caught in it. Near-black and dark brown hair (image 1) with grizzled grey-cream, sun-faded tips and the strand structure of image 2.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real yak coats (a black yak and a pale yak); the last image is the whole black yak, for context only."
+  },
+  "C30": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C30-1",
+    "recorte:C30-7",
+    "web:C30-1"
+   ],
+   "texto": "The beard of a male wild turkey, alone: a tuft of long, coarse, hair-like black bristle filaments hanging straight down from a small tuft base, cut cleanly at that base. Keep the stiff filaments of uneven length, the frayed and split tips, the slight bronze sheen on black, and the real colors. Beard only: no bird, no feathers.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real wild turkey beards; the last image is the whole turkey, for context only."
+  },
+  "C31": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C31-5",
+    "recorte:C31-19",
+    "web:C31-5"
+   ],
+   "texto": "A heavy reptile foot with its long toes, seen from above at a slight angle: thick overlapping toe scales, wrinkled scaly skin, and heavy curved claws, each claw dark grey-black keratin with fine longitudinal grooves, chips and worn blunted tips. Keep the real proportions of toes and claws, dust caught between the scales, and the real grey-brown and black colors. Cut the foot cleanly at the ankle.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real Komodo dragon feet with their claws; the last image is the whole photo of image 1, for context only."
+  },
+  "C33": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C33-8",
+    "recorte:C33-1",
+    "web:C33-1"
+   ],
+   "texto": "Bat wing membrane (flying fox): thin stretched leathery skin filling the frame, with a raised branching network of veins (thick vessels splitting into fine capillaries), fine parallel tension wrinkles, tiny pores and sparse hair follicles. Use the real natural colors of a living flying fox membrane: dark brown to translucent amber where light passes through, NOT the purple laboratory light of image 1.",
+   "entradas": "Image 1 is a native-resolution crop of a real bat wing membrane lit from behind (to read the veins); image 2 is a crop of a real flying fox wing; the last image is the whole flying fox, for context only."
+  },
+  "C38": {
+   "enquadramento": "peca-solta",
+   "arquivos": [
+    "recorte:C38-3",
+    "recorte:C38-1",
+    "web:C38-3"
+   ],
+   "texto": "A forged iron bearded axe head alone, no handle, seen from the side: a wide curved cutting edge with nicks and chips, hammer facets and impact grooves on the cheek, deep pitting and corrosion, dark forge scale, rust spots, and worn bright metal along the edge. Keep the real shape of image 1, the corroded pitted surface of image 2, and the real dark grey, black and rust-brown colors. No labels.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real museum axe heads (Swedish and Viking iron axes); the last image is the whole object, for context only."
+  },
+  "C26": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C26-39",
+    "recorte:C26-9",
+    "web:C26-39"
+   ],
+   "texto": "Weathered, sun-bleached bone that has lain outdoors for years, filling the frame: dry chalky off-white, pale grey and beige bone with a network of deep longitudinal fissures and cracks, outer layers flaking and peeling off in thin sheets, exposed porous spongy bone where the surface broke away, fine growth striations, pitting and hairline crazing, chipped broken borders, dark dirt and grey-green lichen stains caught in the cracks. Keep the real colors and the real density of cracks of image 1.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real weathered bone (an African buffalo skull and horn lying on the savanna, and a sun-bleached camel skull); the last image is the whole buffalo skull, for context only."
+  },
+  "C28": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C28-7",
+    "recorte:C28-4",
+    "web:C28-7"
+   ],
+   "texto": "Coarse, stiff bristles covering the frame, as on a warthog and a wild boar: thick wiry bristles much coarser than fur, growing in long irregular tufts and partings, matted together in places, some bent or split at the tips, with dried mud and dust caught between them and grey skin showing through where they are sparse. Keep the real bristle thickness and length and the real grizzled black, dark brown and grey colors.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real bristles (a common warthog's mane and flank, and a wild boar's head and shoulders); the last image is the whole warthog, for context only."
+  },
+  "C32": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C32-17",
+    "recorte:C32-9",
+    "web:C32-17"
+   ],
+   "texto": "One front foot of a digging animal with gigantic talons, as on the giant armadillo and the giant anteater: three massive curved keratin claws, the middle one much longer and sickle-shaped, with deep longitudinal grooves, lateral chips and cracks, flattened worn tips from digging, packed dirt at the base, and the wrinkled scaly skin of the toes. Keep the real proportions and the real dark brown, tan and horn colors. Cut the foot cleanly at the wrist.",
+   "entradas": "Image 1 is a native-resolution crop of the front claws of a real giant armadillo (museum specimen); image 2 is a crop of real giant anteater claws; the last image is the whole armadillo, for context only."
+  },
+  "C34": {
+   "enquadramento": "superficie",
+   "arquivos": [
+    "recorte:C34-2",
+    "recorte:C34-3",
+    "web:C34-2"
+   ],
+   "texto": "Bat wing membrane with old damage, filling the frame: thin stretched leathery skin crossed by fine veins and parallel tension wrinkles, with pale healed scars and puckered scar lines, small ragged holes with thickened healed rims, healed rips closed by wrinkled scar tissue, and a few fresh tears. Use the natural dark grey-brown of a living bat membrane, slightly translucent, with the scar marks lighter, as in image 1.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real bat wing membranes with scars and holes (bats checked for wing damage by wildlife researchers); the last image is the whole photo of image 1, for context only."
+  },
+  "C35": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C35-11",
+    "recorte:C35-1",
+    "web:C35-11"
+   ],
+   "texto": "The bony spur at the bend of a bird's wing, alone: a short, sharp, slightly curved conical spike of bone sheathed in horn, with fine longitudinal grooves, growth lines, small chips and a worn tip, growing from a small patch of feathered skin cut cleanly at its base. Use the real ivory-white keratin of image 1, darkening to grey at the base.",
+   "entradas": "Image 1 is a native-resolution crop of the wing spur of a real southern screamer in flight; image 2 is a crop of the black wing spur of a real spur-winged lapwing; the last image is the whole screamer, for context only."
+  },
+  "C36": {
+   "enquadramento": "peca-solta",
+   "arquivos": [
+    "recorte:C36-1",
+    "recorte:C36-5",
+    "web:C36-1"
+   ],
+   "texto": "One stingray tail spine alone, seen from above: a long, flat, tapering blade of hard dentine-like material with a row of sharp back-swept serrations along both edges, a needle-sharp tip, a shallow central groove with fine longitudinal ridges, and the rough broken base where it was attached to the tail. Keep the real dark brown to ivory-beige colors, the small chips on the serrations and the polished worn areas.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real stingray spines (a red stingray spine with its barbs, and a museum stingray barb); the last image is the whole photo of image 1, for context only."
+  },
+  "C37": {
+   "enquadramento": "peca-solta",
+   "arquivos": [
+    "recorte:C37-7",
+    "recorte:C37-8",
+    "web:C37-7"
+   ],
+   "texto": "One huge spherical boulder alone, as the Moeraki boulders: a near-perfect sphere of grey mudstone with a network of cracks running over its whole surface, the cracks filled with yellow-brown calcite veins that divide it into polygonal plates like a turtle shell, eroded craters and pits, a weathered smooth skin, green algae and dark wet stains near the base. No carved letters, names or graffiti. Keep the real grey, ochre and green colors.",
+   "entradas": "Images 1 and 2 are native-resolution crops of real Moeraki boulders on Koekohe Beach, New Zealand; the last image is the whole beach, for context only."
+  },
+  "C39": {
+   "enquadramento": "peca-base",
+   "arquivos": [
+    "recorte:C39-1",
+    "recorte:C39-4",
+    "web:C39-1"
+   ],
+   "texto": "The tip of a large scorpion's tail, alone: the swollen bulb-shaped telson (vesicle) ending in a sharp, hooked, needle-like sting (aculeus), with the last tail segment and its joint. Glossy hard exoskeleton with fine granules and keels, sparse stiff sensory bristles, a few scratches. Use the real glossy black with dark reddish-brown tints of image 1 and the bulb shape and bristles of image 2. Cut cleanly at the joint.",
+   "entradas": "Image 1 is a native-resolution crop of a real emperor scorpion's tail tip; image 2 is a crop of a real Heterometrus scorpion's telson and sting; the last image is the whole emperor scorpion, for context only."
+  },
+  "C40": {
+   "enquadramento": "peca-solta",
+   "arquivos": [
+    "recorte:C40-13",
+    "recorte:C40-3",
+    "web:C40-13"
+   ],
+   "texto": "A swollen spiny bulb alone: the fully inflated round body of a pufferfish seen as a near-spherical bulb, its tight stretched skin covered all over with spines pointing in every direction, from tiny granular prickles (image 1) to long sharp erect quills (image 2), pale cream-white below and olive-brown with dark blotches above. No fins, no eyes, no mouth, no tail: only the spiny bulb.",
+   "entradas": "Image 1 is a native-resolution crop of a real inflated southern pufferfish; image 2 is a crop of the long spines of a real long-spine porcupinefish; the last image is the whole pufferfish, for context only."
+  }
+ }
+}

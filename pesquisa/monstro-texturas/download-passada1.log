@@ -1,0 +1,40 @@
+C05-21: File:Wrinkled hand - DSC01563.jpg (5472x3648) -> 3840x2560
+C05-22: File:Wrinkled - Flickr - Stiller Beobachter.jpg (3944x3948) -> 3840x3844
+C08-8: menor que 3840 px, fica para a segunda passada
+C08-6: File:Crocodile Eye (36253507600).jpg (5472x3648) -> 3840x2560
+C09-3: File:Gletsjerpad naar de Morteratschgletsjer 12-09-2019. (d.j.b) 28.jp (4529x3397) -> 3840x2880
+C09-4: File:Giant's Causeway Basalt Formation (12299309106).jpg (4987x3325) -> 3840x2560
+C10-6: File:Lava stalactites in Komakado Kazaana Cave.jpg (6000x4000) -> 3840x2560
+C10-7: File:Lava Stalactites in Maui.jpg (5184x3456) -> 3840x2560
+C11-9: File:Helmet for a Harquebusier MET DP320314.jpg (4000x2983) -> 3840x2864
+C11-2: File:Masashi Kokuen Kiritsuke Petty 135mm (2026)-104A7479.jpg (5808x3267) -> 3840x2160
+C12-2: menor que 3840 px, fica para a segunda passada
+C13-3: File:Elefante africano de sabana (Loxodonta africana), parque nacional (5278x5278) -> 3840x3840
+C13-6: File:101 African bush elephant face close-up in Etosha National Park P (8379x5586) -> 3840x2560
+Traceback (most recent call last):
+  File "C:\TheMASTERBeck\TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR\.claude\worktrees\determined-albattani-67598e\pesquisa\monstro-texturas\scripts\baixar_originais.py", line 160, in <module>
+    main()
+  File "C:\TheMASTERBeck\TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR\.claude\worktrees\determined-albattani-67598e\pesquisa\monstro-texturas\scripts\baixar_originais.py", line 101, in main
+    url, tw, th = url_miniatura(c["titulo"], PASSO_MAX)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\TheMASTERBeck\TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR\.claude\worktrees\determined-albattani-67598e\pesquisa\monstro-texturas\scripts\baixar_originais.py", line 40, in url_miniatura
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuário\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuário\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuário\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuário\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Usuário\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\Usuário\AppData\Local\Programs\Python\Python312\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests

@@ -1,0 +1,3652 @@
+{
+ "fontes": {
+  "C01-2": {
+   "elemento": "C01",
+   "nome": "Escamas-osteodermo em paralelepípedo",
+   "titulo": "File:Cocodrilo del Nilo (Crocodylus niloticus), reserva natural Masái Mara, Kenia, 2024-05-20, DD 70.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cocodrilo_del_Nilo_(Crocodylus_niloticus),_reserva_natural_Mas%C3%A1i_Mara,_Kenia,_2024-05-20,_DD_70.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Cocodrilo_del_Nilo_%28Crocodylus_niloticus%29%2C_reserva_natural_Mas%C3%A1i_Mara%2C_Kenia%2C_2024-05-20%2C_DD_70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 8688,
+   "altura_original": 5792,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Diego Delso",
+   "descricao": "Nile crocodile (Crocodylus niloticus), Masai Mara, Kenya. This species is widely distributed in sub-Saharan Africa and generally, the adult male Nile crocodile is between 3.5 and 5 m (11 ft 6 in and 16 ft 5 in) in length and weighs 225 to 7",
+   "largura": 8688,
+   "altura": 5792,
+   "arquivo_original": "fontes-reais/originais/C01-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C01-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C01-2.jpg",
+   "recorte": {
+    "box_2d": [
+     305,
+     820,
+     495,
+     995
+    ],
+    "rotacao": 0,
+    "pixels": [
+     7124,
+     1767,
+     8645,
+     2867
+    ],
+    "largura": 1521,
+    "altura": 1100,
+    "arquivo_nativo": "fontes-reais/originais/C01-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C01-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C01-2.jpg"
+   }
+  },
+  "C02-8": {
+   "elemento": "C02",
+   "nome": "Chifres de coroa com anéis de crescimento",
+   "titulo": "File:Zoo des Marécottes - Bouquetin (4).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Zoo_des_Mar%C3%A9cottes_-_Bouquetin_(4).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Zoo_des_Mar%C3%A9cottes_-_Bouquetin_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 7728,
+   "altura_original": 5152,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Christian David",
+   "descricao": "Ibex at the Alpine Zoo in Les Marécottes, Salvan, Switzerland.",
+   "largura": 7728,
+   "altura": 5152,
+   "arquivo_original": "fontes-reais/originais/C02-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C02-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C02-8.jpg",
+   "recorte": {
+    "box_2d": [
+     196,
+     324,
+     674,
+     758
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2504,
+     1010,
+     5858,
+     3472
+    ],
+    "largura": 3354,
+    "altura": 2462,
+    "arquivo_nativo": "fontes-reais/originais/C02-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C02-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C02-8.jpg"
+   }
+  },
+  "C03-5": {
+   "elemento": "C03",
+   "nome": "Presas sulcadas com pontas lascadas",
+   "titulo": "File:Hul - Crocodylus porosus - 2.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hul_-_Crocodylus_porosus_-_2.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hul_-_Crocodylus_porosus_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4602,
+   "altura_original": 3068,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Emőke Dénes",
+   "descricao": "Saltwater crocodile (Crocodylus porosus) skull and teeth, at the Cambridge University Museum of Zoology, England.",
+   "largura": 4602,
+   "altura": 3068,
+   "arquivo_original": "fontes-reais/originais/C03-5.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C03-5-3k.jpg",
+   "arquivo_web": "fontes-reais/C03-5.jpg",
+   "recorte": {
+    "box_2d": [
+     418,
+     5,
+     769,
+     946
+    ],
+    "rotacao": 0,
+    "pixels": [
+     23,
+     1282,
+     4353,
+     2359
+    ],
+    "largura": 4330,
+    "altura": 1077,
+    "arquivo_nativo": "fontes-reais/originais/C03-5-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C03-5-recorte-2k.jpg",
+    "arquivo_web": "recortes/C03-5.jpg"
+   }
+  },
+  "C03-6": {
+   "elemento": "C03",
+   "nome": "Presas sulcadas com pontas lascadas",
+   "titulo": "File:Crocodile teeth (3934658995).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crocodile_teeth_(3934658995).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Crocodile_teeth_%283934658995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3072,
+   "altura_original": 2048,
+   "baixado": "original",
+   "licenca": "CC BY-SA 2.0",
+   "autor": "Sander van der Wel from Netherlands",
+   "descricao": "Crocodile teeth",
+   "largura": 3072,
+   "altura": 2048,
+   "arquivo_original": "fontes-reais/originais/C03-6.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C03-6-3k.jpg",
+   "arquivo_web": "fontes-reais/C03-6.jpg",
+   "recorte": {
+    "box_2d": [
+     320,
+     275,
+     690,
+     764
+    ],
+    "rotacao": 0,
+    "pixels": [
+     845,
+     655,
+     2347,
+     1413
+    ],
+    "largura": 1502,
+    "altura": 758,
+    "arquivo_nativo": "fontes-reais/originais/C03-6-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C03-6-recorte-2k.jpg",
+    "arquivo_web": "recortes/C03-6.jpg"
+   }
+  },
+  "C04-29": {
+   "elemento": "C04",
+   "nome": "Placas ventrais sulcadas (garganta e barriga)",
+   "titulo": "File:Grass Snake (Natrix natrix helvetica) playing dead (13991854787).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Grass_Snake_(Natrix_natrix_helvetica)_playing_dead_(13991854787).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Grass_Snake_%28Natrix_natrix_helvetica%29_playing_dead_%2813991854787%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4000,
+   "altura_original": 3000,
+   "baixado": "original",
+   "licenca": "CC BY-SA 2.0",
+   "autor": "Bernard DUPONT from FRANCE",
+   "descricao": "Avène, Hérault, FRANCE",
+   "largura": 4000,
+   "altura": 3000,
+   "arquivo_original": "fontes-reais/originais/C04-29.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C04-29-3k.jpg",
+   "arquivo_web": "fontes-reais/C04-29.jpg",
+   "recorte": {
+    "box_2d": [
+     375,
+     528,
+     505,
+     580
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2112,
+     1125,
+     2320,
+     1515
+    ],
+    "largura": 208,
+    "altura": 390,
+    "arquivo_nativo": "fontes-reais/originais/C04-29-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C04-29-recorte-2k.jpg",
+    "arquivo_web": "recortes/C04-29.jpg"
+   }
+  },
+  "C04-26": {
+   "elemento": "C04",
+   "nome": "Placas ventrais sulcadas (garganta e barriga)",
+   "titulo": "File:Heterodon platirhinos 2.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Heterodon_platirhinos_2.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Heterodon_platirhinos_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2816,
+   "altura_original": 2112,
+   "baixado": "original",
+   "licenca": "CC BY 2.0",
+   "autor": "Benny Mazur from Toledo, OH",
+   "descricao": "Heterodon platirhinos playing dead. He's so convincing that he even regurgitated some of the toad he just apparently ate.",
+   "largura": 2816,
+   "altura": 2112,
+   "arquivo_original": "fontes-reais/originais/C04-26.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C04-26-3k.jpg",
+   "arquivo_web": "fontes-reais/C04-26.jpg",
+   "recorte": {
+    "box_2d": [
+     260,
+     130,
+     640,
+     270
+    ],
+    "rotacao": 0,
+    "pixels": [
+     366,
+     549,
+     760,
+     1352
+    ],
+    "largura": 394,
+    "altura": 803,
+    "arquivo_nativo": "fontes-reais/originais/C04-26-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C04-26-recorte-2k.jpg",
+    "arquivo_web": "recortes/C04-26.jpg"
+   }
+  },
+  "C06-3": {
+   "elemento": "C06",
+   "nome": "Barba espinhosa de queixo e papada",
+   "titulo": "File:Osnabrück - Zoo - Pogona vitticeps 01.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Osnabr%C3%BCck_-_Zoo_-_Pogona_vitticeps_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Osnabr%C3%BCck_-_Zoo_-_Pogona_vitticeps_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4592,
+   "altura_original": 3448,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Basotxerri",
+   "descricao": "Central bearded dragon (Pogona vitticeps) at Osnabrück Zoo. Lower Saxony, Germany",
+   "largura": 4592,
+   "altura": 3448,
+   "arquivo_original": "fontes-reais/originais/C06-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C06-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C06-3.jpg",
+   "recorte": {
+    "box_2d": [
+     257,
+     511,
+     747,
+     915
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2347,
+     886,
+     4202,
+     2576
+    ],
+    "largura": 1855,
+    "altura": 1690,
+    "arquivo_nativo": "fontes-reais/originais/C06-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C06-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C06-3.jpg"
+   }
+  },
+  "C07-8": {
+   "elemento": "C07",
+   "nome": "Escamas carenadas sobrepostas em diagonal",
+   "titulo": "File:Keeled Scales on skin of Puff Adder IMG 0875.JPG",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Keeled_Scales_on_skin_of_Puff_Adder_IMG_0875.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Keeled_Scales_on_skin_of_Puff_Adder_IMG_0875.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4000,
+   "altura_original": 2908,
+   "baixado": "miniatura padrão 3840x2792 do Commons",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "JonRichfield",
+   "descricao": "Most species of Bitis such as the puff adder, Bitis arietans have oval, keeled scales.",
+   "largura": 3840,
+   "altura": 2792,
+   "arquivo_original": "fontes-reais/originais/C07-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C07-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C07-8.jpg",
+   "recorte": {
+    "box_2d": [
+     240,
+     360,
+     880,
+     940
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1382,
+     670,
+     3610,
+     2457
+    ],
+    "largura": 2228,
+    "altura": 1787,
+    "arquivo_nativo": "fontes-reais/originais/C07-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C07-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C07-8.jpg"
+   }
+  },
+  "C07-1": {
+   "elemento": "C07",
+   "nome": "Escamas carenadas sobrepostas em diagonal",
+   "titulo": "File:Bitis gabonica - Wilhelma 01.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bitis_gabonica_-_Wilhelma_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bitis_gabonica_-_Wilhelma_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6000,
+   "altura_original": 4000,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "H. Zell",
+   "descricao": "Bitis gabonica (Duméril, Bibron & Duméril, 1854), Gaboon viper; Wilhelma, Stuttgart, Baden-Württemberg, Germany.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C07-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C07-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C07-1.jpg",
+   "recorte": {
+    "box_2d": [
+     700,
+     240,
+     980,
+     530
+    ],
+    "rotacao": 0,
+    "pixels": [
+     922,
+     1792,
+     2035,
+     2509
+    ],
+    "largura": 1113,
+    "altura": 717,
+    "arquivo_nativo": "fontes-reais/originais/C07-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C07-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C07-1.jpg"
+   }
+  },
+  "C05-21": {
+   "elemento": "C05",
+   "nome": "Veias saltadas e ramificadas",
+   "titulo": "File:Wrinkled hand - DSC01563.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wrinkled_hand_-_DSC01563.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Wrinkled_hand_-_DSC01563.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5472,
+   "altura_original": 3648,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC0",
+   "autor": "Daderot",
+   "descricao": "Wrinkled hand.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C05-21.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C05-21-3k.jpg",
+   "arquivo_web": "fontes-reais/C05-21.jpg",
+   "recorte": {
+    "box_2d": [
+     75,
+     337,
+     788,
+     929
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1294,
+     192,
+     3567,
+     2017
+    ],
+    "largura": 2273,
+    "altura": 1825,
+    "arquivo_nativo": "fontes-reais/originais/C05-21-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C05-21-recorte-2k.jpg",
+    "arquivo_web": "recortes/C05-21.jpg"
+   }
+  },
+  "C08-6": {
+   "elemento": "C08",
+   "nome": "Olho reptiliano afundado com pálpebra escamosa",
+   "titulo": "File:Crocodile Eye (36253507600).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crocodile_Eye_(36253507600).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Crocodile_Eye_%2836253507600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5472,
+   "altura_original": 3648,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Alessandro Traini",
+   "descricao": "Crocodile Eye",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C08-6.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C08-6-3k.jpg",
+   "arquivo_web": "fontes-reais/C08-6.jpg",
+   "recorte": {
+    "box_2d": [
+     390,
+     400,
+     640,
+     760
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1536,
+     998,
+     2918,
+     1638
+    ],
+    "largura": 1382,
+    "altura": 640,
+    "arquivo_nativo": "fontes-reais/originais/C08-6-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C08-6-recorte-2k.jpg",
+    "arquivo_web": "recortes/C08-6.jpg"
+   }
+  },
+  "C09-3": {
+   "elemento": "C09",
+   "nome": "Basalto e granito fraturados",
+   "titulo": "File:Gletsjerpad naar de Morteratschgletsjer 12-09-2019. (d.j.b) 28.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gletsjerpad_naar_de_Morteratschgletsjer_12-09-2019._(d.j.b)_28.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gletsjerpad_naar_de_Morteratschgletsjer_12-09-2019._%28d.j.b%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4529,
+   "altura_original": 3397,
+   "baixado": "miniatura padrão 3840x2880 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Dominicus Johannes Bergsma",
+   "descricao": "Stone split by frost weathering on the mountain path to the tongue of the Morteratsch glacier.",
+   "largura": 3840,
+   "altura": 2880,
+   "arquivo_original": "fontes-reais/originais/C09-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C09-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C09-3.jpg",
+   "recorte": {
+    "box_2d": [
+     240,
+     515,
+     660,
+     845
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1978,
+     691,
+     3245,
+     1901
+    ],
+    "largura": 1267,
+    "altura": 1210,
+    "arquivo_nativo": "fontes-reais/originais/C09-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C09-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C09-3.jpg"
+   }
+  },
+  "C09-4": {
+   "elemento": "C09",
+   "nome": "Basalto e granito fraturados",
+   "titulo": "File:Giant's Causeway Basalt Formation (12299309106).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_Basalt_Formation_(12299309106).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Giant%27s_Causeway_Basalt_Formation_%2812299309106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4987,
+   "altura_original": 3325,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Tony Webster from Portland, Oregon, United States",
+   "descricao": "Giant's Causeway Basalt Formation",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C09-4.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C09-4-3k.jpg",
+   "arquivo_web": "fontes-reais/C09-4.jpg",
+   "recorte": {
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "rotacao": 0,
+    "pixels": [
+     0,
+     0,
+     3840,
+     2560
+    ],
+    "largura": 3840,
+    "altura": 2560,
+    "arquivo_nativo": "fontes-reais/originais/C09-4-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C09-4-recorte-2k.jpg",
+    "arquivo_web": "recortes/C09-4.jpg"
+   }
+  },
+  "C10-6": {
+   "elemento": "C10",
+   "nome": "Gotejos de lava petrificada",
+   "titulo": "File:Lava stalactites in Komakado Kazaana Cave.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lava_stalactites_in_Komakado_Kazaana_Cave.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lava_stalactites_in_Komakado_Kazaana_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6000,
+   "altura_original": 4000,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "さかおり",
+   "descricao": "Lava stalactites in Komakado Kazaana Cave.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C10-6.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C10-6-3k.jpg",
+   "arquivo_web": "fontes-reais/C10-6.jpg",
+   "recorte": {
+    "box_2d": [
+     0,
+     0,
+     720,
+     665
+    ],
+    "rotacao": 0,
+    "pixels": [
+     0,
+     0,
+     2554,
+     1843
+    ],
+    "largura": 2554,
+    "altura": 1843,
+    "arquivo_nativo": "fontes-reais/originais/C10-6-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C10-6-recorte-2k.jpg",
+    "arquivo_web": "recortes/C10-6.jpg"
+   }
+  },
+  "C10-7": {
+   "elemento": "C10",
+   "nome": "Gotejos de lava petrificada",
+   "titulo": "File:Lava Stalactites in Maui.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lava_Stalactites_in_Maui.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lava_Stalactites_in_Maui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5184,
+   "altura_original": 3456,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Ryan Lackey (octal on Flickr) https://www.flickr.com/people/octal/",
+   "descricao": "Lava stalactites near Hana in Maui in Hawaii, USA.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C10-7.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C10-7-3k.jpg",
+   "arquivo_web": "fontes-reais/C10-7.jpg",
+   "recorte": {
+    "box_2d": [
+     0,
+     0,
+     1000,
+     1000
+    ],
+    "rotacao": 0,
+    "pixels": [
+     0,
+     0,
+     3840,
+     2560
+    ],
+    "largura": 3840,
+    "altura": 2560,
+    "arquivo_nativo": "fontes-reais/originais/C10-7-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C10-7-recorte-2k.jpg",
+    "arquivo_web": "recortes/C10-7.jpg"
+   }
+  },
+  "C11-9": {
+   "elemento": "C11",
+   "nome": "Placas de aço forjado martelado",
+   "titulo": "File:Helmet for a Harquebusier MET DP320314.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Helmet_for_a_Harquebusier_MET_DP320314.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Helmet_for_a_Harquebusier_MET_DP320314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4000,
+   "altura_original": 2983,
+   "baixado": "miniatura padrão 3840x2864 do Commons",
+   "licenca": "CC0",
+   "autor": "Creator:Royal Workshops at Greenwich",
+   "descricao": "British, London or Greenwich; Helmet for a harquebusier; Helmets",
+   "largura": 3840,
+   "altura": 2864,
+   "arquivo_original": "fontes-reais/originais/C11-9.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C11-9-3k.jpg",
+   "arquivo_web": "fontes-reais/C11-9.jpg",
+   "recorte": {
+    "box_2d": [
+     517,
+     332,
+     843,
+     676
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1275,
+     1481,
+     2596,
+     2414
+    ],
+    "largura": 1321,
+    "altura": 933,
+    "arquivo_nativo": "fontes-reais/originais/C11-9-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C11-9-recorte-2k.jpg",
+    "arquivo_web": "recortes/C11-9.jpg"
+   }
+  },
+  "C11-2": {
+   "elemento": "C11",
+   "nome": "Placas de aço forjado martelado",
+   "titulo": "File:Masashi Kokuen Kiritsuke Petty 135mm (2026)-104A7479.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Masashi_Kokuen_Kiritsuke_Petty_135mm_(2026)-104A7479.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Masashi_Kokuen_Kiritsuke_Petty_135mm_%282026%29-104A7479.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5808,
+   "altura_original": 3267,
+   "baixado": "miniatura padrão 3840x2160 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Frank Schulenburg",
+   "descricao": "A 135 mm Japanese kiritsuke-style petty knife intended for small, precise cutting tasks such as trimming and slicing on a cutting board. It has an SLD semi-stainless steel core, a dark-finished blade, and a profile combining a relatively fl",
+   "largura": 3840,
+   "altura": 2160,
+   "arquivo_original": "fontes-reais/originais/C11-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C11-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C11-2.jpg",
+   "recorte": {
+    "box_2d": [
+     330,
+     50,
+     600,
+     570
+    ],
+    "rotacao": 0,
+    "pixels": [
+     192,
+     713,
+     2189,
+     1296
+    ],
+    "largura": 1997,
+    "altura": 583,
+    "arquivo_nativo": "fontes-reais/originais/C11-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C11-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C11-2.jpg"
+   }
+  },
+  "C13-3": {
+   "elemento": "C13",
+   "nome": "Couro enrugado, gasto, com veias finas",
+   "titulo": "File:Elefante africano de sabana (Loxodonta africana), parque nacional de Amboseli, Kenia, 2024-05-22, DD 07.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Elefante_africano_de_sabana_(Loxodonta_africana),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_07.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Elefante_africano_de_sabana_%28Loxodonta_africana%29%2C_parque_nacional_de_Amboseli%2C_Kenia%2C_2024-05-22%2C_DD_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5278,
+   "altura_original": 5278,
+   "baixado": "miniatura padrão 3840x3840 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Diego Delso",
+   "descricao": "African bush elephant (Loxodonta africana), Amboseli National Park, Kenya. It's the largest living land animal with bulls reaching an average shoulder height of 3.04–3.36 metres (10.0–11.0 ft) and a body mass of 5.2–6.9 tonnes (11,500–15,20",
+   "largura": 3840,
+   "altura": 3840,
+   "arquivo_original": "fontes-reais/originais/C13-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C13-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C13-3.jpg",
+   "recorte": {
+    "box_2d": [
+     225,
+     435,
+     405,
+     580
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1670,
+     864,
+     2227,
+     1555
+    ],
+    "largura": 557,
+    "altura": 691,
+    "arquivo_nativo": "fontes-reais/originais/C13-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C13-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C13-3.jpg"
+   }
+  },
+  "C13-6": {
+   "elemento": "C13",
+   "nome": "Couro enrugado, gasto, com veias finas",
+   "titulo": "File:101 African bush elephant face close-up in Etosha National Park Photo by Giles Laurent.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:101_African_bush_elephant_face_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/101_African_bush_elephant_face_close-up_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 8379,
+   "altura_original": 5586,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Giles Laurent",
+   "descricao": "African bush elephant face close-up in Etosha National Park, Namibia. The African bush elephant face is covered with cracked dry mud and dust. Elephants deliberately coat themselves with mud to protect their skin from intense sunlight, biti",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C13-6.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C13-6-3k.jpg",
+   "arquivo_web": "fontes-reais/C13-6.jpg",
+   "recorte": {
+    "box_2d": [
+     280,
+     240,
+     800,
+     760
+    ],
+    "rotacao": 0,
+    "pixels": [
+     922,
+     717,
+     2918,
+     2048
+    ],
+    "largura": 1996,
+    "altura": 1331,
+    "arquivo_nativo": "fontes-reais/originais/C13-6-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C13-6-recorte-2k.jpg",
+    "arquivo_web": "recortes/C13-6.jpg"
+   }
+  },
+  "C14-4": {
+   "elemento": "C14",
+   "nome": "Espinhos-agulha em crista",
+   "titulo": "File:Indian crested porcupine, SajjanGarh Biological Park, Udaipur, 20191208 1348 7590.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Indian_crested_porcupine,_SajjanGarh_Biological_Park,_Udaipur,_20191208_1348_7590.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Indian_crested_porcupine%2C_SajjanGarh_Biological_Park%2C_Udaipur%2C_20191208_1348_7590.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4538,
+   "altura_original": 3017,
+   "baixado": "miniatura padrão 3840x2553 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Jakub Hałun",
+   "descricao": "Indian crested porcupine (Hystrix indica), SajjanGarh Biological Park, Udaipur",
+   "largura": 3840,
+   "altura": 2553,
+   "arquivo_original": "fontes-reais/originais/C14-4.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C14-4-3k.jpg",
+   "arquivo_web": "fontes-reais/C14-4.jpg",
+   "recorte": {
+    "box_2d": [
+     69,
+     506,
+     609,
+     976
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1943,
+     176,
+     3748,
+     1555
+    ],
+    "largura": 1805,
+    "altura": 1379,
+    "arquivo_nativo": "fontes-reais/originais/C14-4-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C14-4-recorte-2k.jpg",
+    "arquivo_web": "recortes/C14-4.jpg"
+   }
+  },
+  "C15-5": {
+   "elemento": "C15",
+   "nome": "Pele com poros redondos e crateras",
+   "titulo": "File:Cane Toad (Bufo marinus or Rhinella marina) (20417741674).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cane_Toad_(Bufo_marinus_or_Rhinella_marina)_(20417741674).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cane_Toad_%28Bufo_marinus_or_Rhinella_marina%29_%2820417741674%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4238,
+   "altura_original": 3082,
+   "baixado": "miniatura padrão 3840x2793 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Under the same moon...",
+   "descricao": "Cane Toad (Bufo marinus or Rhinella marina)",
+   "largura": 3840,
+   "altura": 2793,
+   "arquivo_original": "fontes-reais/originais/C15-5.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C15-5-3k.jpg",
+   "arquivo_web": "fontes-reais/C15-5.jpg",
+   "recorte": {
+    "box_2d": [
+     95,
+     310,
+     345,
+     610
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1190,
+     265,
+     2342,
+     964
+    ],
+    "largura": 1152,
+    "altura": 699,
+    "arquivo_nativo": "fontes-reais/originais/C15-5-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C15-5-recorte-2k.jpg",
+    "arquivo_web": "recortes/C15-5.jpg"
+   }
+  },
+  "C16-1": {
+   "elemento": "C16",
+   "nome": "Língua bífida",
+   "titulo": "File:Bengal monitor at Anawilundawa Bird Sanctuary - (A Mischievous Grin).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bengal_monitor_at_Anawilundawa_Bird_Sanctuary_-_(A_Mischievous_Grin).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bengal_monitor_at_Anawilundawa_Bird_Sanctuary_-_%28A_Mischievous_Grin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5472,
+   "altura_original": 3648,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Senthi Aathavan Senthilverl",
+   "descricao": "Bengal monitor (Varanus bengalensi) at Anawilundawa Bird Sanctuary - Sri Lanka, The sizable reptile uses its forked tongue to \"smell\" its surroundings. It will flick its tongue repeatedly in order to track prey and detect other monitor liza",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C16-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C16-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C16-1.jpg",
+   "recorte": {
+    "box_2d": [
+     313,
+     276,
+     995,
+     804
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1060,
+     801,
+     3087,
+     2547
+    ],
+    "largura": 2027,
+    "altura": 1746,
+    "arquivo_nativo": "fontes-reais/originais/C16-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C16-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C16-1.jpg"
+   }
+  },
+  "C17-1": {
+   "elemento": "C17",
+   "nome": "Dentes-agulha",
+   "titulo": "File:Gharial (Gavialis gangeticus) female head.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_female_head.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Gharial_%28Gavialis_gangeticus%29_female_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5532,
+   "altura_original": 3688,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Charles J. Sharp",
+   "descricao": "Gharial (Gavialis gangeticus) female, Chambal River, UP, India",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C17-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C17-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C17-1.jpg",
+   "recorte": {
+    "box_2d": [
+     226,
+     82,
+     608,
+     510
+    ],
+    "rotacao": 0,
+    "pixels": [
+     315,
+     579,
+     1958,
+     1556
+    ],
+    "largura": 1643,
+    "altura": 977,
+    "arquivo_nativo": "fontes-reais/originais/C17-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C17-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C17-1.jpg"
+   }
+  },
+  "C19-2": {
+   "elemento": "C19",
+   "nome": "Barba de barbilhões carnosos e fios fibrosos",
+   "titulo": "File:Tasselled wobbegong (Eucrossorhinus dasypogon) - 49929002423.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tasselled_wobbegong_(Eucrossorhinus_dasypogon)_-_49929002423.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tasselled_wobbegong_%28Eucrossorhinus_dasypogon%29_-_49929002423.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3945,
+   "altura_original": 2959,
+   "baixado": "miniatura padrão 3840x2880 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Rickard Zerpe",
+   "descricao": "www.fishbase.se/summary/Eucrossorhinus-dasypogon.html Eucrossorhinus dasypogon",
+   "largura": 3840,
+   "altura": 2880,
+   "arquivo_original": "fontes-reais/originais/C19-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C19-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C19-2.jpg",
+   "recorte": {
+    "box_2d": [
+     672,
+     194,
+     873,
+     817
+    ],
+    "rotacao": 0,
+    "pixels": [
+     745,
+     1935,
+     3137,
+     2514
+    ],
+    "largura": 2392,
+    "altura": 579,
+    "arquivo_nativo": "fontes-reais/originais/C19-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C19-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C19-2.jpg"
+   }
+  },
+  "C20-2": {
+   "elemento": "C20",
+   "nome": "Crista em leque de espinhos",
+   "titulo": "File:Frill-necked Lizard (Chlamydosaurus kingii) (8692607976).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Frill-necked_Lizard_(Chlamydosaurus_kingii)_(8692607976).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Frill-necked_Lizard_%28Chlamydosaurus_kingii%29_%288692607976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5184,
+   "altura_original": 3456,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Matt from Melbourne, Australia",
+   "descricao": "Kakadu NT",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C20-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C20-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C20-2.jpg",
+   "recorte": {
+    "box_2d": [
+     166,
+     210,
+     762,
+     730
+    ],
+    "rotacao": 0,
+    "pixels": [
+     806,
+     425,
+     2803,
+     1951
+    ],
+    "largura": 1997,
+    "altura": 1526,
+    "arquivo_nativo": "fontes-reais/originais/C20-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C20-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C20-2.jpg"
+   }
+  },
+  "C20-1": {
+   "elemento": "C20",
+   "nome": "Crista em leque de espinhos",
+   "titulo": "File:Iguana iguana Portoviejo 04.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_Portoviejo_04.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Iguana_iguana_Portoviejo_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4198,
+   "altura_original": 2985,
+   "baixado": "miniatura padrão 3840x2730 do Commons",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Cayambe",
+   "descricao": "Wild Green Iguana (Iguana iguana) in the Botanical Garden at Portoviejo, Ecuador. A female individual, as seen from the relatively short dorsal spines and the green body colouration.",
+   "largura": 3840,
+   "altura": 2730,
+   "arquivo_original": "fontes-reais/originais/C20-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C20-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C20-1.jpg",
+   "recorte": {
+    "box_2d": [
+     207,
+     410,
+     1000,
+     860
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1574,
+     565,
+     3302,
+     2730
+    ],
+    "largura": 1728,
+    "altura": 2165,
+    "arquivo_nativo": "fontes-reais/originais/C20-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C20-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C20-1.jpg"
+   }
+  },
+  "C22-2": {
+   "elemento": "C22",
+   "nome": "Pele perlada verrugosa",
+   "titulo": "File:RETICULATE GILA MONSTER (Heloderma suspectum suspectum) (5-17-11) patagonia lake, scc, az -04 (5731530095).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:RETICULATE_GILA_MONSTER_(Heloderma_suspectum_suspectum)_(5-17-11)_patagonia_lake,_scc,_az_-04_(5731530095).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/RETICULATE_GILA_MONSTER_%28Heloderma_suspectum_suspectum%29_%285-17-11%29_patagonia_lake%2C_scc%2C_az_-04_%285731530095%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4752,
+   "altura_original": 3168,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC0",
+   "autor": "ALAN SCHMIERER",
+   "descricao": "LIZARDS, SNAKES, FROGS, etc",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C22-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C22-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C22-2.jpg",
+   "recorte": {
+    "box_2d": [
+     210,
+     40,
+     390,
+     180
+    ],
+    "rotacao": 0,
+    "pixels": [
+     154,
+     538,
+     691,
+     998
+    ],
+    "largura": 537,
+    "altura": 460,
+    "arquivo_nativo": "fontes-reais/originais/C22-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C22-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C22-2.jpg"
+   }
+  },
+  "C08-8": {
+   "elemento": "C08",
+   "nome": "Olho reptiliano afundado com pálpebra escamosa",
+   "titulo": "File:Crocodylus porosus - Eye - Wilhelma 01.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Eye_-_Wilhelma_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Crocodylus_porosus_-_Eye_-_Wilhelma_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3015,
+   "altura_original": 2400,
+   "baixado": "original",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "H. Zell",
+   "descricao": "Crocodylus porosus Schneider, 1801,  Saltwater crocodile, eye; Wilhelma, Stuttgart, Germany.",
+   "largura": 3015,
+   "altura": 2400,
+   "arquivo_original": "fontes-reais/originais/C08-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C08-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C08-8.jpg",
+   "recorte": {
+    "box_2d": [
+     90,
+     60,
+     905,
+     735
+    ],
+    "rotacao": 0,
+    "pixels": [
+     181,
+     216,
+     2216,
+     2172
+    ],
+    "largura": 2035,
+    "altura": 1956,
+    "arquivo_nativo": "fontes-reais/originais/C08-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C08-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C08-8.jpg"
+   }
+  },
+  "C12-2": {
+   "elemento": "C12",
+   "nome": "Bico em gancho com gume gasto e sulcado",
+   "titulo": "File:Bald Eagle Head sq.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_Head_sq.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bald_Eagle_Head_sq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3000,
+   "altura_original": 3000,
+   "baixado": "original",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Martin Falbisoner",
+   "descricao": "Head of Bald Eagle",
+   "largura": 3000,
+   "altura": 3000,
+   "arquivo_original": "fontes-reais/originais/C12-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C12-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C12-2.jpg",
+   "recorte": {
+    "box_2d": [
+     340,
+     410,
+     570,
+     725
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1230,
+     1020,
+     2175,
+     1710
+    ],
+    "largura": 945,
+    "altura": 690,
+    "arquivo_nativo": "fontes-reais/originais/C12-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C12-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C12-2.jpg"
+   }
+  },
+  "C18-1": {
+   "elemento": "C18",
+   "nome": "Espinhos radiais de bochecha e crânio",
+   "titulo": "File:Phrynosoma hernandesi (Calibas).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Phrynosoma_hernandesi_(Calibas).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Phrynosoma_hernandesi_%28Calibas%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2645,
+   "altura_original": 1763,
+   "baixado": "original",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Calibas",
+   "descricao": "Greater Short-horned Lizard found in Saguache County, Colorado USA.",
+   "largura": 2645,
+   "altura": 1763,
+   "arquivo_original": "fontes-reais/originais/C18-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C18-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C18-1.jpg",
+   "recorte": {
+    "box_2d": [
+     170,
+     225,
+     925,
+     805
+    ],
+    "rotacao": 0,
+    "pixels": [
+     595,
+     300,
+     2129,
+     1631
+    ],
+    "largura": 1534,
+    "altura": 1331,
+    "arquivo_nativo": "fontes-reais/originais/C18-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C18-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C18-1.jpg"
+   }
+  },
+  "C18-2": {
+   "elemento": "C18",
+   "nome": "Espinhos radiais de bochecha e crânio",
+   "titulo": "File:Thorny devil pale.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Thorny_devil_pale.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Thorny_devil_pale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2000,
+   "altura_original": 1507,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "KeresH",
+   "descricao": "Thorny Devil, Western Australia",
+   "largura": 2000,
+   "altura": 1507,
+   "arquivo_original": "fontes-reais/originais/C18-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C18-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C18-2.jpg",
+   "recorte": {
+    "box_2d": [
+     485,
+     45,
+     855,
+     800
+    ],
+    "rotacao": 0,
+    "pixels": [
+     90,
+     731,
+     1600,
+     1288
+    ],
+    "largura": 1510,
+    "altura": 557,
+    "arquivo_nativo": "fontes-reais/originais/C18-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C18-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C18-2.jpg"
+   }
+  },
+  "C21-3": {
+   "elemento": "C21",
+   "nome": "Saco gular inchado com veias",
+   "titulo": "File:Magnificent Frigatebird at the Galapagos.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Magnificent_Frigatebird_at_the_Galapagos.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Magnificent_Frigatebird_at_the_Galapagos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3456,
+   "altura_original": 1872,
+   "baixado": "original",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Julian Hammer",
+   "descricao": "Magnificent Frigatebird with partial inflated throat pouch.",
+   "largura": 3456,
+   "altura": 1872,
+   "arquivo_original": "fontes-reais/originais/C21-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C21-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C21-3.jpg",
+   "recorte": {
+    "box_2d": [
+     415,
+     365,
+     874,
+     606
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1261,
+     777,
+     2094,
+     1636
+    ],
+    "largura": 833,
+    "altura": 859,
+    "arquivo_nativo": "fontes-reais/originais/C21-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C21-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C21-3.jpg"
+   }
+  },
+  "C23-5": {
+   "elemento": "C23",
+   "nome": "Escamas em seixo dos flancos",
+   "titulo": "File:At Chester Zoo 2023 019 - Komodo Dragon (cropped).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:At_Chester_Zoo_2023_019_-_Komodo_Dragon_(cropped).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/At_Chester_Zoo_2023_019_-_Komodo_Dragon_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5616,
+   "altura_original": 3004,
+   "baixado": "miniatura padrão 3840x2054 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Photograph by Mike Peel (www.mikepeel.net).",
+   "descricao": "Komodo Dragon (Varanus komodoensis) at Chester Zoo.",
+   "largura": 3840,
+   "altura": 2054,
+   "arquivo_original": "fontes-reais/originais/C23-5.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C23-5-3k.jpg",
+   "arquivo_web": "fontes-reais/C23-5.jpg",
+   "recorte": {
+    "box_2d": [
+     260,
+     300,
+     450,
+     520
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1152,
+     534,
+     1997,
+     924
+    ],
+    "largura": 845,
+    "altura": 390,
+    "arquivo_nativo": "fontes-reais/originais/C23-5-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C23-5-recorte-2k.jpg",
+    "arquivo_web": "recortes/C23-5.jpg"
+   }
+  },
+  "C23-8": {
+   "elemento": "C23",
+   "nome": "Escamas em seixo dos flancos",
+   "titulo": "File:Komodo dragon (Varanus komodoensis) 4.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis)_4.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Komodo_dragon_%28Varanus_komodoensis%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4360,
+   "altura_original": 3040,
+   "baixado": "miniatura padrão 3840x2677 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Charles J. Sharp",
+   "descricao": "Komodo dragon (Varanus komodoensis), Rinca, Komodo National Park, Indonesia",
+   "largura": 3840,
+   "altura": 2677,
+   "arquivo_original": "fontes-reais/originais/C23-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C23-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C23-8.jpg",
+   "recorte": {
+    "box_2d": [
+     215,
+     425,
+     465,
+     540
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1632,
+     576,
+     2074,
+     1245
+    ],
+    "largura": 442,
+    "altura": 669,
+    "arquivo_nativo": "fontes-reais/originais/C23-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C23-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C23-8.jpg"
+   }
+  },
+  "C24-8": {
+   "elemento": "C24",
+   "nome": "Dobras de pele nas articulações",
+   "titulo": "File:Indian rhinoceros (Rhinoceros unicornis) 2.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_2.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Indian_rhinoceros_%28Rhinoceros_unicornis%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4648,
+   "altura_original": 4000,
+   "baixado": "miniatura padrão 3840x3305 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Charles J. Sharp",
+   "descricao": "Indian rhinoceros (Rhinoceros unicornis), near Narayani River, Chitwan Community Forest buffer zone, Nepal",
+   "largura": 3840,
+   "altura": 3305,
+   "arquivo_original": "fontes-reais/originais/C24-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C24-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C24-8.jpg",
+   "recorte": {
+    "box_2d": [
+     482,
+     542,
+     915,
+     852
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2081,
+     1593,
+     3272,
+     3024
+    ],
+    "largura": 1191,
+    "altura": 1431,
+    "arquivo_nativo": "fontes-reais/originais/C24-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C24-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C24-8.jpg"
+   }
+  },
+  "C24-2": {
+   "elemento": "C24",
+   "nome": "Dobras de pele nas articulações",
+   "titulo": "File:Indian rhinoceros (Rhinoceros unicornis) 4.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_4.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Indian_rhinoceros_%28Rhinoceros_unicornis%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5246,
+   "altura_original": 3497,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Charles J. Sharp",
+   "descricao": "Indian rhinoceros (Rhinoceros unicornis), near Narayani River, Chitwan Community Forest buffer zone, Nepal",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C24-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C24-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C24-2.jpg",
+   "recorte": {
+    "box_2d": [
+     310,
+     485,
+     647,
+     645
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1862,
+     794,
+     2477,
+     1656
+    ],
+    "largura": 615,
+    "altura": 862,
+    "arquivo_nativo": "fontes-reais/originais/C24-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C24-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C24-2.jpg"
+   }
+  },
+  "C25-1": {
+   "elemento": "C25",
+   "nome": "Crista dorsal de espinhos rachados e quebrados",
+   "titulo": "File:Tail of Saltie in Yellow Water Billabong.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tail_of_Saltie_in_Yellow_Water_Billabong.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Tail_of_Saltie_in_Yellow_Water_Billabong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3872,
+   "altura_original": 2592,
+   "baixado": "miniatura padrão 3840x2571 do Commons",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Pc-espe",
+   "descricao": "Schwanz eines Leistenkrokodils, Kakadu National Park, Yellow Water",
+   "largura": 3840,
+   "altura": 2571,
+   "arquivo_original": "fontes-reais/originais/C25-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C25-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C25-1.jpg",
+   "recorte": {
+    "box_2d": [
+     458,
+     462,
+     990,
+     1000
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1774,
+     1178,
+     3840,
+     2545
+    ],
+    "largura": 2066,
+    "altura": 1367,
+    "arquivo_nativo": "fontes-reais/originais/C25-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C25-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C25-1.jpg"
+   }
+  },
+  "C25-3": {
+   "elemento": "C25",
+   "nome": "Crista dorsal de espinhos rachados e quebrados",
+   "titulo": "File:Last sight of the tail of a Morelet's Crocodile (Crocodylus moreletii) big male going to the water - Chiapas 2020.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Last_sight_of_the_tail_of_a_Morelet%27s_Crocodile_(Crocodylus_moreletii)_big_male_going_to_the_water_-_Chiapas_2020.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Last_sight_of_the_tail_of_a_Morelet%27s_Crocodile_%28Crocodylus_moreletii%29_big_male_going_to_the_water_-_Chiapas_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5112,
+   "altura_original": 3289,
+   "baixado": "miniatura padrão 3840x2471 do Commons",
+   "licenca": "CC BY-SA 2.0",
+   "autor": "Bernard DUPONT",
+   "descricao": "Rio Usumacinta south of Frontera Corozal, Chiapas, MEXICO",
+   "largura": 3840,
+   "altura": 2471,
+   "arquivo_original": "fontes-reais/originais/C25-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C25-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C25-3.jpg",
+   "recorte": {
+    "box_2d": [
+     389,
+     238,
+     553,
+     835
+    ],
+    "rotacao": 0,
+    "pixels": [
+     914,
+     961,
+     3206,
+     1366
+    ],
+    "largura": 2292,
+    "altura": 405,
+    "arquivo_nativo": "fontes-reais/originais/C25-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C25-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C25-3.jpg"
+   }
+  },
+  "C27-3": {
+   "elemento": "C27",
+   "nome": "Chifres dos ombros gastos, com pontas quebradas",
+   "titulo": "File:Bighorn Sheep Ram (49728462866).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bighorn_Sheep_Ram_(49728462866).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bighorn_Sheep_Ram_%2849728462866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6000,
+   "altura_original": 4000,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "Public domain",
+   "autor": "USFWS Mountain Prairie",
+   "descricao": "Rocky Mountain bighorn sheep are the largest wild sheep in North America. During the period between late fall and early spring, visitors to the National Elk Refuge can easily see these sheep along the Refuge Road.\nPhoto: Gannon Castle/USFWS",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C27-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C27-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C27-3.jpg",
+   "recorte": {
+    "box_2d": [
+     98,
+     126,
+     577,
+     512
+    ],
+    "rotacao": 0,
+    "pixels": [
+     484,
+     251,
+     1966,
+     1477
+    ],
+    "largura": 1482,
+    "altura": 1226,
+    "arquivo_nativo": "fontes-reais/originais/C27-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C27-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C27-3.jpg"
+   }
+  },
+  "C27-7": {
+   "elemento": "C27",
+   "nome": "Chifres dos ombros gastos, com pontas quebradas",
+   "titulo": "File:Bighorn Sheep Ram (49727912608).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bighorn_Sheep_Ram_(49727912608).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Bighorn_Sheep_Ram_%2849727912608%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6000,
+   "altura_original": 4000,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "Public domain",
+   "autor": "USFWS Mountain-Prairie",
+   "descricao": "Rocky Mountain bighorn sheep are the largest wild sheep in North America. During the period between late fall and early spring, visitors to the National Elk Refuge can easily see these sheep along the Refuge Road.\n\nPhoto: Gannon Castle/USFW",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C27-7.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C27-7-3k.jpg",
+   "arquivo_web": "fontes-reais/C27-7.jpg",
+   "recorte": {
+    "box_2d": [
+     38,
+     130,
+     512,
+     654
+    ],
+    "rotacao": 0,
+    "pixels": [
+     499,
+     97,
+     2511,
+     1311
+    ],
+    "largura": 2012,
+    "altura": 1214,
+    "arquivo_nativo": "fontes-reais/originais/C27-7-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C27-7-recorte-2k.jpg",
+    "arquivo_web": "recortes/C27-7.jpg"
+   }
+  },
+  "C28-7": {
+   "elemento": "C28",
+   "nome": "Cerdas duras e emaranhadas",
+   "titulo": "File:Facocero común (Phacochoerus africanus), parque nacional de Zambeze, Zimbabue, 2018-07-28, DD 01.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Facocero_com%C3%BAn_(Phacochoerus_africanus),_parque_nacional_de_Zambeze,_Zimbabue,_2018-07-28,_DD_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Facocero_com%C3%BAn_%28Phacochoerus_africanus%29%2C_parque_nacional_de_Zambeze%2C_Zimbabue%2C_2018-07-28%2C_DD_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 7819,
+   "altura_original": 4745,
+   "baixado": "miniatura padrão 3840x2330 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Diego Delso",
+   "descricao": "Exemplar of Common warthog (Phacochoerus africanus), Zambezi National Park, Zimbabwe.",
+   "largura": 3840,
+   "altura": 2330,
+   "arquivo_original": "fontes-reais/originais/C28-7.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C28-7-3k.jpg",
+   "arquivo_web": "fontes-reais/C28-7.jpg",
+   "recorte": {
+    "box_2d": [
+     275,
+     375,
+     565,
+     547
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1440,
+     641,
+     2100,
+     1316
+    ],
+    "largura": 660,
+    "altura": 675,
+    "arquivo_nativo": "fontes-reais/originais/C28-7-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C28-7-recorte-2k.jpg",
+    "arquivo_web": "recortes/C28-7.jpg"
+   }
+  },
+  "C29-1": {
+   "elemento": "C29",
+   "nome": "Crina longa e gasta",
+   "titulo": "File:Yaks on Manali, Himachal Pradesh.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Yaks_on_Manali,_Himachal_Pradesh.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Yaks_on_Manali%2C_Himachal_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5184,
+   "altura_original": 3456,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Shameer Thajudeen",
+   "descricao": "Yak used for tourist travels in Manali, Kullu district, Himachal Pradesh, India.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C29-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C29-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C29-1.jpg",
+   "recorte": {
+    "box_2d": [
+     490,
+     105,
+     795,
+     365
+    ],
+    "rotacao": 0,
+    "pixels": [
+     403,
+     1254,
+     1402,
+     2035
+    ],
+    "largura": 999,
+    "altura": 781,
+    "arquivo_nativo": "fontes-reais/originais/C29-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C29-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C29-1.jpg"
+   }
+  },
+  "C29-3": {
+   "elemento": "C29",
+   "nome": "Crina longa e gasta",
+   "titulo": "File:Yak, (Bos grunniens), D35 7598 01.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Yak,_(Bos_grunniens),_D35_7598_01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Yak%2C_%28Bos_grunniens%29%2C_D35_7598_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4067,
+   "altura_original": 2715,
+   "baixado": "miniatura padrão 3840x2563 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "ADARSHluck",
+   "descricao": "A passing by Yak, (Bos grunniens), Chandra Taal, Lahul and Spiti dist., HP, India. 11 Sep. 2021.",
+   "largura": 3840,
+   "altura": 2563,
+   "arquivo_original": "fontes-reais/originais/C29-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C29-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C29-3.jpg",
+   "recorte": {
+    "box_2d": [
+     318,
+     276,
+     663,
+     447
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1060,
+     815,
+     1716,
+     1699
+    ],
+    "largura": 656,
+    "altura": 884,
+    "arquivo_nativo": "fontes-reais/originais/C29-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C29-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C29-3.jpg"
+   }
+  },
+  "C30-1": {
+   "elemento": "C30",
+   "nome": "Tufo fibroso tipo barba no peito",
+   "titulo": "File:Male wild turkey (Meleagris gallopavo) strutting.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Male_wild_turkey_(Meleagris_gallopavo)_strutting.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Male_wild_turkey_%28Meleagris_gallopavo%29_strutting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3861,
+   "altura_original": 3861,
+   "baixado": "miniatura padrão 3840x3840 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Frank Schulenburg",
+   "descricao": "Adult male wild turkey (Meleagris gallopavo intermedia) strutting at Deer Island Open Space Preserve near Novato, Marin County, California",
+   "largura": 3840,
+   "altura": 3840,
+   "arquivo_original": "fontes-reais/originais/C30-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C30-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C30-1.jpg",
+   "recorte": {
+    "box_2d": [
+     638,
+     706,
+     826,
+     768
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2711,
+     2450,
+     2949,
+     3172
+    ],
+    "largura": 238,
+    "altura": 722,
+    "arquivo_nativo": "fontes-reais/originais/C30-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C30-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C30-1.jpg"
+   }
+  },
+  "C30-7": {
+   "elemento": "C30",
+   "nome": "Tufo fibroso tipo barba no peito",
+   "titulo": "File:20260428 tom wild turkey matthaei botanical gardens PD08952.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6746,
+   "altura_original": 4497,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Paul Danese",
+   "descricao": "Male wild turkey. Matthaei Botanical Gardens. Ann Arbor, MI USA",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C30-7.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C30-7-3k.jpg",
+   "arquivo_web": "fontes-reais/C30-7.jpg",
+   "recorte": {
+    "box_2d": [
+     602,
+     456,
+     858,
+     506
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1751,
+     1541,
+     1943,
+     2196
+    ],
+    "largura": 192,
+    "altura": 655,
+    "arquivo_nativo": "fontes-reais/originais/C30-7-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C30-7-recorte-2k.jpg",
+    "arquivo_web": "recortes/C30-7.jpg"
+   }
+  },
+  "C33-8": {
+   "elemento": "C33",
+   "nome": "Membrana da asa com rede de veias",
+   "titulo": "File:Examining a bat wing (53380232789).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Examining_a_bat_wing_(53380232789).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Examining_a_bat_wing_%2853380232789%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6000,
+   "altura_original": 4000,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "Public domain",
+   "autor": "BLM Oregon & Washington",
+   "descricao": "On a bat survey at Flounce Pond in August 2023, this bat was examined by our Medford District and Butte Falls Field Office wildlife biologists and technicians. \nPhoto by Lauren Angel, BLM\n\nALT text: A bat wing held over a flashlight so the ",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C33-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C33-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C33-8.jpg",
+   "recorte": {
+    "box_2d": [
+     215,
+     165,
+     765,
+     710
+    ],
+    "rotacao": 0,
+    "pixels": [
+     634,
+     550,
+     2726,
+     1958
+    ],
+    "largura": 2092,
+    "altura": 1408,
+    "arquivo_nativo": "fontes-reais/originais/C33-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C33-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C33-8.jpg"
+   }
+  },
+  "C33-1": {
+   "elemento": "C33",
+   "nome": "Membrana da asa com rede de veias",
+   "titulo": "File:047 Indian flying fox in Keoladeo National Park Photo by Giles Laurent.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4975,
+   "altura_original": 7462,
+   "baixado": "miniatura padrão 3840x5760 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Giles Laurent",
+   "descricao": "Indian flying fox in Keoladeo National Park, India",
+   "largura": 3840,
+   "altura": 5760,
+   "arquivo_original": "fontes-reais/originais/C33-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C33-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C33-1.jpg",
+   "recorte": {
+    "box_2d": [
+     345,
+     525,
+     785,
+     989
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2016,
+     1987,
+     3798,
+     4522
+    ],
+    "largura": 1782,
+    "altura": 2535,
+    "arquivo_nativo": "fontes-reais/originais/C33-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C33-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C33-1.jpg"
+   }
+  },
+  "C34-3": {
+   "elemento": "C34",
+   "nome": "Cicatrizes, rasgos e furos na membrana",
+   "titulo": "File:Meredith Hoggatt checks a bat for wing damage (41891746731).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Meredith_Hoggatt_checks_a_bat_for_wing_damage_(41891746731).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Meredith_Hoggatt_checks_a_bat_for_wing_damage_%2841891746731%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5184,
+   "altura_original": 3456,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "Public domain",
+   "autor": "USFWS/Southeast",
+   "descricao": "Researchers work to track gray bat movements in North Carolina.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C34-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C34-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C34-3.jpg",
+   "recorte": {
+    "box_2d": [
+     358,
+     520,
+     458,
+     650
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1997,
+     916,
+     2496,
+     1172
+    ],
+    "largura": 499,
+    "altura": 256,
+    "arquivo_nativo": "fontes-reais/originais/C34-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C34-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C34-3.jpg"
+   }
+  },
+  "C34-2": {
+   "elemento": "C34",
+   "nome": "Cicatrizes, rasgos e furos na membrana",
+   "titulo": "File:Wing damage (6022370711).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wing_damage_(6022370711).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wing_damage_%286022370711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4272,
+   "altura_original": 2848,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "Public domain",
+   "autor": "U.S. Fish and Wildlife Service Southeast Region",
+   "descricao": "Upon inspection, a bat shows a small wing scar, which could be indicative of white-nose syndrome.\nCredit: Gary Peeples/USFWS\n\nwww.fws.gov/asheville/",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C34-2.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C34-2-3k.jpg",
+   "arquivo_web": "fontes-reais/C34-2.jpg",
+   "recorte": {
+    "box_2d": [
+     460,
+     530,
+     630,
+     670
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2035,
+     1178,
+     2573,
+     1613
+    ],
+    "largura": 538,
+    "altura": 435,
+    "arquivo_nativo": "fontes-reais/originais/C34-2-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C34-2-recorte-2k.jpg",
+    "arquivo_web": "recortes/C34-2.jpg"
+   }
+  },
+  "C36-1": {
+   "elemento": "C36",
+   "nome": "Ferrão serrilhado de arraia",
+   "titulo": "File:アカエイの尾の棘.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%82%AB%E3%82%A8%E3%82%A4%E3%81%AE%E5%B0%BE%E3%81%AE%E6%A3%98.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E3%82%A2%E3%82%AB%E3%82%A8%E3%82%A4%E3%81%AE%E5%B0%BE%E3%81%AE%E6%A3%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5568,
+   "altura_original": 3712,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 4.0",
+   "autor": "Ffish.asia",
+   "descricao": "アカエイ、「返し」のある尾の棘 詳細",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C36-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C36-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C36-1.jpg",
+   "recorte": {
+    "box_2d": [
+     300,
+     250,
+     540,
+     680
+    ],
+    "rotacao": 0,
+    "pixels": [
+     960,
+     768,
+     2611,
+     1382
+    ],
+    "largura": 1651,
+    "altura": 614,
+    "arquivo_nativo": "fontes-reais/originais/C36-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C36-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C36-1.jpg"
+   }
+  },
+  "C37-8": {
+   "elemento": "C37",
+   "nome": "Esfera de pedra rachada",
+   "titulo": "File:00 1669 Moeraki Boulders on Koekohe Bay (New Zealand, Otago Region).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:00_1669_Moeraki_Boulders_on_Koekohe_Bay_(New_Zealand,_Otago_Region).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/00_1669_Moeraki_Boulders_on_Koekohe_Bay_%28New_Zealand%2C_Otago_Region%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4200,
+   "altura_original": 2800,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "W. Bulach",
+   "descricao": "Moeraki Boulders an der Koekohe Bucht zwischen Oamaru und Dunedin. Es sind große Steinkugeln, die im Meer entstanden sind heute und in großer Anzahl am Strand liegen.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C37-8.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C37-8-3k.jpg",
+   "arquivo_web": "fontes-reais/C37-8.jpg",
+   "recorte": {
+    "box_2d": [
+     114,
+     193,
+     839,
+     817
+    ],
+    "rotacao": 0,
+    "pixels": [
+     741,
+     292,
+     3137,
+     2148
+    ],
+    "largura": 2396,
+    "altura": 1856,
+    "arquivo_nativo": "fontes-reais/originais/C37-8-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C37-8-recorte-2k.jpg",
+    "arquivo_web": "recortes/C37-8.jpg"
+   }
+  },
+  "C38-3": {
+   "elemento": "C38",
+   "nome": "Lâmina de machado forjado",
+   "titulo": "File:Axe (6908981377).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Axe_(6908981377).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Axe_%286908981377%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4288,
+   "altura_original": 2848,
+   "baixado": "miniatura padrão 3840x2550 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "The Swedish History Museum, Stockholm from Sweden",
+   "descricao": "Axe.\nIron.\nThe shape of the axe head is made in a vegetative style.\nRommunds, Gammelgarn, Gotland, Sweden. \nSHM 8010\n\nSee also <a href=\"http://kulturarvsdata.se/shm/object/html/120502\" rel=\"nofollow\">kulturarvsdata.se/shm/object/html/120502",
+   "largura": 3840,
+   "altura": 2550,
+   "arquivo_original": "fontes-reais/originais/C38-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C38-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C38-3.jpg",
+   "recorte": {
+    "box_2d": [
+     239,
+     195,
+     897,
+     814
+    ],
+    "rotacao": 0,
+    "pixels": [
+     749,
+     609,
+     3126,
+     2287
+    ],
+    "largura": 2377,
+    "altura": 1678,
+    "arquivo_nativo": "fontes-reais/originais/C38-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C38-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C38-3.jpg"
+   }
+  },
+  "C38-1": {
+   "elemento": "C38",
+   "nome": "Lâmina de machado forjado",
+   "titulo": "File:Viking axhead (28997767928).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Viking_axhead_(28997767928).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Viking_axhead_%2828997767928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5472,
+   "altura_original": 3648,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Thomas Quine",
+   "descricao": "Royal Ontario Museum, Toronto, Canada, 2017",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C38-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C38-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C38-1.jpg",
+   "recorte": {
+    "box_2d": [
+     179,
+     341,
+     853,
+     794
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1309,
+     458,
+     3049,
+     2184
+    ],
+    "largura": 1740,
+    "altura": 1726,
+    "arquivo_nativo": "fontes-reais/originais/C38-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C38-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C38-1.jpg"
+   }
+  },
+  "C39-4": {
+   "elemento": "C39",
+   "nome": "Ferrão de escorpião (télson e acúleo)",
+   "titulo": "File:Unidentified Heterometrus species - Scorpion at Peravoor (2).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Unidentified_Heterometrus_species_-_Scorpion_at_Peravoor_(2).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Unidentified_Heterometrus_species_-_Scorpion_at_Peravoor_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 4608,
+   "altura_original": 3456,
+   "baixado": "miniatura padrão 3840x2880 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Vinayaraj",
+   "descricao": "Photos by Vinayaraj",
+   "largura": 3840,
+   "altura": 2880,
+   "arquivo_original": "fontes-reais/originais/C39-4.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C39-4-3k.jpg",
+   "arquivo_web": "fontes-reais/C39-4.jpg",
+   "recorte": {
+    "box_2d": [
+     415,
+     349,
+     836,
+     701
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1340,
+     1195,
+     2692,
+     2408
+    ],
+    "largura": 1352,
+    "altura": 1213,
+    "arquivo_nativo": "fontes-reais/originais/C39-4-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C39-4-recorte-2k.jpg",
+    "arquivo_web": "recortes/C39-4.jpg"
+   }
+  },
+  "C26-9": {
+   "elemento": "C26",
+   "nome": "Osso intemperizado (armadura do peito)",
+   "titulo": "File:Dromedary Camel (Camelus dromedarius) (4355606704).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Dromedary_Camel_(Camelus_dromedarius)_(4355606704).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dromedary_Camel_%28Camelus_dromedarius%29_%284355606704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3872,
+   "altura_original": 2592,
+   "baixado": "miniatura padrão 3840x2571 do Commons",
+   "licenca": "CC BY 2.0",
+   "autor": "Dallas Krentzel",
+   "descricao": "Sony alpha-300 DSLR,  with ~10s exposure using a small LED flash light to illuminate areas selectively.\nCamels are very cool animals. You'll notice the fangs at the front of the mouth (on the right) that males use for fighting. These fangs ",
+   "largura": 3840,
+   "altura": 2571,
+   "arquivo_original": "fontes-reais/originais/C26-9.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C26-9-3k.jpg",
+   "arquivo_web": "fontes-reais/C26-9.jpg",
+   "recorte": {
+    "box_2d": [
+     0,
+     280,
+     330,
+     650
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1075,
+     0,
+     2496,
+     848
+    ],
+    "largura": 1421,
+    "altura": 848,
+    "arquivo_nativo": "fontes-reais/originais/C26-9-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C26-9-recorte-2k.jpg",
+    "arquivo_web": "recortes/C26-9.jpg"
+   }
+  },
+  "C31-5": {
+   "elemento": "C31",
+   "nome": "Garras do pé curvas e sulcadas",
+   "titulo": "File:Varan komodský (Varanus komodoensis) - ZOO Plzeň 03.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Varan_komodsk%C3%BD_(Varanus_komodoensis)_-_ZOO_Plze%C5%88_03.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Varan_komodsk%C3%BD_%28Varanus_komodoensis%29_-_ZOO_Plze%C5%88_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5152,
+   "altura_original": 3864,
+   "baixado": "miniatura padrão 3840x2880 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Vachovec1",
+   "descricao": "Front foot with claws of a Komodo dragon in the Plzeň zoo, Czech Republic",
+   "largura": 3840,
+   "altura": 2880,
+   "arquivo_original": "fontes-reais/originais/C31-5.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C31-5-3k.jpg",
+   "arquivo_web": "fontes-reais/C31-5.jpg",
+   "recorte": {
+    "box_2d": [
+     6,
+     0,
+     938,
+     840
+    ],
+    "rotacao": 0,
+    "pixels": [
+     0,
+     17,
+     3226,
+     2701
+    ],
+    "largura": 3226,
+    "altura": 2684,
+    "arquivo_nativo": "fontes-reais/originais/C31-5-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C31-5-recorte-2k.jpg",
+    "arquivo_web": "recortes/C31-5.jpg"
+   }
+  },
+  "C35-11": {
+   "elemento": "C35",
+   "nome": "Esporão ósseo do punho da asa",
+   "titulo": "File:088 Southern screamer in flight in Encontro das Águas State Park Photo by Giles Laurent.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:088_Southern_screamer_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/088_Southern_screamer_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5367,
+   "altura_original": 3578,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Giles Laurent",
+   "descricao": "Southern screamer in flight in Parque Estadual Encontro das Águas, Brazil",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C35-11.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C35-11-3k.jpg",
+   "arquivo_web": "fontes-reais/C35-11.jpg",
+   "recorte": {
+    "box_2d": [
+     305,
+     485,
+     405,
+     545
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1862,
+     781,
+     2093,
+     1037
+    ],
+    "largura": 231,
+    "altura": 256,
+    "arquivo_nativo": "fontes-reais/originais/C35-11-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C35-11-recorte-2k.jpg",
+    "arquivo_web": "recortes/C35-11.jpg"
+   }
+  },
+  "C40-3": {
+   "elemento": "C40",
+   "nome": "Bulbo inflado coberto de espinhos",
+   "titulo": "File:Pez erizo de espinas largas (Diodon holocanthus), islas Ad Dimaniyat, Omán, 2024-08-14, DD 62.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pez_erizo_de_espinas_largas_(Diodon_holocanthus),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-14,_DD_62.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Pez_erizo_de_espinas_largas_%28Diodon_holocanthus%29%2C_islas_Ad_Dimaniyat%2C_Om%C3%A1n%2C_2024-08-14%2C_DD_62.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 6750,
+   "altura_original": 4500,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Diego Delso",
+   "descricao": "Long-spine porcupinefish (Diodon holocanthus), Ad Dimaniyat Islands, Oman",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C40-3.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C40-3-3k.jpg",
+   "arquivo_web": "fontes-reais/C40-3.jpg",
+   "recorte": {
+    "box_2d": [
+     260,
+     430,
+     525,
+     680
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1651,
+     666,
+     2611,
+     1344
+    ],
+    "largura": 960,
+    "altura": 678,
+    "arquivo_nativo": "fontes-reais/originais/C40-3-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C40-3-recorte-2k.jpg",
+    "arquivo_web": "recortes/C40-3.jpg"
+   }
+  },
+  "C28-4": {
+   "elemento": "C28",
+   "nome": "Cerdas duras e emaranhadas",
+   "titulo": "File:Wild Boar Habbitat 2.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wild_Boar_Habbitat_2.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Wild_Boar_Habbitat_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3533,
+   "altura_original": 2120,
+   "baixado": "original",
+   "licenca": "CC BY-SA 2.5",
+   "autor": "Richard Bartz, Munich Makro Freak",
+   "descricao": "The Wild Boar (Sus scrofa) is the wild ancestor of the domestic pig. As shown in his natural habitat.",
+   "largura": 3533,
+   "altura": 2120,
+   "arquivo_original": "fontes-reais/originais/C28-4.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C28-4-3k.jpg",
+   "arquivo_web": "fontes-reais/C28-4.jpg",
+   "recorte": {
+    "box_2d": [
+     150,
+     300,
+     600,
+     640
+    ],
+    "rotacao": 0,
+    "pixels": [
+     1060,
+     318,
+     2261,
+     1272
+    ],
+    "largura": 1201,
+    "altura": 954,
+    "arquivo_nativo": "fontes-reais/originais/C28-4-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C28-4-recorte-2k.jpg",
+    "arquivo_web": "recortes/C28-4.jpg"
+   }
+  },
+  "C31-19": {
+   "elemento": "C31",
+   "nome": "Garras do pé curvas e sulcadas",
+   "titulo": "File:KomodoDragon Beauty&The Beast.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:KomodoDragon_Beauty%26The_Beast.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/KomodoDragon_Beauty%26The_Beast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2759,
+   "altura_original": 1830,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Danadi Sutjianto",
+   "descricao": "A butterfly on the claw of Komodo.",
+   "largura": 2759,
+   "altura": 1830,
+   "arquivo_original": "fontes-reais/originais/C31-19.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C31-19-3k.jpg",
+   "arquivo_web": "fontes-reais/C31-19.jpg",
+   "recorte": {
+    "box_2d": [
+     430,
+     360,
+     1000,
+     1000
+    ],
+    "rotacao": 0,
+    "pixels": [
+     993,
+     787,
+     2759,
+     1830
+    ],
+    "largura": 1766,
+    "altura": 1043,
+    "arquivo_nativo": "fontes-reais/originais/C31-19-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C31-19-recorte-2k.jpg",
+    "arquivo_web": "recortes/C31-19.jpg"
+   }
+  },
+  "C32-9": {
+   "elemento": "C32",
+   "nome": "Talões gigantes das mãos",
+   "titulo": "File:Anteater claws (7963947066).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Anteater_claws_(7963947066).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Anteater_claws_%287963947066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2628,
+   "altura_original": 2223,
+   "baixado": "original",
+   "licenca": "CC BY-SA 2.0",
+   "autor": "Lukas Large from Stourbridge, United Kingdom",
+   "descricao": "Anteater claws",
+   "largura": 2628,
+   "altura": 2223,
+   "arquivo_original": "fontes-reais/originais/C32-9.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C32-9-3k.jpg",
+   "arquivo_web": "fontes-reais/C32-9.jpg",
+   "recorte": {
+    "box_2d": [
+     330,
+     0,
+     750,
+     500
+    ],
+    "rotacao": 0,
+    "pixels": [
+     0,
+     734,
+     1314,
+     1667
+    ],
+    "largura": 1314,
+    "altura": 933,
+    "arquivo_nativo": "fontes-reais/originais/C32-9-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C32-9-recorte-2k.jpg",
+    "arquivo_web": "recortes/C32-9.jpg"
+   }
+  },
+  "C35-1": {
+   "elemento": "C35",
+   "nome": "Esporão ósseo do punho da asa",
+   "titulo": "File:Spur-winged lapwing (Vanellus spinosus) in flight.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Spur-winged_lapwing_(Vanellus_spinosus)_in_flight.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Spur-winged_lapwing_%28Vanellus_spinosus%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2500,
+   "altura_original": 2500,
+   "baixado": "original",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "Charles J. Sharp",
+   "descricao": "Spur-winged lapwing (Vanellus spinosus) in flight, Gambia. Showing spur on wing (see note)",
+   "largura": 2500,
+   "altura": 2500,
+   "arquivo_original": "fontes-reais/originais/C35-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C35-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C35-1.jpg",
+   "recorte": {
+    "box_2d": [
+     540,
+     320,
+     740,
+     510
+    ],
+    "rotacao": 0,
+    "pixels": [
+     800,
+     1350,
+     1275,
+     1850
+    ],
+    "largura": 475,
+    "altura": 500,
+    "arquivo_nativo": "fontes-reais/originais/C35-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C35-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C35-1.jpg"
+   }
+  },
+  "C37-7": {
+   "elemento": "C37",
+   "nome": "Esfera de pedra rachada",
+   "titulo": "File:Moeraki Boulders-Nueva Zelanda04.JPG",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Moeraki_Boulders-Nueva_Zelanda04.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Moeraki_Boulders-Nueva_Zelanda04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3839,
+   "altura_original": 2053,
+   "baixado": "original",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "Diego Delso",
+   "descricao": "Moeraki Boulders, New Zealand",
+   "largura": 3839,
+   "altura": 2053,
+   "arquivo_original": "fontes-reais/originais/C37-7.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C37-7-3k.jpg",
+   "arquivo_web": "fontes-reais/C37-7.jpg",
+   "recorte": {
+    "box_2d": [
+     340,
+     585,
+     915,
+     950
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2246,
+     698,
+     3647,
+     1878
+    ],
+    "largura": 1401,
+    "altura": 1180,
+    "arquivo_nativo": "fontes-reais/originais/C37-7-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C37-7-recorte-2k.jpg",
+    "arquivo_web": "recortes/C37-7.jpg"
+   }
+  },
+  "C39-1": {
+   "elemento": "C39",
+   "nome": "Ferrão de escorpião (télson e acúleo)",
+   "titulo": "File:Pandinus imperator 2009 G1.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pandinus_imperator_2009_G1.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Pandinus_imperator_2009_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 3456,
+   "altura_original": 2592,
+   "baixado": "original",
+   "licenca": "Public domain",
+   "autor": "George Chernilevsky",
+   "descricao": "Emperor scorpion or Imperial scorpion Pandinus imperator (Koch, 1841)",
+   "largura": 3456,
+   "altura": 2592,
+   "arquivo_original": "fontes-reais/originais/C39-1.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C39-1-3k.jpg",
+   "arquivo_web": "fontes-reais/C39-1.jpg",
+   "recorte": {
+    "box_2d": [
+     270,
+     690,
+     420,
+     890
+    ],
+    "rotacao": 0,
+    "pixels": [
+     2385,
+     700,
+     3076,
+     1089
+    ],
+    "largura": 691,
+    "altura": 389,
+    "arquivo_nativo": "fontes-reais/originais/C39-1-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C39-1-recorte-2k.jpg",
+    "arquivo_web": "recortes/C39-1.jpg"
+   }
+  },
+  "C40-13": {
+   "elemento": "C40",
+   "nome": "Bulbo inflado coberto de espinhos",
+   "titulo": "File:Sphoeroides nephelus (southern pufferfish) (Tampa Bay, Florida, USA) 3.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sphoeroides_nephelus_(southern_pufferfish)_(Tampa_Bay,_Florida,_USA)_3.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sphoeroides_nephelus_%28southern_pufferfish%29_%28Tampa_Bay%2C_Florida%2C_USA%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 2508,
+   "altura_original": 1539,
+   "baixado": "original",
+   "licenca": "CC BY 2.0",
+   "autor": "James St. John",
+   "descricao": "Sphoeroides nephelus (Goode & Bean, 1882) - southern pufferfish in Florida, USA. (December 2012)  This individual was released back into the water.\nPufferfish are famous for a peculiar anti-predator defensive behavior.  When threatened, puf",
+   "largura": 2508,
+   "altura": 1539,
+   "arquivo_original": "fontes-reais/originais/C40-13.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C40-13-3k.jpg",
+   "arquivo_web": "fontes-reais/C40-13.jpg",
+   "recorte": {
+    "box_2d": [
+     130,
+     90,
+     960,
+     600
+    ],
+    "rotacao": 0,
+    "pixels": [
+     226,
+     200,
+     1505,
+     1477
+    ],
+    "largura": 1279,
+    "altura": 1277,
+    "arquivo_nativo": "fontes-reais/originais/C40-13-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C40-13-recorte-2k.jpg",
+    "arquivo_web": "recortes/C40-13.jpg"
+   }
+  },
+  "C26-39": {
+   "elemento": "C26",
+   "nome": "Osso intemperizado (armadura do peito)",
+   "titulo": "File:Weathered Buffalo Skull Lupande Zambia Jul23 A7C 06119.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Weathered_Buffalo_Skull_Lupande_Zambia_Jul23_A7C_06119.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Weathered_Buffalo_Skull_Lupande_Zambia_Jul23_A7C_06119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5302,
+   "altura_original": 3535,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 4.0",
+   "autor": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email",
+   "descricao": "Weathered African buffalo skull on the savannah (Syncerus caffer), Upper Lupande GMA, Zambia",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C26-39.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C26-39-3k.jpg",
+   "arquivo_web": "fontes-reais/C26-39.jpg",
+   "recorte": {
+    "box_2d": [
+     240,
+     110,
+     880,
+     900
+    ],
+    "rotacao": 0,
+    "pixels": [
+     422,
+     614,
+     3456,
+     2253
+    ],
+    "largura": 3034,
+    "altura": 1639,
+    "arquivo_nativo": "fontes-reais/originais/C26-39-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C26-39-recorte-2k.jpg",
+    "arquivo_web": "recortes/C26-39.jpg"
+   }
+  },
+  "C32-17": {
+   "elemento": "C32",
+   "nome": "Talões gigantes das mãos",
+   "titulo": "File:Giant armadillo (Priodontes maximus), Natural History Museum, London, Mammals Gallery.JPG",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giant_armadillo_(Priodontes_maximus),_Natural_History_Museum,_London,_Mammals_Gallery.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Giant_armadillo_%28Priodontes_maximus%29%2C_Natural_History_Museum%2C_London%2C_Mammals_Gallery.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 5472,
+   "altura_original": 3648,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY-SA 3.0",
+   "autor": "John Cummings",
+   "descricao": "Giant armadillo (Priodontes maximus), Natural History Museum, London, Mammals Gallery",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C32-17.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C32-17-3k.jpg",
+   "arquivo_web": "fontes-reais/C32-17.jpg",
+   "recorte": {
+    "box_2d": [
+     560,
+     160,
+     920,
+     400
+    ],
+    "rotacao": 0,
+    "pixels": [
+     614,
+     1434,
+     1536,
+     2355
+    ],
+    "largura": 922,
+    "altura": 921,
+    "arquivo_nativo": "fontes-reais/originais/C32-17-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C32-17-recorte-2k.jpg",
+    "arquivo_web": "recortes/C32-17.jpg"
+   }
+  },
+  "C36-5": {
+   "elemento": "C36",
+   "nome": "Ferrão serrilhado de arraia",
+   "titulo": "File:Barb, worked (AM 1933.379-4).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Barb,_worked_(AM_1933.379-4).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Barb%2C_worked_%28AM_1933.379-4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "largura_original": 8688,
+   "altura_original": 5792,
+   "baixado": "miniatura padrão 3840x2560 do Commons",
+   "licenca": "CC BY 4.0",
+   "autor": "",
+   "descricao": "Worked stingray barb.",
+   "largura": 3840,
+   "altura": 2560,
+   "arquivo_original": "fontes-reais/originais/C36-5.jpg",
+   "arquivo_trabalho": "fontes-reais/originais/C36-5-3k.jpg",
+   "arquivo_web": "fontes-reais/C36-5.jpg",
+   "recorte": {
+    "box_2d": [
+     440,
+     160,
+     560,
+     860
+    ],
+    "rotacao": 0,
+    "pixels": [
+     614,
+     1126,
+     3302,
+     1434
+    ],
+    "largura": 2688,
+    "altura": 308,
+    "arquivo_nativo": "fontes-reais/originais/C36-5-recorte.jpg",
+    "arquivo_entrada": "fontes-reais/originais/C36-5-recorte-2k.jpg",
+    "arquivo_web": "recortes/C36-5.jpg"
+   }
+  }
+ },
+ "chapas": {
+  "C01": {
+   "nome": "Escamas-osteodermo em paralelepípedo",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 1 (rei central) e pescoço",
+    "costas do corpo",
+    "cauda 1"
+   ],
+   "arquivo": "chapas/C01.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:36:37",
+   "fontes": [
+    "C01-2",
+    "C01-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C01-2",
+    "web:C01-2"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nNile crocodile dorsal osteoderms (back scutes). Keep the cobblestone layout of bony scutes, the raised keel on each scute, the deep grooves between them, hairline cracks, worn and chipped scute edges, dried mud in the crevices and the real olive, grey and brown colors.\n\nImage 1 is a native-resolution crop of the real surface; the last image is the whole animal, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C02": {
+   "nome": "Chifres de coroa com anéis de crescimento",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 1 (quatro chifres)",
+    "Cabeça 2 (dois chifres para trás)",
+    "Cabeças 5 e 6 (um chifre cada)",
+    "Cabeça 9 (chifre curvo)",
+    "ferrão da cauda 1 (coroa)"
+   ],
+   "arquivo": "chapas/C02.jpg",
+   "largura": 1408,
+   "altura": 768,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:49:34",
+   "fontes": [
+    "C02-8",
+    "C02-8"
+   ],
+   "arquivos_enviados": [
+    "recorte:C02-8",
+    "web:C02-8"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; where the part grows from the body, cut it cleanly at its base.\n\nOne complete Alpine ibex horn. Keep the deep transverse growth ridges (annuli) and the grooves between them, fine longitudinal cracks and splits, scuffed matte keratin, the darker base, and the blunted worn tip, with the real colors.\n\nImage 1 is a native-resolution crop of the real part; the last image is the whole animal, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C03": {
+   "nome": "Presas sulcadas com pontas lascadas",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 1 (presas longas)",
+    "Cabeça 2 (dentes serrilhados)",
+    "Cabeça 9 (presas irregulares)"
+   ],
+   "arquivo": "chapas/C03.jpg",
+   "largura": 1408,
+   "altura": 768,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:49:47",
+   "fontes": [
+    "C03-5",
+    "C03-6",
+    "C03-5"
+   ],
+   "arquivos_enviados": [
+    "recorte:C03-5",
+    "recorte:C03-6",
+    "web:C03-5"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; where the part grows from the body, cut it cleanly at its base.\n\nA short section of crocodile jaw: four long conical fangs rising from the wet gum line. Keep the fine longitudinal grooves and striations of the enamel, the worn yellowed and stained enamel, one chipped broken tip, small cracks near the tips, and the real tooth and gum colors.\n\nImages 1 and 2 are native-resolution crops of real crocodile teeth (a skull and a living animal); the last image is the whole skull, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C04": {
+   "nome": "Placas ventrais sulcadas (garganta e barriga)",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "garganta da Cabeça 1",
+    "placas horizontais da barriga"
+   ],
+   "arquivo": "chapas/C04.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:50:01",
+   "fontes": [
+    "C04-26",
+    "C04-29",
+    "C04-26"
+   ],
+   "arquivos_enviados": [
+    "recorte:C04-26",
+    "recorte:C04-29",
+    "web:C04-26"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nSnake ventral scutes (belly plates). Keep the narrow horizontal plates stacked like ribs, the grooves between each plate, the glossy but worn keratin with fine scratches, the real checkered cream, grey and black colors and a light trace of moisture. Lay the plates as straight horizontal rows across the whole frame.\n\nImages 1 and 2 are native-resolution crops of real snake bellies (a hognose snake and a grass snake playing dead); the last image is the whole hognose snake, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C05": {
+   "nome": "Veias saltadas e ramificadas",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "pescoço da Cabeça 1",
+    "costelas e flancos",
+    "pernas",
+    "bolsa da garganta da Cabeça 9",
+    "bulbo do ferrão da cauda 9"
+   ],
+   "arquivo": "chapas/C05.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:50:17",
+   "fontes": [
+    "C05-21",
+    "C05-21"
+   ],
+   "arquivos_enviados": [
+    "recorte:C05-21",
+    "web:C05-21"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nRaised branching superficial veins under thin, wrinkled, worn skin. Keep the bulging veins that fork and branch across the frame, the variation in vein thickness, the fine crisscross wrinkles, skin pores and creases around them, with soft low-angle light that reveals the relief without hard shadows, and the real colors.\n\nImage 1 is a native-resolution crop of the back of a real old hand; the last image is the whole hand, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C06": {
+   "nome": "Barba espinhosa de queixo e papada",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 1 (queixo e papada)",
+    "Cabeça 2 (barba curta)",
+    "Cabeça 9 (papada)"
+   ],
+   "arquivo": "chapas/C06.jpg",
+   "largura": 1194,
+   "altura": 896,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:50:31",
+   "fontes": [
+    "C06-3",
+    "C06-3"
+   ],
+   "arquivos_enviados": [
+    "recorte:C06-3",
+    "web:C06-3"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; where the part grows from the body, cut it cleanly at its base.\n\nBearded dragon throat beard: rows of conical spiny scales under the jaw and along the jowls. Frame tightly so the spiny beard fills the frame; everything outside the beard is the plain mid-grey background. Keep the real spike length, spacing, the dry scaly skin between spikes and the real colors.\n\nImage 1 is a native-resolution crop of the real head and beard; the last image is the whole animal, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C07": {
+   "nome": "Escamas carenadas sobrepostas em diagonal",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 2 e pescoço",
+    "cauda 2",
+    "ferrão da cauda 2"
+   ],
+   "arquivo": "chapas/C07.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:50:48",
+   "fontes": [
+    "C07-8",
+    "C07-1",
+    "C07-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C07-8",
+    "recorte:C07-1",
+    "web:C07-1"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nOverlapping keeled scales of a viper in diagonal rows. Keep the raised central keel on every scale, the overlap of each scale over the next, the diagonal row direction, the dusty matte surface, and the real pattern colors.\n\nImages 1 and 2 are native-resolution crops of real viper skin (puff adder and Gaboon viper); the last image is the whole Gaboon viper, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C08": {
+   "nome": "Olho reptiliano afundado com pálpebra escamosa",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "olhos das nove cabeças (fenda na Cabeça 4; redondos nas Cabeças 7 e 8)"
+   ],
+   "arquivo": "chapas/C08.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:58:58",
+   "fontes": [
+    "C08-8",
+    "C08-6"
+   ],
+   "arquivos_enviados": [
+    "recorte:C08-8",
+    "recorte:C08-6"
+   ],
+   "pedido": "EYE STUDY PLATE: the eye and its surrounding scaly skin fill the entire square frame edge to edge, seen straight on, soft even light, sharp focus everywhere, no background.\n\nA sunken reptilian crocodile eye with a vertical slit pupil, deep inside its socket, with thick scaly upper and lower eyelids and the heavy wrinkled brow ridge of knobbly scales above it. Keep the real golden-olive iris with its fine dark veining, the wet reflection on the eye, the wrinkles and scales around the socket and the real dark grey-brown colors.\n\nImage 1 is a native-resolution crop of a real saltwater crocodile eye; image 2 is a second real crocodile eye with its brow ridge.",
+   "variantes_descartadas": 0
+  },
+  "C09": {
+   "nome": "Basalto e granito fraturados",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 3 e pescoço de lajes",
+    "cauda 3",
+    "ferrão-maça da cauda 3"
+   ],
+   "arquivo": "chapas/C09.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:51:04",
+   "fontes": [
+    "C09-3",
+    "C09-4"
+   ],
+   "arquivos_enviados": [
+    "recorte:C09-3",
+    "recorte:C09-4"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background.\n\nFractured basalt and granite. Keep the blocky fracture faces, the deep fissures between blocks, the eroded rounded edges, mineral grains, bare stone, and the real dark grey, brown and speckled colors. Mix the angular granite fracture faces of image 1 with the cracked polygonal basalt blocks of image 2.\n\nImage 1 is a native-resolution crop of real fractured granite; image 2 is the real basalt of the Giant's Causeway.",
+   "variantes_descartadas": 0
+  },
+  "C10": {
+   "nome": "Gotejos de lava petrificada",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "barba de pedra da Cabeça 3",
+    "gotejos do ferrão-maça da cauda 3"
+   ],
+   "arquivo": "chapas/C10.jpg",
+   "largura": 1264,
+   "altura": 842,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:51:19",
+   "fontes": [
+    "C10-6",
+    "C10-7"
+   ],
+   "arquivos_enviados": [
+    "recorte:C10-6",
+    "recorte:C10-7"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nPetrified lava drips hanging like stalactites, shown as one hanging cluster broken off a piece of cave ceiling. Keep the drip shapes of different lengths, the glassy runny tips, the rough clinker surface, the oxidized reddish and dark grey colors.\n\nImages 1 and 2 are native-resolution crops of real lava stalactites in two lava caves.",
+   "variantes_descartadas": 0
+  },
+  "C11": {
+   "nome": "Placas de aço forjado martelado",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeça 4 e pescoço de placas-lâmina",
+    "cauda 4",
+    "ferrão-lâmina da cauda 4"
+   ],
+   "arquivo": "chapas/C11.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:58:43",
+   "fontes": [
+    "C11-9",
+    "C11-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C11-9",
+    "recorte:C11-2"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge with no white margin and no visible plate edges at the border, seen straight on (orthographic), soft even diffuse light with no cast shadows, no vignetting, no depth-of-field blur, no background.\n\nOverlapping forged-steel lames: long horizontal steel bands stacked down the whole frame like the neck guard of an armor helmet, each band overlapping the one below it with a slightly rolled lower edge. Every band is covered with irregular hammer facets and dents, fine battle scratches, pitting, dark forge scale in the hollows and worn bright steel on the high points, exactly like the real photographs. Plain worn steel only: no etched floral ornament, no gold, no regular rivet pattern.\n\nImage 1 is a native-resolution crop of real steel armor lames; image 2 is the real hammered forge-scale surface of a hand-forged blade.",
+   "variantes_descartadas": 1
+  },
+  "C12": {
+   "nome": "Bico em gancho com gume gasto e sulcado",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "bicos das Cabeças 5 e 6",
+    "ferrões-gancho das caudas 5 e 6"
+   ],
+   "arquivo": "chapas/C12.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:59:13",
+   "fontes": [
+    "C12-2",
+    "C12-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C12-2",
+    "web:C12-2"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nA raptor beak alone (bald eagle), seen from the side, cut cleanly at the base of the beak and the cere. Keep the strong downward hook, the worn and slightly grooved cutting edges (tomia), the fine growth lines, scuffs and tiny chips of the keratin, the nostril in the cere, and the real yellow colors.\n\nImage 1 is a native-resolution crop of the real beak; the last image is the whole eagle head, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C13": {
+   "nome": "Couro enrugado, gasto, com veias finas",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "pescoços das Cabeças 5 e 6",
+    "caudas 5 e 6",
+    "dobras das juntas"
+   ],
+   "arquivo": "chapas/C13.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:55:49",
+   "fontes": [
+    "C13-3",
+    "C13-6",
+    "C13-3"
+   ],
+   "arquivos_enviados": [
+    "recorte:C13-3",
+    "recorte:C13-6",
+    "web:C13-3"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nElephant hide: tight, worn, deeply wrinkled leathery skin with a network of creases and fine veins. Keep the real crease depth and pattern, the cracked dry surface, the sparse bristles and the real grey-brown colors with dried mud.\n\nImages 1 and 2 are native-resolution crops of real African elephant skin (face and trunk); the last image is the whole elephant head, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C14": {
+   "nome": "Espinhos-agulha em crista",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "crista da Cabeça 7",
+    "fileiras de espinhos da cauda 7",
+    "leque do ferrão da cauda 7"
+   ],
+   "arquivo": "chapas/C14.jpg",
+   "largura": 1251,
+   "altura": 832,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:56:04",
+   "fontes": [
+    "C14-4",
+    "C14-4"
+   ],
+   "arquivos_enviados": [
+    "recorte:C14-4",
+    "web:C14-4"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA fan of long porcupine needle quills, shown as a loose spread bunch with their bases together. Keep the black and white banding, the sharp tips, the fine longitudinal striations and the slight curves of each quill, with the real colors. No animal.\n\nImage 1 is a native-resolution crop of the real quills; the last image is the whole porcupine, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C15": {
+   "nome": "Pele com poros redondos e crateras",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "Cabeças 7 e 8",
+    "caudas 7 e 8"
+   ],
+   "arquivo": "chapas/C15.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:56:19",
+   "fontes": [
+    "C15-5",
+    "C15-5"
+   ],
+   "arquivos_enviados": [
+    "recorte:C15-5",
+    "web:C15-5"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nCane toad skin riddled with round pores and craters (parotoid gland pores and warts). Keep the real pore sizes and spacing, the open crater-like pores, the raised warts, the dry bumpy texture and the real olive, brown and cream colors.\n\nImage 1 is a native-resolution crop of real cane toad skin; the last image is the whole toad, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C16": {
+   "nome": "Língua bífida",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 7 (língua longa)",
+    "Cabeça 8 (língua pendente)",
+    "ferrão bifurcado da cauda 8"
+   ],
+   "arquivo": "chapas/C16.jpg",
+   "largura": 1264,
+   "altura": 843,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:56:34",
+   "fontes": [
+    "C16-1",
+    "C16-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C16-1",
+    "web:C16-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; where the part grows from the body, cut it cleanly at its base.\n\nA long forked monitor-lizard tongue alone, fully extended, cut cleanly where it leaves the mouth. Keep the deep fork with two long tines, the wet glistening surface, the fine papillae and the real dark grey, purple and pink colors.\n\nImage 1 is a native-resolution crop of the real tongue; the last image is the whole lizard, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C17": {
+   "nome": "Dentes-agulha",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "Cabeças 7 e 8",
+    "dentes finos das Cabeças 5 e 6"
+   ],
+   "arquivo": "chapas/C17.jpg",
+   "largura": 1344,
+   "altura": 799,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:56:49",
+   "fontes": [
+    "C17-1",
+    "C17-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C17-1",
+    "web:C17-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA row of needle-like interlocking gharial teeth along the long narrow jaws, seen from the side, framed so the teeth fill the frame; everything outside the jaws is the plain mid-grey background. Keep the slender sharp teeth, their interlocking pattern, the worn enamel, the scaly jaw edge and the real colors.\n\nImage 1 is a native-resolution crop of the real jaws; the last image is the whole head, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C18": {
+   "nome": "Espinhos radiais de bochecha e crânio",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "Cabeça 8",
+    "espinhos laterais da cauda 8",
+    "sobrancelhas espinhosas da Cabeça 9"
+   ],
+   "arquivo": "chapas/C18.jpg",
+   "largura": 1692,
+   "altura": 624,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:59:26",
+   "fontes": [
+    "C18-1",
+    "C18-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C18-1",
+    "recorte:C18-2"
+   ],
+   "pedido": "SPECIMEN PLATE: isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nRadiating horned-lizard spines: the crown of sharp conical skull and cheek horns fanning outward from the back and sides of the head, seen from above and behind, framed so the radiating spines fill the frame; everything outside is the plain mid-grey background. Keep the conical spine shape, the rough scaly bases, the worn tips, the small spiky scales between them (like the thorny devil spines in image 2) and the real sandy brown colors.\n\nImage 1 is a native-resolution crop of a real horned lizard head; image 2 is a real thorny devil with its spines.",
+   "variantes_descartadas": 0
+  },
+  "C19": {
+   "nome": "Barba de barbilhões carnosos e fios fibrosos",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "barba da Cabeça 8",
+    "fios dérmicos da cauda 8"
+   ],
+   "arquivo": "chapas/C19.jpg",
+   "largura": 1195,
+   "altura": 896,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:57:02",
+   "fontes": [
+    "C19-2",
+    "C19-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C19-2",
+    "web:C19-2"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA beard of fleshy branching dermal lobes and fibrous barbels from a tasselled wobbegong shark, framed so the fringe fills the frame and hangs downward like a beard; everything outside is the plain mid-grey background. Keep the branching tassels, the fleshy wet texture, the fine fibrous tips and the real mottled colors.\n\nImage 1 is a native-resolution crop of the real tassel fringe; the last image is the whole shark head, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C20": {
+   "nome": "Crista em leque de espinhos",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "crista da Cabeça 9",
+    "espinhos de babado da cauda 9",
+    "leque do ferrão da cauda 9"
+   ],
+   "arquivo": "chapas/C20.jpg",
+   "largura": 920,
+   "altura": 1152,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:57:17",
+   "fontes": [
+    "C20-2",
+    "C20-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C20-2",
+    "recorte:C20-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA tall fan-shaped frill of spikes: the open neck frill of a frill-necked lizard (radiating spines inside a thin stretched membrane, with a spiky scalloped edge) and, as a second study beside it, a short stretch of tall iguana crest spikes. Keep the radiating spines, the thin stretched skin, the scale texture, the tall crest spikes and the real colors. Frill and crest only, no lizard body or head.\n\nImage 1 is a native-resolution crop of a real frill-necked lizard; image 2 is a real iguana crest.",
+   "variantes_descartadas": 0
+  },
+  "C21": {
+   "nome": "Saco gular inchado com veias",
+   "rodada": 1,
+   "tipo": "peca",
+   "aplica": [
+    "bolsa da garganta da Cabeça 9",
+    "bulbo do ferrão da cauda 9"
+   ],
+   "arquivo": "chapas/C21.jpg",
+   "largura": 1024,
+   "altura": 1056,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:59:40",
+   "fontes": [
+    "C21-3",
+    "C21-3"
+   ],
+   "arquivos_enviados": [
+    "recorte:C21-3",
+    "web:C21-3"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nA swollen inflated throat sac (frigatebird gular pouch) alone, cut cleanly where it joins the throat, no bird, no feathers, no beak. Keep the taut shiny skin, the fine network of veins, creases and tiny wrinkles across it, the slightly paler stretched areas and the real deep red color.\n\nImage 1 is a native-resolution crop of the real inflated sac; the last image is the whole bird, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C22": {
+   "nome": "Pele perlada verrugosa",
+   "rodada": 1,
+   "tipo": "superficie",
+   "aplica": [
+    "pescoço em U da Cabeça 9",
+    "cauda 9",
+    "bulbo do ferrão da cauda 9"
+   ],
+   "arquivo": "chapas/C22.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T16:57:31",
+   "fontes": [
+    "C22-2",
+    "C22-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C22-2",
+    "web:C22-2"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nGila monster beaded warty skin. Keep the rounded bead-like scales in rows, their worn tops, the fine gaps between beads and the real black and pink-orange pattern.\n\nImage 1 is a native-resolution crop of real Gila monster skin; the last image is the whole lizard, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C23": {
+   "nome": "Escamas em seixo dos flancos",
+   "rodada": 2,
+   "tipo": "superficie",
+   "aplica": [
+    "flancos do torso",
+    "transição das costas para os flancos",
+    "pernas"
+   ],
+   "arquivo": "chapas/C23.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:22:47",
+   "fontes": [
+    "C23-5",
+    "C23-8",
+    "C23-8"
+   ],
+   "arquivos_enviados": [
+    "recorte:C23-5",
+    "recorte:C23-8",
+    "web:C23-8"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nKomodo dragon flank skin: small rounded pebble-like scales packed edge to edge in irregular rows, each scale slightly domed with a dull worn top, separated by fine dark creases. Keep the real scale size and density, the mottled dusty grey-brown, ochre and dark olive colors, dried dust and dirt caught in the creases and a few faint healed scratches.\n\nImages 1 and 2 are native-resolution crops of real Komodo dragon flank skin; the last image is the whole animal, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C24": {
+   "nome": "Dobras de pele nas articulações",
+   "rodada": 2,
+   "tipo": "superficie",
+   "aplica": [
+    "ombros",
+    "cotovelos e joelhos",
+    "punhos",
+    "base das caudas"
+   ],
+   "arquivo": "chapas/C24.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:23:01",
+   "fontes": [
+    "C24-8",
+    "C24-2",
+    "C24-8"
+   ],
+   "arquivos_enviados": [
+    "recorte:C24-8",
+    "recorte:C24-2",
+    "web:C24-8"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nIndian rhinoceros joint skin: thick armor-like hide where two plates meet, with one deep curving fold crossing the frame and smaller creases branching from it. Both sides of the fold are covered with raised round tubercles like rivet heads; keep the cracked dry surface between them, the worn polished high points, dust and dried mud in the creases and the real grey-brown and pinkish-tan colors.\n\nImages 1 and 2 are native-resolution crops of real Indian rhinoceros skin folds (neck and shoulder); the last image is the whole animal, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C25": {
+   "nome": "Crista dorsal de espinhos rachados e quebrados",
+   "rodada": 2,
+   "tipo": "peca",
+   "aplica": [
+    "crista da coluna",
+    "fileiras de espinhos lascados das nove caudas"
+   ],
+   "arquivo": "chapas/C25.jpg",
+   "largura": 1408,
+   "altura": 768,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:23:14",
+   "fontes": [
+    "C25-1",
+    "C25-3",
+    "C25-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C25-1",
+    "recorte:C25-3",
+    "web:C25-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA straight section of a dorsal crest seen from the side: one row of tall, triangular keeled scutes standing up from a strip of scaly tail skin, as on a crocodile tail. Keep the scutes at irregular heights, several of them cracked and unevenly broken off with jagged tops, chipped edges, the ridged keratin texture, and the real wet dark olive, black and grey colors with dried mud and algae stains. Crest and its strip of skin only: no water, no animal.\n\nImages 1 and 2 are native-resolution crops of real crocodile tail crests (saltwater and Morelet's crocodile); the last image is the whole tail, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C26": {
+   "nome": "Osso intemperizado (armadura do peito)",
+   "rodada": 3,
+   "tipo": "superficie",
+   "aplica": [
+    "placas de osso do esterno e do alto da barriga",
+    "parte óssea dos talões",
+    "chifres das asas"
+   ],
+   "arquivo": "chapas/C26.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:24:08",
+   "fontes": [
+    "C26-39",
+    "C26-9",
+    "C26-39"
+   ],
+   "arquivos_enviados": [
+    "recorte:C26-39",
+    "recorte:C26-9",
+    "web:C26-39"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nWeathered, sun-bleached bone that has lain outdoors for years, filling the frame: dry chalky off-white, pale grey and beige bone with a network of deep longitudinal fissures and cracks, outer layers flaking and peeling off in thin sheets, exposed porous spongy bone where the surface broke away, fine growth striations, pitting and hairline crazing, chipped broken borders, dark dirt and grey-green lichen stains caught in the cracks. Keep the real colors and the real density of cracks of image 1.\n\nImages 1 and 2 are native-resolution crops of real weathered bone (an African buffalo skull and horn lying on the savanna, and a sun-bleached camel skull); the last image is the whole buffalo skull, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C27": {
+   "nome": "Chifres dos ombros gastos, com pontas quebradas",
+   "rodada": 3,
+   "tipo": "peca",
+   "aplica": [
+    "tufos de chifres sobre os ombros",
+    "chifres dos punhos das asas"
+   ],
+   "arquivo": "chapas/C27.jpg",
+   "largura": 1326,
+   "altura": 800,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:24:23",
+   "fontes": [
+    "C27-3",
+    "C27-7",
+    "C27-3"
+   ],
+   "arquivos_enviados": [
+    "recorte:C27-3",
+    "recorte:C27-7",
+    "web:C27-3"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nOne massive curled horn of an old bighorn ram, alone, cut cleanly at its base. Keep the heavy spiral curl, the deep annular growth ridges, longitudinal splits and cracks along the keratin, the broomed tip (worn, broken and frayed), scuffs and chips, dirt in the grooves, and the real tan, honey and dark brown colors. No head, no fur.\n\nImages 1 and 2 are native-resolution crops of real bighorn ram horns; the last image is the whole ram, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C28": {
+   "nome": "Cerdas duras e emaranhadas",
+   "rodada": 3,
+   "tipo": "superficie",
+   "aplica": [
+    "tufos entre os espinhos dorsais",
+    "cotovelos e joelhos",
+    "raízes das caudas"
+   ],
+   "arquivo": "chapas/C28.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:24:37",
+   "fontes": [
+    "C28-7",
+    "C28-4",
+    "C28-7"
+   ],
+   "arquivos_enviados": [
+    "recorte:C28-7",
+    "recorte:C28-4",
+    "web:C28-7"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nCoarse, stiff bristles covering the frame, as on a warthog and a wild boar: thick wiry bristles much coarser than fur, growing in long irregular tufts and partings, matted together in places, some bent or split at the tips, with dried mud and dust caught between them and grey skin showing through where they are sparse. Keep the real bristle thickness and length and the real grizzled black, dark brown and grey colors.\n\nImages 1 and 2 are native-resolution crops of real bristles (a common warthog's mane and flank, and a wild boar's head and shoulders); the last image is the whole warthog, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C29": {
+   "nome": "Crina longa e gasta",
+   "rodada": 3,
+   "tipo": "superficie",
+   "aplica": [
+    "crina ao longo da coluna",
+    "atrás dos ombros"
+   ],
+   "arquivo": "chapas/C29.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:25:19",
+   "fontes": [
+    "C29-3",
+    "C29-1",
+    "C29-3"
+   ],
+   "arquivos_enviados": [
+    "recorte:C29-3",
+    "recorte:C29-1",
+    "web:C29-3"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nLong weathered mane hair: long coarse yak hair hanging straight down the whole frame in heavy locks, tangled and matted in places, with dry split ends, dust and bits of dry grass caught in it. Near-black and dark brown hair (image 1) with grizzled grey-cream, sun-faded tips and the strand structure of image 2.\n\nImages 1 and 2 are native-resolution crops of real yak coats (a black yak and a pale yak); the last image is the whole black yak, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C30": {
+   "nome": "Tufo fibroso tipo barba no peito",
+   "rodada": 3,
+   "tipo": "peca",
+   "aplica": [
+    "tufo sob a junção do peito com a garganta"
+   ],
+   "arquivo": "chapas/C30.jpg",
+   "largura": 560,
+   "altura": 1910,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:25:32",
+   "fontes": [
+    "C30-1",
+    "C30-7",
+    "C30-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C30-1",
+    "recorte:C30-7",
+    "web:C30-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nThe beard of a male wild turkey, alone: a tuft of long, coarse, hair-like black bristle filaments hanging straight down from a small tuft base, cut cleanly at that base. Keep the stiff filaments of uneven length, the frayed and split tips, the slight bronze sheen on black, and the real colors. Beard only: no bird, no feathers.\n\nImages 1 and 2 are native-resolution crops of real wild turkey beards; the last image is the whole turkey, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C31": {
+   "nome": "Garras do pé curvas e sulcadas",
+   "rodada": 4,
+   "tipo": "peca",
+   "aplica": [
+    "pés traseiros de quatro dedos"
+   ],
+   "arquivo": "chapas/C31.jpg",
+   "largura": 1195,
+   "altura": 896,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:25:46",
+   "fontes": [
+    "C31-5",
+    "C31-19",
+    "C31-5"
+   ],
+   "arquivos_enviados": [
+    "recorte:C31-5",
+    "recorte:C31-19",
+    "web:C31-5"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nA heavy reptile foot with its long toes, seen from above at a slight angle: thick overlapping toe scales, wrinkled scaly skin, and heavy curved claws, each claw dark grey-black keratin with fine longitudinal grooves, chips and worn blunted tips. Keep the real proportions of toes and claws, dust caught between the scales, and the real grey-brown and black colors. Cut the foot cleanly at the ankle.\n\nImages 1 and 2 are native-resolution crops of real Komodo dragon feet with their claws; the last image is the whole photo of image 1, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C32": {
+   "nome": "Talões gigantes das mãos",
+   "rodada": 4,
+   "tipo": "peca",
+   "aplica": [
+    "mãos dianteiras (talões cravados no chão)",
+    "dedos ossudos"
+   ],
+   "arquivo": "chapas/C32.jpg",
+   "largura": 1025,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:26:33",
+   "fontes": [
+    "C32-17",
+    "C32-9",
+    "C32-17"
+   ],
+   "arquivos_enviados": [
+    "recorte:C32-17",
+    "recorte:C32-9",
+    "web:C32-17"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nOne front foot of a digging animal with gigantic talons, as on the giant armadillo and the giant anteater: three massive curved keratin claws, the middle one much longer and sickle-shaped, with deep longitudinal grooves, lateral chips and cracks, flattened worn tips from digging, packed dirt at the base, and the wrinkled scaly skin of the toes. Keep the real proportions and the real dark brown, tan and horn colors. Cut the foot cleanly at the wrist.\n\nImage 1 is a native-resolution crop of the front claws of a real giant armadillo (museum specimen); image 2 is a crop of real giant anteater claws; the last image is the whole armadillo, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C33": {
+   "nome": "Membrana da asa com rede de veias",
+   "rodada": 5,
+   "tipo": "superficie",
+   "aplica": [
+    "as duas asas",
+    "aletas das pernas traseiras"
+   ],
+   "arquivo": "chapas/C33.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:26:46",
+   "fontes": [
+    "C33-8",
+    "C33-1",
+    "C33-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C33-8",
+    "recorte:C33-1",
+    "web:C33-1"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nBat wing membrane (flying fox): thin stretched leathery skin filling the frame, with a raised branching network of veins (thick vessels splitting into fine capillaries), fine parallel tension wrinkles, tiny pores and sparse hair follicles. Use the real natural colors of a living flying fox membrane: dark brown to translucent amber where light passes through, NOT the purple laboratory light of image 1.\n\nImage 1 is a native-resolution crop of a real bat wing membrane lit from behind (to read the veins); image 2 is a crop of a real flying fox wing; the last image is the whole flying fox, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C34": {
+   "nome": "Cicatrizes, rasgos e furos na membrana",
+   "rodada": 5,
+   "tipo": "superficie",
+   "aplica": [
+    "as duas asas"
+   ],
+   "arquivo": "chapas/C34.jpg",
+   "largura": 1024,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:26:59",
+   "fontes": [
+    "C34-2",
+    "C34-3",
+    "C34-2"
+   ],
+   "arquivos_enviados": [
+    "recorte:C34-2",
+    "recorte:C34-3",
+    "web:C34-2"
+   ],
+   "pedido": "SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (orthographic, camera perpendicular to the surface), soft even diffuse light with no cast shadows, no specular hotspots, no vignetting, no depth-of-field blur, no background, no animal outline.\n\nBat wing membrane with old damage, filling the frame: thin stretched leathery skin crossed by fine veins and parallel tension wrinkles, with pale healed scars and puckered scar lines, small ragged holes with thickened healed rims, healed rips closed by wrinkled scar tissue, and a few fresh tears. Use the natural dark grey-brown of a living bat membrane, slightly translucent, with the scar marks lighter, as in image 1.\n\nImages 1 and 2 are native-resolution crops of real bat wing membranes with scars and holes (bats checked for wing damage by wildlife researchers); the last image is the whole photo of image 1, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C35": {
+   "nome": "Esporão ósseo do punho da asa",
+   "rodada": 5,
+   "tipo": "peca",
+   "aplica": [
+    "punhos das asas",
+    "pontas dos dedos das asas"
+   ],
+   "arquivo": "chapas/C35.jpg",
+   "largura": 1408,
+   "altura": 768,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:27:37",
+   "fontes": [
+    "C35-11",
+    "C35-1",
+    "C35-11"
+   ],
+   "arquivos_enviados": [
+    "recorte:C35-11",
+    "recorte:C35-1",
+    "web:C35-11"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nThe bony spur at the bend of a bird's wing, alone: a short, sharp, slightly curved conical spike of bone sheathed in horn, with fine longitudinal grooves, growth lines, small chips and a worn tip, growing from a small patch of feathered skin cut cleanly at its base. Use the real ivory-white keratin of image 1, darkening to grey at the base.\n\nImage 1 is a native-resolution crop of the wing spur of a real southern screamer in flight; image 2 is a crop of the black wing spur of a real spur-winged lapwing; the last image is the whole screamer, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C36": {
+   "nome": "Ferrão serrilhado de arraia",
+   "rodada": 7,
+   "tipo": "peca",
+   "aplica": [
+    "ferrão-lança da cauda 2",
+    "ferrão bifurcado da cauda 8"
+   ],
+   "arquivo": "chapas/C36.jpg",
+   "largura": 1408,
+   "altura": 768,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:27:50",
+   "fontes": [
+    "C36-1",
+    "C36-5",
+    "C36-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C36-1",
+    "recorte:C36-5",
+    "web:C36-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nOne stingray tail spine alone, seen from above: a long, flat, tapering blade of hard dentine-like material with a row of sharp back-swept serrations along both edges, a needle-sharp tip, a shallow central groove with fine longitudinal ridges, and the rough broken base where it was attached to the tail. Keep the real dark brown to ivory-beige colors, the small chips on the serrations and the polished worn areas.\n\nImages 1 and 2 are native-resolution crops of real stingray spines (a red stingray spine with its barbs, and a museum stingray barb); the last image is the whole photo of image 1, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C37": {
+   "nome": "Esfera de pedra rachada",
+   "rodada": 7,
+   "tipo": "peca",
+   "aplica": [
+    "maça-bola de demolição da cauda 3"
+   ],
+   "arquivo": "chapas/C37.jpg",
+   "largura": 1408,
+   "altura": 768,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:28:03",
+   "fontes": [
+    "C37-7",
+    "C37-8",
+    "C37-7"
+   ],
+   "arquivos_enviados": [
+    "recorte:C37-7",
+    "recorte:C37-8",
+    "web:C37-7"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nOne huge spherical boulder alone, as the Moeraki boulders: a near-perfect sphere of grey mudstone with a network of cracks running over its whole surface, the cracks filled with yellow-brown calcite veins that divide it into polygonal plates like a turtle shell, eroded craters and pits, a weathered smooth skin, green algae and dark wet stains near the base. No carved letters, names or graffiti. Keep the real grey, ochre and green colors.\n\nImages 1 and 2 are native-resolution crops of real Moeraki boulders on Koekohe Beach, New Zealand; the last image is the whole beach, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C38": {
+   "nome": "Lâmina de machado forjado",
+   "rodada": 7,
+   "tipo": "peca",
+   "aplica": [
+    "lâmina-guilhotina da cauda 4"
+   ],
+   "arquivo": "chapas/C38.jpg",
+   "largura": 1032,
+   "altura": 1024,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:28:41",
+   "fontes": [
+    "C38-3",
+    "C38-1",
+    "C38-3"
+   ],
+   "arquivos_enviados": [
+    "recorte:C38-3",
+    "recorte:C38-1",
+    "web:C38-3"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA forged iron bearded axe head alone, no handle, seen from the side: a wide curved cutting edge with nicks and chips, hammer facets and impact grooves on the cheek, deep pitting and corrosion, dark forge scale, rust spots, and worn bright metal along the edge. Keep the real shape of image 1, the corroded pitted surface of image 2, and the real dark grey, black and rust-brown colors. No labels.\n\nImages 1 and 2 are native-resolution crops of real museum axe heads (Swedish and Viking iron axes); the last image is the whole object, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C39": {
+   "nome": "Ferrão de escorpião (télson e acúleo)",
+   "rodada": 7,
+   "tipo": "peca",
+   "aplica": [
+    "ferrões-gancho das caudas 5 e 6",
+    "agulha central do ferrão da cauda 7",
+    "base do bulbo da cauda 9"
+   ],
+   "arquivo": "chapas/C39.jpg",
+   "largura": 1088,
+   "altura": 976,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:28:56",
+   "fontes": [
+    "C39-1",
+    "C39-4",
+    "C39-1"
+   ],
+   "arquivos_enviados": [
+    "recorte:C39-1",
+    "recorte:C39-4",
+    "web:C39-1"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere; cut it cleanly at its base.\n\nThe tip of a large scorpion's tail, alone: the swollen bulb-shaped telson (vesicle) ending in a sharp, hooked, needle-like sting (aculeus), with the last tail segment and its joint. Glossy hard exoskeleton with fine granules and keels, sparse stiff sensory bristles, a few scratches. Use the real glossy black with dark reddish-brown tints of image 1 and the bulb shape and bristles of image 2. Cut cleanly at the joint.\n\nImage 1 is a native-resolution crop of a real emperor scorpion's tail tip; image 2 is a crop of a real Heterometrus scorpion's telson and sting; the last image is the whole emperor scorpion, for context only.",
+   "variantes_descartadas": 0
+  },
+  "C40": {
+   "nome": "Bulbo inflado coberto de espinhos",
+   "rodada": 7,
+   "tipo": "peca",
+   "aplica": [
+    "bulbo de veneno do ferrão da cauda 9"
+   ],
+   "arquivo": "chapas/C40.jpg",
+   "largura": 1223,
+   "altura": 864,
+   "modelo": "gemini-3-pro-image-preview",
+   "via": "MCP google-ai-studio, ferramenta generate_content (enable_image_generation, only_image, temperature 0.6)",
+   "gerada_em": "2026-12-07T21:29:10",
+   "fontes": [
+    "C40-13",
+    "C40-3",
+    "C40-13"
+   ],
+   "arquivos_enviados": [
+    "recorte:C40-13",
+    "recorte:C40-3",
+    "web:C40-13"
+   ],
+   "pedido": "SPECIMEN PLATE: the part alone as an isolated study, complete and centered, on a plain seamless neutral mid-grey background, even soft studio light from the front-left, gentle contact shadow only, sharp focus everywhere.\n\nA swollen spiny bulb alone: the fully inflated round body of a pufferfish seen as a near-spherical bulb, its tight stretched skin covered all over with spines pointing in every direction, from tiny granular prickles (image 1) to long sharp erect quills (image 2), pale cream-white below and olive-brown with dark blotches above. No fins, no eyes, no mouth, no tail: only the spiny bulb.\n\nImage 1 is a native-resolution crop of a real inflated southern pufferfish; image 2 is a crop of the long spines of a real long-spine porcupinefish; the last image is the whole pufferfish, for context only.",
+   "variantes_descartadas": 0
+  }
+ },
+ "sistema_chapas": "You are a texture artist building a photographic texture bank for a CG creature (a nine-headed dragon). You receive real reference photographs. Recreate ONLY the requested material or anatomical part as a clean production plate, faithful to the real photographs: the same real colors, the same real scale and density of features, the same real wear (grooves, cracks, chips, scratches, pores, veins, moisture). Never stylize, never add fantasy features, never add text, labels, logos, watermarks or borders. Razor-sharp focus everywhere, high-frequency micro-detail, photographic realism. Square 1:1 image."
+}

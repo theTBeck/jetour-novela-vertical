@@ -10,3 +10,9 @@ __pycache__/
 # filmes originais das cenas ficam só na máquina (versões leves em referencias-visuais)
 pesquisa/CENA*/*.mp4
 
+# fotos originais em resolução máxima das texturas do monstro (pesadas; ficam só na máquina)
+PERSONAGENS/O MONSTRO/texturas/fontes-reais/originais/
+# miniaturas dos candidatos da busca no Wikimedia Commons
+pesquisa/monstro-texturas/candidatos/thumbs/
+# saídas brutas do Nano Banana Pro (variantes); a chapa aprovada fica em texturas/chapas/<ID>.jpg
+PERSONAGENS/O MONSTRO/texturas/chapas/_bruto/
