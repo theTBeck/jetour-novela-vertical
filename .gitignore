@@ -18,3 +18,6 @@ pesquisa/monstro-texturas/candidatos/thumbs/
 PERSONAGENS/O MONSTRO/texturas/chapas/_bruto/
 # vídeos de referência do carro (A Super Máquina, O Cavaleiro Solitário) ficam originais, só na máquina; o DMC aponta para o YouTube
 PERSONAGENS/O CARRO/**/*.mp4
+
+# saídas brutas da cor do dragão (variantes, recortes e pranchas); as aprovadas ficam em aprovados/cor/
+PERSONAGENS/O MONSTRO/cor/
