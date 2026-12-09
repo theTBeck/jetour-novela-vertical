@@ -1,0 +1,87 @@
+{
+ "fonte_real": "Concreções septárias esferoidais naturais (Moeraki Boulders, Nova Zelândia) expostas em praia arenosa e zona entremarés.",
+ "biologia": "Análogo biomecânico a hiper-osteoderme mineralizada concêntrica. Crescimento centrífugo por precipitação mineral/calcítica sobre núcleo orgânico, gerando núcleo denso com retração interna radial e carapaça externa queratino-mineral.",
+ "fisica": {
+  "rugosidade": "0.35 na matriz polida por água/areia; 0.85 nas áreas erodidas e fraturas expostas.",
+  "especular": "0.04 a 0.08 (dielétrico mineral padrão), subindo para 0.25 em áreas molhadas pela maré.",
+  "translucidez_subsurface": "Nula no corpo denso; espalhamento raso (0.2 mm) nas crostas de calcita/aragonita e conchas incrustadas.",
+  "umidade": "Gradiente vertical acentuado, base saturada/brilhante com filme aquoso; topo seco com poeira e salinidade.",
+  "dureza": "5.5 a 6.0 na escala Mohs (siltito cimentado por calcita/arenito fino)."
+ },
+ "estrutura_macro": "Geometria esferoidal maciça com partição superficial em megablocos poligonais definidos por fraturas septárias ortogonais e radiais.",
+ "estrutura_meso": "Fendas e sulcos intercontectados de 5 a 25 mm de profundidade; bordas arredondadas por abrasão marinha; descamação esfoliativa laminar de 2 a 10 mm de espessura.",
+ "micro_detalhe": "Poros de dissolução cárstica diminutos (0.5-2 mm), textura arenosa microscópica, microfissuras capilares e colônias de cracas/bálanos milimétricos.",
+ "desgaste": "Fraturamento por tensão radial, esfoliação laminar mecânica por impacto, abrasão eólica/marinha, bioincrustação vegetal (algas verdes) e entalhes antrópicos/cicatrizes abrasivas.",
+ "quadrantes": {
+  "foto1_macro": "Esfera completa sobre areia com fraturas poligonais profundas e mancha de algas.",
+  "foto1_sup_esq": "Intersecção em Y de fraturas profundas e blocos poligonais rugosos.",
+  "foto1_sup_dir": "Curvatura do domo superior com microalvéolos e fissuras rasas.",
+  "foto1_inf_esq": "Base de contato com a areia, fenda aberta expondo subcamada clara.",
+  "foto1_inf_dir": "Biofilme de algas verdes e rocha angular adjacente erodida.",
+  "foto2_macro": "Esfera semissubmersa com fraturas preenchidas, incrustações de cracas e entalhes.",
+  "foto2_sup_esq": "Esfoliação laminar concêntrica descascando a casca superficial.",
+  "foto2_sup_dir": "Entalhes em relevo negativo ('DI') e matriz microporosa.",
+  "foto2_inf_esq": "Fenda profunda com preenchimento mineral e base encharcada com cracas.",
+  "foto2_inf_dir": "Superfície acetinada molhada, microporosidades e colônias densas de bálanos."
+ },
+ "escala_real": "Diâmetro total aproximado de 180 a 200 cm. Densidade de grandes fraturas: 1 a 2 fendas principais a cada 50 cm.",
+ "paleta": [
+  {
+   "hex": "#635B4E",
+   "porcentagem": 40,
+   "local": "Matriz rochosa seca predominante"
+  },
+  {
+   "hex": "#423B30",
+   "porcentagem": 25,
+   "local": "Zonas umedecidas e fendas profundas"
+  },
+  {
+   "hex": "#8C7E6A",
+   "porcentagem": 15,
+   "local": "Crosta externa esfoliada e arestas expostas"
+  },
+  {
+   "hex": "#4C5B23",
+   "porcentagem": 8,
+   "local": "Incrustação de algas marinhas"
+  },
+  {
+   "hex": "#D1C7B7",
+   "porcentagem": 7,
+   "local": "Cracas e depósitos de carbonato secos"
+  },
+  {
+   "hex": "#2B2620",
+   "porcentagem": 5,
+   "local": "Zona basal imersa de altoclusão"
+  }
+ ],
+ "relevo_para_luz": "Fraturas septárias estruturais (profundidade de 10 a 30 mm); degraus de delaminação superficial (2 a 6 mm); cavidades e entalhes (3 a 8 mm).",
+ "aplicacao_soberana": "Para a maça da Cauda 3: concentrar fraturas profundas nas zonas de impacto hemisférico; adicionar delaminação da carapaça e incrustações orgânicas nas áreas protegidas do atrito contínuo.",
+ "evitar": "Padrão de rachadura voronoi procedural uniforme; ausência de desgaste por abrasão nas bordas das fendas; brilho uniforme sem transição de umidade basal.",
+ "prompt_en": "Spherical septarian concretion stone texture, massive dense sedimentary mudstone matrix intersected by deep polygonal fractures and calcitic vein infills. Weathered exfoliating outer crust with spalling layers revealing porous mineral core. Graded micro-pitting, scattered marine barnacle encrustations, localized patches of flat green moss and algae. Low-frequency impact fissures, rounded eroded edges, specular gradient from dry matte top to wet glossy tide line at the base.",
+ "_chapa": "C37",
+ "_nome": "Esfera de pedra rachada",
+ "_tipo": "peca",
+ "_aplica": [
+  "maça-bola de demolição da cauda 3"
+ ],
+ "_fontes": [
+  "C37-7",
+  "C37-8"
+ ],
+ "_fotogramas": [
+  "recortes/C37-7.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-7-q1.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-7-q2.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-7-q3.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-7-q4.jpg",
+  "recortes/C37-8.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-8-q1.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-8-q2.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-8-q3.jpg",
+  "chapas-2k/analise/fotogramas/C37/C37-8-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

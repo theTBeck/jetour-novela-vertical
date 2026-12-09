@@ -1,0 +1,81 @@
+{
+ "fonte_real": "Crocodiliano (provavelmente Alligator mississippiensis na foto 1 e Crocodylus niloticus ou porosus na foto 6), foco na órbita ocular, pálpebras escamosas e globo ocular com pupila vertical em fenda.",
+ "biologia": "Epiderme rica em beta-queratina sobre derme densa contendo osteodermos subjacentes na crista orbital; pálpebras compostas por escamas granulares flexíveis sem osteodermos para mobilidade. A esclera e a córnea são de colágeno denso avascular com tapetum lucidum fibroso na retina, refletindo luz.",
+ "fisica": "Superfície da pele com alta rugosidade dielétrica (Roughness 0.45-0.75), filme de umidade superficial que gera especularidade pontual e nítida (Roughness 0.05 nos recessos úmidos). Córnea perfeitamente vítrea e translúcida (IOR ~1.376, Roughness 0.02). Subsurface scattering moderado a baixo na pele queratinizada e alto na conjuntiva e pregas internas.",
+ "estrutura_macro": "Grandes tubérculos e placas ósseas fundidas na borda supraorbital; anel periocular com escamas quadrangulares a ovais diminuindo em direção à rima palpebral; bulbo ocular com íris elíptica ou em fenda vertical.",
+ "estrutura_meso": "Crista supraorbital elevada em relação ao olho afundado em depressão cônica; ranhuras profundas e sulcos de articulação flexível entre as microescamas palpebrais; borda da pálpebra espessada atuando como anel de vedação.",
+ "micro_detalhe": "Órgãos sensoriais tegumentares (ISO/DPR) visíveis como microdepressões pontuais no centro das escamas; estrias radiais e fraturas capilares microscópicas na queratina seca; microfibras e granulação na textura da íris.",
+ "desgaste": "Desgaste mecânico por atrito na crista óssea (abrasão de queratina superficial); acúmulo de biofilme e algas verdes/limo nos sulcos profundos; microarranhões na camada córnea e pequenas fissuras de desidratação nas margens palpebrais.",
+ "quadrantes": {
+  "foto_1_quadrantes": {
+   "superior_esquerdo": "Grandes osteodermos nodulares e tuberculados da crista supraorbital com tonalidade carvão fosca.",
+   "superior_direito": "Transição suave da pálpebra superior e a margem cutânea estriada cobrindo o ápice do olho.",
+   "inferior_esquerdo": "Sulco profundo do canto medial com dobras de pele flexíveis e escamas granulares menores.",
+   "inferior_direito": "Margem inferior da órbita com placas suboculares estriadas e reflexos especulares de umidade."
+  },
+  "foto_2_quadrantes": {
+   "superior_esquerdo": "Nódulo de escamação dorsal com microfissuras e transição para biofilme de água.",
+   "superior_direito": "Tegumento cranial com cristas transversais de queratina rígida e depósitos minerais.",
+   "inferior_esquerdo": "Região periocular anterior com padrão de mosaico denso e poros sensoriais ISO bem definidos.",
+   "inferior_direito": "Sulco conjuntival profundo e borda da pálpebra com microescamas granulares imbricadas."
+  }
+ },
+ "escala_real": "Campo total de aproximadamente 12 a 15 cm de largura. Densidade média de 15 a 25 microescamas por 10 cm na pálpebra e 3 a 5 grandes placas nodulares por 10 cm na crista supraorbital.",
+ "paleta": [
+  {
+   "hex": "#1a1c20",
+   "porcentagem": 40,
+   "local": "Escamas dorsais e placas supraorbitais melanizadas"
+  },
+  {
+   "hex": "#8c764b",
+   "porcentagem": 25,
+   "local": "Derme exposta, sulcos flexíveis e estriações palpebrais"
+  },
+  {
+   "hex": "#9e8e3a",
+   "porcentagem": 15,
+   "local": "Estroma da íris com fibras douradas e reflexivas"
+  },
+  {
+   "hex": "#0a0a0c",
+   "porcentagem": 10,
+   "local": "Pupila em fenda e cavidade interna do sulco lacrimal"
+  },
+  {
+   "hex": "#434b35",
+   "porcentagem": 10,
+   "local": "Acúmulo de algas e biofilme seco nos interdutos das escamas"
+  }
+ ],
+ "relevo_para_luz": "Tubérculos supraorbitais projetados de 4 a 8 mm gerando sombras oclusivas duras; sulcos de dobra palpebral de 1.5 a 3 mm; poros sensoriais com recesso de 0.2 a 0.5 mm visíveis sob luz rasante lateral.",
+ "aplicacao_soberana": {
+  "cabeca_4": "Olho com fenda vertical rígida; intensificar espessura das pálpebras, aumentar o acúmulo de biofilme nos recessos e aplicar escala normalizada para porte colossal.",
+  "cabeca_6": "Olho de abertura circular esférica; redistribuir as microescamas em anéis concêntricos regulares ao redor do globo exposto, mantendo alta umidade vítrea e menor densidade de osteodermos supraorbitais."
+ },
+ "evitar": "Pálpebras lisas ou de aspecto emborrachado humano; íris monocromática sem filamentos radiais; ausência dos poros ISO nas escamas da face; derme inter-escama sem textura de microdobras.",
+ "prompt_en": "Close-up reptilian ocular tegument and sunken eye structure, rigid beta-keratin scales embedded over bony supraorbital ridges, transitioning to flexible granular palpebral micro-scales. Wet glassy corneal surface with a sharp vertical slit pupil and a fibrous golden-olive iris displaying fine radial striae. Deep interlocking epidermal sulci containing trace dried biofilm and mineral residue. Minute integumentary sensory organs present as pinpoint central pits on individual scales. Micro-cracked dark charcoal to umber keratinous armor with localized specularity from interfacial fluid.",
+ "_chapa": "C08",
+ "_nome": "Olho reptiliano afundado com pálpebra escamosa",
+ "_tipo": "peca",
+ "_aplica": [
+  "olhos das sete cabeças (fenda na Cabeça 4; redondos na Cabeça 6)"
+ ],
+ "_fontes": [
+  "C08-8",
+  "C08-6"
+ ],
+ "_fotogramas": [
+  "recortes/C08-8.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-8-q1.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-8-q2.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-8-q3.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-8-q4.jpg",
+  "recortes/C08-6.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-6-q1.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-6-q2.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-6-q3.jpg",
+  "chapas-2k/analise/fotogramas/C08/C08-6-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

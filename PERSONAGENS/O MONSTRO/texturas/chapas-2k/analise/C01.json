@@ -1,0 +1,70 @@
+{
+ "fonte_real": "Pele dorsal e nucal de crocodiliano (Crocodylus niloticus ou porosus), mostrando osteodermos e tubérculos dérmicos circundantes.",
+ "biologia": "Placas dérmicas ósseas (osteodermos) cobertas por camadas de beta-queratina dura, intercaladas por alfa-queratina flexível nos sulcos articulares. Crescimento dérmico concêntrico/aposicional gerando padrões radiais e cúpulas protetoras contra impacto e predação.",
+ "fisica": "Superfície fosca e ressecada com alta rugosidade (roughness 0.65-0.85). Especularidade dielétrica baixa e difusa (IOR ~1.45), sem reflexo oleoso. SSS extremamente sutil nas bordas finas de queratina. Acúmulo de poeira mineral nos vales diminuindo ainda mais o brilho.",
+ "estrutura_macro": "Mosaico irregular de grandes placas osteodérmicas crateriformes ou facetadas, delimitadas por cinturões densos de escamas tuberculadas, ovais a paralelepipédicas.",
+ "estrutura_meso": "Elevações cupuliformes e convexas (tubérculos) variando de 3 a 10 mm de altura em relação aos sulcos interfoleares profundos. Bordas arredondadas e centros de placas levemente deprimidos ou com cristas rombudas.",
+ "micro_detalhe": "Microporos escuros isolados (órgãos sensoriais tegumentares/ISOs), ranhuras finas de tensão, estrias radiais de crescimento lamelar e textura arenosa superficial.",
+ "desgaste": "Polimento mecânico e achatamento nos ápices mais expostos; microfraturas superficiais de dessecação; incrustação contínua de sedimento e detritos nas fissuras profundas.",
+ "quadrantes": {
+  "superior_esquerdo": "Apresenta transição direta entre grandes placas facetadas com quilha desgastada e colunas de tubérculos nodulares alinhados.",
+  "superior_direito": "Destaca osteodermo circular com centro deprimido em taça, sulcos radiais e anel de grânulos finos em relevo acentuado.",
+  "inferior_esquerdo": "Foca no empacotamento compacto de tubérculos paralelepipédicos convexos com forames sensoriais pretos evidentes.",
+  "inferior_direito": "Evidencia nódulo hemisférico central massivo cercado por densa rede de sulcos profundos e escamas satélites rugosas."
+ },
+ "escala_real": "Campo de visão real estimado em 20 x 15 cm. Densidade de aproximadamente 10 a 14 tubérculos por 10 cm lineares.",
+ "paleta": [
+  {
+   "hex": "#8C7C58",
+   "porcentagem": 35,
+   "onde_aparece": "Corpo médio e declives dos tubérculos e placas"
+  },
+  {
+   "hex": "#B39F7A",
+   "porcentagem": 25,
+   "onde_aparece": "Topos desgastados, cristas expostas e sedimentos secos"
+  },
+  {
+   "hex": "#4A402D",
+   "porcentagem": 20,
+   "onde_aparece": "Sulcos profundos e fendas de sombra oclusa"
+  },
+  {
+   "hex": "#655B46",
+   "porcentagem": 15,
+   "onde_aparece": "Áreas de transição e escamas periféricas menores"
+  },
+  {
+   "hex": "#2A241A",
+   "porcentagem": 5,
+   "onde_aparece": "Fossetas sensoriais (ISOs) e fissuras basais extremas"
+  }
+ ],
+ "relevo_para_luz": "Tubérculos e placas com altura de 3 a 8 mm gerando auto-sombreamento pesado sob luz rasante; microfraturas radiais e poros sensoriais de 0.2 a 0.5 mm revelados nas meias-sombras tangenciais.",
+ "aplicacao_soberana": {
+  "cabeca_1_e_pescoco": "Escala reduzida (40-60%), com placas menores e compactas no topo craniano; nós mais achatados nas dobras cervicais com polimento acentuado.",
+  "costas_corpo": "Escala máxima (100-120%), projeções ósseas mais altas e ásperas, padrão semi-ordenado em faixas com poeira acumulada nos sulcos.",
+  "cauda_1": "Tubérculos alongados paralelamente ao comprimento da cauda, reduzindo a concavidade central e fundindo-se em cristas laterais com desgaste por atrito de contato."
+ },
+ "evitar": "Padrões proceduralmente idênticos tipo Voronoi celular uniforme; acabamento brilhante ou plástico; falta de detritos/sedimentos nos vales; tubérculos esféricos lisos sem estrias de crescimento ou poros ISO.",
+ "prompt_en": "Hyper-realistic dry crocodilian osteoderm texture sheet, dense mosaic of raised cobblestone-like tuberculated scales and massive polygonal scutes. Thick beta-keratin over dense dermal bone, matte ochre-tan and khaki-grey surface with accumulated mineral dust in deep inter-scalar crevices. Concentric growth striations, radial micro-grooves, distinct black sensory pore pits, and mechanically abraded blunt crests. Height displacement ranging from 3mm to 8mm, diffuse bone-like roughness, low dielectric specular, zero gloss.",
+ "_chapa": "C01",
+ "_nome": "Escamas-osteodermo em paralelepípedo",
+ "_tipo": "superficie",
+ "_aplica": [
+  "Cabeça 1 (rei central) e pescoço",
+  "costas do corpo",
+  "cauda 1"
+ ],
+ "_fontes": [
+  "C01-2"
+ ],
+ "_fotogramas": [
+  "recortes/C01-2.jpg",
+  "chapas-2k/analise/fotogramas/C01/C01-2-q1.jpg",
+  "chapas-2k/analise/fotogramas/C01/C01-2-q2.jpg",
+  "chapas-2k/analise/fotogramas/C01/C01-2-q3.jpg",
+  "chapas-2k/analise/fotogramas/C01/C01-2-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

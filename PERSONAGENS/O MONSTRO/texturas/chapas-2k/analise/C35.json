@@ -1,0 +1,73 @@
+{
+ "fonte_real": "Esporão carpal de ave caradriiforme (Vanellus chilensis / quero-quero e similares), mostrando o esporão córneo na articulação da asa e a plumagem adjacente.",
+ "biologia": "Bainha cônica de beta-queratina compacta cobrindo um núcleo de osso cortical da articulação carpo-metacárpica. Crescimento lamelar contínuo a partir da base dérmica para uso defensivo e combate.",
+ "fisica": "Material rígido e córneo (dureza Mohs 2.5-3). Rugosidade entre 0.25 e 0.45. Especular moderado com IOR ~1.54. SSS baixo na ponta e moderado na base queratinizada fina.",
+ "estrutura_macro": "Estrutura cônica única, rígida e levemente recurvada, projetando-se da margem anterior do membro; base dilatada que transiciona diretamente para o tegumento adjacente.",
+ "estrutura_meso": "Sobreposição de bainhas queratínicas em camadas longitudinais; sulco anelar na transição basal; quilha sutil ao longo do bordo anterior.",
+ "micro_detalhe": "Estrias axiais microscópicas de extrusão queratínica, microfraturas paralelas ao comprimento, porosidade microscópica na base fibrosa.",
+ "desgaste": "Descascamento lamelar na base; lascas e embotamento na ponta por impacto; abrasão polida nas laterais de atrito constante.",
+ "quadrantes": {
+  "foto1_espadua_superior_esquerdo": "Penugem branca tectriz cobrindo a base proximal da asa.",
+  "foto1_espadua_superior_direito": "Inserção carnosa do tegumento e raiz oculta da bainha de queratina.",
+  "foto1_espadua_inferior_esquerdo": "Zona de transição entre pele folicular e início da camada córnea.",
+  "foto1_espadua_inferior_direito": "Haste cônica do esporão em queratina clara/marfim com ponta afilada.",
+  "foto2_asa_superior_esquerdo": "Tectrizes superiores marrom-acinzentadas com padrão liso.",
+  "foto2_asa_superior_direito": "Bordo de ataque da asa contra o fundo neutro.",
+  "foto2_asa_inferior_esquerdo": "Rêmiges e coberturas pretas contrastantes na face ventral do esporão.",
+  "foto2_asa_inferior_direito": "Esporão carpal negro e afiado emergindo da dobra articular."
+ },
+ "escala_real": "Comprimento do esporão de 1.5 a 2.5 cm; diâmetro basal de 0.4 a 0.7 cm. Densidade de 1 unidade funcional por articulação.",
+ "paleta": [
+  {
+   "hex": "#E0D7C6",
+   "porcentagem": 30,
+   "local": "Bainha de queratina clara / marfim da foto 1"
+  },
+  {
+   "hex": "#242322",
+   "porcentagem": 30,
+   "local": "Esporão córneo escuro e rêmiges da foto 2"
+  },
+  {
+   "hex": "#8C7D70",
+   "porcentagem": 25,
+   "local": "Tectrizes alares marrons e base de transição"
+  },
+  {
+   "hex": "#F4F4F2",
+   "porcentagem": 15,
+   "local": "Penugem branca de cobertura basal"
+  }
+ ],
+ "relevo_para_luz": "Estrias longitudinais de crescimento (0.1 a 0.3 mm) e lascas de delaminação na ponta e margens (0.2 a 0.5 mm).",
+ "aplicacao_soberana": {
+  "punhos_das_asas": "Escalar para esporão maciço e blindado; estrias mais profundas e desgaste apical pesado por impactos.",
+  "pontas_dos_dedos": "Formato de garra afilada mais recurvada, acabamento mais polido e desgaste concentrado na face de corte inferior."
+ },
+ "evitar": "Aparência de chifre polido perfeitamente liso ou plástico; ausência de camadas lamelares longitudinais; transição sem dobra cutânea basal.",
+ "prompt_en": "Seamless macro texture map of a biological wing spur, hard beta-keratin sheath covering dense cortical bone. Tapered conical horn structure with faint longitudinal growth striations, minor delamination flakes near the base, and micro-chipping on the sharpened tip. Semi-gloss surface roughness, subtle anisotropic highlights along the fiber axis, low subsurface scattering. Muted ivory to dark charcoal horn coloration with realistic natural keratin layers.",
+ "_chapa": "C35",
+ "_nome": "Esporão ósseo do punho da asa",
+ "_tipo": "peca",
+ "_aplica": [
+  "punhos das asas",
+  "pontas dos dedos das asas"
+ ],
+ "_fontes": [
+  "C35-11",
+  "C35-1"
+ ],
+ "_fotogramas": [
+  "recortes/C35-11.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-11-q1.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-11-q2.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-11-q3.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-11-q4.jpg",
+  "recortes/C35-1.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-1-q1.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-1-q2.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-1-q3.jpg",
+  "chapas-2k/analise/fotogramas/C35/C35-1-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

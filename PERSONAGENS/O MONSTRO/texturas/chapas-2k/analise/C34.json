@@ -1,0 +1,78 @@
+{
+ "fonte_real": "Membrana alar (patágio) de morcego (Chiroptera), mostrando áreas dorsais e ventrais estiradas com feixes elásticos, linhas de tensão e microlesões cicatrizadas.",
+ "biologia": "Bicamada epidérmica fina ancorada em rede fibroelástica (colágeno e elastina) sem pelos, intercalada por vasos capilares e feixes musculares estriados. A retração elástica induz estrias paralelas regulares quando a membrana não está em tensão máxima.",
+ "fisica": "Superfície acetinada a semi-fosca (Roughness 0.45–0.60) com retroespalhamento difuso. Subsurface scattering (SSS) alto a extremo quando retroiluminado, exibindo tons âmbar/avermelhados nos tecidos e opacidade nas cicatrizes fibrosas. Baixa oleosidade e dureza maleável (Shore A ~25).",
+ "estrutura_macro": "Grandes panos alares divididos por hastes digitais ou feixes vasculares mestres, exibindo leques de estiramento divergentes e microondulações orientadas perpendicularmente à tração primária.",
+ "estrutura_meso": "Cristas tensionais paralelas com sulcos de 0.2–0.6 mm de profundidade; faixas vasculares lineares ligeiramente elevadas; furos e puncturas circulares cicatrizados com bordas levemente espessadas.",
+ "micro_detalhe": "Micro-crepitação fina da epiderme, estrias capilares cruzadas, grão epitelial irregular e microfissuras de desidratação superficial.",
+ "desgaste": "Pequenas perfurações punctiformes (0.5–2 mm) cicatrizadas, micro-rasgos estirados ao longo das linhas de estresse, cicatrizes fibrosas esbranquiçadas e escoriações por garras concentradas nas margens livres.",
+ "quadrantes": {
+  "foto_escura_macro": "Visão geral da membrana pigmentada com rugas tensionais diagonais profundas e feixes fibroelásticos convergentes.",
+  "foto_escura_q1_sup_esq": "Campos de estrias tensionais finas e uniformes dispostas em ângulo de 45 graus.",
+  "foto_escura_q2_sup_dir": "Convergência acentuada de cristas elásticas em torno de uma dobra primária estrutural.",
+  "foto_escura_q3_inf_esq": "Zona de transição basal, superfície mais relaxada exibindo micro-sulcos suaves e trama cruzada.",
+  "foto_escura_q4_inf_dir": "Ponto focal de tensão radiante com cristas e vales estreitos e definidos.",
+  "foto_clara_macro": "Membrana translúcida descorada sob luz difusa revelando feixe vascular vertical, rugosidade fina e microperfurações cicatrizadas.",
+  "foto_clara_q1_sup_esq": "Feixes de micro-rugas oblíquas de alta densidade em tecido membranoso tênue.",
+  "foto_clara_q2_sup_dir": "Sulco linear profundo (vaso/falange) com microestrias perpendiculares associadas.",
+  "foto_clara_q3_inf_esq": "Superfície distendida com cicatriz punctiforme central atenuada e estrias quase apagadas.",
+  "foto_clara_q4_inf_dir": "Faixa linear vascular principal cortando verticalmente o quadrante, ladeada por pequenos furos circulares cicatrizados."
+ },
+ "escala_real": "Campo visual de 10 a 14 cm de largura; frequência de 35 a 55 micro-rugas por 10 cm.",
+ "paleta": [
+  {
+   "hex": "#2c2e35",
+   "percentual": 40,
+   "local": "Face dorsal pigmentada e vales de sombra das dobras"
+  },
+  {
+   "hex": "#474a54",
+   "percentual": 20,
+   "local": "Cristas das dobras da membrana escura"
+  },
+  {
+   "hex": "#c8b9ab",
+   "percentual": 25,
+   "local": "Área translúcida estirada sob iluminação neutra"
+  },
+  {
+   "hex": "#8a7569",
+   "percentual": 10,
+   "local": "Bordas de microperfurações e sulcos vasculares"
+  },
+  {
+   "hex": "#e8ded4",
+   "percentual": 5,
+   "local": "Cicatrizes puntiformes e centros de tecido fibroso"
+  }
+ ],
+ "relevo_para_luz": "Microestrias tensionais (altura 0.1–0.3 mm), cordões vasculares mestres (relevo 0.4–0.8 mm) e bordas endurecidas de puncturas cicatrizadas (0.05–0.15 mm).",
+ "aplicacao_soberana": {
+  "as_duas_asas": "Alinhar as estrias tensionais ao longo dos dedos das asas e em leque a partir do carpo. Concentrar perfurações, rasgos fechados e puncturas nas porções distais do patágio e nas margens de fuga, reduzindo o desgaste próximo às articulações ósseas principais."
+ },
+ "evitar": "Padrões de rugas isotrópicos ou perfeitamente simétricos; orifícios perfeitamente circulares sem borda queratinizada cicatricial; brilho especular liso/plástico; ausência de mapa de espessura para SSS.",
+ "prompt_en": "Bi-layered leathery wing membrane texture, chiropteran dactylopatagium surface, featuring unidirectional elastic micro-creases, fine collagen tension lines, raised linear capillary ridges, and scattered healed pinhole puncture scars with fibrous rims. Semi-matte skin roughness, soft micro-relief folds, translucent light-beige and slate-gray epidermal pigmentation with organic stretch imperfections.",
+ "_chapa": "C34",
+ "_nome": "Cicatrizes, rasgos e furos na membrana",
+ "_tipo": "superficie",
+ "_aplica": [
+  "as duas asas"
+ ],
+ "_fontes": [
+  "C34-2",
+  "C34-3"
+ ],
+ "_fotogramas": [
+  "recortes/C34-2.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-2-q1.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-2-q2.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-2-q3.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-2-q4.jpg",
+  "recortes/C34-3.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-3-q1.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-3-q2.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-3-q3.jpg",
+  "chapas-2k/analise/fotogramas/C34/C34-3-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

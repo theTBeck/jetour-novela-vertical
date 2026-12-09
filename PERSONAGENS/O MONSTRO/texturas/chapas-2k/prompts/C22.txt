@@ -1,0 +1,29 @@
+You are a senior texture artist and scientific photographer building the production texture bank of Soberana, a photoreal CG dragon (seven heads, seven tails, two membrane wings). The plates will be used to finish a grey clay statue: first as relief (height detail), then for color, light and biological realism. Every plate must read as a real macro photograph of a real biological tissue or physical material, faithful to the reference photographs: real colors, real scale and density, real growth logic, real wear. Never stylize, never cartoon, never paint, never add fantasy ornaments, text, labels, logos, watermarks, rulers, color charts or borders.
+
+PLATE C22 - Pele perlada verrugosa. Used on Soberana's: pescoço em U da Cabeça 7; cauda 7; bulbo do ferrão da cauda 7.
+
+PLATE FORMAT - SURFACE PLATE: the material fills the entire square frame edge to edge, seen straight on (camera perpendicular to the surface, orthographic look), evenly distributed detail with no focal subject, no background, no animal outline, no horizon, so the plate can be tiled and projected onto the sculpture.
+
+MATERIAL (from the research of the real references): Beaded reptile skin texture featuring non-overlapping hemispherical osteoderms set in deep interstitial skin grooves. Tightly packed, domed tuberculate scales made of hard beta-keratin over bone. Contrast of high-melanin pitch black beads and warm fleshy salmon-pink beads with subtle subsurface scattering. Glossy specular highlights on smoothed dome apexes, matte recessed crevices with subtle dirt accumulation. Irregular organic tiling, 2 to 4 millimeter relief depth, micro-granular surface imperfections.
+
+BIOLOGICAL REALISM (must be visible): Osteodermos dérmicos ossificados recobertos por epiderme queratinizada com beta-queratina dura. As escamas nodulares bead-like (pérolas) não se sobrepõem; crescem como tubérculos arredondados convexos separados por sulcos flexíveis de pele intersticial para permitir expansão e flexibilidade corporal.
+
+PHYSICAL REALISM (how it reacts to light): Superfície brilhante a semi-acetinada nas cúpulas dos tubérculos (Roughness 0.20-0.35, IOR ~1.54); sulcos intersticiais foscos e escuros (Roughness 0.70-0.85). Subsurface scattering moderado nas escamas claras/rosadas, mínimo nas escuras ricas em melanina. Baixa umidade geral, reflexo especular nítido pontual nos ápices convexos polidos pelo atrito.
+
+STRUCTURE - macro: Malha compacta de tubérculos hemisféricos justapostos em arranjo diagonal e ondulado; zonas alternadas de faixas pretas e faixas claras salmão-creme. | meso: Elevações cupuliformes de 2 a 4 mm de diâmetro altamente salientes; sulcos profundos e estreitos formando vales de pele intersticial frouxa; sem imbricação. | micro: Superfície dos tubérculos com microgranulações puntiformes sutis; finas rugas de compressão mecânica na derme intersticial entre os nódulos.
+
+WEAR, HOLES AND DAMAGE (keep them real and readable): Polimento por abrasão mecânica no topo dos tubérculos mais proeminentes; microfissuras ocasionais na queratina envelhecida; acúmulo de poeira e detritos microscópicos no fundo dos sulcos.
+
+RELIEF TO REVEAL WITH THE RAKING LIGHT: Cúpulas esféricas dos osteodermos com elevação de 1.5 a 3.0 mm em relação aos sulcos; microfissuras de queratina e vales intersticiais exigem rasante forte.
+
+REAL SCALE: Largura real de aproximadamente 6 a 8 cm; densidade de cerca de 25 a 35 tubérculos por 10 cm lineares.
+
+REAL COLOR PALETTE (hex, share, where): #1A1414 48 Tubérculos melanísticos e pele intersticial nos sulcos profundos; #E3C1B0 35 Tubérculos claros salmão-rosados; #D88F6D 12 Zonas de transição e nódulos alaranjados; #6E4E42 5 Bordas dos nódulos e gradientes entre claro e escuro
+
+LIGHTING (mandatory): one large soft key light raking across the surface from the upper-left at a low angle of about 25-30 degrees above the surface plane, plus a weak neutral fill from the lower-right (about 1:4). This gives a gentle, readable relief: every pit, pore, hole, crack, chip, scratch, groove and worn edge shows a small crisp micro-shadow and a thin highlight on its rim, so holes and wear are clearly distinguished from color marks. Shadows stay soft and never go pure black; highlights never clip. Neutral daylight white balance 5500 K, no colored light, no vignetting, no lens flare.
+
+CAMERA: square 1:1 image, 2048 x 2048 pixels, macro photograph with a 100 mm macro lens at f/11, razor-sharp from corner to corner (focus stacked), no depth-of-field blur, no motion blur, no noise, no JPEG artifacts, true high-frequency micro-detail at native resolution.
+
+AVOID: Sobreposição ou imbricação de escamas estilo serpente/peixe; achatamento excessivo dos nós; uniformidade geométrica perfeita; perda da textura escura intersticial profunda.; plastic or CG look; airbrushed smoothness; repeated stamp patterns; painted-on fake shadows; over-sharpening halos; HDR look; saturated or fantasy colors.
+
+REFERENCE IMAGES: the attached images are native-resolution crops of the real material/part. Recreate the same real material at higher fidelity; do not copy their framing, lighting or background.

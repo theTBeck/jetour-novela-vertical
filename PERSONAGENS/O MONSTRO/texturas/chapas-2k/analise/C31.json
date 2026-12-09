@@ -1,0 +1,76 @@
+{
+ "fonte_real": "Varano-de-komodo (Varanus komodoensis), pata dianteira e garras em solo arenoso.",
+ "biologia": "Garras compostas por bainha espessa de beta-queratina compactada, circundando o núcleo ósseo ungual. Crescem a partir da matriz proximal com curvatura ventro-distal para tração e escavação. As escamas circundantes são tuberculadas, queratinizadas e sobrepostas a osteodermos dérmicos.",
+ "fisica": "Bainha córnea dura, fosca a levemente acetinada por abrasão mecânica. Roughness entre 0.45 e 0.70. Especularidade dielétrica baixa (~0.04). Translucidez quase nula no corpo da garra, sutil dispersão subsuperficial nas bordas finas da base. Cobertura difusa de poeira e areia fina nas fendas.",
+ "estrutura_macro": "Garras recurvadas, afiladas, de seção ovalada a cônica comprimida lateralmente. Falanges recobertas por fileiras transversais anulares de escamas quadrangulares e imbricadas.",
+ "estrutura_meso": "Anéis de escamas imbricam-se distalmente sobre a falange. A bainha da garra encaixa-se sob uma bainha cuticular escamosa dorsal alargada. Sulcos longitudinais rasos percorrem os flancos das garras.",
+ "micro_detalhe": "Estrias longitudinais de crescimento na queratina, microtrincas superficiais paralelas ao comprimento da garra, textura porosa e granular nas lamelas escamosas.",
+ "desgaste": "Polimento por atrito no ápice da unha; microfissuras e lascamentos minúsculos nas bordas ventrais; incrustação de sedimento nas linhas de sutura escama-garra e sulcos anulares.",
+ "quadrantes": {
+  "foto_1_geral": "Visão dorsal/lateral da pata com garras recurvadas longas e escamas tuberculadas dos dígitos.",
+  "foto_1_q1_sup_esq": "Articulação carpal e metatarsal com escamas quadrangulares alinhadas e dobras de flexão.",
+  "foto_1_q2_sup_dir": "Dígitos médios com transição de anéis escamosos para a base cônica das unhas recurvadas.",
+  "foto_1_q3_inf_esq": "Base de contato com o solo, revelando acúmulo de poeira e textura arenosa granular.",
+  "foto_1_q4_inf_dir": "Pontas afiladas das garras principais, exibindo curvatura, estrias de tensão e polimento terminal.",
+  "foto_2_geral": "Plano fechado dos dígitos e garras fincadas no solo árido sob iluminação solar direta.",
+  "foto_2_q1_sup_esq": "Inserção córnea da garra sob a dobra cuticular do dedo com depósitos de detrito.",
+  "foto_2_q2_sup_dir": "Padrão de imbricação escamosa em anel sobre a face dorsal das falanges.",
+  "foto_2_q3_inf_esq": "Ponta da garra enterrada no solo, destacando microrrugosidade e desgaste por impacto.",
+  "foto_2_q4_inf_dir": "Curvatura do gume dorsal da garra com microfissuras e poeira aderida."
+ },
+ "escala_real": "Campo geral de 20 a 25 cm de largura. Diâmetro das garras entre 1.5 e 2.5 cm na base. Cerca de 8 a 12 anéis escamosos por 10 cm ao longo do dígito.",
+ "paleta": [
+  {
+   "hex": "#2B2A28",
+   "porcentagem": 45,
+   "local": "Corpo principal da garra e escamas superiores"
+  },
+  {
+   "hex": "#4A463F",
+   "porcentagem": 25,
+   "local": "Face lateral gasta e cumes das escamas"
+  },
+  {
+   "hex": "#8A7D6B",
+   "porcentagem": 15,
+   "local": "Poeira e sedimento acumulados nas fissuras"
+  },
+  {
+   "hex": "#1B1B19",
+   "porcentagem": 10,
+   "local": "Gume ventral da garra e fendas profundas"
+  },
+  {
+   "hex": "#635B50",
+   "porcentagem": 5,
+   "local": "Transição cuticular na base ungueal"
+  }
+ ],
+ "relevo_para_luz": "Estrias longitudinais de crescimento na garra (0.2 a 0.5 mm) e degraus de sobreposição das escamas digitais (1.0 a 2.5 mm), realçados sob iluminação tangencial.",
+ "aplicacao_soberana": "Pés traseiros de quatro dedos: Aumentar a escala da garra para proporção massiva; orientar ranhuras longitudinalmente; intensificar lascas e perda de brilho nas extremidades ventrais devido ao suporte de peso elevado.",
+ "evitar": "Superfície plástica ou uniforme, brilho especular simétrico, ausência de sulcos de crescimento córneo e arestas afiadas perfeitamente polidas sem abrasão mecânica real.",
+ "prompt_en": "Reptilian keratin claws and scaled digit texture, composed of densely layered beta-keratin with faint longitudinal growth striations and micro-abrasions. Curved predatory ungual sheath transitioning into overlapping transverse epidermal scutes. Dark charcoal and matte umber tones coated with fine ambient dust in crevices. Densely compacted fibrous horn texture, low specularity, zero gloss, chipped ventral edges from substrate contact, realistic biological micro-grooves.",
+ "_chapa": "C31",
+ "_nome": "Garras do pé curvas e sulcadas",
+ "_tipo": "peca",
+ "_aplica": [
+  "pés traseiros de quatro dedos"
+ ],
+ "_fontes": [
+  "C31-5",
+  "C31-19"
+ ],
+ "_fotogramas": [
+  "recortes/C31-5.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-5-q1.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-5-q2.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-5-q3.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-5-q4.jpg",
+  "recortes/C31-19.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-19-q1.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-19-q2.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-19-q3.jpg",
+  "chapas-2k/analise/fotogramas/C31/C31-19-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

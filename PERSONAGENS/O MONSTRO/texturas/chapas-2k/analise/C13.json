@@ -1,0 +1,80 @@
+{
+ "fonte_real": "Pele de elefante africano (Loxodonta africana), região frontal/base da tromba com poeira (Fotos 1-5); macro e micrografia do relevo córneo desidratado da epiderme paquidérmica (Fotos 6-10).",
+ "biologia": "Epiderme espessada rica em alfa-queratina sem glândulas sebáceas ou sudoríparas. O ressecamento natural e o estresse mecânico de flexão geram fraturas no estrato córneo, formando um mosaico poligonal que retém água e poeira para termorregulação.",
+ "fisica": "Rugosidade altíssima (Roughness 0.8-0.95), reflexo especular difuso e fosco (IOR ~1.45), baixíssimo Subsurface Scattering na superfície córnea com dispersão dermo-vascular profunda e sutil. Acabamento seco, pulverulento e quebradiço.",
+ "estrutura_macro": "Grandes dobras e cristas transversais de flexão paralelas, dispostas em faixas curvas e roletes arqueados intercalados por fendas profundas.",
+ "estrutura_meso": "Elevações convexas com sulcos primários de flexão de 3 a 8 mm de profundidade; fissuras secundárias perpendiculares dividem as cristas em blocos flexíveis.",
+ "micro_detalhe": "Tesselação poligonal densa de micro-papilas craqueladas (0.5 a 1.5 mm), micro-fissuras interligadas e granulação superficial de poeira e queratina descamativa.",
+ "desgaste": "Microfraturas mecânicas contínuas no estrato córneo, ressecamento com quebra em blocos, abrasão física nas cristas expostas e acúmulo de terra nas fissuras.",
+ "quadrantes": {
+  "foto_1_q1_superior_esquerdo": "Zona superior plana com espessa camada de poeira e micro-rachaduras rasas.",
+  "foto_1_q2_superior_direito": "Platô córneo com poeira ocre amarelada e sulcos horizontais incipientes.",
+  "foto_1_q3_inferior_esquerdo": "Convergência de dobras profundas verticais e transversais com forte oclusão de sombras.",
+  "foto_1_q4_inferior_direito": "Roletes musculares transversais proeminentes cobertos por poeira fina nos vales.",
+  "foto_2_q1_superior_esquerdo": "Mosaico poligonal nítido no ápice da curvatura com fraturas em ângulos retos.",
+  "foto_2_q2_superior_direito": "Dobras diagonais com compressão do padrão celular poligonal em direção à margem.",
+  "foto_2_q3_inferior_esquerdo": "Sulcos primários profundos separando cordões densamente pontilhados de microfissuras.",
+  "foto_2_q4_inferior_direito": "Compressão máxima da dobra onde o mosaico celular se torna saliente e protuberante."
+ },
+ "escala_real": "Campo de ~45x55 cm (Foto 1) e ~15x20 cm (Foto 2). Densidade de 4 a 6 roletes de flexão e cerca de 70 a 120 células poligonais por 10 cm.",
+ "paleta": [
+  {
+   "hex": "#B8956F",
+   "porcentagem": 35,
+   "localizacao": "Sedimento e poeira fina sobre as cristas"
+  },
+  {
+   "hex": "#8D6C4E",
+   "porcentagem": 30,
+   "localizacao": "Epiderme queratinizada base"
+  },
+  {
+   "hex": "#59412F",
+   "porcentagem": 20,
+   "localizacao": "Interior dos sulcos e sombras meso"
+  },
+  {
+   "hex": "#C9B195",
+   "porcentagem": 10,
+   "localizacao": "Destaques secos e abrasões nas cristas"
+  },
+  {
+   "hex": "#2B201A",
+   "porcentagem": 5,
+   "localizacao": "Fendas profundas e fendas de oclusão"
+  }
+ ],
+ "relevo_para_luz": "Fendas de flexão primárias (4 a 8 mm de profundidade) criam sombras duras sob luz rasante; cristas secundárias poligonais (0.5 a 1.5 mm de altura) produzem textura granular contrastante.",
+ "aplicacao_soberana": {
+  "pescoco_cabeca_5": "Alinhar sulcos transversais seguindo os anéis do pescoço; escala média com micro-craquelamento nítido e poeira moderada.",
+  "cauda_5": "Alongar as cristas no sentido anteroposterior nas laterais e circular ventralmente; aumentar abrasão e ressecamento na crista dorsal.",
+  "dobras_das_juntas": "Intensificar a profundidade dos sulcos em sanfona em até 50%; adensar a compressão das papilas poligonais nas áreas côncavas de flexão."
+ },
+ "evitar": "Não transformar as papilas poligonais em escamas de réptil imbricadas; evitar especularidade úmida ou uniforme; não usar sulcos em 'V' geométricos sem a microtesselação fraturada.",
+ "prompt_en": "Hyper-realistic dry pachyderm hide texture, thick cornified alpha-keratin epidermal sheet. Prominent transverse flexion folds and rounded ridges interwoven with deep organic crevices. Surface fully tessellated by microscopic non-overlapping polygonal cracks and micro-papillae resulting from mechanical desiccation. Matte, chalky finish with high roughness and near-zero specular gloss, covered by a fine layer of arid sandy dust settled in crevices. Weathered earthy tones of grayish-brown, warm ochre, and deep umber cavity occlusions.",
+ "_chapa": "C13",
+ "_nome": "Couro enrugado, gasto, com veias finas",
+ "_tipo": "superficie",
+ "_aplica": [
+  "pescoços da Cabeça 5",
+  "cauda 5",
+  "dobras das juntas"
+ ],
+ "_fontes": [
+  "C13-3",
+  "C13-6"
+ ],
+ "_fotogramas": [
+  "recortes/C13-3.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-3-q1.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-3-q2.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-3-q3.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-3-q4.jpg",
+  "recortes/C13-6.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-6-q1.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-6-q2.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-6-q3.jpg",
+  "chapas-2k/analise/fotogramas/C13/C13-6-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

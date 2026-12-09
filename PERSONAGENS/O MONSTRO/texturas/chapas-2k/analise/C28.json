@@ -1,0 +1,80 @@
+{
+ "fonte_real": "Foto 1 (quadrantes 1 a 5): Pele lateral e dorso de elefante africano (Loxodonta africana). Foto 2 (quadrantes 6 a 10): Cabeça e orelha de javali (Sus scrofa) com cerdas enlameadas.",
+ "biologia": "Queratina alfa densamente reticulada por pontes dissulfeto. Fios medulados grossos, rígidos e de secção transversal irregular/oval, projetados para proteção tátil e mecânica sobre epiderme espessa e pregueada.",
+ "fisica": "Superfície predominantemente fosca com alta rugosidade (roughness 0.65-0.85); cerdas secas possuem reflexão anisotrópica fraca e difusa; áreas com sebo e lama úmida exibem especular concentrado (roughness 0.2-0.35); SSS quase nulo nas cerdas grossas e baixo na base dérmica.",
+ "estrutura_macro": "Distribuição mista: fios isolados e esparsos brotando de fissuras cutâneas profundas (estilo paquiderme) combinados a tufos densos, direcionais e eriçados (estilo suíno).",
+ "estrutura_meso": "Vales dérmicos profundos e cristas paralelas; folículos elevados em pequenos nódulos papilares; agrupamento de cerdas em pontas cônicas unidas por terra e secreção sebácea.",
+ "micro_detalhe": "Cutícula capilar serrilhada e gasta; estrias longitudinais ao longo da haste; pontas bipartidas e quebradas; crostas microscópicas de terra seca aderidas aos filamentos.",
+ "desgaste": "Fraturas mecânicas nas pontas (tricoptilose); quebra na base em áreas de flexão articular; incrustação de terra e lama seca; calosidades epidérmicas queratinizadas.",
+ "quadrantes": {
+  "foto_1_q1_TL": "Cerdas longas, arqueadas e escuras projetando-se horizontalmente sobre crista cutânea.",
+  "foto_1_q2_TR": "Transição de cerdas escuras para pelos mais claros e finos sobre textura de poeira.",
+  "foto_1_q3_BL": "Sulcos verticais profundos com cerdas rígidas cruzando as fissuras em ângulos variados.",
+  "foto_1_q4_BR": "Pregas dérmicas paralelas bem marcadas com baixa densidade de fios individuais.",
+  "foto_2_q1_TL": "Borda superior da orelha com cerdas projetadas em leque rígido contra o fundo.",
+  "foto_2_q2_TR": "Densidade de pontas eriçadas com desfoque de profundidade.",
+  "foto_2_q3_BL": "Camada intermediária densa mostrando transição de subpelo opaco para cerdas longas.",
+  "foto_2_q4_BR": "Região ocular e nasal com aglomerados de cerdas empastadas por lama úmida reflexiva."
+ },
+ "escala_real": "Foto 1: campo de 25 cm, densidade de 15 a 30 cerdas por 10 cm. Foto 2: campo de 30 cm, densidade de 200 a 450 cerdas por 10 cm.",
+ "paleta": [
+  {
+   "hex": "#1c1917",
+   "percentual": 40,
+   "local": "Haste e corpo principal das cerdas duras"
+  },
+  {
+   "hex": "#4a423a",
+   "percentual": 25,
+   "local": "Subpelo e epiderme de fundo"
+  },
+  {
+   "hex": "#766a5b",
+   "percentual": 20,
+   "local": "Poeira incrustada e cerdas claras periféricas"
+  },
+  {
+   "hex": "#2e2924",
+   "percentual": 10,
+   "local": "Fissuras cutâneas e bases foliculares"
+  },
+  {
+   "hex": "#8a7e6f",
+   "percentual": 5,
+   "local": "Lama úmida e reflexos especulares pontuais"
+  }
+ ],
+ "relevo_para_luz": "Fissuras cutâneas profundas (2 a 5 mm); elevação das cerdas em relação à pele (haste de 0.8 a 2 mm de espessura, comprimento de 20 a 70 mm); crostas de lama e queratina (1 a 3 mm).",
+ "aplicacao_soberana": {
+  "tufos_entre_espinhos": "Cerdas longas, densas e eriçadas, orientadas para trás; alta concentração de poeira e pontas desgastadas.",
+  "cotovelos_e_joelhos": "Cerdas curtas e fraturadas por atrito contínuo; base com dobras hipertrofiadas e nós de cerdas quebradas.",
+  "raizes_das_caudas": "Combinação de pregas profundas transversais com tufos emaranhados e incrustações secas de terra."
+ },
+ "evitar": "Aparência de pelo sedoso, fino ou penteado como pelagem canina/felina; sombreamento totalmente especular uniforme sem oclusão ambiente nas fendas; ausência de poeira e irregularidade de espessura nos fios.",
+ "prompt_en": "Texture map of coarse, stiff, tangled keratin bristles sprouting from heavy pachydermal wrinkled skin and dense boar-like clusters. Thick, irregular, wire-like shafts with fractured tips, dry mud clumping, and micro-dust deposits. Matte finish, high surface roughness, anisotropic scattering, deep epidermal creasing, dark umber, charcoal, and dry earth tones.",
+ "_chapa": "C28",
+ "_nome": "Cerdas duras e emaranhadas",
+ "_tipo": "superficie",
+ "_aplica": [
+  "tufos entre os espinhos dorsais",
+  "cotovelos e joelhos",
+  "raízes das caudas"
+ ],
+ "_fontes": [
+  "C28-7",
+  "C28-4"
+ ],
+ "_fotogramas": [
+  "recortes/C28-7.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-7-q1.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-7-q2.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-7-q3.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-7-q4.jpg",
+  "recortes/C28-4.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-4-q1.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-4-q2.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-4-q3.jpg",
+  "chapas-2k/analise/fotogramas/C28/C28-4-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

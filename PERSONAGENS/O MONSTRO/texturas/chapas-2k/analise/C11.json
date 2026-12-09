@@ -1,0 +1,80 @@
+{
+ "fonte_real": "Fotos 1-5: Armadura de placas de aço forjado com incrustações douradas/gravadas, rebites e lamelas articuladas. Fotos 6-10: Lâmina de cutelaria artesanal laminada (san-mai) em aço carbono, com acabamento kurouchi e bisel polido com linha de núcleo exposta.",
+ "biologia": "Análogo biomecânico a osteodermos hipermineralizados compostos por bio-aço e queratina rica em magnetita, similar às placas do gastrópode Chrysomallon squamiferum. Crescimento lamelar em camadas sobrepostas com deposição diferencial de ferro.",
+ "fisica": "Superfície condutora pura (F0 ~0.8-0.9, IOR metálico). Rugosidade anisotrópica baixa (0.1-0.25) no bisel polido; rugosidade isotrópica média-alta (0.55-0.8) nas áreas forjadas oxidadas (kurouchi) e corrosões. Subsurface scattering zero; opacidade total.",
+ "estrutura_macro": "Lamelas horizontais curvas articuladas sobrepostas, combinadas a uma geometria laminar longitudinal dividida entre corpo oxidado texturizado e bisel liso de corte com linha de transição ondulada (hamon/san-mai).",
+ "estrutura_meso": "Degraus de sobreposição de placas com 1 a 2 mm de espessura, cristas de dobra de martelo, rebites convexos salientes de 3 mm e canais rebaixados com gravação ornamental (0.15 mm de profundidade).",
+ "micro_detalhe": "Estrias de desbaste linear paralelo no bisel, micro-pites de oxidação puntiforme (orange peel), porosidades residuais de forja, escamas de carepa e micro-fraturas na borda das incrustações.",
+ "desgaste": "Pitting de corrosão nas reentrâncias, abrasão mecânica nas cristas das placas, desgaste do douramento por atrito nos pontos altos, arranhões direcionais no gume e manchas de pátina escura junto às junções.",
+ "quadrantes": {
+  "foto1_sup_esq": "Articulação de placas com rebites em linha e faixas de gravação com pátina de oxidação salpicada.",
+  "foto1_sup_dir": "Degrau acentuado de chapa sobreposta, descoloração do metal polido e perda parcial de gravura.",
+  "foto1_inf_esq": "Placa basal larga com distribuição densa de picote de ferrugem e rebites arredondados em baixo-relevo.",
+  "foto1_inf_dir": "Padrão de acanto gravado denso com preenchimento dourado desgastado e transição para o plano liso.",
+  "foto2_sup_esq": "Ponta da lâmina revelando o ápice da linha de núcleo exposta (hagane) e bisel com desbaste fino.",
+  "foto2_sup_dir": "Dorso plano e espinha com textura kurouchi escura e áspera adjacente ao leito mineral.",
+  "foto2_inf_esq": "Linha ondulada nítida de clivagem entre aço doce e núcleo de corte duro sobre fundo de granito.",
+  "foto2_inf_dir": "Calcanhar da lâmina exibindo micro-estrias direcionais do desbaste e raio côncavo de transição para a espiga."
+ },
+ "escala_real": "Campo total da couraça: ~28 cm de largura (2 a 3 placas articuladas por 10 cm). Campo da lâmina: ~18 cm de comprimento de bisel.",
+ "paleta": [
+  {
+   "hex": "#1A1C1E",
+   "proporcao": "40%",
+   "local": "Carepa de forja kurouchi e poros oxidados profundos"
+  },
+  {
+   "hex": "#7A8086",
+   "proporcao": "30%",
+   "local": "Aço forjado intermediário e placas não polidas"
+  },
+  {
+   "hex": "#D8DDE3",
+   "proporcao": "18%",
+   "local": "Bisel de corte polido e reflexos especulares das bordas"
+  },
+  {
+   "hex": "#C4A563",
+   "proporcao": "8%",
+   "local": "Incrustações ornamentais e douramento oxidado residual"
+  },
+  {
+   "hex": "#42372B",
+   "proporcao": "4%",
+   "local": "Pátina ferrosa e acúmulo de sujeira nas fendas"
+  }
+ ],
+ "relevo_para_luz": "Degraus das placas sobrepostas (1.5 mm); calotas dos rebites (2.5 mm); canaletas gravadas (0.15 mm); micro-ondulação da linha de têmpera/laminação (0.05 mm).",
+ "aplicacao_soberana": {
+  "cabeca_4_e_pescoco": "Placas largas articuladas seguindo o arco cervical caudal, gravuras douradas nos bordos superiores, alta densidade de pitting e fuligem.",
+  "cauda_4": "Segmentos anelares sobrepostos e estreitos, com acabamento forjado kurouchi no dorso e arestas afiadas voltadas para trás.",
+  "ferrao_lamina_cauda_4": "Geometria pura de cutelaria san-mai: dorso kurouchi pesado, bisel largo com estrias lineares e gume afiado polido com linha de têmpera ondulada contrastante."
+ },
+ "evitar": "Aspecto cromado reflexivo uniforme; ausência de micro-pitting de óxido; linha de têmpera/laminação com gradiente difuso (deve ser abrupta); textura estritamente plana sem variações de martelamento manual.",
+ "prompt_en": "Hammer-forged layered carbon steel texture sheet, medieval plate armor and san-mai laminated blade composite. Segmented overlapping armor lames with steel dome rivets and etched damascened gold scrolling motifs. Surface features matte dark charcoal kurouchi forge scale transitioning sharply across a crisp wavy cladding line into a polished, directional-ground silver steel bevel. Dense micro-pitting, ferrous oxidation patina in recesses, subtle hammer facet irregularities, and zero subsurface scattering. Pure metallic response with anisotropic brush roughness on bevel facets.",
+ "_chapa": "C11",
+ "_nome": "Placas de aço forjado martelado",
+ "_tipo": "superficie",
+ "_aplica": [
+  "Cabeça 4 e pescoço de placas-lâmina",
+  "cauda 4",
+  "ferrão-lâmina da cauda 4"
+ ],
+ "_fontes": [
+  "C11-9",
+  "C11-2"
+ ],
+ "_fotogramas": [
+  "recortes/C11-9.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-9-q1.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-9-q2.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-9-q3.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-9-q4.jpg",
+  "recortes/C11-2.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-2-q1.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-2-q2.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-2-q3.jpg",
+  "chapas-2k/analise/fotogramas/C11/C11-2-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

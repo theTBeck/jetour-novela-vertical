@@ -1,0 +1,80 @@
+{
+ "fonte_real": "Foto 1 (geral e quadrantes 2 a 5): Crânio fóssil ou réplica osteológica de crocodiliano (mandíbula, maxila e dentes). Foto 6 (geral e quadrantes 7 a 10): Close-up macro de dentes e tecido gengival/escamas periorais de crocodiliano vivo ou espécime preservado.",
+ "biologia": "Composto por esmalte e dentina hipermineralizados em formato cônico de tecodonte, ancorados em osso alveolar cortical denso. A matriz óssea circundante exibe osteodermos e fossas neurovasculares (órgãos sensoriais tegumentares). Crescimento contínuo por substituição polifiodonte.",
+ "fisica": "Dentes com esmalte vítreo, alta dureza (5 Mohs), rugosidade baixa (0.1-0.2) e SSS sutil nas pontas. Osso e tecido peri-alveolar altamente porosos, rugosidade média-alta (0.6-0.85), especular difuso e presença de microfissuras secas sem oleosidade.",
+ "estrutura_macro": "Série linear de cones recurvados e cônicos intercalados (oclusão interdigitada). Dentes maiores intercalados com dentes menores de reposição. Mandíbula maciça pontilhada de forames.",
+ "estrutura_meso": "Sulcos verticais e cristas longitudinais nas coroas dentárias. Margens alveolares salientes com depressões e covas profundas onde os dentes opostos ocluem; bordas ósseas irregulares e erodidas.",
+ "micro_detalhe": "Estrias periquimáceas transversais finas no esmalte; forames e poros vasculares circulares profundos no osso/gengiva; microfissuras de desidratação orientadas longitudinalmente.",
+ "desgaste": "Pontas de dentes lascadas e aplainadas por atrito mecânico; fraturas apicais em cunha; microfraturas na junção cemento-esmalte; pitting e erosão severa na superfície óssea alveolar.",
+ "quadrantes": {
+  "foto1_q1_sup_esq": "Maxila óssea com padrão de sulcos anastomóticos e cristas de dentes posteriores com coroas gastas.",
+  "foto1_q2_sup_dir": "Margem alveolar e fossas oclusais profundas entre caniniformes pontiagudos.",
+  "foto1_q3_inf_esq": "Base da mandíbula com alinhamento uniforme de forames neurovasculares alongados.",
+  "foto1_q4_inf_dir": "Dentes caniniformes proeminentes inferiores mostrando fissuras de estresse e pontas rombas.",
+  "foto2_q1_sup_esq": "Superfície palatina/gengival amarelada com forames escuros puntiformes.",
+  "foto2_q2_sup_dir": "Forames neurovasculares agrupados em linha acima do colo dentário.",
+  "foto2_q3_inf_esq": "Base de dente emergente arredondado e borda com depressão pigmentada.",
+  "foto2_q4_inf_dir": "Transição entre dente cônico translúcido e sulco de tecido epitelial queratinizado com forames pretos."
+ },
+ "escala_real": "Campo total: 45 cm de largura no crânio (Foto 1), cerca de 4 cm na macro (Foto 2). Densidade de 4 a 6 dentes por 10 cm.",
+ "paleta": [
+  {
+   "hex": "#D8CFBA",
+   "percentual": 40,
+   "descricao": "Marfim envelhecido do esmalte dentário"
+  },
+  {
+   "hex": "#8C897C",
+   "percentual": 30,
+   "descricao": "Cinza-pedra do osso cortical desgastado"
+  },
+  {
+   "hex": "#4A463B",
+   "percentual": 15,
+   "descricao": "Cavidades, forames e sombras alveolares profundas"
+  },
+  {
+   "hex": "#A89467",
+   "percentual": 10,
+   "descricao": "Manchas de dentina e base de desgaste periapical"
+  },
+  {
+   "hex": "#E3DCCB",
+   "percentual": 5,
+   "descricao": "Pontas agudas de esmalte limpo e translúcido"
+  }
+ ],
+ "relevo_para_luz": "Forames neurovasculares (profundidade 1.0-3.0 mm); sulcos longitudinais do esmalte (profundidade 0.2-0.5 mm); fraturas e lascas apicais (0.5-1.5 mm de degrau).",
+ "aplicacao_soberana": {
+  "cabeca_1_presas_longas": "Escala alongada verticalmente; sulcos longitudinais profundos; lascas concentradas nas bordas distais e pontas; desgaste apical severo.",
+  "cabeca_2_dentes_serrilhados": "Escala reduzida; micro-sulcos com serrilhas nas carenas mesial e distal; esmalte denso com micro-lascas de impacto.",
+  "cabeca_7_presas_irregulares": "Disposição caótica; forames hipertrofiados na base; lascas assimétricas grandes e dentes parcialmente partidos com dentina exposta."
+ },
+ "evitar": "Evitar dentes uniformemente cônicos e perfeitamente brancos; não suavizar as cavidades alveolares; evitar ausência de poros neurovasculares no tecido de fixação; não eliminar as estrias de crescimento.",
+ "prompt_en": "Hyper-realistic crocodilian tooth and jaw texture sheet. Conical teeth composed of dense, aged ivory enamel with fine longitudinal fluting and chipped, fractured apexes revealing darkened inner dentine. Surrounding cortical bone and perioral tissue displaying dense pitting, neurovascular foramina, rough micro-porosity, and weathered fibrous grain. Realistic transitions between glossy, translucent tooth crowns and matte, chalky bone sockets with subtle mineralization and mechanical chipping.",
+ "_chapa": "C03",
+ "_nome": "Presas sulcadas com pontas lascadas",
+ "_tipo": "peca",
+ "_aplica": [
+  "Cabeça 1 (presas longas)",
+  "Cabeça 2 (dentes serrilhados)",
+  "Cabeça 7 (presas irregulares)"
+ ],
+ "_fontes": [
+  "C03-5",
+  "C03-6"
+ ],
+ "_fotogramas": [
+  "recortes/C03-5.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-5-q1.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-5-q2.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-5-q3.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-5-q4.jpg",
+  "recortes/C03-6.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-6-q1.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-6-q2.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-6-q3.jpg",
+  "chapas-2k/analise/fotogramas/C03/C03-6-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

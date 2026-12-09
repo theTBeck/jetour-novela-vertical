@@ -1,0 +1,74 @@
+{
+ "fonte_real": "Pele humana idosa (dorso da mão / região articular metacarpo-falângica) exibindo elastose solar e veia superficial subcutânea túrgida.",
+ "biologia": "Epiderme delgada e atrófica com queratina alfa, sobre derme com colágeno fragmentado e elastina degradada; sulcos cutâneos organizados pelas linhas de tensão de Langer moldando-se sobre a fáscia e o leito vascular túrgido.",
+ "fisica": "Dispersão de subsuperfície (SSS) pronunciada em tons avermelhados, com absorção dérmica azulada sobre os vasos; rugosidade média (Roughness 0.45-0.6), brilho especular oleoso sutil (IOR 1.42), consistência mole e altamente complacente.",
+ "estrutura_macro": "Ondulações tubulares e sinuosas da rede venosa subcutânea, cruzadas perpendicularmente por grandes pregas dinâmicas de flexão cutânea.",
+ "estrutura_meso": "Trama reticular de sulcos cutâneos (sulci cutis) delimitando facetas poligonais e losangulares; vales avermelhados e cristas epiteliais elevadas mais claras.",
+ "micro_detalhe": "Micro-reticulação celular de 0.1-0.3 mm, descamação fina do estrato córneo e estrias micrométricas de ressecamento dérmico.",
+ "desgaste": "Atenuação de turgor dérmico, micro-fissuras no estrato córneo seco e fragilidade capilar distribuída uniformemente nos sulcos profundos.",
+ "quadrantes": {
+  "superior_esquerdo": "Fossa articular profunda com convergência radial de pregas e fundo eritematoso intenso.",
+  "superior_direito": "Dorso da elevação venosa evidenciando derme estirada, translúcida e tom arroxeado subjacente.",
+  "inferior_esquerdo": "Malha poligonal altamente regular com micro-facetas bem demarcadas por sulcos avermelhados.",
+  "inferior_direito": "Pregas de tensão lineares paralelas, com cristas de alta refletância e vales sombreados alongados."
+ },
+ "escala_real": "Campo de visão de aproximadamente 4.5 cm de largura; densidade média de 20 cristas primárias e 90 micro-sulcos a cada 10 cm.",
+ "paleta": [
+  {
+   "hex": "#D6B296",
+   "porcentagem": 45,
+   "local": "Superfície geral e cristas elevadas"
+  },
+  {
+   "hex": "#C1856C",
+   "porcentagem": 25,
+   "local": "Zonas de transição e meia-sombra das dobras"
+  },
+  {
+   "hex": "#984B42",
+   "porcentagem": 15,
+   "local": "Sulcos dérmicos profundos e eritema"
+  },
+  {
+   "hex": "#654546",
+   "porcentagem": 10,
+   "local": "Projeção profunda da veia e áreas isquêmicas/arroxeadas"
+  },
+  {
+   "hex": "#EED2B8",
+   "porcentagem": 5,
+   "local": "Picos de cristas com estrato córneo e micro-destaques especulares"
+  }
+ ],
+ "relevo_para_luz": "Micro-sulcos dérmicos poligonais (0.1 a 0.2 mm), pregas de tensão paralelas (0.3 a 0.6 mm) e protuberância convexa do vaso subdérmico (1.5 a 2.5 mm).",
+ "aplicacao_soberana": {
+  "pescoco_cabeca_1": "Escala média-alta, orientação longitudinal com ramificações venosas acompanhando o estiramento axial do pescoço.",
+  "costelas_flancos": "Escala ampla, vasos calibrosos ondulados entre as grelhas costais com pregas alinhadas à respiração.",
+  "pernas": "Escala moderada, densidade venosa alta sobre os ventres musculares com dobras transversais nas articulações.",
+  "bolsa_garganta_cabeca_7": "Escala reduzida, derme fina e estirada com padrão venoso capilarizado e alto espalhamento de subsuperfície.",
+  "bulbo_ferrao_cauda_7": "Turgor elevado, veias intumescidas concêntricas sob pele extremamente esticada e sulcos comprimidos."
+ },
+ "evitar": "Modelar veias como cilindros soltos colados na malha; omitir a micro-reticulação losangular da pele; rugosidade completamente uniforme ou ausência de SSS dérmico profundo.",
+ "prompt_en": "Ultra-detailed organic displacement and PBR texture map of thin aged epidermis over branching, bulging subcutaneous veins. Intricate polygonal sulci cutis, anisotropic tension creases, and soft dynamic skin folds. Pale-flesh and beige keratinous epidermal surface with deep subsurface scattering revealing deep crimson micro-crevices and diffuse muted-purple vascular branching beneath. Fine desquamation micro-roughness with subtle oily specular response along elevated ridges.",
+ "_chapa": "C05",
+ "_nome": "Veias saltadas e ramificadas",
+ "_tipo": "superficie",
+ "_aplica": [
+  "pescoço da Cabeça 1",
+  "costelas e flancos",
+  "pernas",
+  "bolsa da garganta da Cabeça 7",
+  "bulbo do ferrão da cauda 7"
+ ],
+ "_fontes": [
+  "C05-21"
+ ],
+ "_fotogramas": [
+  "recortes/C05-21.jpg",
+  "chapas-2k/analise/fotogramas/C05/C05-21-q1.jpg",
+  "chapas-2k/analise/fotogramas/C05/C05-21-q2.jpg",
+  "chapas-2k/analise/fotogramas/C05/C05-21-q3.jpg",
+  "chapas-2k/analise/fotogramas/C05/C05-21-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

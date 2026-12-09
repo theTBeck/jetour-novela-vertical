@@ -1,0 +1,80 @@
+{
+ "fonte_real": "Fotos 1 a 5: Afloramento de rocha ígnea/metamórfica granítica-gnáissica com fraturas mecânicas e colônias de líquen crostoso alaranjado (Caloplaca/Xanthoria). Fotos 6 a 10: Disjunção colunar basáltica (estilo Giant's Causeway) com topo plano-côncavo erodido, juntas poligonais de resfriamento e acúmulo de água pluvial.",
+ "biologia": "Análogo biológico: Escamas modificadas e osteodermos hipermineralizados compostos de apatita densa e queratina silicificada fundida, mimetizando processos geológicos de resfriamento ígneo e clivagem lítica; presença de microecossistemas epibiontes (líquens saxícolas) nos recessos.",
+ "fisica": "Dureza 6 a 7 na escala Mohs. Roughness alta (0.75-0.92) na matriz rochosa seca; extremamente baixa (0.05-0.15) nas poças de água e bordas úmidas. Especular dielétrico padrão (IOR 1.54). Translucidez/SSS nula na rocha, mínima (subsurface scattering sutil) nas crostas de líquen hidratado.",
+ "estrutura_macro": "Dois regimes combinados: Mosaico poligonal de prismas basálticos hexagonais e pentagonais (30 a 50 cm de diâmetro) e blocos maciços graníticos seccionados por fraturas de descompressão subparalelas.",
+ "estrutura_meso": "Juntas de contração e fendas interplacas de 5 a 25 mm de profundidade; topos de colunas levemente côncavos formando bacias rasas; degraus tectônicos em cisalhamento vertical com arestas semi-arredondadas.",
+ "micro_detalhe": "Matriz granular fanerítica (grãos de 1 a 3 mm de quartzo, feldspato e biotita), microfraturas capilares intergranulares, vesículas microscópicas de escape de gás basáltico e textura rugosa pulverulenta nas colônias de líquen.",
+ "desgaste": "Fraturamento concoidal e lascamento em cunha nas bordas das placas; desgaste por abrasão mecânica no centro das lajes; oxidação ferrosa em fissuras; bioerosão superficial nos sítios de fixação do líquen.",
+ "quadrantes": {
+  "granito_q1_sup_esq": "Plano granítico relativamente contínuo com microfissuras e grânulos finos de quartzo.",
+  "granito_q2_sup_dir": "Desnível acentuado em degrau com faceta de clivagem e oxidação linear ferrosa.",
+  "granito_q3_inf_esq": "Ruptura diagonal com pequenos fragmentos desprendidos e pontuações dispersas de líquen.",
+  "granito_q4_inf_dir": "Aresta viva de fratura vertical exibindo alta concentração de talos alaranjados de líquen.",
+  "basalto_q1_sup_esq": "Terraço em degraus decrescentes com faces laterais das colunas expostas e umidade escura.",
+  "basalto_q2_sup_dir": "Plataforma horizontal contínua de polígonos com juntas secas e depressões rasas.",
+  "basalto_q3_inf_esq": "Transição textural com incrustações claras periféricas ao redor de centro côncavo escuro.",
+  "basalto_q4_inf_dir": "Prismas arredondados por erosão hídrica retendo poça profunda com espelhamento especular."
+ },
+ "escala_real": "Granito: 70 x 70 cm (densidade: ~1 fratura principal por 10 cm). Basalto: 250 x 250 cm (densidade: 2 a 3 colunas poligonais por metro linear).",
+ "paleta": [
+  {
+   "hex": "#2F2B2B",
+   "porcentagem": 40,
+   "local": "Matriz basáltica escura e fundos de fenda úmidos"
+  },
+  {
+   "hex": "#6D6864",
+   "porcentagem": 28,
+   "local": "Superfície granítica e topos de basalto erodido"
+  },
+  {
+   "hex": "#A29D98",
+   "porcentagem": 18,
+   "local": "Feldspato, quartzo exposto e bordas secas meteorizadas"
+  },
+  {
+   "hex": "#D85E1A",
+   "porcentagem": 4,
+   "local": "Colônias de líquen crostoso alaranjado"
+  },
+  {
+   "hex": "#1B1B1D",
+   "porcentagem": 10,
+   "local": "Poças de água estagnada e cavidades profundas sombreadas"
+  }
+ ],
+ "relevo_para_luz": "Desníveis verticais de fendas poligonais (15 a 40 mm) geram oclusão pesada; topos côncavos (profundidade 5 a 12 mm) destacam-se com luz rasante revelando bordas secas contrastadas com núcleos úmidos; grão mineral (1 a 2 mm).",
+ "aplicacao_soberana": {
+  "cabeca_3_e_pescoco": "Mosaico de lajes poligonais menores no crânio (5-10 cm), alongando-se em placas imbricadas no pescoço para viabilizar flexão; desgaste abrasivo no dorso e manchas de líquen nos flancos protegidos.",
+  "cauda_3": "Disjunção colunar anular formando segmentos modulares cilíndricos; juntas profundas facilitando mobilidade intervertebral sem perda de blindagem.",
+  "ferrao_maca": "Fusão densa de granito fraturado e basalto maciço em arestas facetadas e cunhas afiadas, com severo lascamento concoidal mecânico nas pontas de impacto."
+ },
+ "evitar": "Padrões voronoi perfeitamente planos ou simétricos; sulcos excessivamente arredondados que pareçam argila ou borracha; distribuição aleatória de umidade sem correspondência com depressões geométricas; ausência de quebra mineral em arestas vivas.",
+ "prompt_en": "Hyper-realistic material texture sheet of fractured basalt and weathered granite crust. Interlocking polygonal columnar jointing mixed with planar sheared granite slabs. Surface features micro-crystalline quartz and feldspar grain, shallow concave top basins retaining thin stagnant water layers, micro-chiseled conchoidal edge chips, and sharp-edged stress fractures. Patches of crustose orange saxicolous lichen punctuate the stone recesses. High surface roughness on dry rock contrasting with mirror-like low roughness on wet puddles. Neutral dark charcoal, cool grey, and mineral beige palette with localized vibrant lichen accents.",
+ "_chapa": "C09",
+ "_nome": "Basalto e granito fraturados",
+ "_tipo": "superficie",
+ "_aplica": [
+  "Cabeça 3 e pescoço de lajes",
+  "cauda 3",
+  "ferrão-maça da cauda 3"
+ ],
+ "_fontes": [
+  "C09-3",
+  "C09-4"
+ ],
+ "_fotogramas": [
+  "recortes/C09-3.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-3-q1.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-3-q2.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-3-q3.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-3-q4.jpg",
+  "recortes/C09-4.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-4-q1.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-4-q2.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-4-q3.jpg",
+  "chapas-2k/analise/fotogramas/C09/C09-4-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

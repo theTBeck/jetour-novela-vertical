@@ -1,0 +1,78 @@
+{
+ "fonte_real": "Foto 1 (imgs 1-5): Escultura/modelo de pangolim ou réptil com garras maciças e escamas córneas. Foto 2 (imgs 6-10): Espécime taxidermizado de mamífero (tamanduá ou preguiça) com garra hipertrofiada e pelagem áspera.",
+ "biologia": "Composto por bainha espessa de queratina beta rígida compactada sobre núcleo ósseo (falange ungueal), associada a placas queratinizadas imbricadas e cerdas pilosas protetoras na transição. O crescimento ungueal ocorre em lâminas longitudinais curvadas para tração e escavação profunda.",
+ "fisica": "Superfície da garra com dureza elevada (3-4 Mohs), acabamento semi-acetinado a fosco por abrasão. Rugosidade anisotrópica ao longo das estrias de crescimento. Especularidade média (roughness 0.35 a 0.70); SSS sutil nas bordas e pontas translúcidas; alta deposição de poeira e microabrasão fosca na base.",
+ "estrutura_macro": "Garras ungueais maciças, curvas e recurvadas para baixo, circundadas na base por anéis de escamas poligonais convexas ou bainhas cutâneas com tufos densos de pelos compridos.",
+ "estrutura_meso": "Fissuras longitudinais de estresse mecânico, descolamento laminar na ponta da queratina, sulcos profundos entre as escamas e sobreposição em degrau na raiz ungueal.",
+ "micro_detalhe": "Microestrias paralelas de extrusão, microfraturas microscópicas transversais, porosidade basal rugosa e grão fibroso orgânico de queratina.",
+ "desgaste": "Lascas e delaminação na ponta devido ao contato com solo duro; ranhuras de abrasão longitudinal; entalhes na aresta inferior; microfraturas secas preenchidas com sedimento.",
+ "quadrantes": {
+  "foto_1_quadrante_sup_esq": "Focinho/região rostral com pele escamosa fina e fosca.",
+  "foto_1_quadrante_sup_dir": "Escamas dorsais imbricadas grossas com sulcos interescamares marcados.",
+  "foto_1_quadrante_inf_esq": "Ponta da garra hipertrofiada recurvada cravando na base plana.",
+  "foto_1_quadrante_inf_dir": "Falange proximal com escamas em relevo alto e garras secundárias.",
+  "foto_2_quadrante_sup_esq": "Fundo neutro e penugem isolada na canela.",
+  "foto_2_quadrante_sup_dir": "Articulação coberta por pelos densos, secos e aciculares direcionados para baixo.",
+  "foto_2_quadrante_inf_esq": "Base de contato da pata com atrito dérmico espesso e cerdas curtas.",
+  "foto_2_quadrante_inf_dir": "Garra de queratina escura com curvatura pronunciada, transição unguicular e pelo circundante."
+ },
+ "escala_real": "Campo de 20 a 35 cm; garras individuais de 10 a 25 cm de comprimento; densidade de 1 garra principal com 3-4 secundárias por mão.",
+ "paleta": [
+  {
+   "hex": "#1E1A17",
+   "porcentagem": 40,
+   "onde": "Corpo da queratina principal e fissuras"
+  },
+  {
+   "hex": "#4D3B2C",
+   "porcentagem": 25,
+   "onde": "Transição de queratina e desgaste dorsal"
+  },
+  {
+   "hex": "#8A7963",
+   "porcentagem": 20,
+   "onde": "Cerdas e pelos circundantes"
+  },
+  {
+   "hex": "#A49279",
+   "porcentagem": 10,
+   "onde": "Poeira, sedimento acumulado e estrias secas"
+  },
+  {
+   "hex": "#110E0B",
+   "porcentagem": 5,
+   "onde": "Fendas profundas e ponta afiada polida"
+  }
+ ],
+ "relevo_para_luz": "Delaminações em degrau (0.5 mm a 2 mm), sulcos de crescimento longitudinais (0.8 mm) e lascamentos da ponta cravada (1.5 mm a 3 mm).",
+ "aplicacao_soberana": {
+  "maos_dianteiras": "Escala massiva, orientação longitudinal do estiramento queratínico em direção à ponta, atrito e desgaste severo com acúmulo de terra nos sulcos.",
+  "dedos_ossudos": "Queratina mais seca, transição abrupta para osteodermos, estrias paralelas finas e menor polimento superficial."
+ },
+ "evitar": "Garras perfeitamente lisas, brilho plástico especular uniforme, pontas perfeitamente cônicas sem delaminação folheada ou ausência de microfraturas basais.",
+ "prompt_en": "Hyper-realistic keratin talon texture, massive predatory dragon claws. Heavy fibrous compacted beta-keratin with dense longitudinal growth ridges, microscopic shear fractures, and severe ground abrasion chipping at the tips. Roughness varying from polished dark horn along the contact edge to matte desiccated texture near the follicle root. Natural color gradation from deep charcoal-black to warm sepia-amber with dusty earth build-up inside micro-grooves. Structural delamination flakes, stress fractures, and subtle subsurface scattering along worn translucent margins.",
+ "_chapa": "C32",
+ "_nome": "Talões gigantes das mãos",
+ "_tipo": "peca",
+ "_aplica": [
+  "mãos dianteiras (talões cravados no chão)",
+  "dedos ossudos"
+ ],
+ "_fontes": [
+  "C32-17",
+  "C32-9"
+ ],
+ "_fotogramas": [
+  "recortes/C32-17.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-17-q1.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-17-q2.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-17-q3.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-17-q4.jpg",
+  "recortes/C32-9.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-9-q1.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-9-q2.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-9-q3.jpg",
+  "chapas-2k/analise/fotogramas/C32/C32-9-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}

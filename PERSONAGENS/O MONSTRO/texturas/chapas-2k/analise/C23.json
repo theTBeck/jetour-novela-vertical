@@ -1,0 +1,77 @@
+{
+ "fonte_real": "Dragão-de-komodo (Varanus komodoensis). Fotos 1 a 5 cobrem a região dorsolateral posterior e flancos; fotos 6 a 10 mostram macro da pele lateral com escamas tuberculadas e osteodermos subjacentes.",
+ "biologia": "Epiderme fortemente queratinizada (beta-queratina dura nos domos, alfa-queratina elástica nas dobras inter-escamas). Escamas granulares não-imbricadas (justapostas), sustentadas interiormente por osteodermos dérmicos densificados, permitindo flexão sem rasgamento mecânico.",
+ "fisica": "Rugosidade média-alta (Roughness 0.4 nos topos desgastados a 0.85 nos vales empoeirados); IOR ~1.54; SSS sutil e ceroso apenas nos interstícios; reflexão especular anisotrópica levemente oleosa nos vértices; acumulação difusa de poeira e silte mineral seco.",
+ "estrutura_macro": "Mosaico pavimentoso de tubérculos arredondados, poligonais a subcônicos dispostos em fileiras diagonais entrecruzadas, variando em calibre conforme a curvatura corporal.",
+ "estrutura_meso": "Escamas em forma de seixo proeminentes (altas) separadas por canais dérmicos profundos e reticulados (fundos); ausência de sobreposição laminar; formato de cúpula com ápices ligeiramente achatados por atrito.",
+ "micro_detalhe": "Estrias concêntricas de crescimento queratínico, microporos sensoriais isolados nos bordos, microfissuras por ressecamento nas cúpulas, grão textural de poeira incrustada nos sulcos.",
+ "desgaste": "Polimento e abrasão no ápice das escamas mais proeminentes; pequenas fraturas e lascas marginais de queratina; sedimentos e terra mineral preenchendo as ranhuras profundas.",
+ "quadrantes": {
+  "foto_1_geral": "Visão geral do flanco mostrando transição de orientação das escamas e zonas de iluminação e poeira.",
+  "foto_1_Q1": "Porção superior-esquerda: contato com fundo rochoso e transição para dobras musculares dorsolaterais.",
+  "foto_1_Q2": "Porção superior-direita: curvatura dorsal com escamas mais compactas e alinhadas em linhas de tensão.",
+  "foto_1_Q3": "Porção inferior-esquerda: flanco ventral com maior incidência de poeira e variação de tom ocre.",
+  "foto_1_Q4": "Porção inferior-direita: padrão em seixo uniforme de média escala em área plana do torso.",
+  "foto_2_geral": "Close-up extremo da textura em seixo evidenciando a morfologia tridimensional de cada tubérculo.",
+  "foto_2_Q1": "Porção superior-esquerda: escamas mais escuras e túrgidas, transição suave para dobra de pele superior.",
+  "foto_2_Q2": "Porção superior-direita: tubérculos de ápice fosco e base escura sob iluminação rasante.",
+  "foto_2_Q3": "Porção inferior-esquerda: maior irregularidade dimensional, interstícios esbranquiçados por pó mineral seco.",
+  "foto_2_Q4": "Porção inferior-direita: compressão geométrica dos tubérculos em padrão elíptico orientado por estiramento mecânico."
+ },
+ "escala_real": "Largura total de campo da macro ~8 cm; diâmetro individual das escamas de 1,5 a 3,5 mm; densidade de 35 a 55 escamas por 10 cm lineares.",
+ "paleta": [
+  {
+   "hex": "#2B2621",
+   "porcentagem": 40,
+   "local": "Vales profundos e bases das escamas"
+  },
+  {
+   "hex": "#615243",
+   "porcentagem": 30,
+   "local": "Corpos laterais dos tubérculos e meia-sombra"
+  },
+  {
+   "hex": "#9E8B73",
+   "porcentagem": 18,
+   "local": "Poeira incrustada nos sulcos e margens"
+  },
+  {
+   "hex": "#C4B296",
+   "porcentagem": 12,
+   "local": "Ápices convexos iluminados e zonas de polimento abrasivo"
+  }
+ ],
+ "relevo_para_luz": "Projeção semi-esférica dos domos (1,0 a 2,2 mm de altura); sulcos inter-escamas côncavos (0,6 a 1,2 mm de profundidade); microfraturas apicais visíveis apenas em grazing angle.",
+ "aplicacao_soberana": {
+  "flancos_do_torso": "Tamanho médio (2 a 3 mm na escala do modelo), fluxo alinhado à gravidade e às dobras de expansão pulmonar; desgaste moderado com poeira acumulada nos recessos.",
+  "transicao_costas_flancos": "Aumento progressivo de tamanho e elevação, intercalando escamas em seixo menores entre tubérculos maiores para gradiente suave até as placas dorsais rígidas.",
+  "pernas": "Compressão anisotrópica (escamas ovaladas), orientadas radialmente aos grupos musculares; desgaste abrasivo acentuado e acúmulo de terra nos membros inferiores."
+ },
+ "evitar": "Padrão imbricado estilo peixe/cobra; células voronoi planas sem cúpula hemisférica; reflexo especular uniforme e plástico; canais inter-escamas rasos ou ausência de micro-sujeira ocre.",
+ "prompt_en": "Hyper-realistic non-overlapping tuberculate varanid lizard skin texture map. Dense mosaic of rounded, domed pebble-like scales and rounded osteoderm nodules separated by deep flexible interstitial skin grooves. Heavily cornified beta-keratin with semi-matte worn convex apexes and rough micro-crevices. Earthy palette of deep charcoal, dark umber, dusty raw ochre, and warm bone-tan highlights. Fine dry silt packed into deep fissures. Subtle anisotropic specular highlights on polished scale tips, low subsurface scattering, rugged, organic, high relief displacement.",
+ "_chapa": "C23",
+ "_nome": "Escamas em seixo dos flancos",
+ "_tipo": "superficie",
+ "_aplica": [
+  "flancos do torso",
+  "transição das costas para os flancos",
+  "pernas"
+ ],
+ "_fontes": [
+  "C23-5",
+  "C23-8"
+ ],
+ "_fotogramas": [
+  "recortes/C23-5.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-5-q1.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-5-q2.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-5-q3.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-5-q4.jpg",
+  "recortes/C23-8.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-8-q1.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-8-q2.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-8-q3.jpg",
+  "chapas-2k/analise/fotogramas/C23/C23-8-q4.jpg"
+ ],
+ "_modelo": "gemini-3.8-flash"
+}
