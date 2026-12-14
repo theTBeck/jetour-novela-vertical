@@ -24,7 +24,7 @@ BACKUP = Path(r"C:\TheMASTERBeck\_originais-midia\jetour-novela")
 MIN, MAX = 3840, 3840
 DPI = (300, 300)
 QUALIDADE = 85
-TEXTURAS_FULL_HD = "PERSONAGENS/O MONSTRO/texturas/"  # banco de texturas fica em Full HD (decisão do Mestre, 8 dez 2026)
+TEXTURAS_FULL_HD = "PERSONAGENS/O MONSTRO/atualização-informacoes-141226/texturas/"  # banco de texturas fica em Full HD (decisão do Mestre, 8 dez 2026)
 
 YT = {
     "pesquisa/referencias-visuais/yt-c03-furious7.jpg": "JVg5X7dUlLM",

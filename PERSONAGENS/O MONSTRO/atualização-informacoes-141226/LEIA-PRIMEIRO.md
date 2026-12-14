@@ -1,0 +1,53 @@
+# Dragão da Jetour — leia primeiro
+
+**Regra inviolável do Mestre (14/12/2026):** esta pasta é a **única fonte** do projeto Dragão da Jetour. Toda informação e todo arquivo do Dragão são pegos e usados daqui. **Nenhuma outra pasta é usada.** Material novo do Dragão é salvo aqui.
+
+## Como perguntar
+
+- Ferramenta `dragao_rag_query` (servidor `dragao-rag`).
+- Sem a ferramenta, dentro desta pasta: `node "_rag/consultar.mjs" "sua pergunta"`.
+- A busca lê os textos (`.md`) daqui, não as imagens. Ao criar ou mudar arquivo do Dragão, anotar em `catalogo/`.
+
+## Onde está o que se pede
+
+- **Versão atual do Dragão no documento mestre (14/12/2026):** `versao-atual/` — busto e corpo inteiro em cor. São as únicas imagens do Dragão no documento mestre, por ordem do Mestre.
+- Textura com máximo detalhe (argila cinza, as últimas): `dragão-2k-ultimastexturas-maxdetalhe/`
+- Argila aprovada em maior resolução (5504×3072): `argila-5k-defimedia-testeparatexturareal/`
+- Versão em cor aprovada: `aprovados/cor/`
+- Busto em cor da fase 2: `texturas/insercao-argila/aprovadas/busto-cor-final.png`
+- Busto em cor com a cinza vulcânica aprovada: `texturas/insercao-argila/aprovadas/busto-cinzas-final.png`
+- Chapas de textura 2K (40): `texturas/chapas-2k/`, índice em `texturas/chapas-2k/index.html`
+- As sete cabeças (nomes, chifres, raios, escamas) e as cenas: `ficha/ficha-do-dragao.md`
+- Prompts da argila no Google Flow: `prompts-flow/`
+- Referências do Mestre: `refs/`
+- Lista arquivo por arquivo: `catalogo/imagens.md` e `catalogo/texturas.md`
+
+## Pastas e situação
+
+- `aprovados/` — aprovados: argilas e cor.
+- `argila-5k-defimedia-testeparatexturareal/` — argila aprovada em 5K, para teste de textura real.
+- `argilas-5k-mediodetalhe/` — cópia idêntica das três argilas 5K acima.
+- `argila-ultimas-text/` — pasta criada pelo Mestre, vazia em 14/12/2026.
+- `dragão-2k-ultimastexturas-maxdetalhe/` — últimas texturas, máximo detalhe (organização do Mestre).
+- `versao-atual/` — **versão atual**, escolhida pelo Mestre em 14/12/2026 (cópias 4K, ampliadas de 2720×1530).
+- `testes-criatura-realista-naoaprovados/` — **NÃO aprovado** (testes em cor), exceto `busto-cor.jpg` e `criatura-inteira.jpg`, que são os originais da versão atual.
+- `busto-colorido-detalhescartoon-não aprovado/` — **NÃO aprovado** (detalhe de desenho animado).
+- `texturas/` — banco de texturas (fotos reais, recortes, chapas) e a aplicação no busto.
+- `diretiva/` — diretiva mestre de escultura (atenção: fala em nove cabeças; vale sete).
+- `pesquisa/monstro-texturas/` — pesquisa das texturas, elementos e pedidos.
+- `prompts-flow/`, `refs/`, `desenho/`, `capa/` — prompts, referências, ferramentas de marcar e ampliar imagem, capas.
+- `ficha/`, `catalogo/`, `_rag/` — ficha da escaleta, listas de arquivos e a busca.
+- `_registro/` — origem de cada arquivo trazido para cá em 14/12/2026.
+
+## Decisões do Mestre que valem
+
+- O Dragão tem **sempre 7 cabeças e 7 caudas** (08/12/2026).
+- A cabeça central fica só com os dois chifres grandes de cima; os laterais saíram (08/12/2026). A versão em cor ainda tem os laterais.
+- Argila é escultura de verdade, não desenho: detalhe em relevo, nada de linhas (08/12/2026).
+- Corpo escuro, asas laranja e vinho, peito cor de osso, cabeças de cores diferentes, olhos de fogo (14/12/2026, conforme `versao-atual/`; substitui "preto, cabeças escuras").
+- Cor em duas fases: primeiro só textura na argila cinza, depois luz e cor; pelos preto e vermelho-sangue (09/12/2026).
+- Cinza vulcânica na intensidade leve (09/12/2026).
+
+## Fora desta pasta (histórico, não é fonte)
+
+`PERSONAGENS/O MONSTRO/cor/`, `sem-chifres/`, `primeiros-erros/`, `busto-v01.html`, `busto-v01_files/` e tudo em `.claude/worktrees/`.

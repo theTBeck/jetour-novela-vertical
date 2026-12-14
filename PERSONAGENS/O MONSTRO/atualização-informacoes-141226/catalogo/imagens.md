@@ -1,0 +1,111 @@
+# Imagens do Dragão — lista e situação
+
+Lido dos arquivos em 14/12/2026. Caminhos a partir desta pasta. A situação vale para a pasta inteira.
+
+## versao-atual/ — VERSÃO ATUAL · escolhida pelo Mestre em 14/12/2026
+
+- `versao-atual/dragao-busto-cor-4k.jpg` — busto das sete cabeças em cor · 3840×2160, ampliado de `testes-criatura-realista-naoaprovados/busto-cor.jpg` (2720×1530)
+- `versao-atual/dragao-corpo-inteiro-cor-4k.jpg` — corpo inteiro de frente, em cor · 3840×2160, ampliado de `testes-criatura-realista-naoaprovados/criatura-inteira.jpg` (2720×1530)
+
+## dragão-2k-ultimastexturas-maxdetalhe/ — APROVADO · últimas texturas na argila cinza, máximo detalhe
+
+- `dragão-2k-ultimastexturas-maxdetalhe/busto-textura-final.png` — busto em argila cinza com textura, máximo detalhe · 2720×1530 · APROVADO
+- `dragão-2k-ultimastexturas-maxdetalhe/corpo-45direita-textura-final.jpg` — corpo a 45 graus (direita), argila cinza com textura, máximo detalhe · 2720×1530 · APROVADO
+- `dragão-2k-ultimastexturas-maxdetalhe/corpo-45esquerda-textura-final.jpg` — corpo a 45 graus (esquerda), argila cinza com textura, máximo detalhe · 2720×1530 · APROVADO
+
+## argila-5k-defimedia-testeparatexturareal/ — APROVADO · argila em 5K, para teste de textura real
+
+- `argila-5k-defimedia-testeparatexturareal/busto-argila-aprovado-5k.jpg` — busto em argila cinza, 5K · 5504×3072 · APROVADO
+- `argila-5k-defimedia-testeparatexturareal/corpo-inteiro-lado1-argila-aprovado-5k.jpg` — corpo inteiro em argila cinza, lado 1, 5K · 5504×3072 · APROVADO
+- `argila-5k-defimedia-testeparatexturareal/corpo-inteiro-outrolado-argila-aprovado-5k.jpg` — corpo inteiro em argila cinza, outro lado, 5K · 5504×3072 · APROVADO
+
+## aprovados/cor/ — APROVADO · versão em cor
+
+- `aprovados/cor/dragao-asas-cor-aprovado-v01b.jpeg` — asas em cor · 3840×2143 · APROVADO
+- `aprovados/cor/dragao-cabecas-cor-aprovado-v03.jpeg` — as sete cabeças em cor · 3840×2143 · APROVADO
+- `aprovados/cor/dragao-corpo-lado1-cor-aprovado-v03.jpeg` — corpo inteiro em cor, lado 1 · 3840×2143 · APROVADO
+- `aprovados/cor/dragao-corpo-outrolado-cor-aprovado-v03.jpeg` — corpo inteiro em cor, outro lado · 3840×2143 · APROVADO
+- `aprovados/cor/dragao-peito-cor-aprovado-v01a.jpeg` — peito em cor · 3840×2143 · APROVADO
+
+## aprovados/ultimos-aprovados/ — APROVADO · argilas sem os chifres laterais (tela e 4K)
+
+- `aprovados/ultimos-aprovados/busto-argila-aprovado-4k.jpg` — busto em argila cinza, 4K · 3840×2144 · APROVADO
+- `aprovados/ultimos-aprovados/busto-argila-aprovado.jpg` — busto em argila cinza · 3840×2144 · APROVADO
+- `aprovados/ultimos-aprovados/corpo-inteiro-lado1-argila-aprovado-4k.jpg` — corpo inteiro em argila cinza, lado 1, 4K · 3840×2144 · APROVADO
+- `aprovados/ultimos-aprovados/corpo-inteiro-lado1-argila-aprovado.jpg` — corpo inteiro em argila cinza, lado 1 · 3840×2144 · APROVADO
+- `aprovados/ultimos-aprovados/corpo-inteiro-outrolado-argila-aprovado-4k.jpg` — corpo inteiro em argila cinza, outro lado, 4K · 3840×2144 · APROVADO
+- `aprovados/ultimos-aprovados/corpo-inteiro-outrolado-argila-aprovado.jpg` — corpo inteiro em argila cinza, outro lado · 3840×2144 · APROVADO
+
+## aprovados/ — APROVADO · argilas anteriores
+
+- `aprovados/busto-aprovado-v1.1.jpg` — busto em argila, versão 1.1 (antiga) · 3840×2143 · APROVADO
+- `aprovados/busto-aprovado-v1.2-sem-chifres-laterais.jpg` — busto em argila sem os chifres laterais · 1376×768 · APROVADO
+- `aprovados/corpo-aprovado-dragaojetourv1.12-outrolado.jpg` — corpo inteiro em argila, versão 1.12 (antiga), outro lado · 3840×2143 · APROVADO
+- `aprovados/corpo-aprovado-dragaojetourv1.12.jpg` — corpo inteiro em argila, versão 1.12 (antiga), lado 1 · 3840×2143 · APROVADO
+
+## argilas-5k-mediodetalhe/ — cópia idêntica das argilas 5K
+
+- `argilas-5k-mediodetalhe/busto-argila-aprovado-5k.jpg` — busto em argila cinza, 5K · 5504×3072 · cópia idêntica das argilas 5K · arquivo igual a `argila-5k-defimedia-testeparatexturareal/busto-argila-aprovado-5k.jpg`
+- `argilas-5k-mediodetalhe/corpo-inteiro-lado1-argila-aprovado-5k.jpg` — corpo inteiro em argila cinza, lado 1, 5K · 5504×3072 · cópia idêntica das argilas 5K · arquivo igual a `argila-5k-defimedia-testeparatexturareal/corpo-inteiro-lado1-argila-aprovado-5k.jpg`
+- `argilas-5k-mediodetalhe/corpo-inteiro-outrolado-argila-aprovado-5k.jpg` — corpo inteiro em argila cinza, outro lado, 5K · 5504×3072 · cópia idêntica das argilas 5K · arquivo igual a `argila-5k-defimedia-testeparatexturareal/corpo-inteiro-outrolado-argila-aprovado-5k.jpg`
+
+## capa/ — capas
+
+- `capa/dragao-jetour-capa-cor.jpg` — capa do Dragão em cor · 3840×2487 · capas
+- `capa/dragao-jetour-capa.jpg` — capa do Dragão · 1544×1000 · capas
+
+## refs/ — referências do Mestre (não são o Dragão aprovado)
+
+- `refs/dragao-pescoços.jpg` — referência de pescoços · 600×336 · referências do Mestre (não são o Dragão aprovado)
+- `refs/images.jpg` — ilustração de referência: dragão de várias cabeças soltando raios · 713×430 · referências do Mestre (não são o Dragão aprovado)
+- `refs/outras-cabeças-dragaojetour.jpg` — referência das outras cabeças · 1600×893 · referências do Mestre (não são o Dragão aprovado)
+- `refs/rost-central-dragaojetour.jpg` — referência do rosto central · 1600×893 · referências do Mestre (não são o Dragão aprovado)
+
+## texturas/insercao-argila/aprovadas/ — busto: textura, cor e cinza, rodada por rodada
+
+- `texturas/insercao-argila/aprovadas/busto-01-cabeca1-alto.png` — busto 01 cabeca1 alto · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-02-cabeca1-baixo.png` — busto 02 cabeca1 baixo · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-03-cabeca2.png` — busto 03 cabeca2 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-04-cabeca3.png` — busto 04 cabeca3 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-05-cabeca3-barba.png` — busto 05 cabeca3 barba · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-06-cabeca4.png` — busto 06 cabeca4 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-07-pescoco4.png` — busto 07 pescoco4 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-08-cabeca5.png` — busto 08 cabeca5 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-09-cabeca6.png` — busto 09 cabeca6 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-10-cabeca7.png` — busto 10 cabeca7 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-11-peito.png` — busto 11 peito · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-12-crina.png` — busto 12 crina · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-13-ombro-esq.png` — busto 13 ombro esq · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-14-ombro-dir.png` — busto 14 ombro dir · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-15-asa-esq-1.png` — busto 15 asa esq 1 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-16-asa-esq-2.png` — busto 16 asa esq 2 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-17-asa-esq-3.png` — busto 17 asa esq 3 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-18-asa-dir-1.png` — busto 18 asa dir 1 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-19-asa-dir-2.png` — busto 19 asa dir 2 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-20-asa-dir-3.png` — busto 20 asa dir 3 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-21-sem-restos.png` — busto 21 sem restos · 2720×1530 · busto: textura, cor e cinza, rodada por rodada · arquivo igual a `dragão-2k-ultimastexturas-maxdetalhe/busto-textura-final.png`
+- `texturas/insercao-argila/aprovadas/busto-cinzas-final.png` — busto em cor com cinza vulcânica aprovada (leve) · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cinzas-forte.png` — busto com cinza forte, intensidade NÃO escolhida · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cinzas-leve.png` — busto em cor com cinza vulcânica leve, a intensidade escolhida · 2720×1530 · busto: textura, cor e cinza, rodada por rodada · arquivo igual a `texturas/insercao-argila/aprovadas/busto-cinzas-final.png`
+- `texturas/insercao-argila/aprovadas/busto-cinzas-media.png` — busto com cinza média, intensidade NÃO escolhida · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-final.png` — busto em cor, fase 2 completa · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-1.png` — busto cor onda 1 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-2.png` — busto cor onda 2 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-3.png` — busto cor onda 3 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-4.png` — busto cor onda 4 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-5.png` — busto cor onda 5 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-6-completa.png` — busto cor onda 6 completa · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-6.png` — busto cor onda 6 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-7-completa.png` — busto cor onda 7 completa · 2720×1530 · busto: textura, cor e cinza, rodada por rodada · arquivo igual a `texturas/insercao-argila/aprovadas/busto-cor-final.png`
+- `texturas/insercao-argila/aprovadas/busto-cor-onda-7.png` — busto cor onda 7 · 2720×1530 · busto: textura, cor e cinza, rodada por rodada
+- `texturas/insercao-argila/aprovadas/busto-textura-final.png` — busto em argila cinza com textura, máximo detalhe · 2720×1530 · busto: textura, cor e cinza, rodada por rodada · arquivo igual a `dragão-2k-ultimastexturas-maxdetalhe/busto-textura-final.png`
+
+## testes-criatura-realista-naoaprovados/ — NÃO APROVADO · testes em cor
+
+- `testes-criatura-realista-naoaprovados/busto-cor.jpg` — busto cor · 2720×1530 · NÃO APROVADO
+- `testes-criatura-realista-naoaprovados/criatura-inteira.jpg` — criatura inteira · 2720×1530 · NÃO APROVADO
+- `testes-criatura-realista-naoaprovados/teste-01.jpg` — teste 01 · 2720×1530 · NÃO APROVADO
+
+## busto-colorido-detalhescartoon-não aprovado/ — NÃO APROVADO · detalhe de desenho animado
+
+- `busto-colorido-detalhescartoon-não aprovado/busto-cor.png` — busto cor · 2720×1530 · NÃO APROVADO · arquivo igual a `texturas/insercao-argila/aprovadas/busto-cor-final.png`
