@@ -159,7 +159,78 @@
       outline: 3px solid var(--accent);
       outline-offset: 2px;
     }
-    h4[id] {
+    .roteiro-menu {
+      width: min(420px, 92vw);
+      padding: 1rem 1.1rem 1.05rem;
+      border: 1px solid var(--line);
+      background: var(--card);
+      box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
+    }
+    .roteiro-menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.15rem 1rem;
+    }
+    .roteiro-menu a {
+      font: 0.88rem/1.35 system-ui, sans-serif;
+      color: var(--ink);
+      text-decoration: none;
+      display: block;
+      padding: 0.28rem 0;
+    }
+    .roteiro-menu a:hover,
+    .roteiro-menu a:focus {
+      color: var(--accent);
+    }
+    .roteiro-menu a[aria-current="true"] {
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+    }
+    .roteiro-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin: 0 0 1.25rem;
+    }
+    .roteiro-nav a {
+      font: 0.78rem/1 system-ui, sans-serif;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      padding: 0.35rem 0.55rem;
+      background: var(--card);
+    }
+    .roteiro-nav a[aria-current="true"],
+    .roteiro-nav a:hover,
+    .roteiro-nav a:focus {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .roteiro-viewer {
+      border: 1px solid var(--line);
+      background: #1a1814;
+      margin: 0 0 0.75rem;
+    }
+    .roteiro-viewer iframe {
+      display: block;
+      width: 100%;
+      min-height: min(78vh, 980px);
+      height: 78vh;
+      border: 0;
+      background: #fff;
+    }
+    .roteiro-wait {
+      border: 1px dashed var(--line);
+      background: var(--card);
+      padding: 1.25rem 1rem;
+      color: var(--muted);
+      font: 0.92rem/1.45 system-ui, sans-serif;
+    }
+    h4[id],
+    article[id^="roteiros-ep"] {
       scroll-margin-top: 5.5rem;
     }
     main {
@@ -798,7 +869,8 @@
     }
     @media (max-width: 991.98px) {
       .mega-menu,
-      .ep-menu {
+      .ep-menu,
+      .roteiro-menu {
         width: 100%;
         max-height: 70vh;
         overflow: auto;
@@ -857,8 +929,17 @@
                     <a href="#ep06">06 · O despertar em São Paulo</a>
                   </div>
                   <div class="col-md-3">
+                    <p class="mega-title">Roteiros</p>
+                    <a href="#roteiros">Visão geral</a>
+                    <a href="#roteiros-ep01">01 · O surto e a fuga</a>
+                    <a href="#roteiros-ep02">02 · A cratera + portal</a>
+                    <a href="#roteiros-ep03">03 · Os dinossauros + vulcão</a>
+                    <a href="#roteiros-ep04">04 · A floresta e a capivara</a>
+                    <a href="#roteiros-ep05">05 · A vila na Toscana e Malena</a>
+                    <a href="#roteiros-ep06">06 · O despertar em São Paulo</a>
+                  </div>
+                  <div class="col-md-3">
                     <p class="mega-title">Figuras &amp; Geografia</p>
-                    <a href="#carro">Jetour G700 · a estrela</a>
                     <a href="#magaiver">Magaiver · protagonista</a>
                     <a href="#pessoas">Personagens</a>
                     <a href="#lugares">Lugares &amp; KML Earth</a>
@@ -998,7 +1079,22 @@
               </div>
             </li>
             <li class="nav-item"><a class="nav-link" href="#pessoas">Personagens</a></li>
-            <li class="nav-item"><a class="nav-link" href="#carro">G700</a></li>
+            <li class="nav-item dropdown" id="roteiroNav">
+              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="roteiroTrigger" data-bs-auto-close="outside">
+                Roteiros
+              </button>
+              <div class="dropdown-menu dropdown-menu-end roteiro-menu mt-0 border-0 rounded-0" aria-labelledby="roteiroTrigger">
+                <div class="roteiro-menu-grid">
+                  <a href="#roteiros">Visão geral</a>
+                  <a href="#roteiros-ep01">01 · O surto e a fuga</a>
+                  <a href="#roteiros-ep02">02 · A cratera + portal</a>
+                  <a href="#roteiros-ep03">03 · Os dinossauros + vulcão</a>
+                  <a href="#roteiros-ep04">04 · A floresta e a capivara</a>
+                  <a href="#roteiros-ep05">05 · A vila na Toscana e Malena</a>
+                  <a href="#roteiros-ep06">06 · O despertar em São Paulo</a>
+                </div>
+              </div>
+            </li>
             <li class="nav-item"><a class="nav-link" href="#revisao">Revisão</a></li>
             <li class="nav-item"><a class="nav-link" href="#gate">Gate</a></li>
           </ul>
@@ -1013,20 +1109,73 @@
       <h1>Novelas verticais JETOUR</h1>
       <div class="hero-wrap ref-card hero">
         <a href="escaleta-gustavo-morais.html"><img
-            src="03%20IMG/Jetour%20G700_%20Mundos%20em%20Aventura.png"
+            src="03%20IMG/STUDIOPHOTON_ROTEIRO_JETOUR_V1-cartaz.png"
             width="1254"
             height="1254"
-            alt="Cartaz Jetour G700 Mundos em Aventura. O clique abre as duas escaletas: a versão 1.0, em uso, e a original de Gustavo Morais."
+            alt="Cartaz das novelas verticais JETOUR. O clique abre as escaletas: versão 1.0, a última atualizada, e a original canônica de Gustavo Morais."
             fetchpriority="high"
             decoding="async"></a>
-        <figcaption><strong>Cartaz oficial</strong> · abre as escaletas: versão 1.0 (em uso) e original de Gustavo Morais</figcaption>
+        <figcaption><strong>Cartaz do projeto</strong> · abre as escaletas: versão 1.0 (em uso) e original canônica</figcaption>
       </div>
     </section>
 
     <section id="job">
       <h2>O job</h2>
       <p>Novela em 6 episódios, em dois formatos: vertical (9:16) e horizontal (16:9), para o JETOUR G700. O CEO Magaiver foge do burnout em São Paulo e atravessa mundos fantásticos no carro. Estamos na escaleta versão 1.0 (dezembro de 2026), revisão da original de Gustavo Morais (novembro de 2026). Produção: STUDIO PHOTON.</p>
-      <p><a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">Abrir as escaletas (versão 1.0 e original)</a> · versão 1.0 em <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs (qualquer pessoa com o link edita)</a> e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">formato de documento portátil (PDF)</a> · <a href="04%20EXPORT/ESCALETA_JETOUR.pdf" target="_blank" rel="noopener noreferrer">original em formato de documento portátil (PDF)</a></p>
+      <p><a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">Abrir as escaletas (versão 1.0 e original)</a> · versão 1.0 em <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs (qualquer pessoa com o link edita)</a> e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">formato de documento portátil (PDF)</a> · <a href="04%20EXPORT/ESCALETA_JETOUR.pdf" target="_blank" rel="noopener noreferrer">original em formato de documento portátil (PDF)</a> · <a href="#roteiros">roteiros de filmagem por episódio</a></p>
+    </section>
+
+    <section id="roteiros">
+      <h2>Roteiros</h2>
+      <p class="lead-short">Roteiros de filmagem por episódio. O episódio 01 está publicado neste documento; os episódios 02 a 06 entram quando o arquivo chegar.</p>
+      <nav class="roteiro-nav" aria-label="Atalhos de roteiro por episódio">
+        <a href="#roteiros-ep01">01</a>
+        <a href="#roteiros-ep02">02</a>
+        <a href="#roteiros-ep03">03</a>
+        <a href="#roteiros-ep04">04</a>
+        <a href="#roteiros-ep05">05</a>
+        <a href="#roteiros-ep06">06</a>
+      </nav>
+
+      <article id="roteiros-ep01">
+        <p class="ep-label">Roteiro · Episódio 01</p>
+        <h3>Episódio 01 · O surto e a fuga</h3>
+        <p class="lead-short">Roteiro STUDIO PHOTON · versão 1 · só nesta seção de roteiros; o cartaz do hero abre as escaletas.</p>
+        <div class="roteiro-viewer">
+          <iframe title="Roteiro do episódio 01 · O surto e a fuga" src="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf"></iframe>
+        </div>
+        <p><a href="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf" target="_blank" rel="noopener noreferrer">Abrir o roteiro do episódio 01 em nova aba</a></p>
+      </article>
+
+      <article id="roteiros-ep02">
+        <p class="ep-label">Roteiro · Episódio 02</p>
+        <h3>Episódio 02 · A cratera + portal</h3>
+        <p class="roteiro-wait">O PDF do episódio 02 ainda não entrou. Quando o arquivo chegar, ele aparece aqui na mesma forma do episódio 01.</p>
+      </article>
+
+      <article id="roteiros-ep03">
+        <p class="ep-label">Roteiro · Episódio 03</p>
+        <h3>Episódio 03 · Os dinossauros + vulcão</h3>
+        <p class="roteiro-wait">O PDF do episódio 03 ainda não entrou.</p>
+      </article>
+
+      <article id="roteiros-ep04">
+        <p class="ep-label">Roteiro · Episódio 04</p>
+        <h3>Episódio 04 · A floresta e a capivara</h3>
+        <p class="roteiro-wait">O PDF do episódio 04 ainda não entrou.</p>
+      </article>
+
+      <article id="roteiros-ep05">
+        <p class="ep-label">Roteiro · Episódio 05</p>
+        <h3>Episódio 05 · A vila na Toscana e Malena</h3>
+        <p class="roteiro-wait">O PDF do episódio 05 ainda não entrou.</p>
+      </article>
+
+      <article id="roteiros-ep06">
+        <p class="ep-label">Roteiro · Episódio 06</p>
+        <h3>Episódio 06 · O despertar em São Paulo</h3>
+        <p class="roteiro-wait">O PDF do episódio 06 ainda não entrou.</p>
+      </article>
     </section>
 
     <section id="episodios">
@@ -2277,7 +2426,8 @@
         <li>Pasta de trabalho: <code>TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR</code></li>
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
         <li>Coordenadas e KML: <a href="pesquisa/geo/LINKS-MAPS-EARTH.md" target="_blank" rel="noopener noreferrer">pesquisa/geo</a></li>
-        <li>Escaletas: <a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">versão 1.0 e original</a> · versão 1.0 no <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs</a> (qualquer pessoa com o link edita) e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · texto original em <code>01 ESCALETA/</code> · cartaz: <code>03 IMG/</code> · PDF: <code>04 EXPORT/</code></li>
+        <li>Escaletas: <a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">versão 1.0 e original</a> · versão 1.0 no <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs</a> (qualquer pessoa com o link edita) e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · texto original em <code>01 ESCALETA/</code> · cartaz: <code>03 IMG/STUDIOPHOTON_ROTEIRO_JETOUR_V1-cartaz.png</code> · PDF: <code>04 EXPORT/</code></li>
+        <li>Roteiros de filmagem: <code>roteiros/ep01/</code> a <code>roteiros/ep06/</code> · episódio 01 em <a href="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · leitura na seção <a href="#roteiros">Roteiros</a></li>
         <li>Personagens: <code>PERSONAGENS/</code> (Magaiver, Malena, a capivara e o dragão) · dragão, versão atual em <code>PERSONAGENS/O MONSTRO/atualização-informacoes-141226/versao-atual/</code></li>
         <li><strong>Dragão da Jetour, regra inviolável (14 dez 2026):</strong> fonte única em <code>PERSONAGENS/O MONSTRO/atualização-informacoes-141226/</code> (<a href="PERSONAGENS/O%20MONSTRO/atualização-informacoes-141226/LEIA-PRIMEIRO.md" target="_blank" rel="noopener noreferrer">índice</a>). Nenhuma outra pasta é usada para o Dragão.</li>
         <li>Material pesado do cliente (PDF G700, filmes Ali Produções): só no Drive _NOVELAS IA</li>
@@ -2344,6 +2494,8 @@
       const sections = document.querySelectorAll("main section[id], main article[id]");
       const navLinks = document.querySelectorAll(".navbar-nav a.nav-link[href^='#']");
       const epTrigger = document.getElementById("epTrigger");
+      const roteiroTrigger = document.getElementById("roteiroTrigger");
+      const roteiroPills = document.querySelectorAll(".roteiro-nav a");
       if (!("IntersectionObserver" in window) || !sections.length) return;
       const map = new Map();
       navLinks.forEach(function (a) {
@@ -2356,9 +2508,18 @@
             const id = entry.target.id;
             navLinks.forEach(function (a) { a.removeAttribute("aria-current"); });
             if (epTrigger) epTrigger.removeAttribute("aria-current");
+            if (roteiroTrigger) roteiroTrigger.removeAttribute("aria-current");
+            roteiroPills.forEach(function (a) { a.removeAttribute("aria-current"); });
             const hit = map.get(id);
             if (hit) hit.setAttribute("aria-current", "true");
-            else if (epTrigger && (id === "episodios" || id.indexOf("ep") === 0)) epTrigger.setAttribute("aria-current", "true");
+            else if (epTrigger && (id === "episodios" || (id.indexOf("ep") === 0 && id.indexOf("roteiros-ep") !== 0))) epTrigger.setAttribute("aria-current", "true");
+            else if (roteiroTrigger && (id === "roteiros" || id.indexOf("roteiros-ep") === 0)) {
+              roteiroTrigger.setAttribute("aria-current", "true");
+              if (id.indexOf("roteiros-ep") === 0) {
+                var pill = document.querySelector('.roteiro-nav a[href="#' + id + '"]');
+                if (pill) pill.setAttribute("aria-current", "true");
+              }
+            }
           });
         },
         { rootMargin: "-35% 0px -55% 0px", threshold: 0.01 }
@@ -2368,6 +2529,24 @@
     (function () {
       var item = document.getElementById("epNav");
       var toggle = document.getElementById("epTrigger");
+      if (!item || !toggle || !window.bootstrap) return;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 992px)");
+      var dd = bootstrap.Dropdown.getOrCreateInstance(toggle);
+      function openMenu() { if (fine.matches) dd.show(); }
+      function closeMenu() { if (fine.matches) dd.hide(); }
+      function arm() {
+        item.removeEventListener("pointerenter", openMenu);
+        item.removeEventListener("pointerleave", closeMenu);
+        if (!fine.matches) return;
+        item.addEventListener("pointerenter", openMenu);
+        item.addEventListener("pointerleave", closeMenu);
+      }
+      arm();
+      fine.addEventListener("change", arm);
+    })();
+    (function () {
+      var item = document.getElementById("roteiroNav");
+      var toggle = document.getElementById("roteiroTrigger");
       if (!item || !toggle || !window.bootstrap) return;
       var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 992px)");
       var dd = bootstrap.Dropdown.getOrCreateInstance(toggle);
