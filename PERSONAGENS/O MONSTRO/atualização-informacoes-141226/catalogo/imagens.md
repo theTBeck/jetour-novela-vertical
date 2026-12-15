@@ -6,6 +6,8 @@ Lido dos arquivos em 14/12/2026. Caminhos a partir desta pasta. A situação val
 
 - `versao-atual/dragao-busto-cor-4k.jpg` — busto das sete cabeças em cor · 3840×2160, ampliado de `testes-criatura-realista-naoaprovados/busto-cor.jpg` (2720×1530)
 - `versao-atual/dragao-corpo-inteiro-cor-4k.jpg` — corpo inteiro de frente, em cor · 3840×2160, ampliado de `testes-criatura-realista-naoaprovados/criatura-inteira.jpg` (2720×1530)
+- `versao-atual/dragao-corpo-45direita-cor-4k.jpg` — corpo inteiro a 45° pela direita, em cor · 5440×3060, cópia de `criatura-realista-aprovada/ALTA-4K/corpo-45direita-cor-final-4k.jpg` (14/12/2026)
+- `versao-atual/dragao-corpo-45esquerda-cor-4k.jpg` — corpo inteiro a 45° pela esquerda, em cor · 5440×3060, cópia de `criatura-realista-aprovada/ALTA-4K/corpo-45esquerda-cor-final-4k.jpg` (14/12/2026)
 
 ## dragão-2k-ultimastexturas-maxdetalhe/ — APROVADO · últimas texturas na argila cinza, máximo detalhe
 
@@ -109,3 +111,16 @@ Lido dos arquivos em 14/12/2026. Caminhos a partir desta pasta. A situação val
 ## busto-colorido-detalhescartoon-não aprovado/ — NÃO APROVADO · detalhe de desenho animado
 
 - `busto-colorido-detalhescartoon-não aprovado/busto-cor.png` — busto cor · 2720×1530 · NÃO APROVADO · arquivo igual a `texturas/insercao-argila/aprovadas/busto-cor-final.png`
+
+## texturas/insercao-argila/flow/cor-corpos/ — material de trabalho para o Google Flow (14/12/2026) · montagens, NÃO é versão aprovada
+
+Dragão em cor nas duas poses da argila: 16 rodadas com imagens e prompt. Índice: `texturas/insercao-argila/flow/cor-corpos/00-LEIA-PRIMEIRO.html`.
+
+- `texturas/insercao-argila/flow/cor-corpos/direita-frente/d01-corpo-inteiro/1-montagem-direita.png` — argila da pose direita com as sete cabeças do busto coladas, corpo inteiro · 2752×1536 · montagem
+- `texturas/insercao-argila/flow/cor-corpos/direita-frente/d08-sete-cabecas/1-cabecas-direita.png` — a mesma montagem, só a região das sete cabeças · 2752×1536 · montagem
+- `texturas/insercao-argila/flow/cor-corpos/esquerda-costas/e01-corpo-inteiro/1-montagem-esquerda.png` — argila da pose esquerda com as sete cabeças do busto coladas, corpo inteiro · 2752×1536 · montagem
+- `texturas/insercao-argila/flow/cor-corpos/esquerda-costas/e08-sete-cabecas/1-cabecas-esquerda.png` — a mesma montagem, só a região das sete cabeças · 2752×1536 · montagem
+- `texturas/insercao-argila/flow/cor-corpos/mapa-das-cabecas.jpg` — as sete cabeças numeradas no busto e nas duas poses · 2400×2177 · consulta, não vai para o Flow
+- `texturas/insercao-argila/flow/cor-corpos/conserto-de-cabeca/` — cada cabeça do busto isolada, 9 imagens · 2752×1536 · referência
+- `texturas/insercao-argila/flow/cor-corpos/direita-frente/` e `texturas/insercao-argila/flow/cor-corpos/esquerda-costas/`, arquivos `prancha-*.jpg` — amostras de pele, osso, asa e cauda recortadas de `versao-atual/` · 2752×1536 · referência
+- `texturas/insercao-argila/flow/cor-corpos/volta/` — pasta para as imagens que voltarem do Flow; vazia em 14/12/2026

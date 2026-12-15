@@ -10,7 +10,7 @@
 
 ## Onde está o que se pede
 
-- **Versão atual do Dragão no documento mestre (14/12/2026):** `versao-atual/` — busto e corpo inteiro em cor. São as únicas imagens do Dragão no documento mestre, por ordem do Mestre.
+- **Versão atual do Dragão no documento mestre (14/12/2026):** `versao-atual/` — busto, corpo inteiro de frente e corpo a 45° pelos dois lados, em cor. São as únicas imagens do Dragão no documento mestre, por ordem do Mestre.
 - Textura com máximo detalhe (argila cinza, as últimas): `dragão-2k-ultimastexturas-maxdetalhe/`
 - Argila aprovada em maior resolução (5504×3072): `argila-5k-defimedia-testeparatexturareal/`
 - Versão em cor aprovada: `aprovados/cor/`
@@ -19,8 +19,10 @@
 - Chapas de textura 2K (40): `texturas/chapas-2k/`, índice em `texturas/chapas-2k/index.html`
 - As sete cabeças (nomes, chifres, raios, escamas) e as cenas: `ficha/ficha-do-dragao.md`
 - Prompts da argila no Google Flow: `prompts-flow/`
+- Dragão em cor nas duas poses da argila, rodadas para o Google Flow (14/12/2026, ainda sem imagem gerada): `texturas/insercao-argila/flow/cor-corpos/`, índice em `texturas/insercao-argila/flow/cor-corpos/00-LEIA-PRIMEIRO.html`
 - Referências do Mestre: `refs/`
-- Lista arquivo por arquivo: `catalogo/imagens.md` e `catalogo/texturas.md`
+- Vídeos de referência de cena (Godzilla, Pacific Rim, Transformers): `pesquisa/CENA 04 - MONSTROS/`, lista em `catalogo/videos.md`
+- Lista arquivo por arquivo: `catalogo/imagens.md`, `catalogo/texturas.md` e `catalogo/videos.md`
 
 ## Pastas e situação
 
@@ -35,6 +37,7 @@
 - `texturas/` — banco de texturas (fotos reais, recortes, chapas) e a aplicação no busto.
 - `diretiva/` — diretiva mestre de escultura (atenção: fala em nove cabeças; vale sete).
 - `pesquisa/monstro-texturas/` — pesquisa das texturas, elementos e pedidos.
+- `pesquisa/CENA 04 - MONSTROS/` — 7 vídeos de referência de cena, trechos de filmes de outros estúdios; não são o Dragão.
 - `prompts-flow/`, `refs/`, `desenho/`, `capa/` — prompts, referências, ferramentas de marcar e ampliar imagem, capas.
 - `ficha/`, `catalogo/`, `_rag/` — ficha da escaleta, listas de arquivos e a busca.
 - `_registro/` — origem de cada arquivo trazido para cá em 14/12/2026.
