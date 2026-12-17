@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="dmc-versao" content="1.4 · 2026-12-14 · canônico">
+  <meta name="dmc-versao" content="1.5 · 2026-12-17 · canônico">
   <link rel="canonical" href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html">
   <title>Documento mestre — Novelas verticais JETOUR · STUDIO PHOTON</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
@@ -807,6 +807,18 @@
       object-fit: cover;
       object-position: center top;
     }
+    .char-grid.square img {
+      aspect-ratio: 1 / 1;
+      object-position: center;
+    }
+    .char-grid.sheet img {
+      aspect-ratio: 3 / 4;
+      object-position: center;
+    }
+    .char-grid.studio img {
+      aspect-ratio: 3 / 2;
+      object-position: center;
+    }
     .char-grid.land {
       grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     }
@@ -896,7 +908,7 @@
 
   <header class="site-top">
     <div class="container-xl py-2">
-      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 1.4 · 14 dez 2026 · canônico</p>
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 1.5 · 17 dez 2026 · canônico</p>
       <nav class="navbar navbar-expand-lg px-0 py-1" aria-label="Principal">
         <a class="navbar-brand" href="#canone">Documento mestre</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
@@ -941,6 +953,7 @@
                   <div class="col-md-3">
                     <p class="mega-title">Figuras &amp; Geografia</p>
                     <a href="#magaiver">Magaiver · protagonista</a>
+                    <a href="#deise">Deise · secretária</a>
                     <a href="#pessoas">Personagens</a>
                     <a href="#lugares">Lugares &amp; KML Earth</a>
                     <a href="#equipe">Equipe</a>
@@ -963,16 +976,10 @@
                     <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-01">Cena 01 · O elevador</button>
                     <ul class="ep-refs" id="refs-ep01-cena-01">
                       <li><a href="#card-loc-infinity">Infinity Tower · a escolhida</a></li>
-                      <li><a href="#card-loc-b32">Birmann 32</a></li>
-                      <li><a href="#card-loc-spct">São Paulo Corporate Towers</a></li>
-                      <li><a href="#card-loc-salma">Salma Tower</a></li>
-                      <li><a href="#card-loc-radisson">Hotel Radisson</a></li>
                       <li><a href="#card-ref-5">Severance (2022) · dolly zoom no elevador · YouTube</a></li>
                     </ul>
                     <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-02">Cena 02 · O corredor</button>
                     <ul class="ep-refs" id="refs-ep01-cena-02">
-                      <li><a href="#card-loc-infinity-escritorios">Infinity Tower · escritórios por dentro</a></li>
-                      <li><a href="#card-loc-lume">Lume Haus</a></li>
                       <li><a href="#card-loc-lord">Lord Abbett</a></li>
                       <li><a href="#card-loc-meta-ny">Facebook / Meta</a></li>
                       <li><a href="#card-loc-letruc">Publicis · Le Truc</a></li>
@@ -1194,22 +1201,6 @@
             <img src="pesquisa/referencias-visuais/ep01-infinity-2.jpg" width="1600" height="1200" alt="" loading="eager" decoding="async">
             <span><strong>Infinity Tower · a escolhida</strong>Fachada · Leopoldo Couto de Magalhães Jr. 700</span>
           </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-b32" id="card-loc-b32">
-            <img src="pesquisa/referencias-visuais/ep01-b32-fachada-1.webp" width="1080" height="1920" alt="" loading="eager" decoding="async">
-            <span><strong>Birmann 32</strong>Fachada · Faria Lima 3.732</span>
-          </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-spct" id="card-loc-spct">
-            <img src="pesquisa/referencias-visuais/ep01-spct-oficial-7.webp" width="1600" height="1067" alt="" loading="eager" decoding="async">
-            <span><strong>São Paulo Corporate Towers</strong>Fachada · Av. JK 1.909</span>
-          </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-salma" id="card-loc-salma">
-            <img src="pesquisa/referencias-visuais/ep01-salma-1.jpg" width="1080" height="1440" alt="" loading="eager" decoding="async">
-            <span><strong>Salma Tower</strong>Fachada · Faria Lima · aflalo/gasperini</span>
-          </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-radisson" id="card-loc-radisson">
-            <img src="pesquisa/referencias-visuais/ep01-radisson-1.jpg" width="620" height="849" alt="" loading="eager" decoding="async">
-            <span><strong>Hotel Radisson</strong>Fachada · aflalo/gasperini</span>
-          </button>
           <figure class="ref-card" id="card-ref-5">
             <a href="https://www.youtube.com/watch?v=anEdRKaWM-I" target="_blank" rel="noopener noreferrer">
               <img src="pesquisa/referencias-visuais/yt-surto-severance-zolly.jpg" width="480" height="360" alt="Severance — dolly zoom no elevador corporativo" loading="eager" decoding="async">
@@ -1221,14 +1212,6 @@
         <h4 id="ep01-cena-02">Cena 02 · O corredor</h4>
         <p class="lead-short">No corredor claustrofóbico, de madeira e janelas enormes, a secretária fala com gestos apressados, de iPad na mão, e Magaiver não ouve nada: cada passo dela é um impacto, e as mãos dele esfriam. Assistentes vão atrás dele, e tudo encolhe, até ele entrar, enfim, na própria sala.</p>
         <div class="ref-grid wide">
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-infinity-escritorios" id="card-loc-infinity-escritorios">
-            <img src="pesquisa/referencias-visuais/ep01-infinity-escritorio-lounge.jpg" width="1000" height="663" alt="" loading="eager" decoding="async">
-            <span><strong>Infinity Tower · por dentro</strong>Escritórios de empresas no prédio</span>
-          </button>
-          <button type="button" class="loc-card" command="show-modal" commandfor="loc-lume" id="card-loc-lume">
-            <img src="pesquisa/referencias-visuais/ep01-lume-1.jpg" width="1200" height="1600" alt="" loading="eager" decoding="async">
-            <span><strong>Lume Haus</strong>Escritório da família · no terraço do prédio</span>
-          </button>
           <button type="button" class="loc-card" command="show-modal" commandfor="loc-lord" id="card-loc-lord">
             <img src="pesquisa/referencias-visuais/ep01-jtm-lord.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
             <span><strong>Lord Abbett</strong>Nova York · JT Magen</span>
@@ -1333,75 +1316,7 @@
         </div>
         <p class="lead-short">Referências da rampa: <a href="#card-ref-37">2012 · Yellowstone</a> e <a href="#card-ref-38">2012 · fenda sob carros</a>, no chão que se abre (cartões no episódio 02); <a href="#card-ref-68">The Batman</a>, no salto pelas chamas.</p>
 
-        <dialog id="loc-b32" class="loc-gallery" aria-labelledby="loc-b32-title" closedby="any">
-          <div class="loc-head">
-            <h1 id="loc-b32-title">Birmann 32</h1>
-            <form method="dialog"><button autofocus>Fechar</button></form>
-          </div>
-          <div class="loc-photos">
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-b32-fachada-1.webp" width="1080" height="1920" alt="Fachada do Birmann 32 com o pavilhão da baleia">
-              <figcaption>Fachada. Vidro transparente, prisma, Faria Lima 3.732.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-b32-torre.webp" width="1080" height="1920" alt="Painel de vidro do Birmann 32 visto de baixo">
-              <figcaption>Painel da fachada. Esquadria e vidro, vistos de baixo.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-birmann32.jpg" width="960" height="640" alt="Birmann 32 na Avenida Faria Lima">
-              <figcaption>A torre no corredor da Faria Lima.</figcaption>
-            </figure>
-          </div>
-        </dialog>
 
-        <dialog id="loc-spct" class="loc-gallery" aria-labelledby="loc-spct-title" closedby="any">
-          <div class="loc-head">
-            <h1 id="loc-spct-title">São Paulo Corporate Towers</h1>
-            <form method="dialog"><button autofocus>Fechar</button></form>
-          </div>
-          <div class="loc-photos">
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-spct-oficial-7.webp" width="1600" height="1067" alt="Fachada noturna das São Paulo Corporate Towers">
-              <figcaption>Fachada. Torre Norte e Torre Sul, Av. JK 1.909.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-sp-corporate-towers.jpg" width="960" height="640" alt="São Paulo Corporate Towers na Avenida JK">
-              <figcaption>As duas torres a partir da Avenida JK.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-spct-oficial-4.webp" width="1600" height="1067" alt="Entrada de vidro e pátio das Corporate Towers">
-              <figcaption>Entrada. Base de vidro e o pátio entre as torres.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-spct-oficial-8.webp" width="1200" height="1500" alt="Recepção com escadas rolantes">
-              <figcaption>Recepção. Lobby de chegada.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-spct-heliponto.webp" width="1600" height="1200" alt="Heliponto azul na cobertura da Torre Norte">
-              <figcaption>Heliponto. Fica na Torre Norte.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-google-spct-5.jpg" width="1500" height="1000" alt="Sala de reunião do Google na Torre Sul">
-              <figcaption>Google Cloud, Torre Sul. Sala de reunião.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-google-spct-2.jpg" width="1500" height="1000" alt="Padoca do escritório do Google">
-              <figcaption>Google Cloud. A padoca.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-google-spct-4.jpg" width="1500" height="1000" alt="Corredor do Google">
-              <figcaption>Google Cloud. Corredor.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-google-spct-1.jpg" width="1500" height="1000" alt="Hall de um andar do Google">
-              <figcaption>Google Cloud. Hall de um andar.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-google-spct-3.jpg" width="1500" height="1000" alt="Sala de jogos do Google">
-              <figcaption>Google Cloud. Sala de jogos.</figcaption>
-            </figure>
-          </div>
-        </dialog>
 
         <dialog id="loc-infinity" class="loc-gallery" aria-labelledby="loc-infinity-title" closedby="any">
           <div class="loc-head">
@@ -1435,50 +1350,6 @@
 
 
 
-        <dialog id="loc-infinity-escritorios" class="loc-gallery" aria-labelledby="loc-infinity-escritorios-title" closedby="any">
-          <div class="loc-head">
-            <h1 id="loc-infinity-escritorios-title">Infinity Tower · escritórios por dentro</h1>
-            <form method="dialog"><button autofocus>Fechar</button></form>
-          </div>
-          <div class="loc-photos">
-            <figure>
-              <a href="https://topsiteco.com/blog/execucao-de-ambientes-corporativos-especializados-a-topsite-no-infinity-tower.html" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-infinity-escritorio-lounge.jpg" width="1000" height="663" alt="Lounge com sofá claro, poltronas vermelhas e pele de vidro do chão ao teto, no Infinity Tower"></a>
-              <figcaption>Lounge com pele de vidro e cortina voal. Horizontal (16:9). Obra da Topsite Engenharia no Infinity Tower, jan. 2026.</figcaption>
-            </figure>
-            <figure>
-              <a href="https://www.instagram.com/p/DTtDvBDjXut/" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-infinity-escritorio-lounge-vertical.jpg" width="1080" height="1350" alt="O mesmo lounge em quadro vertical, cidade atrás do vidro"></a>
-              <figcaption>O mesmo lounge em quadro vertical (9:16). Instagram da Topsite, 19 jan. 2026.</figcaption>
-            </figure>
-            <figure>
-              <a href="https://www.instagram.com/p/DXKpNCQiWd8/" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-infinity-escritorio-7-8-andar.jpg" width="1080" height="1350" alt="Andar de trabalho com mesas brancas, cadeiras pretas e painel de madeira maple"></a>
-              <figcaption>7º e 8º andares, empresa global de tecnologia. Mesas Steelcase e madeira maple. Instagram da Topsite, 15 abr. 2026.</figcaption>
-            </figure>
-            <figure>
-              <a href="https://www.instagram.com/reel/DW7XDNcibrI/" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-infinity-tiktok-tour.jpg" width="361" height="640" alt="Recepção do TikTok com anéis de luz no teto"></a>
-              <figcaption>TikTok Brasil, que alugou cinco andares no prédio (KPF, 30 out. 2023). Tour em vídeo do perfil Amplify, 9 abr. 2026.</figcaption>
-            </figure>
-          </div>
-        </dialog>
-        <dialog id="loc-lume" class="loc-gallery" aria-labelledby="loc-lume-title" closedby="any">
-          <div class="loc-head">
-            <h1 id="loc-lume-title">Lume Haus</h1>
-            <form method="dialog"><button autofocus>Fechar</button></form>
-          </div>
-          <div class="loc-photos">
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-lume-1.jpg" width="1200" height="1600" alt="Sala de reunião do Lume Haus sob um teto de luz">
-              <figcaption>A sala de reunião. Escritório da família, no terraço de um prédio comercial.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-lume-2.jpg" width="1200" height="1600" alt="Corredor de madeira do Lume Haus até a luz do terraço">
-              <figcaption>O corredor até a luz do terraço.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-lume-6.jpg" width="1200" height="1600" alt="Mesa longa e sofá no Lume Haus">
-              <figcaption>A mesa longa.</figcaption>
-            </figure>
-          </div>
-        </dialog>
 
 
         <dialog id="loc-lord" class="loc-gallery" aria-labelledby="loc-lord-title" closedby="any">
@@ -1531,135 +1402,8 @@
 
 
 
-        <dialog id="loc-salma" class="loc-gallery" aria-labelledby="loc-salma-title" closedby="any">
-          <div class="loc-head">
-            <h1 id="loc-salma-title">Salma Tower · Faria Lima</h1>
-            <form method="dialog"><button autofocus>Fechar</button></form>
-          </div>
-          <div class="loc-photos">
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-1.jpg" width="1080" height="1440" alt="Salma Tower na Faria Lima">
-              <figcaption>Fachada. Torre de vidro com jardins nos recuos.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-2.jpg" width="1440" height="1080" alt="Salma Tower na Faria Lima">
-              <figcaption>Vista da torre.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-3.jpg" width="1080" height="1080" alt="Salma Tower na Faria Lima">
-              <figcaption>Vista da torre.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-4.jpg" width="1440" height="1080" alt="Salma Tower na Faria Lima">
-              <figcaption>Vista da torre.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-5.jpg" width="1440" height="1080" alt="Salma Tower na Faria Lima">
-              <figcaption>Vista da torre.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-6.jpg" width="1440" height="1080" alt="Salma Tower na Faria Lima">
-              <figcaption>Vista da torre.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-7.jpg" width="1080" height="1440" alt="Salma Tower na Faria Lima">
-              <figcaption>Vista da torre.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-8.jpg" width="2000" height="1542" alt="Salma Tower na Faria Lima">
-              <figcaption>Imagem do projeto.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-9.jpg" width="2000" height="2000" alt="Salma Tower na Faria Lima">
-              <figcaption>Imagem do projeto.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-10.jpg" width="1600" height="2000" alt="Salma Tower na Faria Lima">
-              <figcaption>Imagem do projeto.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-11.jpg" width="1627" height="2000" alt="Salma Tower na Faria Lima">
-              <figcaption>Imagem do projeto.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-12.jpg" width="2560" height="1639" alt="Salma Tower na Faria Lima">
-              <figcaption>Planta do térreo.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-13.jpg" width="2560" height="1841" alt="Salma Tower na Faria Lima">
-              <figcaption>Planta do 8º pavimento.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-14.jpg" width="2560" height="1841" alt="Salma Tower na Faria Lima">
-              <figcaption>Planta do 3º e do 11º pavimento.</figcaption>
-            </figure>
-
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-salma-15.jpg" width="1841" height="2560" alt="Salma Tower na Faria Lima">
-              <figcaption>Corte da torre.</figcaption>
-            </figure>
-
-          </div>
-        </dialog>
 
 
-        <dialog id="loc-radisson" class="loc-gallery" aria-labelledby="loc-radisson-title" closedby="any">
-          <div class="loc-head">
-            <h1 id="loc-radisson-title">Hotel Radisson</h1>
-            <form method="dialog"><button autofocus>Fechar</button></form>
-          </div>
-          <div class="loc-photos">
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-1.jpg" width="620" height="849" alt="Fachada do Hotel Radisson">
-              <figcaption>Fachada. O volume branco, com as janelas em faixas.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-2.jpg" width="975" height="975" alt="Esquina do Hotel Radisson com o totem CORE">
-              <figcaption>A esquina. O totem diz CORE.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-3.jpg" width="867" height="1300" alt="Entrada do Hotel Radisson">
-              <figcaption>A entrada, com o letreiro Radisson.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-6.jpg" width="1300" height="819" alt="Fachada do Radisson vista de baixo">
-              <figcaption>A fachada vista de baixo.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-9.jpg" width="1950" height="718" alt="Detalhe das janelas do Radisson">
-              <figcaption>Detalhe das janelas.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-4.jpg" width="975" height="650" alt="Deck e piscina na cobertura do Radisson">
-              <figcaption>A cobertura. Deck e a piscina coberta.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-5.jpg" width="975" height="975" alt="Piscina coberta do Radisson com a cidade ao fundo">
-              <figcaption>A piscina coberta, com a cidade do outro lado do vidro.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-7.jpg" width="2560" height="1764" alt="Planta do térreo do Hotel Radisson">
-              <figcaption>Planta do térreo.</figcaption>
-            </figure>
-            <figure>
-              <img src="pesquisa/referencias-visuais/ep01-radisson-8.jpg" width="2560" height="1511" alt="Planta tipo do Hotel Radisson">
-              <figcaption>Planta tipo.</figcaption>
-            </figure>
-          </div>
-        </dialog>
       </article>
 
       <!-- EPISÓDIO 02 -->
@@ -2105,11 +1849,11 @@
       <h2>Personagens</h2>
 
       <h4 id="carro">1. Jetour G700 · a estrela — o melhor amigo de Magaiver</h4>
-      <p class="lead-short">O G700 entra como personagem: a válvula de escape de Magaiver, que buzina duas vezes e pisca os faróis para ele no estacionamento e, de novo, na garagem do episódio 06. Personalidade inspirada em K.I.T.T., de A Super Máquina, e no cavalo Silver, de O Cavaleiro Solitário. Clique para ver as fotos oficiais, a travessia do Yangtze e os vídeos de referência.</p>
+      <p class="lead-short">O G700 entra como personagem: a válvula de escape de Magaiver, que buzina duas vezes e pisca os faróis para ele no estacionamento e, de novo, na garagem do episódio 06. Laranja, estúdio cinza. Clique para ver as oito fotos.</p>
       <div class="ref-grid wide">
         <button type="button" class="loc-card char" command="show-modal" commandfor="loc-g700" id="card-loc-g700">
-          <img src="PERSONAGENS/G700/g700-capa.jpg" width="1544" height="1000" alt="" loading="lazy" decoding="async">
-          <span><strong>Jetour G700</strong>4 imagens e 16 vídeos · fotos oficiais, Yangtze, K.I.T.T. e o cavalo Silver</span>
+          <img src="PERSONAGENS/G700/estudio/g700-tres-quartos-dianteira-a.jpg" width="1024" height="682" alt="" loading="lazy" decoding="async">
+          <span><strong>Jetour G700</strong>8 imagens · frente, traseira, perfil, três quartos e o teto</span>
         </button>
       </div>
       <dialog id="loc-g700" class="loc-gallery" aria-labelledby="loc-g700-title" closedby="any">
@@ -2118,256 +1862,221 @@
           <form method="dialog"><button autofocus>Fechar</button></form>
         </div>
         <div class="loc-photos">
-            <h2 class="char-group">Fotos oficiais · Drive do cliente</h2>
-            <p class="char-lead">Laranja fosco, grade JETOUR, rodas pretas. Por fora, em movimento e por dentro.</p>
-            <div class="char-grid land">
+            <h2 class="char-group">Estúdio</h2>
+            <p class="char-lead">Laranja, fundo cinza. Frente, traseira, perfil, três quartos e o teto.</p>
+            <div class="char-grid studio">
               <figure>
-                <a href="pesquisa/referencias-visuais/g700-oficial-externa.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/g700-oficial-externa.jpg" width="1280" height="853" alt="Jetour G700 foto oficial externa, à beira do lago" loading="lazy" decoding="async"></a>
-                <figcaption>Externa</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-frente.jpg" width="1024" height="682" alt="Jetour G700 de frente, faróis acesos" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
               </figure>
               <figure>
-                <a href="pesquisa/referencias-visuais/g700-oficial-dinamica.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/g700-oficial-dinamica.jpg" width="1280" height="853" alt="Jetour G700 foto oficial dinâmica, refletido na água" loading="lazy" decoding="async"></a>
-                <figcaption>Dinâmica</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-traseira.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-traseira.jpg" width="1024" height="682" alt="Jetour G700 de trás, estepe e lanternas" loading="lazy" decoding="async"></a>
+                <figcaption>Traseira</figcaption>
               </figure>
               <figure>
-                <a href="pesquisa/referencias-visuais/g700-oficial-painel.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/g700-oficial-painel.jpg" width="1280" height="853" alt="Jetour G700 painel e telas com a câmera de terreno" loading="lazy" decoding="async"></a>
-                <figcaption>Painel · telas</figcaption>
-              </figure>
-            </div>
-            <h2 class="char-group">Em ação</h2>
-            <p class="char-lead">Versão especial da China atravessando o rio Yangtze, em 9:16.</p>
-            <div class="char-grid land">
-              <figure>
-                <a href="https://www.youtube.com/shorts/teAmX7IVI8I" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/yt-g700-yangtze-short.jpg" width="480" height="360" alt="Jetour G700 atravessando o rio Yangtze, vídeo 9:16" loading="lazy" decoding="async"></a>
-                <figcaption>Yangtze em 9:16 · YouTube</figcaption>
-              </figure>
-            </div>
-            <h2 class="char-group">Personalidade · A Super Máquina (1982)</h2>
-            <p class="char-lead">O carro que fala, pensa e discute com o piloto: K.I.T.T. e Michael. Referência de voz, humor e parceria. Clique para ver o vídeo no YouTube, em Full HD.</p>
-            <div class="char-grid land">
-              <figure>
-                <a href="https://www.youtube.com/watch?v=hfRiedxPQhs" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/01_Michael_and_KITTs_First_Encounter.jpg" width="480" height="360" alt="A Super Máquina: Primeiro encontro · Michael descobre o carro" loading="lazy" decoding="async"></a>
-                <figcaption>Primeiro encontro · Michael descobre o carro</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-perfil.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-perfil.jpg" width="1024" height="682" alt="Jetour G700 de perfil" loading="lazy" decoding="async"></a>
+                <figcaption>Perfil</figcaption>
               </figure>
               <figure>
-                <a href="https://www.youtube.com/watch?v=dANY3uk7lxc" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/02_KITT_Speaks_for_the_Very_First_Time.jpg" width="480" height="360" alt="A Super Máquina: K.I.T.T. fala pela primeira vez · piloto automático" loading="lazy" decoding="async"></a>
-                <figcaption>K.I.T.T. fala pela primeira vez · piloto automático</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-tres-quartos-dianteira-a.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-tres-quartos-dianteira-a.jpg" width="1024" height="682" alt="Jetour G700 em três quartos dianteiros" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · dianteira</figcaption>
               </figure>
               <figure>
-                <a href="https://www.youtube.com/watch?v=EE8NQtFaWUY" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/03_Best_of_Michael_and_KITT_Season_1.jpg" width="480" height="360" alt="A Super Máquina: O melhor de Michael e K.I.T.T. · temporada 1" loading="lazy" decoding="async"></a>
-                <figcaption>O melhor de Michael e K.I.T.T. · temporada 1</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-tres-quartos-dianteira-b.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-tres-quartos-dianteira-b.jpg" width="1024" height="682" alt="Jetour G700 em três quartos dianteiros, outro lado" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · dianteira, outro lado</figcaption>
               </figure>
               <figure>
-                <a href="https://www.youtube.com/watch?v=4VKuL83x8IU" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/04_KITT_Arguing_with_Michael.jpg" width="480" height="360" alt="A Super Máquina: A discussão · o carro discorda, educado e sarcástico" loading="lazy" decoding="async"></a>
-                <figcaption>A discussão · o carro discorda, educado e sarcástico</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-tres-quartos-traseira-a.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-tres-quartos-traseira-a.jpg" width="1024" height="682" alt="Jetour G700 em três quartos traseiros" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · traseira</figcaption>
               </figure>
               <figure>
-                <a href="https://www.youtube.com/watch?v=ryzqnBmNvUo" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/05_KITT_The_Star_of_the_Show.jpg" width="480" height="360" alt="A Super Máquina: O carro é a estrela do show" loading="lazy" decoding="async"></a>
-                <figcaption>O carro é a estrela do show</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-tres-quartos-traseira-b.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-tres-quartos-traseira-b.jpg" width="1024" height="682" alt="Jetour G700 em três quartos traseiros, outro lado" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · traseira, outro lado</figcaption>
               </figure>
               <figure>
-                <a href="https://www.youtube.com/watch?v=aE97nmxHeTI" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/06_Knight_Rider_KITT_Dashboard.jpg" width="480" height="360" alt="A Super Máquina: Painel em close · luzes e voz" loading="lazy" decoding="async"></a>
-                <figcaption>Painel em close · luzes e voz</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/watch?v=8vCtAQhm40A" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/07_Official_KITT_Dash_Walkthrough.jpg" width="480" height="360" alt="A Super Máquina: Tour pelo painel real da série" loading="lazy" decoding="async"></a>
-                <figcaption>Tour pelo painel real da série</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/watch?v=8cb7R224KWQ" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/08_A_Super_Maquina_1982_Dublagem_Classica.jpg" width="480" height="360" alt="A Super Máquina: Dublagem clássica brasileira · timbre e ritmo" loading="lazy" decoding="async"></a>
-                <figcaption>Dublagem clássica brasileira · timbre e ritmo</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/watch?v=0VkX_gBZqBg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/01_Super_Maquina_KITT/09_Knight_Rider_Dublado_PTBR.jpg" width="480" height="360" alt="A Super Máquina: Cena dublada em português" loading="lazy" decoding="async"></a>
-                <figcaption>Cena dublada em português</figcaption>
-              </figure>
-            </div>
-            <h2 class="char-group">Personalidade · O Cavaleiro Solitário (2013)</h2>
-            <p class="char-lead">Tonto e o cavalo Silver: o animal que decide, e o parceiro que respeita. Referência de cumplicidade e humor seco.</p>
-            <div class="char-grid land">
-              <figure>
-                <a href="https://www.youtube.com/watch?v=W9rFvUCH21M" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/01_Spirit_Horse_Recognizes_True_Warrior.jpg" width="480" height="360" alt="O Cavaleiro Solitário: Tonto negocia com o cavalo espiritual" loading="lazy" decoding="async"></a>
-                <figcaption>Tonto negocia com o cavalo espiritual</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/shorts/zhHUX7hRhXE" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/02_Tonto_Buried_Lone_Ranger_Horse_Decision.jpg" width="480" height="360" alt="O Cavaleiro Solitário: Tonto obedece às decisões do cavalo" loading="lazy" decoding="async"></a>
-                <figcaption>Tonto obedece às decisões do cavalo</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/shorts/6V9XfU0h5Ng" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/03_Horse_Definitely_Stupid_Tonto.jpg" width="480" height="360" alt="O Cavaleiro Solitário: Reverência de Tonto, cavalo excêntrico" loading="lazy" decoding="async"></a>
-                <figcaption>Reverência de Tonto, cavalo excêntrico</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/watch?v=8ELw1HCdL7o" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/04_Lone_Ranger_Horse_in_a_Tree.jpg" width="480" height="360" alt="O Cavaleiro Solitário: O cavalo no alto da árvore" loading="lazy" decoding="async"></a>
-                <figcaption>O cavalo no alto da árvore</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/shorts/8f6XRZYKYx8" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/05_Funny_White_Horse_Moments.jpg" width="480" height="360" alt="O Cavaleiro Solitário: Expressões quase humanas do cavalo" loading="lazy" decoding="async"></a>
-                <figcaption>Expressões quase humanas do cavalo</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/watch?v=YmEB-dn5apY" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/06_The_Lone_Ranger_Hi_Ho_Silver_Tonto.jpg" width="480" height="360" alt="O Cavaleiro Solitário: Cavalo, John Reid e o comentário seco de Tonto" loading="lazy" decoding="async"></a>
-                <figcaption>Cavalo, John Reid e o comentário seco de Tonto</figcaption>
-              </figure>
-              <figure>
-                <a href="https://www.youtube.com/watch?v=7O_LaeRxq90" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/O CARRO/02_Cavaleiro_Solitario_Tonto_Cavalo/07_Featurette_Hi_Yo_Silver_Behind_the_Scenes.jpg" width="480" height="360" alt="O Cavaleiro Solitário: Bastidores · o cavalo dirigido como personagem" loading="lazy" decoding="async"></a>
-                <figcaption>Bastidores · o cavalo dirigido como personagem</figcaption>
+                <a href="PERSONAGENS/G700/estudio/g700-teto.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/G700/estudio/g700-teto.jpg" width="1024" height="682" alt="Teto solar e bagageiro do Jetour G700" loading="lazy" decoding="async"></a>
+                <figcaption>Teto</figcaption>
               </figure>
             </div>
         </div>
       </dialog>
-      <h4 id="magaiver">2. Magaiver · protagonista — duas opções (Google AI Studio · Nano Banana Pro)</h4>
-      <p class="lead-short">CEO de tecnologia em burnout. Figurino: camiseta gola V cinza-escura, calça de sarja preta e bota preta; variante com jaqueta de couro. Clique para ver as duas opções, de camiseta e de jaqueta.</p>
+      <h4 id="magaiver">2. Magaiver · protagonista</h4>
+      <p class="lead-short">CEO de tecnologia em burnout. Terno preto, camisa listrada clara e gravata preta. Cabelo cacheado e barba. Clique para ver frente e costas e os bustos.</p>
       <div class="ref-grid wide">
         <button type="button" class="loc-card char" command="show-modal" commandfor="loc-magaiver" id="card-loc-magaiver">
-          <img src="PERSONAGENS/MAGAIVER/opcoes/magaiver-capa.jpg" width="1544" height="1000" alt="" loading="lazy" decoding="async">
-          <span><strong>Magaiver · opções A e B</strong>8 imagens · A cachos longos e B cabelo curto · camiseta e jaqueta de couro</span>
+          <img src="PERSONAGENS/MAGAIVER/painel/magaiver-busto-frente.jpg" width="768" height="1024" alt="" loading="lazy" decoding="async">
+          <span><strong>Magaiver</strong>4 imagens · frente e costas e três bustos</span>
         </button>
       </div>
       <dialog id="loc-magaiver" class="loc-gallery" aria-labelledby="loc-magaiver-title" closedby="any">
         <div class="loc-head">
-          <h1 id="loc-magaiver-title">Magaiver · opções A e B</h1>
-          <form method="dialog"><button autofocus>Fechar</button></form>
+          <h1 id="loc-magaiver-title">Magaiver</h1>
+          <form method="dialog"><button type="submit" autofocus>Fechar</button></form>
         </div>
         <div class="loc-photos">
-            <h2 class="char-group">Opção A · cachos longos</h2>
-            <p class="char-lead">Cachos longos até o pescoço, barba aparada, físico forte e definido.</p>
-            <div class="char-grid">
+            <h2 class="char-group">Corpo inteiro</h2>
+            <p class="char-lead">Terno preto, fundo cinza. Frente e costas na mesma chapa.</p>
+            <div class="char-grid sheet">
               <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-busto-camiseta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-busto-camiseta.jpeg" width="768" height="1376" alt="Magaiver, opção a · cachos longos: busto 3/4 · camiseta" loading="lazy" decoding="async"></a>
-                <figcaption>Busto 3/4 · camiseta</figcaption>
-              </figure>
-              <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-corpo-camiseta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-corpo-camiseta.jpeg" width="768" height="1376" alt="Magaiver, opção a · cachos longos: corpo inteiro · camiseta" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · camiseta</figcaption>
-              </figure>
-              <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-busto-jaqueta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-busto-jaqueta.jpeg" width="768" height="1376" alt="Magaiver, opção a · cachos longos: busto 3/4 · jaqueta de couro" loading="lazy" decoding="async"></a>
-                <figcaption>Busto 3/4 · jaqueta de couro</figcaption>
-              </figure>
-              <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-corpo-jaqueta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/A-cachos-longos/magaiver-A-corpo-jaqueta.jpeg" width="768" height="1376" alt="Magaiver, opção a · cachos longos: corpo inteiro · jaqueta de couro" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · jaqueta de couro</figcaption>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-corpo-frente-costas.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-corpo-frente-costas.jpg" width="768" height="1024" alt="Magaiver de frente e de costas, corpo inteiro, de terno preto" loading="lazy" decoding="async"></a>
+                <figcaption>Frente e costas</figcaption>
               </figure>
             </div>
-            <h2 class="char-group">Opção B · cabelo curto</h2>
-            <p class="char-lead">Cachos curtos, rosto mais maduro (cerca de 35 anos), físico forte e definido.</p>
-            <div class="char-grid">
+            <h2 class="char-group">Busto</h2>
+            <p class="char-lead">Rosto, barba e cabelo cacheado. Camisa listrada e gravata preta.</p>
+            <div class="char-grid sheet">
               <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-busto-camiseta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-busto-camiseta.jpeg" width="768" height="1376" alt="Magaiver, opção b · cabelo curto: busto 3/4 · camiseta" loading="lazy" decoding="async"></a>
-                <figcaption>Busto 3/4 · camiseta</figcaption>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-busto-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-busto-frente.jpg" width="768" height="1024" alt="Magaiver, busto de frente, camisa listrada e gravata preta" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
               </figure>
               <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-corpo-camiseta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-corpo-camiseta.jpeg" width="768" height="1376" alt="Magaiver, opção b · cabelo curto: corpo inteiro · camiseta" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · camiseta</figcaption>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-busto-tres-quartos-a.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-busto-tres-quartos-a.jpg" width="768" height="1024" alt="Magaiver, busto em três quartos" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos</figcaption>
               </figure>
               <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-busto-jaqueta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-busto-jaqueta.jpeg" width="768" height="1376" alt="Magaiver, opção b · cabelo curto: busto 3/4 · jaqueta de couro" loading="lazy" decoding="async"></a>
-                <figcaption>Busto 3/4 · jaqueta de couro</figcaption>
-              </figure>
-              <figure>
-                <a href="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-corpo-jaqueta.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/opcoes/B-cabelo-curto/magaiver-B-corpo-jaqueta.jpeg" width="768" height="1376" alt="Magaiver, opção b · cabelo curto: corpo inteiro · jaqueta de couro" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · jaqueta de couro</figcaption>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-busto-tres-quartos-b.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-busto-tres-quartos-b.jpg" width="768" height="1024" alt="Magaiver, busto em três quartos, outro lado" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · outro lado</figcaption>
               </figure>
             </div>
         </div>
       </dialog>
 
-      <h4 id="mulher-casa">3. Malena · episódio 05 — duas opções de vestido (Google AI Studio · Nano Banana Pro)</h4>
-      <p class="lead-short">Malena, italiana do interior da Sicília. Rosto da referência do episódio 05, olhos azuis claros e pele morena de sol. Corpo de 23 anos: físico de bailarina de jazz com musculação, curvas definidas. Figurino: o vestido solto de linho, refeito com corte de alta costura. Clique para ver os bustos e as duas opções de vestido.</p>
+      <h4 id="deise">3. Deise · secretária — episódio 01</h4>
+      <p class="lead-short">Deise acompanha Magaiver com o iPad rosa: cabelo ruivo curto, óculos pretos, gola alta terracota e saia preta. Clique para ver frente, costas e os bustos.</p>
+      <div class="ref-grid wide">
+        <button type="button" class="loc-card char" command="show-modal" commandfor="loc-deise" id="card-loc-deise">
+          <img src="PERSONAGENS/DEISE/painel/deise-corpo-frente.jpg" width="768" height="1024" alt="" loading="lazy" decoding="async">
+          <span><strong>Deise</strong>5 imagens · frente, costas e três bustos</span>
+        </button>
+      </div>
+      <dialog id="loc-deise" class="loc-gallery" aria-labelledby="loc-deise-title" closedby="any">
+        <div class="loc-head">
+          <h1 id="loc-deise-title">Deise</h1>
+          <form method="dialog"><button type="submit" autofocus>Fechar</button></form>
+        </div>
+        <div class="loc-photos">
+            <h2 class="char-group">Corpo inteiro</h2>
+            <p class="char-lead">Frente e costas, com o iPad rosa.</p>
+            <div class="char-grid sheet">
+              <figure>
+                <a href="PERSONAGENS/DEISE/painel/deise-corpo-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/DEISE/painel/deise-corpo-frente.jpg" width="768" height="1024" alt="Deise de frente, corpo inteiro, com o iPad rosa" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/DEISE/painel/deise-corpo-costas.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/DEISE/painel/deise-corpo-costas.jpg" width="768" height="1024" alt="Deise de costas, corpo inteiro, com o iPad rosa" loading="lazy" decoding="async"></a>
+                <figcaption>Costas</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Busto</h2>
+            <p class="char-lead">Rosto, óculos e brincos.</p>
+            <div class="char-grid sheet">
+              <figure>
+                <a href="PERSONAGENS/DEISE/painel/deise-busto-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/DEISE/painel/deise-busto-frente.jpg" width="768" height="1024" alt="Deise, busto de frente" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/DEISE/painel/deise-busto-tres-quartos-a.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/DEISE/painel/deise-busto-tres-quartos-a.jpg" width="768" height="1024" alt="Deise, busto em três quartos" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/DEISE/painel/deise-busto-tres-quartos-b.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/DEISE/painel/deise-busto-tres-quartos-b.jpg" width="768" height="1024" alt="Deise, busto em três quartos, outro lado" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · outro lado</figcaption>
+              </figure>
+            </div>
+        </div>
+      </dialog>
+
+      <h4 id="mulher-casa">4. Malena · episódio 05</h4>
+      <p class="lead-short">Malena recebe Magaiver na vila. Vestido de linho cru com faixa terracota, descalça, cabelo escuro e olhos verdes. Clique para ver frente, costas e os bustos.</p>
       <div class="ref-grid wide">
         <button type="button" class="loc-card char" command="show-modal" commandfor="loc-mulher-casa" id="card-loc-mulher-casa">
-          <img src="PERSONAGENS/MULHER DA CABANA/opcoes/mulher-casa-montanha-capa.jpg" width="1544" height="1000" alt="" loading="lazy" decoding="async">
-          <span><strong>Malena · vestidos A e B</strong>6 imagens · bustos dos dois lados · A linho alta costura e B seda terracota</span>
+          <img src="PERSONAGENS/MALENA/painel/malena-corpo-frente.jpg" width="682" height="1024" alt="" loading="lazy" decoding="async">
+          <span><strong>Malena</strong>5 imagens · frente, costas e três bustos</span>
         </button>
       </div>
       <dialog id="loc-mulher-casa" class="loc-gallery" aria-labelledby="loc-mulher-casa-title" closedby="any">
         <div class="loc-head">
-          <h1 id="loc-mulher-casa-title">Malena · vestidos A e B</h1>
-          <form method="dialog"><button autofocus>Fechar</button></form>
+          <h1 id="loc-mulher-casa-title">Malena</h1>
+          <form method="dialog"><button type="submit" autofocus>Fechar</button></form>
         </div>
         <div class="loc-photos">
-            <h2 class="char-group">Busto · corpo aprovado</h2>
-            <p class="char-lead">Fundo cinza, contraluz e luz de preenchimento a 3/4 da lente. Detalhe de olhos, pele, cabelo, sobrancelhas e boca.</p>
-            <div class="char-grid">
+            <h2 class="char-group">Corpo inteiro</h2>
+            <p class="char-lead">Linho cru, faixa terracota, fundo cinza.</p>
+            <div class="char-grid sheet">
               <figure>
-                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-esquerda.jpeg" width="768" height="1376" alt="Malena: busto virado para a esquerda" loading="lazy" decoding="async"></a>
-                <figcaption>Busto · virada para a esquerda</figcaption>
+                <a href="PERSONAGENS/MALENA/painel/malena-corpo-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MALENA/painel/malena-corpo-frente.jpg" width="682" height="1024" alt="Malena de frente, corpo inteiro, vestido de linho cru" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
               </figure>
               <figure>
-                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/busto/mulher-busto-direita.jpeg" width="768" height="1376" alt="Malena: busto virado para a direita" loading="lazy" decoding="async"></a>
-                <figcaption>Busto · virada para a direita</figcaption>
-              </figure>
-            </div>
-            <h2 class="char-group">Vestido A · linho alta costura</h2>
-            <p class="char-lead">Linho marfim com faixa terracota amarrada na cintura, decote drapeado e saia em pétala com fenda.</p>
-            <div class="char-grid">
-              <figure>
-                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-esquerda.jpeg" width="768" height="1376" alt="Malena, vestido A · linho alta costura: corpo inteiro virado para a esquerda" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · virada para a esquerda</figcaption>
-              </figure>
-              <figure>
-                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/A-linho-alta-costura/mulher-A-corpo-direita.jpeg" width="768" height="1376" alt="Malena, vestido A · linho alta costura: corpo inteiro virado para a direita" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · virada para a direita</figcaption>
+                <a href="PERSONAGENS/MALENA/painel/malena-corpo-costas.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MALENA/painel/malena-corpo-costas.jpg" width="682" height="1024" alt="Malena de costas, corpo inteiro, vestido de linho cru" loading="lazy" decoding="async"></a>
+                <figcaption>Costas</figcaption>
               </figure>
             </div>
-            <h2 class="char-group">Vestido B · seda terracota grega</h2>
-            <p class="char-lead">Seda e linho terracota de um ombro só, plissado no busto, cintura franzida e barra assimétrica.</p>
-            <div class="char-grid">
+            <h2 class="char-group">Busto</h2>
+            <p class="char-lead">Rosto, olhos verdes e cabelo escuro.</p>
+            <div class="char-grid sheet">
               <figure>
-                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-esquerda.jpeg" width="768" height="1376" alt="Malena, vestido B · seda terracota: corpo inteiro virado para a esquerda" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · virada para a esquerda</figcaption>
+                <a href="PERSONAGENS/MALENA/painel/malena-busto-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MALENA/painel/malena-busto-frente.jpg" width="818" height="1024" alt="Malena, busto de frente" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
               </figure>
               <figure>
-                <a href="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MULHER DA CABANA/opcoes/B-seda-terracota/mulher-B-corpo-direita.jpeg" width="768" height="1376" alt="Malena, vestido B · seda terracota: corpo inteiro virado para a direita" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · virada para a direita</figcaption>
+                <a href="PERSONAGENS/MALENA/painel/malena-busto-tres-quartos-a.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MALENA/painel/malena-busto-tres-quartos-a.jpg" width="818" height="1024" alt="Malena, busto em três quartos" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/MALENA/painel/malena-busto-tres-quartos-b.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MALENA/painel/malena-busto-tres-quartos-b.jpg" width="818" height="1024" alt="Malena, busto em três quartos, outro lado" loading="lazy" decoding="async"></a>
+                <figcaption>Três quartos · outro lado</figcaption>
               </figure>
             </div>
         </div>
       </dialog>
 
-      <h4 id="capivara">4. Capivara · a Mensageira — personagem fechada</h4>
-      <p class="lead-short">Guia de Magaiver no episódio 04. Chapéu panamá de palha com fita de couro, óculos redondos de aro dourado, jaqueta de couro exploradora sobre camisa cáqui e alça de lona. Clique para ver a capivara no carro, o busto e o corpo inteiro dos dois lados.</p>
+      <h4 id="capivara">5. Capivara · a Mensageira</h4>
+      <p class="lead-short">Guia de Magaiver no episódio 04. Chapéu de palha, óculos redondos, jaqueta de couro e camisa cáqui. Clique para ver frente, costas e os bustos.</p>
       <div class="ref-grid wide">
         <button type="button" class="loc-card char" command="show-modal" commandfor="loc-capivara" id="card-loc-capivara">
-          <img src="PERSONAGENS/CAPIVARA/capivara-capa.jpg" width="1544" height="1000" alt="" loading="lazy" decoding="async">
-          <span><strong>Capivara · a Mensageira</strong>4 imagens · no carro, busto e corpo inteiro dos dois lados</span>
+          <img src="PERSONAGENS/CAPIVARA/painel/capivara-corpo-frente.jpg" width="682" height="1024" alt="" loading="lazy" decoding="async">
+          <span><strong>Capivara · a Mensageira</strong>5 imagens · frente, costas e três bustos</span>
         </button>
       </div>
       <dialog id="loc-capivara" class="loc-gallery" aria-labelledby="loc-capivara-title" closedby="any">
         <div class="loc-head">
           <h1 id="loc-capivara-title">Capivara · a Mensageira</h1>
-          <form method="dialog"><button autofocus>Fechar</button></form>
+          <form method="dialog"><button type="submit" autofocus>Fechar</button></form>
         </div>
         <div class="loc-photos">
-            <h2 class="char-group">No carro</h2>
-            <p class="char-lead">No banco do copiloto do G700, na floresta.</p>
-            <div class="char-grid">
+            <h2 class="char-group">Corpo inteiro</h2>
+            <p class="char-lead">Frente e costas, fundo cinza.</p>
+            <div class="char-grid sheet">
               <figure>
-                <a href="PERSONAGENS/CAPIVARA/capivara-v02.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/capivara-v02.jpeg" width="768" height="1376" alt="Capivara de chapéu panamá, óculos e jaqueta de couro no banco do copiloto" loading="lazy" decoding="async"></a>
-                <figcaption>No banco do copiloto</figcaption>
+                <a href="PERSONAGENS/CAPIVARA/painel/capivara-corpo-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/painel/capivara-corpo-frente.jpg" width="682" height="1024" alt="Capivara de frente, corpo inteiro, chapéu e jaqueta de couro" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/CAPIVARA/painel/capivara-corpo-costas.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/painel/capivara-corpo-costas.jpg" width="682" height="1024" alt="Capivara de costas, corpo inteiro" loading="lazy" decoding="async"></a>
+                <figcaption>Costas</figcaption>
               </figure>
             </div>
-            <h2 class="char-group">Cor · pelo e figurino</h2>
-            <p class="char-lead">Pelo castanho-avermelhado, palha clara, aro dourado, couro marrom gasto e cáqui.</p>
-            <div class="char-grid land">
+            <h2 class="char-group">Busto</h2>
+            <p class="char-lead">Chapéu, óculos e focinho.</p>
+            <div class="char-grid sheet">
               <figure>
-                <a href="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-busto-cor.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-busto-cor.jpeg" width="1376" height="768" alt="Capivara em cor: busto" loading="lazy" decoding="async"></a>
-                <figcaption>Busto</figcaption>
+                <a href="PERSONAGENS/CAPIVARA/painel/capivara-busto-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/painel/capivara-busto-frente.jpg" width="818" height="1024" alt="Capivara, busto de frente" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
               </figure>
               <figure>
-                <a href="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-direita.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-direita.jpeg" width="1376" height="768" alt="Capivara em cor: corpo inteiro, virada para a direita" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · direita</figcaption>
+                <a href="PERSONAGENS/CAPIVARA/painel/capivara-busto-perfil-a.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/painel/capivara-busto-perfil-a.jpg" width="818" height="1024" alt="Capivara, busto de perfil" loading="lazy" decoding="async"></a>
+                <figcaption>Perfil</figcaption>
               </figure>
               <figure>
-                <a href="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-esquerda.jpeg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/aprovados/cor/capivara-corpo-cor-esquerda.jpeg" width="1376" height="768" alt="Capivara em cor: corpo inteiro, virada para a esquerda" loading="lazy" decoding="async"></a>
-                <figcaption>Corpo inteiro · esquerda</figcaption>
+                <a href="PERSONAGENS/CAPIVARA/painel/capivara-busto-perfil-b.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/CAPIVARA/painel/capivara-busto-perfil-b.jpg" width="818" height="1024" alt="Capivara, busto de perfil, outro lado" loading="lazy" decoding="async"></a>
+                <figcaption>Perfil · outro lado</figcaption>
               </figure>
             </div>
         </div>
       </dialog>
 
-      <h4 id="dragao">5. O Dragão da Jetour</h4>
+      <h4 id="dragao">6. O Dragão da Jetour</h4>
       <div class="gate-box" id="dragao-regra">
         <p class="ep-label">Regra inviolável · Dragão da Jetour · 14 dez 2026</p>
         <p class="mb-0">A pasta <code>PERSONAGENS/O MONSTRO/atualização-informacoes-141226/</code> é a única fonte do projeto Dragão da Jetour. Toda informação e todo arquivo do Dragão saem dela e nenhuma outra pasta é usada. Material novo do Dragão é salvo nela. <a href="PERSONAGENS/O%20MONSTRO/atualização-informacoes-141226/LEIA-PRIMEIRO.md" target="_blank" rel="noopener noreferrer">Índice da pasta</a></p>
@@ -2422,13 +2131,13 @@
     <section id="onde">
       <h2>Onde está</h2>
       <ul>
-        <li><strong>Documento mestre canônico: versão 1.4, de 14 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
+        <li><strong>Documento mestre canônico: versão 1.5, de 17 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
         <li>Pasta de trabalho: <code>TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR</code></li>
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
         <li>Coordenadas e KML: <a href="pesquisa/geo/LINKS-MAPS-EARTH.md" target="_blank" rel="noopener noreferrer">pesquisa/geo</a></li>
         <li>Escaletas: <a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">versão 1.0 e original</a> · versão 1.0 no <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs</a> (qualquer pessoa com o link edita) e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · texto original em <code>01 ESCALETA/</code> · cartaz: <code>03 IMG/STUDIOPHOTON_ROTEIRO_JETOUR_V1-cartaz.png</code> · PDF: <code>04 EXPORT/</code></li>
         <li>Roteiros de filmagem: <code>roteiros/ep01/</code> a <code>roteiros/ep06/</code> · episódio 01 em <a href="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf" target="_blank" rel="noopener noreferrer">PDF</a> · leitura na seção <a href="#roteiros">Roteiros</a></li>
-        <li>Personagens: <code>PERSONAGENS/</code> (Magaiver, Malena, a capivara e o dragão) · dragão, versão atual em <code>PERSONAGENS/O MONSTRO/atualização-informacoes-141226/versao-atual/</code></li>
+        <li>Personagens: <code>PERSONAGENS/</code> (Magaiver, Deise, Malena, a capivara e o dragão) · dragão, versão atual em <code>PERSONAGENS/O MONSTRO/atualização-informacoes-141226/versao-atual/</code></li>
         <li><strong>Dragão da Jetour, regra inviolável (14 dez 2026):</strong> fonte única em <code>PERSONAGENS/O MONSTRO/atualização-informacoes-141226/</code> (<a href="PERSONAGENS/O%20MONSTRO/atualização-informacoes-141226/LEIA-PRIMEIRO.md" target="_blank" rel="noopener noreferrer">índice</a>). Nenhuma outra pasta é usada para o Dragão.</li>
         <li>Material pesado do cliente (PDF G700, filmes Ali Produções): só no Drive _NOVELAS IA</li>
         <li>Link da equipe: <a href="https://thetbeck.github.io/jetour-novela-vertical/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></li>
@@ -2436,6 +2145,12 @@
     </section>
 
     <section id="mudancas">
+      <h2>O que mudou na versão 1.5</h2>
+      <ul>
+        <li><strong>Magaiver:</strong> quatro chapas novas. Terno preto, camisa listrada clara e gravata preta. Saíram as fotos anteriores. <a href="#magaiver">Ver o Magaiver</a></li>
+        <li><strong>Deise, Malena, G700 e capivara:</strong> a galeria de cada um ficou só com as chapas novas.</li>
+        <li><strong>Episódio 1:</strong> saíram Birmann 32, São Paulo Corporate Towers, Salma Tower, Hotel Radisson, os escritórios da Infinity e a Lume Haus.</li>
+      </ul>
       <h2>O que mudou na versão 1.4</h2>
       <ul>
         <li><strong>Dragão da Jetour:</strong> nova versão em cor, com duas imagens, busto e corpo inteiro. Saíram as versões anteriores, as argilas e o banco de texturas. <a href="#dragao">Ver o Dragão</a></li>
