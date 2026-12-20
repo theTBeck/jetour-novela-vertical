@@ -19,7 +19,7 @@
 - `01 ESCALETA/ESCALETA_JETOUR_v1.0.html`, linhas 63 a 147: a base das perguntas (`docs/adr/0002-blockout-segue-a-escaleta.md`);
 - `06 BLOCKOUT 3D/GLOSSARY.md`: o nome de cada coisa.
 
-**Situação em 19/12/2026:** R00 a R05 feitas. O Mestre aprovou a cidade v1 (`blend/cidade_v003.blend`, aberta no Blender dele). Próxima: R06, a Infinity Tower, que começa pelas perguntas 23 e 27.
+**Situação em 19/12/2026:** R00 a R05 feitas. O Mestre aprovou a cidade v1 (`blend/cidade_v003.blend`). R06 revista no Blender aberto: teto sem área externa, com heliponto; último andar inteiro da presidência; elevador marcado em laranja; parede do corredor de volta para dentro da torre. A Soberana voltou a ser só um bloco vermelho, 36 × 56 × 120 m, nascendo no meio da Faria Lima. As coordenadas anteriores do Earth ficaram: quatro retângulos amarelos, o quadrado vermelho da ocupação e o caminho vermelho. A área amarela nova de destruição entrou sem apagar essas marcas. Arquivo: `blend/cidade_v012.blend`. Falta o portão: o Mestre aprova a torre. A R07 não começa antes desse sim.
 
 ---
 
@@ -135,8 +135,8 @@ Nenhuma trava a R00. Cada uma é feita na rodada indicada, uma por vez, e a resp
 
 | Rodada | Nº | Pergunta | Recomendo |
 |---|---|---|---|
-| R06 | 23 | De que lado vem a Soberana e onde sobe o elevador | do norte; no recorte da ponta norte, de frente para ela |
-| R06 | 27 | Sacada na presidência | de 20 m², no mesmo recorte |
+| R06 | 23 | De que lado vem a Soberana e onde sobe o elevador | respondida em 19/12/2026: do norte; no recorte da ponta norte, de frente para ela |
+| R06 | 27 | Sacada na presidência | revista pelo Mestre em 19/12/2026: sem área externa; teto com heliponto; o último andar inteiro é a presidência de Magaiver |
 | R07 | — | Corredor, antessala e escritórios como na escaleta (:80 a :86, :117 e :118) | sim |
 | R08 | 24 | Ponto de quebra da torre e andar do estacionamento | quebra no 10º andar; estacionamento no último andar do New Century |
 | R09 | 14 | Medidas do G700 | as da página oficial |
@@ -390,7 +390,8 @@ Rodada R06 — Infinity Tower. A cidade está aprovada; a torre entra agora. Esc
 4. Pele curva de vidro: um objeto por painel, de 3 m de largura, da laje ao teto (PRD_INF_VID_<andar>_<nn>), cerca de 70 por andar.
    Painéis iguais usam a mesma malha.
 5. No recorte da ponta norte, o elevador panorâmico: poço de vidro de 4 × 4 m, do térreo ao último andar (PRD_INF_POCO_<andar>), e cabine de
-   vidro de 3 × 3 × 3 m (PRD_INF_CABINE). Ao lado do topo, a sacada de 20 m² (PRD_INF_SACADA), se eu tiver aprovado.
+   vidro de 3 × 3 × 3 m (PRD_INF_CABINE). O teto fica sem área externa e leva heliponto (PRD_INF_HELIPONTO). O último andar inteiro é a
+   presidência de Magaiver, com pé-direito de 8 m.
 6. Detalhes nossos, sem nome nem marca: caixilhos finos e uma linha de aço a cada oito andares.
 Mostre as quatro faces; a ponta norte de perto; a torre vista da Faria Lima, a 1,6 m do chão; e a vista de dentro da cabine a 100 m de
 altura, para o rumo 325°. Compare com T1, T2 e T9 e liste as diferenças.
@@ -410,7 +411,7 @@ Rodada R07 — Interiores da torre. Escreva interiores() em torre.py. Blocos sim
 1. Térreo: a entrada e a porta do elevador (INT_SAGUAO).
 2. Andar 33, em volta do núcleo: o elevador chega na ponta norte; corredor de madeira de 36 m no lado leste, com 3 m de largura, 3 m de altura e
    vidro do piso ao teto (INT_CORREDOR); antessala na ponta sul, com a mesa da Deise (INT_ANTESSALA); presidência em todo o lado oeste e
-   na ponta norte, toda de vidro, com mesa, poltrona e a saída para a sacada (INT_PRESIDENCIA).
+   na ponta norte, toda de vidro, com mesa e poltrona (INT_PRESIDENCIA). O teto não tem área externa.
 3. Andares 28 a 31: escritórios abertos, com 40 mesas com computador e 6 impressoras por andar (FX_OBJ_<andar>_<nn>).
 4. Cada móvel é um objeto solto, sem pai. Na queda, ele gira com a torre; na cena 05, passa para a física.
 Mostre a planta do andar 33 e uma vista de cada ambiente, a 1,6 m do piso. Compare os escritórios com T6 e T10.

@@ -22,9 +22,9 @@ Linha = número da linha na aba Locações da planilha de decisões. Números co
 | Linha | Elemento | O que acontece | De onde vem | Marcador | Quem causa | Resposta do Mestre |
 |---|---|---|---|---|---|---|
 | 2 | Fachada espelhada | A câmera 9:16 sobe por ela até o elevador; a 16:9 abre a cidade. | Cena 01, :71 | antes de `C01_entra` | — | pergunta da sessão de câmeras |
-| 3 | Elevador panorâmico | De vidro, construído no Infinity Tower. Magaiver sobe por ele até o andar da presidência; pela vista chegam a tempestade e a Soberana. | Cena 01, :72 e :74; mudado pelo Mestre | `C01_entra`, `C01_sobe` | — | Decidido pelo Mestre (19/12/2026) |
+| 3 | Elevador panorâmico | De vidro, no recorte da ponta norte, de frente para a Soberana. Magaiver sobe por ele até o andar da presidência; pela vista chegam a tempestade e a Soberana. | Cena 01, :72 e :74; mudado pelo Mestre; pergunta 23 | `C01_entra`, `C01_sobe` | — | Decidido pelo Mestre (19/12/2026): ela vem do norte; o elevador sobe nesse recorte |
 | 4 | Corredor e antessala | Janelas enormes, pé-direito de 3 m, madeira; “a sala começa a ficar ainda menor”. | Cena 02, :80, :82 e :86 | `C02_corredor` | — | pergunta da R07 |
-| 5 | Andar da presidência | O último andar, todo de vidro, com vista para todo o horizonte. | Cena 03, :93; mudado pelo Mestre | `C03_presidencia` | — | Decidido pelo Mestre (19/12/2026) |
+| 5 | Andar da presidência | O último andar inteiro é da presidência, de Magaiver, com pé-direito de 8 m, no desenho do Infinity Tower e na decoração da Publicis · Le Truc. O teto fica sem área externa e leva heliponto. | Cena 03, :93; mudado pelo Mestre em 19/12/2026 | `C03_presidencia` | — | Decidido pelo Mestre (19/12/2026): sem jardim na cobertura; teto com heliponto; último andar todo da presidência |
 | 6 | Janela da sala | A cabeça principal entra por ela. | Cena 04, :108 | `C04_janela` | Cabeça principal | Confirmado pelo Mestre (19/12/2026) |
 | 7 | Vidro da sala | Magaiver puxa a secretária e salta por ele. | Cena 04, :109 | `C04_salto` | Magaiver | Confirmado pelo Mestre (19/12/2026) |
 | 8 | Torre inteira | Três cabeças atacam por baixo; a quarta e a quinta, o meio. Ela desaba em várias partes. Referência principal: vídeo 1, de 4:32 a 5:39 (REFERENCIAS-DE-CENA.md). | Cena 04, :108 e :109 | `C04_mordida`, `C04_tombo` | Soberana (quais cabeças: o texto não diz) | Confirmado pelo Mestre (19/12/2026) |
@@ -37,8 +37,8 @@ Linha = número da linha na aba Locações da planilha de decisões. Números co
 
 ## Perguntas guardadas
 
-- 23 (R06): de que lado vem a Soberana e onde sobe o elevador
-- 27 (R06): sacada na presidência
+- 23 (R06), respondida em 19/12/2026: ela vem do norte; o elevador sobe no recorte da ponta norte, de frente para ela
+- 27 (R06), revista pelo Mestre em 19/12/2026: sem área externa; teto com heliponto; o último andar inteiro é a presidência de Magaiver
 - 24 (R08): ponto de quebra da torre
 - 30 (R12): quais cabeças atacam, e onde
 - 31 (R12): onde fica a Deise depois da queda

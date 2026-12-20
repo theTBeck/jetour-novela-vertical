@@ -2,7 +2,9 @@
 
 Cada rodada tem uma funcao r<nn>() que devolve uma lista de (item, valor, minimo, maximo). RAIZ: pasta de trabalho 06 BLOCKOUT 3D.
 """
-import bpy, glob, json, os, re, socket
+import bpy, bmesh, glob, json, os, re, socket
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
 
 RAIZ = ''
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -130,6 +132,41 @@ def r05(trecho=None):
         errados += any(np.abs(v - (*q, z)).max(1).min() > .1 for q in b['poligono'] for z in (0, b['altura']))
     return [('ruas medidas', len(dif), 300, 999), ('ruas sem medida', sem, 0, 5), ('maior diferenca de largura nas ruas, em m', max(dif), 0, .5), ('trechos de pista da Faria Lima medidos', len(av), 30, 999), ('maior diferenca de largura na Faria Lima, em m', max(av), 0, .5),
             ('vinte predios: maior diferenca de centro, em m', centro, 0, .1), ('vinte predios: maior diferenca de altura, em m', alto, 0, .1), ('vinte predios das quadras distantes fora de 10 cm', errados, 0, 0), ('objetos flutuando ou enterrados', len(ruim), 0, 0), ('predios em cima da pista da Faria Lima', len(em), 0, 0)]
+
+
+def r06(trecho=None):
+    nome = lambda p: [o for o in bpy.data.objects if o.name.startswith(p)]
+    zs = lambda o: [(o.matrix_world @ v.co).z for v in o.data.vertices]
+    area = lambda o: sum(p.area for p in o.data.polygons if p.normal.z > .7)
+    lajes = sorted(nome('PRD_INF_LAJE_'), key=lambda o: o.name); cob = bpy.data.objects.get('PRD_INF_COBERTURA')
+    alto = max((max(zs(o)) for o in nome('PRD_INF_') if o.type == 'MESH' and 'HELIPONTO' not in o.name and 'PRD_INF_H_' not in o.name), default=0)
+    paineis = [sum(1 for o in nome('PRD_INF_VID_') if o.name.startswith(f'PRD_INF_VID_{k:02d}_')) for k in range(34)]
+    cruzam = 0
+    for o in nome('PRD_INF_'):
+        if o.type != 'MESH' or o.name in ('PRD_INF_CABINE', 'PRD_INF_COBERTURA', 'PRD_INF_HELIPONTO') or o.name.startswith('PRD_INF_H_') or 'ACO' in o.name: continue
+        z0, z1 = min(zs(o)), max(zs(o)); cruzam += (z1 - z0) > 8.05
+    def arvore(o):
+        bm = bmesh.new(); bm.from_mesh(o.data); bm.transform(o.matrix_world); t = BVHTree.FromBMesh(bm); bm.free(); return t
+    cab = bpy.data.objects.get('PRD_INF_CABINE'); toca = 0
+    if cab:
+        outros = [o for o in nome('PRD_INF_') if o != cab and o.type == 'MESH' and 'POCO' not in o.name]
+        arvores = [(o, arvore(o), min(zs(o)), max(zs(o))) for o in outros]
+        for z in (.42, 8.02, 48.52, 100.02, 152.02):
+            cab.location.z = z; bpy.context.view_layer.update(); arv = arvore(cab)
+            for o, arv_o, z0, z1 in arvores:
+                if z1 < z + .01 or z0 > z + 2.99: continue
+                if arv.overlap(arv_o): toca += 1; print('    cabine em', z, 'toca', o.name)
+        cab.location.z = .42
+    heli = bpy.data.objects.get('PRD_INF_HELIPONTO')
+    jardim = sum(1 for o in bpy.data.objects if any(s in o.name for s in ('PRD_INF_JARDIM', 'PRD_INF_RIO', 'PRD_INF_CARPA_', 'PRD_INF_FRUTA_', 'PRD_INF_DESCANSO')))
+    return [('altura da torre, em m', alto, 159.95, 160.05), ('lajes', len(lajes), 34, 34), ('area da laje, em m2', area(lajes[10]) if len(lajes) > 10 else 0, 2179.5, 2268.5),
+            ('piso do andar 10, em m', min(zs(bpy.data.objects['PRD_INF_LAJE_10'])) + .4 if 'PRD_INF_LAJE_10' in bpy.data.objects else 0, 48.45, 48.55),
+            ('piso do andar 33, em m', min(zs(bpy.data.objects['PRD_INF_LAJE_33'])) + .4 if 'PRD_INF_LAJE_33' in bpy.data.objects else 0, 151.95, 152.05),
+            ('menos paineis num andar', min(paineis) if paineis else 0, 66, 74), ('mais paineis num andar', max(paineis) if paineis else 0, 66, 74),
+            ('cabine toca outra peca', toca, 0, 0), ('pecas que cruzam dois andares', cruzam, 0, 0),
+            ('bloco 444 escondido na GUIA', int('CID_0444' in bpy.data.objects and bpy.data.objects['CID_0444'].hide_render and any(c.name == 'GUIA' for c in bpy.data.objects['CID_0444'].users_collection)), 1, 1),
+            ('jardim na cobertura', jardim, 0, 0), ('heliponto', int(heli is not None), 1, 1),
+            ('cobertura no alto, em m', max(zs(cob)) if cob else 0, 159.95, 160.05)]
 
 
 def rodar(rodada, trecho=None):
