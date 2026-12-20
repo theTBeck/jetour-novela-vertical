@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="dmc-versao" content="1.5 · 2026-12-17 · canônico">
+  <meta name="dmc-versao" content="1.6 · 2026-12-20 · canônico">
   <link rel="canonical" href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html">
   <title>Documento mestre — Novelas verticais JETOUR · STUDIO PHOTON</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
@@ -819,6 +819,20 @@
       aspect-ratio: 3 / 2;
       object-position: center;
     }
+    .char-grid.maquete {
+      grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+    }
+    .char-grid.maquete.cheia {
+      grid-template-columns: 1fr;
+    }
+    .char-grid.maquete img {
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      object-position: center;
+    }
+    .char-grid.maquete.cheia img {
+      aspect-ratio: auto;
+    }
     .char-grid.land {
       grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     }
@@ -908,7 +922,7 @@
 
   <header class="site-top">
     <div class="container-xl py-2">
-      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 1.5 · 17 dez 2026 · canônico</p>
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 1.6 · 20 dez 2026 · canônico</p>
       <nav class="navbar navbar-expand-lg px-0 py-1" aria-label="Principal">
         <a class="navbar-brand" href="#canone">Documento mestre</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
@@ -2300,6 +2314,387 @@
 
     <section id="lugares">
       <h2>Lugares e geografia</h2>
+
+      <h4 id="empresa-atlas">Empresa Atlas · Av. Faria Lima</h4>
+      <p class="lead-short">A maquete 3D da cidade, da torre da Atlas e do que sobra depois do ataque da Soberana. Clique para ver as 82 imagens.</p>
+      <div class="ref-grid wide">
+        <button type="button" class="loc-card char" command="show-modal" commandfor="loc-atlas" id="card-loc-atlas">
+          <img src="pesquisa/referencias-visuais/ep01-atlas/capa-torre-caida.jpg" width="1000" height="624" alt="" loading="lazy" decoding="async">
+          <span><strong>EMPRESA ATLAS - AV. FARIA LIMA</strong>82 imagens · a torre caída, os interiores, a avenida e a cidade</span>
+        </button>
+      </div>
+      <dialog id="loc-atlas" class="loc-gallery" aria-labelledby="loc-atlas-title" closedby="any">
+        <div class="loc-head">
+          <h1 id="loc-atlas-title">EMPRESA ATLAS - AV. FARIA LIMA</h1>
+          <form method="dialog"><button autofocus>Fechar</button></form>
+        </div>
+        <div class="loc-photos">
+            <h2 class="char-group">Depois do ataque · versão atual (v019)</h2>
+            <p class="char-lead">A torre da Atlas quebra em três partes, presas pelo aço, e cai sobre o prédio vizinho.</p>
+            <div class="char-grid maquete cheia">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-2-torre-em-tres-partes.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-2-torre-em-tres-partes.jpg" width="2010" height="1342" alt="A torre caída: antes, depois e as duas quebras, v019" loading="lazy" decoding="async"></a>
+                <figcaption>A torre caída: antes, depois e as duas quebras</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-1-mapa-da-destruicao.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-1-mapa-da-destruicao.jpg" width="2020" height="1800" alt="Mapa da destruição, com a legenda das cores, v019" loading="lazy" decoding="async"></a>
+                <figcaption>Mapa da destruição, com a legenda das cores</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-3-avenida-antes-e-depois.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-3-avenida-antes-e-depois.jpg" width="2010" height="1342" alt="Faria Lima, antes e depois, v019" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, antes e depois</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-4-regioes-marcadas.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-4-regioes-marcadas.jpg" width="2010" height="1342" alt="Regiões marcadas pelo Mestre, v019" loading="lazy" decoding="async"></a>
+                <figcaption>Regiões marcadas pelo Mestre</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-5-predios-no-caminho.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v019-5-predios-no-caminho.jpg" width="2010" height="1342" alt="Os 11 prédios no caminho, de pé e destruídos, v019" loading="lazy" decoding="async"></a>
+                <figcaption>Os 11 prédios no caminho, de pé e destruídos</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">A torre da Atlas por dentro (R07)</h2>
+            <p class="char-lead">Térreo, corredores, antessala, presidência e escritórios.</p>
+            <div class="char-grid maquete">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-12-terreo.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-12-terreo.jpg" width="1280" height="960" alt="Térreo" loading="lazy" decoding="async"></a>
+                <figcaption>Térreo</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-08-hall-do-elevador.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-08-hall-do-elevador.jpg" width="1280" height="960" alt="Hall do elevador" loading="lazy" decoding="async"></a>
+                <figcaption>Hall do elevador</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-01-corredor-laranja.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-01-corredor-laranja.jpg" width="1280" height="960" alt="Corredor laranja" loading="lazy" decoding="async"></a>
+                <figcaption>Corredor laranja</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-02-corredor-roxo.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-02-corredor-roxo.jpg" width="1280" height="960" alt="Corredor roxo" loading="lazy" decoding="async"></a>
+                <figcaption>Corredor roxo</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-03-antessala-da-deise.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-03-antessala-da-deise.jpg" width="1280" height="960" alt="Antessala da Deise" loading="lazy" decoding="async"></a>
+                <figcaption>Antessala da Deise</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-04-passagem-preta.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-04-passagem-preta.jpg" width="1280" height="960" alt="Passagem preta" loading="lazy" decoding="async"></a>
+                <figcaption>Passagem preta</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-05-presidencia-da-porta.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-05-presidencia-da-porta.jpg" width="1280" height="960" alt="Presidência, vista da porta" loading="lazy" decoding="async"></a>
+                <figcaption>Presidência, vista da porta</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-06-mesa-de-magaiver.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-06-mesa-de-magaiver.jpg" width="1280" height="960" alt="Mesa de Magaiver" loading="lazy" decoding="async"></a>
+                <figcaption>Mesa de Magaiver</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-07-sala-de-vidro-e-recanto-roxo.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-07-sala-de-vidro-e-recanto-roxo.jpg" width="1280" height="960" alt="Sala de vidro e recanto roxo" loading="lazy" decoding="async"></a>
+                <figcaption>Sala de vidro e recanto roxo</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-09-cafe-do-lado-leste.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-09-cafe-do-lado-leste.jpg" width="1280" height="960" alt="Café do lado leste" loading="lazy" decoding="async"></a>
+                <figcaption>Café do lado leste</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-10-escritorio-andar-28.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-10-escritorio-andar-28.jpg" width="1280" height="960" alt="Escritório, andar 28" loading="lazy" decoding="async"></a>
+                <figcaption>Escritório, andar 28</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-11-escritorio-andar-29.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-11-escritorio-andar-29.jpg" width="1280" height="960" alt="Escritório, andar 29" loading="lazy" decoding="async"></a>
+                <figcaption>Escritório, andar 29</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-13-torre-do-noroeste.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-13-torre-do-noroeste.jpg" width="1280" height="960" alt="A torre, vista do noroeste" loading="lazy" decoding="async"></a>
+                <figcaption>A torre, vista do noroeste</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-14-vidro-de-perto.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-14-vidro-de-perto.jpg" width="1280" height="960" alt="O vidro, de perto" loading="lazy" decoding="async"></a>
+                <figcaption>O vidro, de perto</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-16-planta-do-andar-28.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-16-planta-do-andar-28.jpg" width="1280" height="960" alt="Planta do andar 28" loading="lazy" decoding="async"></a>
+                <figcaption>Planta do andar 28</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-planta-andar-33.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-planta-andar-33.jpg" width="1148" height="2050" alt="Planta do último andar, o 33" loading="lazy" decoding="async"></a>
+                <figcaption>Planta do último andar, o 33</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r07-v014-resumo-r07.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r07-v014-resumo-r07.jpg" width="2400" height="1932" alt="Resumo dos interiores" loading="lazy" decoding="async"></a>
+                <figcaption>Resumo dos interiores</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">A torre da Atlas por fora (R06, v013)</h2>
+            <p class="char-lead">Heliponto, elevador panorâmico e a vista da presidência.</p>
+            <div class="char-grid maquete">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-1-inteira-do-noroeste.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-1-inteira-do-noroeste.jpg" width="1280" height="960" alt="A torre inteira, do noroeste, v013" loading="lazy" decoding="async"></a>
+                <figcaption>A torre inteira, do noroeste</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-2-inteira-do-sul.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-2-inteira-do-sul.jpg" width="1280" height="960" alt="A torre inteira, do sul, v013" loading="lazy" decoding="async"></a>
+                <figcaption>A torre inteira, do sul</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-3-topo-e-heliponto.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-3-topo-e-heliponto.jpg" width="1280" height="960" alt="Topo e heliponto, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Topo e heliponto</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-4-elevador-na-ponta-norte.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-4-elevador-na-ponta-norte.jpg" width="1280" height="960" alt="Elevador na ponta norte, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Elevador na ponta norte</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-5-da-faria-lima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-5-da-faria-lima.jpg" width="1280" height="960" alt="Vista da Faria Lima, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Vista da Faria Lima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-6-presidencia-mesa.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-6-presidencia-mesa.jpg" width="1280" height="960" alt="Vista da mesa da presidência, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Vista da mesa da presidência</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-7-corredor.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-7-corredor.jpg" width="1280" height="960" alt="Corredor do último andar, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Corredor do último andar</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-8-soberana-vista-da-presidencia.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-8-soberana-vista-da-presidencia.jpg" width="1280" height="960" alt="A Soberana, vista da presidência, v013" loading="lazy" decoding="async"></a>
+                <figcaption>A Soberana, vista da presidência</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-9-cafeteria-recuperada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-9-cafeteria-recuperada.jpg" width="1280" height="960" alt="Cafeteria, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Cafeteria</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-v013-resumo-r06.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-v013-resumo-r06.jpg" width="2400" height="1288" alt="Resumo da torre, v013" loading="lazy" decoding="async"></a>
+                <figcaption>Resumo da torre</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">A torre, primeira versão (R06)</h2>
+            <p class="char-lead">As quatro faces, o jardim e a chegada pela avenida.</p>
+            <div class="char-grid maquete">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-norte.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-norte.jpg" width="1280" height="960" alt="Face norte" loading="lazy" decoding="async"></a>
+                <figcaption>Face norte</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-sul.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-sul.jpg" width="1280" height="960" alt="Face sul" loading="lazy" decoding="async"></a>
+                <figcaption>Face sul</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-leste.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-leste.jpg" width="1280" height="960" alt="Face leste" loading="lazy" decoding="async"></a>
+                <figcaption>Face leste</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-oeste.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-oeste.jpg" width="1280" height="960" alt="Face oeste" loading="lazy" decoding="async"></a>
+                <figcaption>Face oeste</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-oeste-perto.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-face-oeste-perto.jpg" width="1280" height="960" alt="Face oeste, de perto" loading="lazy" decoding="async"></a>
+                <figcaption>Face oeste, de perto</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-ponta-norte.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-ponta-norte.jpg" width="1280" height="960" alt="Ponta norte" loading="lazy" decoding="async"></a>
+                <figcaption>Ponta norte</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-cabine-325.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-cabine-325.jpg" width="1280" height="960" alt="Vista da cabine do elevador" loading="lazy" decoding="async"></a>
+                <figcaption>Vista da cabine do elevador</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-jardim-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-jardim-cima.jpg" width="1280" height="960" alt="Jardim, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Jardim, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-faria-lima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-faria-lima.jpg" width="1280" height="960" alt="Da Faria Lima, ângulo A" loading="lazy" decoding="async"></a>
+                <figcaption>Da Faria Lima, ângulo A</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-faria-lima-b.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-faria-lima-b.jpg" width="1280" height="960" alt="Da Faria Lima, ângulo B" loading="lazy" decoding="async"></a>
+                <figcaption>Da Faria Lima, ângulo B</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r06-r06-faria-lima-c.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r06-r06-faria-lima-c.jpg" width="1280" height="960" alt="Da Faria Lima, ângulo C" loading="lazy" decoding="async"></a>
+                <figcaption>Da Faria Lima, ângulo C</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">A Soberana na cidade (R10)</h2>
+            <p class="char-lead">Volume parado de 120 m, só para proporção.</p>
+            <div class="char-grid maquete">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-1-nasce-da-rua.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-1-nasce-da-rua.jpg" width="1280" height="800" alt="Onde ela nasce, vista da rua" loading="lazy" decoding="async"></a>
+                <figcaption>Onde ela nasce, vista da rua</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-2-nasce-do-alto.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-2-nasce-do-alto.jpg" width="1280" height="800" alt="Onde ela nasce, vista do alto" loading="lazy" decoding="async"></a>
+                <figcaption>Onde ela nasce, vista do alto</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-3-erguida-na-torre.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-3-erguida-na-torre.jpg" width="1280" height="800" alt="Erguida diante da torre" loading="lazy" decoding="async"></a>
+                <figcaption>Erguida diante da torre</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-4-erguida-de-lado.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-4-erguida-de-lado.jpg" width="1280" height="800" alt="Erguida, de lado" loading="lazy" decoding="async"></a>
+                <figcaption>Erguida, de lado</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-a-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-a-frente.jpg" width="1280" height="800" alt="Andando, de frente" loading="lazy" decoding="async"></a>
+                <figcaption>Andando, de frente</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-b-45.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-b-45.jpg" width="1280" height="800" alt="Andando, a 45 graus" loading="lazy" decoding="async"></a>
+                <figcaption>Andando, a 45 graus</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-c-lado.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-c-lado.jpg" width="1280" height="800" alt="Andando, de lado" loading="lazy" decoding="async"></a>
+                <figcaption>Andando, de lado</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-d-erguida-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-d-erguida-frente.jpg" width="1280" height="800" alt="Erguida, de frente" loading="lazy" decoding="async"></a>
+                <figcaption>Erguida, de frente</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-e-erguida-45.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-e-erguida-45.jpg" width="1280" height="800" alt="Erguida, a 45 graus" loading="lazy" decoding="async"></a>
+                <figcaption>Erguida, a 45 graus</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r10-v015-resumo-r10.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r10-v015-resumo-r10.jpg" width="1920" height="1932" alt="Resumo da Soberana na cidade" loading="lazy" decoding="async"></a>
+                <figcaption>Resumo da Soberana na cidade</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Av. Faria Lima (R04)</h2>
+            <p class="char-lead">Cinco trechos: de cima, da calçada e de dentro da cafeteria.</p>
+            <div class="char-grid maquete">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n4-1-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n4-1-de-cima.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 4, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 4, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n4-2-calcada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n4-2-calcada.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 4, da calçada" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 4, da calçada</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n4-3-cafeteria.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n4-3-cafeteria.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 4, de dentro da cafeteria" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 4, de dentro da cafeteria</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n3-1-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n3-1-de-cima.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 3, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 3, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n3-2-calcada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n3-2-calcada.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 3, da calçada" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 3, da calçada</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n3-3-cafeteria.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n3-3-cafeteria.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 3, de dentro da cafeteria" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 3, de dentro da cafeteria</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n2-1-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n2-1-de-cima.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 2, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 2, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n2-2-calcada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n2-2-calcada.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 2, da calçada" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 2, da calçada</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n2-3-cafeteria.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n2-3-cafeteria.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 2, de dentro da cafeteria" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 2, de dentro da cafeteria</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n1-1-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n1-1-de-cima.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 1, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 1, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n1-2-calcada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n1-2-calcada.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 1, da calçada" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 1, da calçada</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-n1-3-cafeteria.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-n1-3-cafeteria.jpg" width="1280" height="960" alt="Faria Lima, trecho norte 1, de dentro da cafeteria" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho norte 1, de dentro da cafeteria</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-s-1-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-s-1-de-cima.jpg" width="1280" height="960" alt="Faria Lima, trecho sul, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho sul, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r04-s-2-calcada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r04-s-2-calcada.jpg" width="1280" height="960" alt="Faria Lima, trecho sul, da calçada" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, trecho sul, da calçada</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">A cidade (R03 e R05)</h2>
+            <p class="char-lead">A base da cidade, comparada com a foto aérea.</p>
+            <div class="char-grid maquete">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r05-cidade-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r05-cidade-de-cima.jpg" width="1280" height="960" alt="A cidade, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>A cidade, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r05-de-cima-comparada.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r05-de-cima-comparada.jpg" width="2000" height="1044" alt="Foto aérea e maquete, lado a lado" loading="lazy" decoding="async"></a>
+                <figcaption>Foto aérea e maquete, lado a lado</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r05-calcadas.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r05-calcadas.jpg" width="2280" height="1228" alt="Vistas da calçada" loading="lazy" decoding="async"></a>
+                <figcaption>Vistas da calçada</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r03-1-de-cima.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r03-1-de-cima.jpg" width="1280" height="960" alt="Primeira base, de cima" loading="lazy" decoding="async"></a>
+                <figcaption>Primeira base, de cima</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r03-2-do-norte.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r03-2-do-norte.jpg" width="1280" height="960" alt="Vista do norte" loading="lazy" decoding="async"></a>
+                <figcaption>Vista do norte</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r03-3-calcada-ponto-zero.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r03-3-calcada-ponto-zero.jpg" width="1280" height="960" alt="Da calçada, no ponto zero" loading="lazy" decoding="async"></a>
+                <figcaption>Da calçada, no ponto zero</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r03-4-do-alto-da-torre.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r03-4-do-alto-da-torre.jpg" width="1280" height="960" alt="Do alto da torre" loading="lazy" decoding="async"></a>
+                <figcaption>Do alto da torre</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/r03-candidatos-a-desabar.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/r03-candidatos-a-desabar.jpg" width="1496" height="1980" alt="Candidatos a desabar, na foto aérea" loading="lazy" decoding="async"></a>
+                <figcaption>Candidatos a desabar, na foto aérea</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Mapa do depois · v018</h2>
+            <p class="char-lead">Versão anterior.</p>
+            <div class="char-grid maquete cheia">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-1-mapa-da-destruicao.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-1-mapa-da-destruicao.jpg" width="2020" height="1800" alt="Mapa da destruição, v018" loading="lazy" decoding="async"></a>
+                <figcaption>Mapa da destruição</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-2-torre-em-tres-partes.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-2-torre-em-tres-partes.jpg" width="2010" height="1342" alt="A torre em três partes, v018" loading="lazy" decoding="async"></a>
+                <figcaption>A torre em três partes</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-3-avenida-antes-e-depois.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-3-avenida-antes-e-depois.jpg" width="2010" height="1342" alt="Faria Lima, antes e depois, v018" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, antes e depois</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-4-regioes-marcadas.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v018-4-regioes-marcadas.jpg" width="2010" height="1342" alt="Regiões marcadas, v018" loading="lazy" decoding="async"></a>
+                <figcaption>Regiões marcadas</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Mapa do depois · v017</h2>
+            <p class="char-lead">Primeira versão.</p>
+            <div class="char-grid maquete cheia">
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v017-1-mapa-da-destruicao.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v017-1-mapa-da-destruicao.jpg" width="2020" height="1800" alt="Mapa da destruição, v017" loading="lazy" decoding="async"></a>
+                <figcaption>Mapa da destruição</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v017-2-torre-antes-e-depois.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v017-2-torre-antes-e-depois.jpg" width="2010" height="1342" alt="A torre, antes e depois, v017" loading="lazy" decoding="async"></a>
+                <figcaption>A torre, antes e depois</figcaption>
+              </figure>
+              <figure>
+                <a href="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v017-3-avenida-antes-e-depois.jpg" target="_blank" rel="noopener noreferrer"><img src="pesquisa/referencias-visuais/ep01-atlas/mapa-depois-v017-3-avenida-antes-e-depois.jpg" width="2010" height="1342" alt="Faria Lima, antes e depois, v017" loading="lazy" decoding="async"></a>
+                <figcaption>Faria Lima, antes e depois</figcaption>
+              </figure>
+            </div>
+        </div>
+      </dialog>
     </section>
 
     <section id="propostas">
@@ -2310,7 +2705,7 @@
     <section id="onde">
       <h2>Onde está</h2>
       <ul>
-        <li><strong>Documento mestre canônico: versão 1.5, de 17 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
+        <li><strong>Documento mestre canônico: versão 1.6, de 20 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
         <li>Pasta de trabalho: <code>TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR</code></li>
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
         <li>Coordenadas e KML: <a href="pesquisa/geo/LINKS-MAPS-EARTH.md" target="_blank" rel="noopener noreferrer">pesquisa/geo</a></li>
@@ -2324,6 +2719,11 @@
     </section>
 
     <section id="mudancas">
+      <h2>O que mudou na versão 1.6</h2>
+      <ul>
+        <li><strong>Lugares e geografia:</strong> entra a Empresa Atlas, na Av. Faria Lima, com 82 imagens da maquete 3D. <a href="#empresa-atlas">Ver a Atlas</a></li>
+        <li><strong>Episódio 1:</strong> a galeria do Le Truc, da Publicis, ganhou as fotos do escritório.</li>
+      </ul>
       <h2>O que mudou na versão 1.5</h2>
       <ul>
         <li><strong>Magaiver:</strong> quatro chapas novas. Terno preto, camisa listrada clara e gravata preta. Saíram as fotos anteriores. <a href="#magaiver">Ver o Magaiver</a></li>
