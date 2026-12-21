@@ -2,13 +2,13 @@
 
 > **Para agentes:** sub-skill obrigatória: `superpowers:executing-plans` (recomendada) ou `superpowers:subagent-driven-development`, para executar este plano rodada por rodada. Os passos usam caixas (`- [ ]`) para acompanhamento.
 
-**Objetivo:** montar no Blender a maquete 3D cinza (blockout) do trecho de São Paulo que o Mestre marcou, pôr nela a torre de Magaiver depois da cidade pronta, animar a chegada e o ataque da Soberana, e entregar uma prova cinza por plano para virar filmagem no Google Flow.
+**Objetivo:** usar a maquete 3D cinza (blockout) de São Paulo para fazer a destruição da cidade e definir a posição dos elementos, dos personagens e os movimentos de câmera, e entregar uma prova cinza por plano para o Google Flow.
 
 **Arquitetura:**
-- Cada rodada é um prompt, com as imagens que o acompanham, e um script guardado no repositório. O script é testado num Blender à parte e só depois roda no Blender do Mestre, pela ponte. Se o arquivo do Blender estragar, basta rodar os scripts de novo, na ordem.
-- A cidade vem de dados abertos. Onde há destruição, o prédio real dá lugar a um prédio nosso, no mesmo lugar e com a mesma altura.
-- Magaiver e a Soberana vivem no mesmo relógio. O que ele vê da janela é o que está acontecendo na rua.
-- As torres do salto e as câmeras têm sessão própria, depois do blockout, como o Mestre pediu.
+- Cada rodada é um prompt e um script guardado no repositório. O script é testado num Blender à parte e só depois roda no Blender do Mestre, pela ponte.
+- A cidade vem de dados abertos. A destruição é feita no 3D: vidros, pedras, aço, prédios, carros, explosões, asfalto. A Soberana é só um volume parado, para proporção; a Soberana viva entra no Google Flow.
+- Magaiver e a Soberana vivem no mesmo tempo da história. O que ele vê da janela bate com a posição dela na rua naquele plano.
+- As torres do salto, as câmeras e as cenas internas da Atlas (a empresa de Magaiver) têm sessão própria, depois do blockout, como o Mestre pediu.
 
 **Ferramentas:** Claude Code (Opus 5.5) · MCP for Blender · Blender 5.3 · Cell Fracture 0.2.1 · Sun Position 4.4.0 · Google Flow (Omni Flash 1.2, Nano Banana 3, Veo 3.1 Lite) · gemini-video-mcp
 
@@ -19,7 +19,27 @@
 - `01 ESCALETA/ESCALETA_JETOUR_v1.0.html`, linhas 63 a 147: a base das perguntas (`docs/adr/0002-blockout-segue-a-escaleta.md`);
 - `06 BLOCKOUT 3D/GLOSSARY.md`: o nome de cada coisa.
 
-**Situação em 19/12/2026:** R00 a R05 feitas. O Mestre aprovou a cidade v1 (`blend/cidade_v003.blend`). R06 revista no Blender aberto: teto sem área externa, com heliponto; último andar inteiro da presidência; elevador marcado em laranja; parede do corredor de volta para dentro da torre. A Soberana voltou a ser só um bloco vermelho, 36 × 56 × 120 m, nascendo no meio da Faria Lima. As coordenadas anteriores do Earth ficaram: quatro retângulos amarelos, o quadrado vermelho da ocupação e o caminho vermelho. A área amarela nova de destruição entrou sem apagar essas marcas. Arquivo: `blend/cidade_v012.blend`. Falta o portão: o Mestre aprova a torre. A R07 não começa antes desse sim.
+**Situação em 20/12/2026:** R00 a R05 feitas; cidade v1 aprovada. R06 montada e conferida no Cursor, com heliponto, último andar todo da presidência e elevador em laranja. O Mestre aprovou a torre em 20/12/2026. R07 fechada: o Mestre manteve a planta do andar 33. R10 feita: a Soberana no ponto marcado, articulada na v015, depois trocada por um volume único e parado, a pedido do Mestre. Arquivo: `blend/cidade_v016.blend`. A v013 repôs as 4 cafeterias e os 4 bares apagados na v004 e pôs a Soberana no meio exato da avenida. As marcas do Mestre no Google Earth (área vermelha, caminho, quatro retângulos e a área amarela nova) estão na coleção MARCA e não se apagam.
+
+**Foco decidido pelo Mestre (20/12/2026), e vale sobre qualquer trecho deste plano:**
+- no 3D se fazem a destruição da rua e dos prédios, os vidros quebrando, as explosões, a posição dos elementos e dos personagens e os movimentos de câmera;
+- a Soberana não é articulada nem se move em 3D: é um volume parado, só para proporção, e entra viva no Google Flow;
+- as cenas internas da Atlas, a empresa de Magaiver, têm sessão própria.
+
+Onde um prompt abaixo diz que ela pisa, morde ou segura, o 3D faz só o efeito no cenário, no tempo certo; o gesto dela é do Flow.
+
+**A maquete tem dois momentos (Mestre, 20/12/2026):** ANTES e DEPOIS do ataque. Primeiro se mapeia o DEPOIS: o que cai, o que fica rasgado, o que é esmagado e como a torre da Atlas deita sobre o New Century. Só depois se faz a destruição em movimento, que leva de um ao outro. O mapa está em `cidade_v020.blend`, nas camadas de vista ANTES e DEPOIS, e em `06 BLOCKOUT 3D/destruicao/`.
+
+**A área da Atlas em arquivos separados (Mestre, 20/12/2026):** ele marcou em vermelho, na v019, a área em volta da torre. Ela foi recortada, igual à v019, em dois arquivos: `atlas-antes_v002.blend` (tudo de pé) e `atlas-depois_v003.blend` (destruído), com 399 prédios, cada um como peça própria. É neles que se decide, com ele, como a torre cai, o que ela derruba e para quais prédios o G700 salta.
+
+**Pedidos do Mestre sobre o mapa (20/12/2026), que valem sobre a ficha da torre e as rodadas R12, R15 e R18:**
+- **Regiões em vermelho:** as que ele marcou na v017 ficam mais destruídas, sem virar migalha: fachada rasgada pela garra, prédio cortado pela asa, construção baixa pisoteada. Ela anda de asas fechadas, e em alguns momentos a asa bate e corta. São 130 prédios altos e 198 baixos (`dados/marcacoes/`).
+- **Os 11 altos debaixo do caminho ficam de pé, destruídos**, com cerca de metade do volume. Só os quatro já escolhidos vão ao chão. Oito dos 11 ficam inteiros dentro da largura do corpo dela (45 m): o Mestre manteve o caminho como marcou (20/12/2026). Ela passa por dentro deles: nesse trecho, cada prédio se rompe no instante em que ela o atravessa, e o que sobra fica de pé.
+- **A Soberana na maquete é a escultura 3D do Mestre** (`escultura-3d/Soberana-3d.glb`), no lugar do volume tosco, parada, em quatro pontos do caminho: nasce, meio da avenida, saída da avenida e torre. Com 120 m até a crista da cabeça do meio: asas 325 m, comprimento 184 m, patas da frente 88 m. A Faria Lima tem 61 m de fachada a fachada: o tamanho ainda se acerta com o Mestre.
+- **Modo de trabalho pedido por ele:** passo a passo, mostrando cada coisa nova posta na cena e todas as imagens; as quatro últimas cidades abertas no Blender. Ainda sem animação: primeiro o lugar, depois a maquete detalhada da queda do prédio.
+- **Torre da Atlas em três partes:** o toco de pé (9 andares); o meio (8 andares), tombado a 66°; a ponta, dobrada a 54°, pousada no New Century. A segunda quebra acontece quando a torre cai e encosta, entre a primeira quebra e o ponto de apoio. O aço da estrutura prende as duas quebras. Na R15, `tomba()` gira o meio e a ponta juntos e só depois abre a segunda dobra. Os andares em que Magaiver volta para dentro se medem de novo nessa posição.
+
+**Caminho daqui em diante, com o mapa aprovado:** R14 (fachadas, de N4 a N1) com os tempos da R12, R17 (carros e explosões), R15 (prédios e torre, com a R08 antes), R19 (asfalto, com a R09 antes), câmeras, luz, provas e Google Flow.
 
 ---
 
@@ -40,7 +60,7 @@
 | Fontes proibidas | Google Maps, Earth e Street View não servem de base para modelar. Trechos de filme e fotos do Infinity Tower não vão ao Flow |
 | Crédito do filme | "Dados da cidade: © OpenStreetMap contributors; Overture Maps Foundation; Microsoft; Google Open Buildings; Prefeitura do Município de São Paulo (laser M3DC 2017 e GeoSampa)." |
 | Destruição | por `quebra.py`, com semente fixa, um evento por vez, gravada em quadros-chave. No fim de cada rodada, nenhuma peça depende da física |
-| Versões | `blend/cidade_v<nnn>.blend` novo antes de cada rodada. Nunca salvar por cima |
+| Versões | Alterar dentro da mesma cidade, sem gerar outra (Mestre, 20/12/2026). Em uso: `atlas-antes_v002.blend` e `atlas-depois_v003.blend` |
 | Git | nada é commitado sem o Mestre pedir. Ficam fora: `dados/`, `blend/`, `provas/`, `flow/**/volta/`, `ferramentas/bibliotecas/`, `ferramentas/extensoes/`, `*.blend1`, `__pycache__/` |
 | Downloads | só com OK no chat (nome, origem, tamanho). Os da cidade e das extensões já foram autorizados e feitos |
 | Vídeo | assistir inteiro, imagem e som (`gemini-video-mcp`). Proibido recortar quadro para analisar |
@@ -74,9 +94,10 @@ Valem em todas as rodadas. Saíram da base da cidade, das fichas oficiais ou de 
 | New Century | bloco 206: cantos (−85,5, −60,0), (−53,0, −49,4), (−63,8, −16,1), (−96,4, −26,7). Térreo de 6 m + 22 andares de 3,6 m + estacionamento de 4 m = **89,2 m**, com o piso do estacionamento a 85,2 m. A 60,5 m da torre |
 | Queda da torre | gira pela borda de sudoeste do andar 10, em (−4,6, 1,9, 48,5), para o rumo 230°. Encosta no New Century aos 58,6° e assenta em 60°. O prédio vizinho de 85 m (bloco 442) só seria tocado aos 68° |
 | Onde Magaiver pode voltar para dentro | andares 27 a 33: são os que, tombados, terminam em cima do New Century. No 28, a laje acaba de 2 a 9 m acima do telhado |
-| Caminho da Soberana | Faria Lima, de 1.689 a 74 m; depois Avenida Horácio Lafer: (−258, 14), (−222, 14), (−186, 34), (−150, 38), (−114, 38), (−78, 58), (−42, 42). São 241 m, arrancando só as quinas dos blocos 488, 489, 487, 442 e 430 |
-| Soberana | 160 m da pata ao alto da cabeça 1 erguida (recomendado; pergunta 7). Corpo de até 45 m de largura. Passo de 14 m/s |
-| O que se vê da presidência | entre 600 e 900 m na avenida, de 78% a 88% dela; a 400 m, 44%: os prédios tampam |
+| Caminho da Soberana | marcado pelo Mestre no Google Earth em 19/12/2026. Nasce no meio da Faria Lima, em (−898, 1377), a 1.593 m ao norte; passa por (−877, 1358), (−302, 326) e (−288, 55), e termina em (−31, 60), a 67 m da torre. São 1.708 m: 122 s a 14 m/s |
+| Área de destruição | polígono amarelo do Mestre: (−1059, 1417), (−331, −153), (64, −15), (−824, 1537). São 932 prédios, 264 deles com 15 m ou mais. Dentro estão a torre, o New Century e os quatro prédios da pergunta 29 |
+| Soberana | **120 m** de altura (o Mestre, 19/12/2026), um pouco maior que os prédios. Na maquete, bloco vermelho de 36 × 56 × 120 m. Corpo de até 45 m de largura. Passo de 14 m/s |
+| O que se vê da presidência | com 120 m, medido na v014 da mesa de Magaiver: 48% dela no ponto em que nasce (1.565 m na avenida); de 70% a 89% entre 1.365 e 765 m; 60% a 668 m; 98% a 468 m; 38% a 217 m, atrás dos prédios; 100% a 206 m da torre. O número da v013 estava errado: o ponto da mesa tinha caído fora da torre |
 | G700 | 5,198 × 2,050 × 1,956 m; entre-eixos 2,870; bitola 1,730; vão livre 0,230; 0 a 100 km/h em 4,6 s (https://jetourglobal.com/g700/specification) |
 | Rampa e voo | 120 km/h, rampa de 20° com 10 m de comprimento e borda a 3,4 m: voa 81 m em 2,6 s e chega a 10 m de altura |
 | Pessoas | 1,70 m, salvo número do Mestre |
@@ -85,7 +106,9 @@ Valem em todas as rodadas. Saíram da base da cidade, das fichas oficiais ou de 
 
 ## O relógio
 
-Proposta de tempos, a confirmar na R12. Os nomes dos acontecimentos viram marcadores; as rodadas usam o nome, e não o número do quadro.
+> A coluna da Soberana diz onde ela está em cada instante. Serve para o tempo da destruição e para pôr o volume parado em cada plano. Ela não é animada.
+
+Proposta de tempos, a confirmar na R12. Ela nasce a 1.593 m, e não a 1.689 m, e anda 1.708 m até a torre (122 s). Os nomes dos acontecimentos viram marcadores; as rodadas usam o nome, e não o número do quadro.
 
 **Montagem paralela (cenas 01 a 03), quadros 1 a 2.880: dois minutos, com as duas linhas ao mesmo tempo**
 
@@ -137,13 +160,15 @@ Nenhuma trava a R00. Cada uma é feita na rodada indicada, uma por vez, e a resp
 |---|---|---|---|
 | R06 | 23 | De que lado vem a Soberana e onde sobe o elevador | respondida em 19/12/2026: do norte; no recorte da ponta norte, de frente para ela |
 | R06 | 27 | Sacada na presidência | revista pelo Mestre em 19/12/2026: sem área externa; teto com heliponto; o último andar inteiro é a presidência de Magaiver |
-| R07 | — | Corredor, antessala e escritórios como na escaleta (:80 a :86, :117 e :118) | sim |
+| R07 | — | Interiores, respondida em 20/12/2026: tudo a partir das fotos da Publicis · Le Truc; o corredor segue as fotos laranja e roxa | sim |
 | R08 | 24 | Ponto de quebra da torre e andar do estacionamento | quebra no 10º andar; estacionamento no último andar do New Century |
 | R09 | 14 | Medidas do G700 | as da página oficial |
-| R10 | 7 | Altura da Soberana | 160 m |
-| R10 | 28 | Qual cabeça solta qual raio | 1 sombra, 2 ácido, 3 fogo, 4 gelo, 5 vento, 6 relâmpago, 7 som |
+| R12 | 32 | Com 120 m, a cabeça 1 fica 32 m abaixo do piso da presidência (152 m). Como ela chega à janela | ela se ergue e se apoia na torre; a pata dianteira crava na fachada |
+| R11 | 28 | Qual cabeça solta qual raio | 1 sombra, 2 ácido, 3 fogo, 4 gelo, 5 vento, 6 relâmpago, 7 som |
 | R11 | — | Portal de anéis como na escaleta (:144 a :147) | sim, com 12 m, a largura de uma pista |
-| R12 | 25 | De onde ela ataca a torre | entra pela Avenida Horácio Lafer e para a noroeste |
+| R12 | 25 | De onde ela ataca a torre. O caminho marcado termina em (−31, 60), a noroeste | parar ali e morder pelo lado sudoeste |
+| R15 | 33 | O que acontece com os 264 prédios altos da área amarela: todos no chão, ou os quatro desabam e os outros ficam rasgados | os quatro desabam; os outros perdem vidro, pedra e quinas |
+| R15 | 34 | O New Century está na área amarela, mas recebe a torre e o G700 sai dele. Quando ele é destruído | só depois que o G700 sai |
 | R12 | 30 | Quais cabeças atacam, e onde | 2, 3 e 4 embaixo; 5 e 6 no meio; 1 pela janela; 7 atravessa |
 | R12 | 31 | Onde fica a Deise depois da queda | some de vista quando a cabeça atravessa |
 | R12 | — | Sete momentos da escaleta ainda sem resposta: ela aparece em partes (:96), o eclipse (:98), a buzina (:120), o ataque ao New Century (:130), a mordida que erra (:141), o voo (:144) e ela se lança no portal (:147) | sim, um por um |
@@ -160,8 +185,8 @@ As cinco falhas mais prováveis, cada uma com teste na rodada dona:
 
 1. **Rua com cara certa e medida errada**, o ponto mais fraco dos agentes no VibePrevisBench. Teste na R05: largura e distância contra a base.
 2. **Escala que muda de um plano para outro.** Teste na R10 (tabela de escala) e em cada câmera na R20.
-3. **Relógio furado:** da janela, ela aparece num lugar; na rua, está em outro. Teste na R13: a posição em cada marcador contra a fórmula.
-4. **Coisas que se atravessam:** torre e vizinhos, G700 e destroços, gente e parede. Testes de colisão nas R15, R17 e R19.
+3. **Posição furada:** da janela, ela aparece num lugar; na rua, está em outro. Teste na R20: a mesma posição nos dois planos do mesmo instante.
+4. **Volumes que se atravessam:** Soberana e prédios, G700 e carros, gente e parede. Teste na R20, em cada plano.
 5. **O Flow mostra bloco cinza ou ignora a prova.** Teste na R25, com o caminho B de reserva na R26.
 
 ---
@@ -181,19 +206,21 @@ As cinco falhas mais prováveis, cada uma com teste na rodada dona:
     confere.py                       rodar(rodada, trecho=None); uma função r<nn>() por rodada (a partir da R00)
     avenida.py                       trecho(nome) (R04)
     torre.py                         torre(), interiores() (R06, R07)
+    mapa_depois.py                   mapa(), mostra(nome): a cidade depois do ataque, em volumes
+    escultura.py                     leve(glb, saida, faces): versão leve da escultura 3D do Mestre (R10)
+    soberana.py                      poe(altura): a escultura parada, em quatro pontos do caminho (R10)
+    torres.py, saltos.py             sessão das torres (R16)
     vizinho.py                       vizinho() (R08)
     carro.py                         carro() (R09)
-    soberana.py                      soberana(altura), anda(caminho, quadro, velocidade), olha(cabecas, alvo, inicio, fim) (R10, R13)
     objetos.py                       objetos() (R11)
     relogio.py                       EVENTOS, quadro(nome), marca() (R12)
+    fachadas.py                      fachada_cai(nome), trecho(nome) (R14)
     quedas.py                        avenida_cai(trecho), torre_cai(), por_dentro() (R15, R18)
     rua.py                           amassa(carro, quadro), explode(ponto, quadro), foge(pessoas) (R17)
     asfalto.py                       pisada(ponto, quadro), fenda(), rampa(), portal(), fuga() (R19)
-    torres.py, saltos.py             sessão das torres (R16)
     luz.py, provas.py                R22 e R23
   locacoes/L<nn>-<nome>/ficha.md     R01
   escala/tabela-de-escala.md         R10
-  decupagem/linha-do-tempo.md        R12
   decupagem/decupagem-ep01.md        sessão de câmeras
   flow/R<nn>-<plano>/LEIA.md         R25 em diante
 
@@ -246,7 +273,7 @@ Os passos são sempre estes; cada rodada traz só o que muda.
    ```powershell
    & "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe" --background "<RAIZ>\blend\cidade_v<nnn>.blend" --python "06 BLOCKOUT 3D\ferramentas\<script>.py" -- "<RAIZ>"
    ```
-4. **Blender do Mestre:** salvar a versão nova e rodar o mesmo script pela ponte. Cada script refaz só o que é dele.
+4. **Blender do Mestre:** rodar o mesmo script pela ponte, na maquete já aberta, e salvar nela mesma. Cada script refaz só o que é dele.
    ```python
    import sys; RAIZ = r'<RAIZ>'; F = r'<repositório>\06 BLOCKOUT 3D\ferramentas'; sys.path.insert(0, F)
    exec(open(F + r'\<script>.py', encoding='utf-8').read())
@@ -379,7 +406,7 @@ Corrija o que falhar. Depois mostre a vista de cima do Blender ao lado de C1 e u
 
 **Entrega:** `PRD_INF_*`, com o elevador panorâmico · **Perguntas:** 23 e 27 · **Anexar:** C2, T9, T8, T2, T1, T3
 
-- [ ] Prompt:
+- [x] Prompt:
 ```text
 Rodada R06 — Infinity Tower. A cidade está aprovada; a torre entra agora. Escreva torre.py com a função torre().
 1. Esconda o bloco CID_0444 e mande-o para a coleção GUIA.
@@ -396,28 +423,30 @@ Rodada R06 — Infinity Tower. A cidade está aprovada; a torre entra agora. Esc
 Mostre as quatro faces; a ponta norte de perto; a torre vista da Faria Lima, a 1,6 m do chão; e a vista de dentro da cabine a 100 m de
 altura, para o rumo 325°. Compare com T1, T2 e T9 e liste as diferenças.
 ```
-- [ ] Conferência: altura de 160,0 m (± 0,05); 34 lajes; área da laje de 2.224 m² (± 2%); piso do andar 10 a 48,5 m e do 33 a 152 m; de 66 a 74 painéis por andar; a cabine vai de 0 a 152 m sem tocar em nada; nenhuma peça cruza dois andares.
-- [ ] **Portão:** o Mestre aprova a torre.
+- [x] Conferência: altura de 160,0 m (± 0,05); 34 lajes; área da laje de 2.224 m² (± 2%); piso do andar 10 a 48,5 m e do 33 a 152 m; de 66 a 74 painéis por andar; a cabine vai de 0 a 152 m sem tocar em nada; nenhuma peça cruza dois andares.
+- [x] **Portão:** o Mestre aprovou a torre em 20/12/2026 (`blend/cidade_v013.blend`).
 
 ### R07 — Interiores da torre
 
-**Entrega:** `INT_*` e os móveis dos escritórios · **Pergunta:** corredor, antessala e escritórios · **Anexar:** T5, T6, T10, T11
+**Decisão do Mestre (20/12/2026):** todo o interior sai das fotos da Publicis · Le Truc que estão no DMC (`pesquisa/referencias-visuais/ep01-letruc-01` a `47`). O corredor segue as fotos 26 (laranja) e 47 (roxo). Vale mais que as medidas de decoração da escaleta.
 
-O desenho do andar 33 segue a ação. A cabeça 1 entra pelo oeste, onde fica a presidência. Magaiver foge para o leste e salta pelo vidro do corredor, na face que fica virada para cima quando a torre tomba.
+**Entrega:** `INT_*` e os móveis dos escritórios, em `interiores.py` · **Anexar:** fotos 26, 47, 29, 30, 31, 36, 41 e 43 da Le Truc
 
-- [ ] Prompt:
+O desenho do andar 33 segue a ação. Magaiver sai do elevador, atravessa o corredor, passa pela Deise e entra na sala dele por uma passagem preta que vai apertando. A cabeça 1 entra pelo oeste, onde fica a presidência. Como o corredor é fechado, Magaiver foge para o café do lado leste e salta pelo vidro dali, entre os pilares, na face que fica virada para cima quando a torre tomba. Esse trecho de 8 m fica sem móveis.
+
+- [x] Prompt:
 ```text
-Rodada R07 — Interiores da torre. Escreva interiores() em torre.py. Blocos simples.
-1. Térreo: a entrada e a porta do elevador (INT_SAGUAO).
-2. Andar 33, em volta do núcleo: o elevador chega na ponta norte; corredor de madeira de 36 m no lado leste, com 3 m de largura, 3 m de altura e
-   vidro do piso ao teto (INT_CORREDOR); antessala na ponta sul, com a mesa da Deise (INT_ANTESSALA); presidência em todo o lado oeste e
-   na ponta norte, toda de vidro, com mesa e poltrona (INT_PRESIDENCIA). O teto não tem área externa.
-3. Andares 28 a 31: escritórios abertos, com 40 mesas com computador e 6 impressoras por andar (FX_OBJ_<andar>_<nn>).
+Rodada R07 — Interiores da torre. Escreva interiores.py com a função interiores(). Formas simples, com as cores e as curvas da Le Truc.
+1. Térreo (INT_SAGUAO_00): arco preto na entrada, balcão verde, sofá branco curvo e túnel laranja na porta do elevador.
+2. Andar 33: hall laranja do elevador (INT_HALL_33); corredor em túnel de ripas, de 36 x 3 x 3 m, 18 m laranja e 18 m roxo, com portas pretas e
+   filete de luz (INT_CORREDOR_33); antessala com o balcão curvo da Deise (INT_ANTESSALA_33); passagem preta que aperta (INT_PASSAGEM_33);
+   presidência no oeste e na ponta norte, com estar laranja, mesa, sala de vidro e recanto roxo (INT_PRESIDENCIA_33); café no leste (INT_LOUNGE_33).
+3. Andares 28 a 31: escritórios abertos, com 40 mesas com computador e 6 impressoras por andar (FX_OBJ_<andar>_<nn>) e um estar de uma cor por andar.
 4. Cada móvel é um objeto solto, sem pai. Na queda, ele gira com a torre; na cena 05, passa para a física.
-Mostre a planta do andar 33 e uma vista de cada ambiente, a 1,6 m do piso. Compare os escritórios com T6 e T10.
+Mostre a planta do andar 33 e uma vista de cada ambiente, a 1,6 m do piso.
 ```
-- [ ] Conferência: corredor de 36 × 3 × 3 m; 184 móveis nos andares 28 a 31, todos apoiados na laje (± 0,02 m); nenhuma parede atravessa o vidro.
-- [ ] **Portão:** o Mestre aprova a planta do andar 33.
+- [x] Conferência: corredor de 36 × 3 × 3 m; 184 móveis nos andares 28 a 31, apoiados no piso (± 0,02 m); nada passa do vidro nem cruza núcleo, pilar ou poço; nenhum móvel bate em outro; o caminho do elevador até a mesa está livre. Na R06 entraram duas medidas: vidro e aço na linha da fachada (± 0,15 m) e cabine alinhada com o poço.
+- [x] **Portão:** em 20/12/2026 o Mestre mandou manter a planta assim. Os ajustes ficam para a sessão das cenas internas da Atlas.
 
 ### R08 — New Century
 
@@ -455,24 +484,13 @@ Mostre perfil, frente, traseira e teto ao lado de G1 a G4 e liste as diferenças
 ```
 - [ ] Conferência: comprimento, largura, altura, entre-eixos, bitola e vão livre a até 2 cm das medidas oficiais.
 
-### R10 — Soberana e tabela de escala
+### R10 — Soberana: tamanho e proporção
 
-**Entrega:** `DRG_*` e `escala/tabela-de-escala.md` · **Perguntas:** 7 e 28 · **Anexar:** S1, S2, S3, S4, S5
+**Entrega:** `DRG_SOBERANA_REF` e `escala/tabela-de-escala.md`
 
-- [ ] Prompt:
-```text
-Rodada R10 — Soberana e tabela de escala. Antes, leia LEIA-PRIMEIRO.md e ficha/ficha-do-dragao.md da pasta canônica. Não grave nada lá.
-Escreva soberana.py com a função soberana(altura).
-1. Peças simples (cápsulas, cones, placas), na proporção de S1 a S4: corpo, peito, quatro patas, duas asas, sete pescoços, sete cabeças com
-   mandíbula e sete caudas. A altura é a minha resposta. Corpo com até 45 m de largura, para caber na avenida; asas abertas só acima dos 90 m.
-2. Nomes por número, como em S5: DRG_CAB_1 a 7, DRG_PESC_1 a 7, DRG_CAUDA_1 a 7, DRG_PATA_1 a 4, DRG_ASA_1 e 2. Vista de frente, da esquerda para a
-   direita do quadro: 3, 2, 4, 5, 1; depois a 6, no alto, e a 7, embaixo dela. A 1 é a maior.
-3. Esqueleto simples (DRG_ARM): um osso por segmento, cada peça presa ao seu osso. Um alvo por cabeça (DRG_ALVO_1 a 7) e por pata (DRG_APOIO_1 a 4).
-4. Escreva escala/tabela-de-escala.md, em metros: Soberana, cabeça 1, pata, torre, New Century, primeira fila (mediana), G700 e pessoa.
-Mostre frente, lado e 45°, com a torre, o G700 e uma pessoa no quadro. Compare com S1 a S4 e liste as diferenças.
-```
-- [ ] Conferência: 7 cabeças, 7 caudas, 4 patas, 2 asas; altura da resposta (± 1 m); corpo de até 45 m; a ordem das cabeças de frente bate com S5; erguida, a cabeça 1 tem os olhos entre 152 e 160 m, na altura da presidência.
-- [ ] **Portão:** o Mestre aprova a escala e a silhueta.
+- [x] **Trocado em 20/12/2026 (v020)** pela escultura 3D do Mestre, com `soberana.poe(120)`. O item abaixo é o histórico.
+- [x] Volume único e parado, feito com `soberana.referencia(120)`, na proporção de S1 a S4: 120 m de altura, 56 m de largura com as cabeças, 193 m de comprimento. No ponto marcado pelo Mestre, de frente para o caminho. Sem esqueleto e sem animação.
+- [x] Conferência: `R10 OK`.
 
 ### R11 — Pessoas, raios, rampa e portal
 
@@ -518,23 +536,7 @@ Não invente acontecimento. O que eu não tiver respondido fica de fora e aparec
 
 ### R13 — A Soberana em cena
 
-**Entrega:** a animação dela, do começo ao fim · **Anexar:** S2, S3, S5
-
-- [ ] Prompt:
-```text
-Rodada R13 — A Soberana em cena. Escreva em soberana.py as funções anda(caminho, quadro, velocidade) e olha(cabecas, alvo, inicio, fim).
-Use os marcadores da R12.
-1. Chegada: ela anda pelo eixo da Faria Lima, de 1.689 a 74 m, a 14 m/s. Ciclo de 96 quadros: uma pata pousa a cada 24 quadros e não escorrega.
-   Asas recolhidas entre os prédios.
-2. C03_olhar: a cabeça 1 vira para Magaiver e, em até 24 quadros, as outras seis também. Segure 48 quadros.
-3. C04_chega: ela entra pela Avenida Horácio Lafer, pelo caminho de "Medidas que valem", e para em (−42, 42), virada para a torre.
-4. C04_mordida, C04_janela e C04_travessia: cada cabeça no lugar que eu respondi, com a boca fechando no quadro do marcador.
-   Entre C04_tombo e C05_encosto, ela segura e aperta a torre.
-5. Cena 07: ela persegue o G700, chega mais perto a cada bocada, erra em C07_mordida e se lança em C07_lanca.
-6. Cada raio liga no quadro do evento e desliga no fim.
-Mostre três quadros por acontecimento (início, golpe e fim) e a vista da presidência nos quadros 1.441, 1.680, 1.868 e 2.211.
-```
-- [ ] Conferência: posição na avenida em cada marcador contra a fórmula (± 5 m); pata apoiada desliza até 0,3 m; em `C03_olhar`, as sete cabeças apontam para Magaiver (± 5°); da presidência, entre 600 e 850 m, vê-se 70% dela ou mais; o corpo só toca nos blocos 488, 489, 487, 442 e 430.
+**Cancelada como animação (20/12/2026).** A Soberana não é articulada nem se move em 3D. Em cada plano, o volume parado dela vai para a posição daquele instante, só para proporção. A Soberana viva entra no Google Flow.
 
 ### R14 — Vidro, pedra e aço na avenida
 
@@ -600,6 +602,8 @@ Mostre, por trecho, um quadro da calçada, a 1,6 m, e um de dentro da cafeteria 
 
 ### R18 — Por dentro da torre e do estacionamento
 
+> Vai para a sessão das cenas internas da Atlas. Fica parada até lá.
+
 **Entrega:** a presidência, os escritórios e o estacionamento em ação · **Anexar:** T6, P1, P2 (referência: vídeo 1, 3:03 a 3:45 e 5:26 a 5:29)
 
 - [ ] Prompt:
@@ -648,6 +652,8 @@ Rodada R19 — Asfalto, fenda, rampa e portal. Escreva asfalto.py com pisada(pon
 
 ### R16 — As três torres de vidro e os saltos
 
+> Sessão própria, com o Mestre.
+
 **Entrega:** `PRD_TS_1` a `3` e a cena 06 · **Perguntas:** lugar, altura e distância das torres; marquises, antenas e cabeças que perseguem · **Anexar:** C3, G1 (referência: vídeo 3, 0:34 a 0:36)
 
 Contas já prontas, para decidir com número: com 35 m de piso livre, o G700 chega a 74 km/h. Num vão de 20 m, ele cai 4,6 m; de 25 m, 7,3 m; de 30 m, 10,4 m. O estacionamento de onde ele sai está a 85,2 m.
@@ -677,9 +683,9 @@ Mostre três quadros por salto: saída, meio do vão e pouso.
 
 ---
 
-## Fase 6 — Sessão de câmeras (pedida pelo Mestre)
+## Fase 6 — Posições e câmeras
 
-### R20 — Câmeras, cena por cena e plano por plano
+### R20 — Posições e câmeras, plano por plano
 
 **Entrega:** `CAM_*` e `decupagem/decupagem-ep01.md` · **Perguntas:** 9, 10 e 26 · **Anexar:** nada
 
@@ -701,12 +707,13 @@ Ponto de partida da sessão. O Mestre decide cada plano.
 
 - [ ] Prompt, uma vez por cena:
 ```text
-Rodada R20 — Câmeras: <cena>, de <marcador> a <marcador>. Um plano por vez.
-1. Proponha o plano: o que ele mostra, duração (3 a 10 s), altura, lente, movimento e por quê. Mostre o primeiro quadro, o do meio e o último, com a
+Rodada R20 — Posições e câmeras: <cena>. Um plano por vez.
+1. Proponha o plano: o que ele mostra, onde ficam a Soberana, os personagens e o G700, duração (3 a 10 s), altura, lente, movimento e por quê.
+   A Soberana fica parada; a destruição corre no tempo dela. Mostre o primeiro quadro, o do meio e o último, com a
    moldura da zona segura.
 2. Espere a minha resposta antes do plano seguinte.
 3. Aprovado, grave a câmera CAM_C<cena>P<nn>: vertical, 1080 × 1920, movimento em quadros-chave, marcador no início.
-4. Confira: a ação dentro da zona segura; a escala contra escala/tabela-de-escala.md; a Soberana onde o relógio manda; o mesmo lado da ação do
+4. Confira: a ação dentro da zona segura; a escala contra escala/tabela-de-escala.md; a Soberana na posição combinada; o mesmo lado da ação do
    plano anterior.
 5. Escreva a linha do plano em decupagem/decupagem-ep01.md.
 ```
@@ -823,21 +830,21 @@ Passos do `LEIA.md`, com os nomes dos botões a confirmar no próprio piloto:
 
 - [ ] Prompt A, curto:
 ```text
-Turn this gray 3D blockout into realistic cinematic live-action footage of São Paulo, Brazil, vertical 9:16. Heavy rain, dark storm clouds, thick smoke and a low blood-red sun on the horizon. Use the blockout only as a guide for camera movement, layout, scale and timing. Do not show any gray blocks or untextured shapes in the final video. The giant creature is the seven-headed dragon from the reference images. Keep the camera path and the timing of every event exactly as in the blockout.
+Turn this gray 3D blockout into realistic cinematic live-action footage of São Paulo, Brazil, vertical 9:16. Heavy rain, dark storm clouds, thick smoke and a low blood-red sun on the horizon. Use the blockout only as a guide for camera movement, layout, scale and the timing of the destruction. Do not show any gray blocks or untextured shapes in the final video. The motionless creature in the blockout is only a placeholder for size and position: replace it with the living seven-headed dragon from the reference images. Keep the camera path, the breaking glass, the falling debris and the explosions exactly as in the blockout. Action: <what happens in the shot>.
 ```
 - [ ] Prompt B, com tempo:
 ```text
-Turn this gray 3D blockout into realistic cinematic live-action footage, vertical 9:16, in a single unbroken shot. Use the blockout only as a guide for camera movement, building layout, scale and the timing of the action. Do not show any gray blocks, untextured shapes or wireframes.
+Turn this gray 3D blockout into realistic cinematic live-action footage, vertical 9:16, in a single unbroken shot. Use the blockout only as a guide for camera movement, building layout, scale, the position of each element and the timing of the destruction. Do not show any gray blocks, untextured shapes or wireframes.
 Setting: <place of the shot, e.g. "a wide business avenue in São Paulo, Brazil">, heavy rain that never stops, dark storm clouds, thick smoke filling the sky, low blood-red sun on the horizon, sun direction as in the blockout.
-The giant creature is the dragon from the reference images: dark body, seven heads on long plated necks, each head a different color, fire glowing inside the eyes, orange and wine-colored leather wings, bone-colored chest, seven tails. It is as tall as the 160-meter glass tower and about twice as tall as the other tall buildings on the avenue.
+The motionless creature in the blockout is only a placeholder for size and position: replace it with the living dragon from the reference images: dark body, seven heads on long plated necks, each head a different color, fire glowing inside the eyes, orange and wine-colored leather wings, bone-colored chest, seven tails. It is 120 meters tall, taller than almost every building on the avenue and shorter than the 160-meter glass tower. Keep its size exactly as in the blockout.
 Action: <timeline of the shot, e.g. "At the start, ... After 2 seconds, ... After 4 seconds, ...">.
-Keep the same camera move, the same building positions and the same moment for each event as in the blockout. Do not add on-screen text, logos or watermarks.
+Keep the same camera move, the same building positions and the same moment for each break, fall and explosion as in the blockout. Do not add on-screen text, logos or watermarks.
 ```
 - [ ] Correção, na mesma conversa:
 ```text
 Keep everything else the same. <one change only, e.g. "Make all seven heads of the dragon clearly visible above the towers.">
 ```
-- [ ] Conferência: o agente assiste a cada volta inteira e marca: câmera com o mesmo movimento e o mesmo enquadramento no começo e no fim; prédios no lugar; sete cabeças quando a prova mostra sete; cada evento a até 0,5 s do marcador; nenhum bloco cinza; 9:16; nenhum texto na imagem.
+- [ ] Conferência: o agente assiste a cada volta inteira e marca: câmera com o mesmo movimento e o mesmo enquadramento no começo e no fim; prédios no lugar; sete cabeças quando a prova mostra sete; cada quebra, queda e explosão a até 0,5 s do marcador; nenhum bloco cinza; 9:16; nenhum texto na imagem.
 - [ ] **Portão:** se o A ou o B passou, ele vale para todos os planos. Se os dois falharam em câmera ou em tempo, segue a R26.
 
 ### R26 — Caminho B, só se o piloto reprovar o A
@@ -886,15 +893,15 @@ In a single unbroken shot, the camera <movement from the shot list>. <action wit
 | Carros amassados e explosões que continuam | R17 |
 | Prédios que desabam; a torre que tomba e encosta | R15 |
 | Asfalto, fenda, rampa e portal | R19 |
-| Tudo causado pela Soberana | R10 e R13 |
-| Montagem paralela, com a Deise vendo primeiro | O relógio, R12, R21 e R28 |
+| Tudo causado pela Soberana | Google Flow, R25 a R27 |
+| Montagem paralela, com a Deise vendo primeiro | R20, R21 e R28 |
 | Três torres de vidro, em sessão própria | R16 |
-| Movimento de câmera, em sessão própria | R20 e R21 |
+| Movimento de câmera e posição dos elementos e personagens | R20 e R21 |
 | Luz, tempestade e fumaça | R22 |
 | Prompt e imagens de cada rodada | todas as rodadas e "Imagens para anexar" |
 | Google Flow | R25 a R28 |
 
-**O que pode mudar o plano:** a altura da Soberana (R10) e a rota do ataque (R12) mexem nos tempos; o lugar em que o G700 pousa (R16) mexe no começo da cena 07; o piloto (R25) decide o caminho no Flow.
+**O que pode mudar o plano:** as respostas do Mestre em cada plano da R20 e o piloto (R25), que decide o caminho no Flow.
 
 **O que não está provado:** que o Omni Flash 1.2 respeita câmera, escala e tempo de uma prova cinza com destruição. Não há teste público. Por isso o piloto vem antes da produção.
 

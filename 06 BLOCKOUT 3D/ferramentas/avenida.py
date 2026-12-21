@@ -254,6 +254,14 @@ def loja(nome, tipo, lugar, col, r):
     return [(o + u * x + f * y, f if k != 9 and r.random() < .7 else -f) for k, (x, y) in enumerate(gente)]
 
 
+def repoe_lojas(nome):
+    """refaz so a cafeteria e o bar do trecho, no mesmo lugar, se tiverem sumido"""
+    col = bpy.data.collections['FL_' + nome]; av = [b for b in le('predios') if b['avenida']]; feitas = []
+    for lado, tipo in ((-1, 'CAFE'), (1, 'BAR')):
+        if f'INT_{tipo}_{nome}' not in bpy.data.objects: loja(nome, tipo, lugar_da_loja(nome, lado, av)[2], col, random.Random(0)); feitas.append(tipo)
+    return feitas
+
+
 def carros(nome, E, col, r):
     tipos = {'ONIBUS': (12, _modelo('VEI_ONIBUS', [(-1.3, 1.3, -6, 6, .35, 3.2, 'ONIBUS'), (-1.31, 1.31, -5.6, 5.6, 1.5, 2.5, 'VIDRO')] + [(x, x + .3, y - .5, y + .5, 0, 1, 'ACO') for x in (-1.25, .95) for y in (-3.8, 3.6)]))}
     for c in range(3): tipos[c] = (4.5, _modelo(f'VEI_CARRO_{c}', [(-.9, .9, -2.25, 2.25, .3, .9, f'CARRO_{c}'), (-.8, .8, -1.5, .9, .9, 1.5, 'VIDRO')] + [(x, x + .22, y - .32, y + .32, 0, .64, 'ACO') for x in (-.88, .66) for y in (-1.4, 1.4)]))

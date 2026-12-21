@@ -7,7 +7,7 @@ import bpy, json, math, os, sys
 from mathutils import Vector
 
 if 'RAIZ' not in globals():
-    RAIZ = sys.argv[sys.argv.index('--') + 1]
+    RAIZ = sys.argv[sys.argv.index('--') + 1] if '--' in sys.argv else ''
 SAIDA = sys.argv[sys.argv.index('--') + 2] if '--' in sys.argv and len(sys.argv) > sys.argv.index('--') + 2 else ''
 
 EIXO = math.radians(334)
@@ -108,11 +108,12 @@ def perimetro(poly, passo=3.0):
         if L < 1e-6: continue
         anel.append((a, b, L, acum)); acum += L
     n = max(66, min(74, round(acum / passo))); pts = []
-    for i in range(n):
-        s0, s1 = acum * i / n, acum * (i + 1) / n; meio = (s0 + s1) / 2
-        a, b, L, base = next(q for q in anel if q[3] <= meio <= q[3] + q[2] + 1e-9)
-        t = (meio - base) / L; x = a[0] + (b[0] - a[0]) * t; y = a[1] + (b[1] - a[1]) * t
-        pts.append((x, y, math.atan2(b[0] - a[0], b[1] - a[1]), s1 - s0))
+    def ponto(s):
+        a, b, L, base = next(q for q in anel if s <= q[3] + q[2] + 1e-6); t = (s - base) / L
+        return a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t
+    for i in range(n):      # cada painel liga dois pontos da fachada: a pele fecha sem degrau
+        p, q = ponto(acum * i / n), ponto(acum * (i + 1) / n)
+        pts.append(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2, math.atan2(q[1] - p[1], q[0] - p[0]), math.dist(p, q)))
     return pts
 
 
@@ -130,6 +131,28 @@ def pilares(poly):
         if hit: anel.append(hit)
     rec = [(4.2, 42.2), (10.4, 42.8)]
     return (anel + rec)[:16]
+
+
+def pele(k, poly, col, vidro, aco):
+    """vidros do andar k e a faixa de aco a cada oito andares; refaz se ja existirem"""
+    for o in [o for o in bpy.data.objects if o.name.startswith((f'PRD_INF_VID_{k:02d}_', f'PRD_INF_ACO_{k:02d}_'))]: bpy.data.objects.remove(o, do_unlink=True)
+    z0, z1 = (.4 if k == 0 else piso(k)), teto(k); h = z1 - z0; n = 0
+    for i, (x, y, rumo, w) in enumerate(perimetro(poly), 1):
+        if math.dist((x, y), POCO) < 4.2: continue
+        n += 1; objeto(f'PRD_INF_VID_{k:02d}_{n:02d}', malha_caixa(f'PRD_INF_VID_MALHA_{w:.2f}_{h:.2f}', w, .08, h), col, (x, y, z0), rumo, vidro)
+        if k in (8, 16, 24, 32): objeto(f'PRD_INF_ACO_{k:02d}_{i:02d}', malha_caixa(f'PRD_INF_ACO_MALHA_{w:.2f}', w, .16, .12), col, (x, y, z1 - .12), rumo, aco)
+
+
+def contorno():
+    return next(b['poligono'] for b in json.load(open(os.path.join(RAIZ, 'dados', 'cidade', 'predios.json'), encoding='utf-8')) if b['id'] == 444)
+
+
+def acerta_pele():
+    """20/12/2026: refaz vidros e aco na linha da fachada e alinha a cabine com o poco, sem mexer no resto da torre"""
+    poly, col = contorno(), bpy.data.collections['PRD_INF']; vidro, aco = bpy.data.materials['PROVA_VIDRO'], bpy.data.materials['PROVA_ACO']
+    for k in range(34): pele(k, poly, col, vidro, aco)
+    for n in ('PRD_INF_CABINE', 'MARCA_ELEVADOR_CABINE'):
+        if n in bpy.data.objects: bpy.data.objects[n].rotation_euler.z = math.atan2(UY, UX)
 
 
 def torre():
@@ -163,27 +186,17 @@ def torre():
             elif abs((z1 - z0) - 8) < .01: me_p = malha_caixa('PRD_INF_PILAR_80', .7, .7, 8)
             for i, (x, y) in enumerate(pilares(poly), 1):
                 objeto(f'PRD_INF_PILAR_{k:02d}_{i:02d}', me_p, col, (x, y, z0), 0, pilar)
-            h = z1 - z0
-            nvid = 0
-            for x, y, rumo, w in perimetro(poly):
-                if math.dist((x, y), POCO) < 4.2: continue
-                nvid += 1; me = malha_caixa(f'PRD_INF_VID_MALHA_{w:.2f}_{h:.2f}', max(w, .4), .08, h)
-                objeto(f'PRD_INF_VID_{k:02d}_{nvid:02d}', me, col, (x, y, z0), rumo, vidro)
+            pele(k, poly, col, vidro, aco)
             poco = [(POCO[0] + UX * a + NX * b, POCO[1] + UY * a + NY * b) for a, b in ((-2, -2), (2, -2), (2, 2), (-2, 2))]
             prisma(f'PRD_INF_POCO_{k:02d}', poco, z0, z1, col, poco_m)
-            if k in (8, 16, 24, 32):
-                for i, (x, y, rumo, w) in enumerate(perimetro(poly), 1):
-                    if math.dist((x, y), POCO) < 4.2: continue
-                    me = malha_caixa(f'PRD_INF_ACO_MALHA_{w:.2f}', max(w, .4), .16, .12)
-                    objeto(f'PRD_INF_ACO_{k:02d}_{i:02d}', me, col, (x, y, z1 - .12), rumo, aco)
     prisma('PRD_INF_COBERTURA', poly, 159.6, 160, col, laje, furo=(*POCO, 6.0))
     me_c = malha_caixa('PRD_INF_CABINE_MALHA', 3, 3, 3)
-    objeto('PRD_INF_CABINE', me_c, col, (POCO[0], POCO[1], CABINE0), EIXO, vidro)
+    objeto('PRD_INF_CABINE', me_c, col, (POCO[0], POCO[1], CABINE0), math.atan2(UY, UX), vidro)
     print('TORRE', len([o for o in bpy.data.objects if o.name.startswith('PRD_INF_')]), 'pecas')
     return True
 
 
-if __name__ == '__main__' or SAIDA or 'RAIZ' in globals():
+if __name__ == '__main__':
     torre()
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import importlib, confere; confere = importlib.reload(confere); confere.RAIZ = RAIZ; confere.rodar('R06')
