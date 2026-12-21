@@ -1,0 +1,8 @@
+dados/
+ferramentas/bibliotecas/
+ferramentas/extensoes/
+blend/
+provas/
+flow/**/volta/
+*.blend1
+__pycache__/
