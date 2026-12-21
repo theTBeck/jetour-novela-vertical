@@ -1,6 +1,6 @@
 # Maquete 3D da Empresa Atlas · progresso
 
-Episódio 1 · Av. Faria Lima · registro do documento mestre (DMC) versão 2.0, 20 dez 2026.
+Episódio 1 · Av. Faria Lima · registro do documento mestre (DMC) versão 2.1, 20 dez 2026.
 
 ## Versão canônica: a cidade inteira
 
@@ -23,8 +23,11 @@ Os arquivos `.blend` não vão para o Git. Ficam só na máquina do estúdio.
 
 ## Imagens no DMC
 
-- `v022-*`: a cidade inteira com a Atlas nova. É a versão atual.
-- `v021-*`: só a área da Atlas.
+- `v023-*`: as únicas imagens da maquete no DMC desde a versão 2.1. As antigas saíram, por ordem do Mestre.
+- **Uma Soberana por imagem:** cada uma das 4 posições (nasce, meio da avenida, saída da avenida e torre) tem um mapa com legenda, a cidade inteira e uma vista de perto.
+- **Destruição até onde ela chegou:** o que fica até 60 m à frente dela, medido ao longo do caminho, aparece destruído; o resto aparece de pé. Na posição 4 tudo aparece destruído, inclusive a torre.
+- **Só para as fotos:** isso é montado na hora de tirar as fotos; o arquivo da cidade não muda.
+- `v022-*` e `v021-*`: versões anteriores, fora do DMC.
 
 ### v021
 

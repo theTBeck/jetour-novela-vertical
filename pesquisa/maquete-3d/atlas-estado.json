@@ -1,6 +1,6 @@
 {
   "local": "Empresa Atlas · Av. Faria Lima · Episódio 1",
-  "dmc_versao": "2.0",
+  "dmc_versao": "2.1",
   "data": "2026-12-20",
   "arquivos": {
     "antes": "LOCAÇÕES/LOCAÇÕES-EP01/BLENDER-JETOUR/atlas-antes_v002.blend",
@@ -181,7 +181,17 @@
         "horizonte (CID_HORIZONTE)"
       ]
     },
-    "imagens_prefixo": "v022-",
+    "imagens_prefixo": "v023-",
     "no_git": false
+  },
+  "soberana_por_posicao": {
+    "regra": "uma Soberana por imagem; destruído até 60 m à frente dela ao longo do caminho, de pé o resto; na posição 4 tudo destruído",
+    "caminho_m": 1806,
+    "posicoes_m": {
+      "1 nasce": 0,
+      "2 meio da avenida": 620,
+      "3 saida da avenida": 1346,
+      "4 torre": 1739
+    }
   }
 }
