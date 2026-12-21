@@ -124,3 +124,9 @@ Dragão em cor nas duas poses da argila: 16 rodadas com imagens e prompt. Índic
 - `texturas/insercao-argila/flow/cor-corpos/conserto-de-cabeca/` — cada cabeça do busto isolada, 9 imagens · 2752×1536 · referência
 - `texturas/insercao-argila/flow/cor-corpos/direita-frente/` e `texturas/insercao-argila/flow/cor-corpos/esquerda-costas/`, arquivos `prancha-*.jpg` — amostras de pele, osso, asa e cauda recortadas de `versao-atual/` · 2752×1536 · referência
 - `texturas/insercao-argila/flow/cor-corpos/volta/` — pasta para as imagens que voltarem do Flow; vazia em 14/12/2026
+
+## escultura-3d/ — maquete 3D no Blender (19/12/2026) · trabalho em curso, ainda sem aprovação
+
+- `escultura-3d/dragao-soberana-argila-v001.blend` — maquete 3D em argila cinza, 7 cabeças e 7 caudas · arquivo Blender
+- `escultura-3d/dragao-soberana-argila-v001-camera.png` — vista da câmera da maquete · 1920×1080
+- `escultura-3d/LEIA.md` — o que está nesta pasta
