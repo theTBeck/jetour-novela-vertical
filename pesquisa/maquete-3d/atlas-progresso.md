@@ -1,6 +1,6 @@
 # Maquete 3D da Empresa Atlas · progresso
 
-Episódio 1 · Av. Faria Lima · registro do documento mestre (DMC) versão 2.1, 20 dez 2026.
+Episódio 1 · Av. Faria Lima · registro do documento mestre (DMC) versão 2.2, 21 dez 2026.
 
 ## Versão canônica: a cidade inteira
 
