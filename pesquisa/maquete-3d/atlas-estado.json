@@ -1,0 +1,52 @@
+{
+  "local": "Empresa Atlas · Av. Faria Lima · Episódio 1",
+  "dmc_versao": "1.9",
+  "data": "2026-12-20",
+  "arquivos": {
+    "antes": "LOCAÇÕES/LOCAÇÕES-EP01/BLENDER-JETOUR/atlas-antes_v002.blend",
+    "depois": "LOCAÇÕES/LOCAÇÕES-EP01/BLENDER-JETOUR/atlas-depois_v003.blend",
+    "no_git": false
+  },
+  "imagens_dmc": [
+    "pesquisa/referencias-visuais/ep01-atlas/v021-maquete-antes-predios-verdes.jpg",
+    "pesquisa/referencias-visuais/ep01-atlas/v021-maquete-depois-torre-em-arco.jpg"
+  ],
+  "torre_atlas": {
+    "deslocamento_m": {"x": 12.87, "y": 4.09, "motivo": "13,5 m para trás, até ~2 m da calçada da Rua Clodomiro Amazonas"},
+    "rumo_da_queda_graus": 252,
+    "giro_horario_graus": 4,
+    "partes": {
+      "toco": {"de_m": 0, "ate_m": 48.5, "estado": "de pé"},
+      "meio": {"de_m": 48.5, "ate_m": 84.5, "inclinacao_graus": 53, "apoia_em": ["New Century (206)", "rosa (442)"]},
+      "ponta": {"de_m": 84.5, "ate_m": 111.5, "inclinacao_graus": 74},
+      "cobertura": {"de_m": 111.5, "ate_m": 160, "inclinacao_graus": 77, "apoia_em": ["AZUL_1", "AZUL_2"], "afunda_m": {"AZUL_1": 3, "AZUL_2": 8}, "conteudo": "presidência"}
+    },
+    "aco": "inteiro nas três dobras; dobras pelo centro do andar; vão máximo de 7 m e 1 m nas dobras de cima",
+    "objetos_depois": ["DEP_TORRE_TOCO", "DEP_TORRE_MEIO", "DEP_TORRE_PONTA", "DEP_TORRE_COBERTURA", "DEP_TORRE_ACO_1", "DEP_TORRE_ACO_2", "DEP_TORRE_ACO_3", "DEP_TORRE_BLOCOS"],
+    "colecoes_antes": ["PRD_INF", "INT_TORRE"]
+  },
+  "vizinhos_movidos": {
+    "New Century (206)": {"dx_m": 50, "dy_m": 10},
+    "rosa (442)": {"dx_m": 38, "dy_m": 0}
+  },
+  "predios_novos": {
+    "cor": "verde do New Century, bloco liso sem janelas",
+    "significado_do_verde": "prédios onde acontece a ação do carro (fuga do G700)",
+    "lista": [
+      {"nome": "AZUL_1", "altura_m": 88, "forma": "oitavado", "nota": "frente; recebe a cobertura"},
+      {"nome": "AZUL_2", "altura_m": 85, "forma": "reto", "nota": "frente; recebe a cobertura"},
+      {"nome": "AZUL_3", "altura_m": 80, "forma": "canto chanfrado"},
+      {"nome": "AZUL_4", "altura_m": 77, "forma": "reto"},
+      {"nome": "AMARELO_1", "altura_m": 64, "forma": "reto"},
+      {"nome": "AMARELO_2", "altura_m": 61, "forma": "L"},
+      {"nome": "AMARELO_3", "altura_m": 44, "forma": "canto chanfrado", "nota": "junto da Faria Lima"},
+      {"nome": "AMARELO_4", "altura_m": 41, "forma": "oitavado", "nota": "junto da Faria Lima"}
+    ],
+    "prefixo_objeto": {"antes": "CID_PREDIO_", "depois": "DEP_PREDIO_"}
+  },
+  "pendencias": [
+    "New Century e rosa: o meio da torre atravessa a borda de cima (modelos sem corte automático)",
+    "aço entre o toco e o meio com vãos de até 33 m",
+    "caminho do G700 pelos prédios verdes ainda não desenhado"
+  ]
+}
