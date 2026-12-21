@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="dmc-versao" content="2.2 · 2026-12-21 · canônico">
+  <meta name="dmc-versao" content="2.3 · 2026-12-21">
   <link rel="canonical" href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html">
   <title>Documento mestre — Novelas verticais JETOUR · STUDIO PHOTON</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
@@ -57,135 +57,76 @@
       text-decoration: underline;
       text-underline-offset: 4px;
     }
-    .mega-menu {
-      width: min(980px, 96vw);
-      padding: 1.25rem 1.5rem;
-      border: 1px solid var(--line);
-      background: var(--card);
-      box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
-    }
-    .mega-menu .mega-title {
-      font: 0.7rem/1.2 system-ui, sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-    }
-    .mega-menu a {
-      font: 0.88rem/1.35 system-ui, sans-serif;
-      color: var(--ink);
-      text-decoration: none;
+    /* menu do topo: cada item abre um painel de até três colunas */
+    .submenu, .submenu ul { list-style: none; margin: 0; padding: 0; }
+    .submenu a {
       display: block;
-      padding: 0.2rem 0;
-    }
-    .mega-menu a:hover,
-    .mega-menu a:focus {
-      color: var(--accent);
-    }
-    .mega-menu .muted {
-      color: var(--muted);
-      font-size: 0.78rem;
-    }
-    .ep-menu {
-      width: min(960px, 96vw);
-      max-height: 70vh;
-      overflow: auto;
-      padding: 1.1rem 1.25rem 1.2rem;
-      border: 1px solid var(--line);
-      background: var(--card);
-      box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
-    }
-    .ep-cols {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem 1.4rem;
-    }
-    .ep-menu a {
-      font: 0.88rem/1.35 system-ui, sans-serif;
+      flex: 1;
+      padding: 0.42rem 0.7rem;
       color: var(--ink);
+      font: 0.88rem/1.35 system-ui, sans-serif;
       text-decoration: none;
-      display: block;
-      padding: 0.22rem 0;
     }
-    .ep-menu a.ep-head {
-      font-weight: 600;
-      padding-bottom: 0.35rem;
-      margin-bottom: 0.15rem;
-      border-bottom: 1px solid var(--line);
-    }
-    .ep-scene {
-      display: flex;
-      align-items: center;
-      width: 100%;
-      margin: 0.35rem 0 0.1rem;
-      padding: 0.35rem 0.7rem;
-      min-block-size: 44px;
+    .submenu li { display: flex; flex-wrap: wrap; }
+    .submenu .abre {
+      width: 2.5rem;
       border: 0;
-      border-left: 2px solid var(--line);
       background: transparent;
-      color: var(--ink);
-      font: 600 0.82rem/1.35 system-ui, sans-serif;
-      text-align: start;
+      color: var(--muted);
+      font: 1.1rem/1 system-ui, sans-serif;
       cursor: pointer;
     }
-    .ep-scene[aria-expanded="true"] {
-      border-left-color: var(--accent);
-    }
-    .ep-menu a.ep-scene {
-      display: flex;
-      padding: 0.35rem 0.7rem;
-      font: 600 0.82rem/1.35 system-ui, sans-serif;
-    }
-    .ep-refs {
-      list-style: none;
-      margin: 0 0 0.55rem;
-      padding: 0 0 0 0.7rem;
-    }
-    .ep-refs a {
-      font-size: 0.78rem;
-      padding-left: 0.45rem;
-    }
-    .ep-menu a[aria-current="page"] {
-      font-weight: 700;
-      text-decoration: underline;
-      text-underline-offset: 0.18em;
-    }
-    .ep-menu a:hover,
-    .ep-menu a:focus {
-      color: var(--accent);
-    }
-    .ep-menu a:focus-visible,
-    .ep-scene:focus-visible {
+    .submenu li.aberto > a, .submenu a:hover { color: var(--accent); }
+    .submenu li.aberto > a { font-weight: 600; }
+    .submenu a:focus-visible, .submenu .abre:focus-visible, #menuTopo .nav-link:focus-visible {
       outline: 3px solid var(--accent);
-      outline-offset: 2px;
+      outline-offset: -3px;
     }
-    .roteiro-menu {
-      width: min(420px, 92vw);
-      padding: 1rem 1.1rem 1.05rem;
-      border: 1px solid var(--line);
-      background: var(--card);
-      box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
+    #menuTopo > li > .abre { display: none; }
+    @media (min-width: 1200px) {
+      .site-top .container-xl { position: relative; }
+      .site-top .navbar { position: static; }
+      #menuTopo > li { position: static; }
+      #menuTopo .nav-link { padding-block: 0.9rem; }
+      #menuTopo > li.aberto > .nav-link { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+      .submenu {
+        display: none;
+        position: absolute;
+        inset: 100% 12px auto;
+        height: 24rem;
+        max-height: calc(100vh - 7rem);
+        border: 1px solid var(--line);
+        background: var(--card);
+        box-shadow: 0 12px 40px rgba(26, 24, 20, 0.14);
+      }
+      #menuTopo > li.aberto > .submenu { display: block; }
+      .submenu .nivel {
+        /* fixa na janela: a lista de dentro não é cortada pela rolagem da lista de fora */
+        position: fixed;
+        top: var(--menu-y);
+        width: calc(var(--menu-w) / 3);
+        height: var(--menu-h);
+        padding: 0.6rem 0;
+        overflow-y: auto;
+        border-right: 1px solid var(--line);
+      }
+      .submenu .nivel-1 { left: var(--menu-x); }
+      .submenu .nivel-2 { left: calc(var(--menu-x) + var(--menu-w) / 3); }
+      .submenu .nivel-3 { left: calc(var(--menu-x) + var(--menu-w) * 2 / 3); border-right: 0; }
+      .submenu .nivel-2, .submenu .nivel-3 { visibility: hidden; }
+      .submenu li.aberto > .nivel { visibility: visible; }
+      .submenu li:not(.aberto) .nivel { visibility: hidden !important; }
+      .submenu li.aberto { background: var(--paper); }
     }
-    .roteiro-menu-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.15rem 1rem;
-    }
-    .roteiro-menu a {
-      font: 0.88rem/1.35 system-ui, sans-serif;
-      color: var(--ink);
-      text-decoration: none;
-      display: block;
-      padding: 0.28rem 0;
-    }
-    .roteiro-menu a:hover,
-    .roteiro-menu a:focus {
-      color: var(--accent);
-    }
-    .roteiro-menu a[aria-current="true"] {
-      font-weight: 700;
-      text-decoration: underline;
-      text-underline-offset: 0.18em;
+    @media (max-width: 1199.98px) {
+      #navPrincipal { max-height: calc(100vh - 6rem); overflow-y: auto; }
+      #menuTopo > li { display: flex; flex-wrap: wrap; align-items: center; border-bottom: 1px solid var(--line); }
+      #menuTopo > li > .nav-link { flex: 1; }
+      #menuTopo > li > .abre { display: block; width: 3rem; min-height: 44px; border: 0; background: transparent; font-size: 1.2rem; }
+      .submenu .abre { min-height: 44px; }
+      .submenu, .submenu .nivel { width: 100%; }
+      .submenu, .submenu .nivel-2, .submenu .nivel-3 { display: none; padding-left: 0.9rem; }
+      li.aberto > .submenu, .submenu li.aberto > .nivel { display: block; }
     }
     .roteiro-nav {
       display: flex;
@@ -230,6 +171,8 @@
       font: 0.92rem/1.45 system-ui, sans-serif;
     }
     h4[id],
+    .ref-card[id],
+    .loc-card[id],
     article[id^="roteiros-ep"] {
       scroll-margin-top: 5.5rem;
     }
@@ -893,19 +836,6 @@
       color: var(--muted);
       text-align: center;
     }
-    @media (max-width: 1199.98px) {
-      .mega-menu,
-      .ep-menu,
-      .roteiro-menu {
-        width: 100%;
-        max-height: 70vh;
-        overflow: auto;
-      }
-      .ep-cols {
-        grid-template-columns: 1fr;
-      }
-    }
-  
     .revq { margin: 0 0 1.2rem; }
     .revq summary { cursor: pointer; font: 600 0.95rem/1.4 system-ui, sans-serif; margin-bottom: 0.5rem; }
     .revq-rolo { overflow-x: auto; }
@@ -922,225 +852,20 @@
 
   <header class="site-top">
     <div class="container-xl py-2">
-      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 2.2 · 21 dez 2026 · canônico</p>
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 2.3 · 21 dez 2026</p>
       <nav class="navbar navbar-expand-xl px-0 py-1" aria-label="Principal">
         <a class="navbar-brand" href="#canone">Documento mestre</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navPrincipal">
-          <ul class="navbar-nav ms-xl-auto align-items-xl-center">
-            <li class="nav-item dropdown position-static">
-              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" id="megaTrigger" aria-label="Mapa do documento mestre">
-                Mapa
-              </button>
-              <div class="dropdown-menu mega-menu mt-0 border-0 rounded-0" aria-labelledby="megaTrigger">
-                <div class="row g-4">
-                  <div class="col-md-4">
-                    <p class="mega-title">Documento</p>
-                    <a href="#canone">Cânone</a>
-                    <a href="#job">O job</a>
-                    <a href="#onde">Onde está</a>
-                    <a href="#mudancas">O que mudou</a>
-                    <a href="#equipe">Equipe</a>
-                  </div>
-                  <div class="col-md-4">
-                    <p class="mega-title">Episódios</p>
-                    <a href="#episodios">Visão geral</a>
-                    <a href="#ep01">01 · O surto e a fuga</a>
-                    <a href="#ep02">02 · A cratera + portal</a>
-                    <a href="#ep03">03 · Os dinossauros + vulcão</a>
-                    <a href="#ep04">04 · A floresta e a capivara</a>
-                    <a href="#ep05">05 · A vila na Toscana e Malena</a>
-                    <a href="#ep06">06 · O despertar em São Paulo</a>
-                  </div>
-                  <div class="col-md-4">
-                    <p class="mega-title">Roteiros</p>
-                    <a href="#roteiros">Visão geral</a>
-                    <a href="#roteiros-ep01">01 · O surto e a fuga</a>
-                    <a href="#roteiros-ep02">02 · A cratera + portal</a>
-                    <a href="#roteiros-ep03">03 · Os dinossauros + vulcão</a>
-                    <a href="#roteiros-ep04">04 · A floresta e a capivara</a>
-                    <a href="#roteiros-ep05">05 · A vila na Toscana e Malena</a>
-                    <a href="#roteiros-ep06">06 · O despertar em São Paulo</a>
-                  </div>
-                  <div class="col-md-4">
-                    <p class="mega-title">Personagens</p>
-                    <a href="#pessoas">Visão geral</a>
-                    <a href="#carro">Jetour G700 · a estrela</a>
-                    <a href="#magaiver">Magaiver · protagonista</a>
-                    <a href="#deise">Deise · secretária</a>
-                    <a href="#mulher-casa">Malena</a>
-                    <a href="#capivara">Capivara · a Mensageira</a>
-                    <a href="#dragao">O Dragão da Jetour</a>
-                  </div>
-                  <div class="col-md-4">
-                    <p class="mega-title">Locais e geografia</p>
-                    <a href="#lugares">Visão geral</a>
-                    <a href="#empresa-atlas">Empresa Atlas · Av. Faria Lima</a>
-                  </div>
-                  <div class="col-md-4">
-                    <p class="mega-title">Direção</p>
-                    <a href="#propostas">Propostas e aprovações da direção</a>
-                    <a href="#gate">Gate</a>
-                  </div>
-                </div>
-              </div>
-            </li>
-            <li class="nav-item dropdown" id="docNav">
-              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="docTrigger">
-                Documento
-              </button>
-              <div class="dropdown-menu roteiro-menu mt-0 border-0 rounded-0" aria-labelledby="docTrigger">
-                <div class="roteiro-menu-grid">
-                  <a href="#canone">Cânone</a>
-                  <a href="#job">O job</a>
-                  <a href="#onde">Onde está</a>
-                  <a href="#mudancas">O que mudou</a>
-                  <a href="#equipe">Equipe</a>
-                </div>
-              </div>
-            </li>
-            <li class="nav-item dropdown" id="epNav">
-              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="epTrigger" data-bs-auto-close="outside">
-                Episódios
-              </button>
-              <div class="dropdown-menu dropdown-menu-end ep-menu mt-0 border-0 rounded-0" aria-labelledby="epTrigger">
-                <div class="ep-cols">
-                  <div>
-                    <a class="ep-head" href="#ep01">Episódio 01 · O surto e a fuga</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-01">Cena 01 · O elevador</button>
-                    <ul class="ep-refs" id="refs-ep01-cena-01">
-                      <li><a href="#card-loc-infinity">Infinity Tower · a escolhida</a></li>
-                      <li><a href="#card-ref-5">Severance (2022) · dolly zoom no elevador · YouTube</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-02">Cena 02 · O corredor</button>
-                    <ul class="ep-refs" id="refs-ep01-cena-02">
-                      <li><a href="#card-loc-lord">Lord Abbett</a></li>
-                      <li><a href="#card-loc-meta-ny">Facebook / Meta</a></li>
-                      <li><a href="#card-loc-letruc">Publicis · Le Truc</a></li>
-                      <li><a href="#card-ref-2">Fight Club (1999) · congelamento dissociativo na Xerox · YouTube</a></li>
-                      <li><a href="#card-ref-3">Ted Lasso (2020) · gente falando ao redor / ele congela · YouTube</a></li>
-                      <li><a href="#card-ref-4">The Bear (2022) · plano fechado + whip cuts (9:16) · YouTube</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-03">Cena 03 · A sala de 360 graus e o presságio</button>
-                    <ul class="ep-refs" id="refs-ep01-cena-03">
-                      <li><a href="#card-ref-1">Wanted (2008) · crise no cubículo, antes da virada · mãos na mesa</a></li>
-                      <li><a href="#card-ref-14">Godzilla (2014) · o caos em Chinatown · arquivo local</a></li>
-                      <li><a href="#card-ref-15">Godzilla (2014) · deixem eles lutarem · arquivo local</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-04">Cena 04 · A queda da torre</button>
-                    <ul class="ep-refs" id="refs-ep01-cena-04">
-                      <li><a href="#card-ref-11">Transformers 3 (2011) · o arranha-céu · arquivo local</a></li>
-                      <li><a href="#card-ref-19">Transformers (2007) · Prime contra Bonecrusher e a batalha final · arquivo local</a></li>
-                      <li><a href="#card-ref-20">Transformers (2007) · a batalha de Mission City · arquivo local</a></li>
-                    </ul>
-                    <a class="ep-scene" href="#ep01-cena-05">Cena 05 · Por dentro da torre</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-06">Cena 06 · Salto entre os prédios</button>
-                    <ul class="ep-refs" id="refs-ep01-cena-06">
-                      <li><a href="#card-ref-10">Velozes e Furiosos 7 (2015) · os carros entre as torres · arquivo local</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep01-cena-07">Cena 07 · A rampa de fogo e o portal</button>
-                    <ul class="ep-refs" id="refs-ep01-cena-07">
-                      <li><a href="#card-ref-68">The Batman (2022) · o salto do Batmóvel pelas chamas · YouTube</a></li>
-                      <li><a href="#card-ref-37">2012 · Yellowstone (2009) · labareda vertical · YouTube</a></li>
-                      <li><a href="#card-ref-38">2012 · Fenda sob carros · abertura do chão · YouTube</a></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <a class="ep-head" href="#ep02">Episódio 02 · A cratera + portal</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep02-cena-01">Cena 01 · O outro lado do portal</button>
-                    <ul class="ep-refs" id="refs-ep02-cena-01">
-                      <li><a href="#card-ref-21">Doctor Strange (2016) · portal circular urbano · YouTube</a></li>
-                      <li><a href="#card-ref-22">Abertura do círculo · faíscas de solda + gravidade · YouTube</a></li>
-                    </ul>
-                    <a class="ep-scene" href="#ep02-cena-02">Cena 02 · O alívio</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep02-cena-03">Cena 03 · A cratera</button>
-                    <ul class="ep-refs" id="refs-ep02-cena-03">
-                      <li><a href="#card-ref-37">2012 · Yellowstone (2009) · labareda vertical · YouTube</a></li>
-                      <li><a href="#card-ref-38">2012 · Fenda sob carros · abertura do chão · YouTube</a></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <a class="ep-head" href="#ep03">Episódio 03 · Os dinossauros + vulcão em erupção</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep03-cena-01">Cena 01 · O salto</button>
-                    <ul class="ep-refs" id="refs-ep03-cena-01">
-                      <li><a href="#card-ref-34">FPV atravessando a lava · movimento p/ transição 9:16 · YouTube</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep03-cena-02">Cena 02 · O vulcão e os titãs</button>
-                    <ul class="ep-refs" id="refs-ep03-cena-02">
-                      <li><a href="#card-ref-35">JW Fallen Kingdom · Volcano Stampede · erupção + debandada · canal oficial OK BR</a></li>
-                      <li><a href="#card-ref-36">Fallen Kingdom · Carnotaurus · ataque à cabine sob lava · YouTube</a></li>
-                      <li><a href="#card-ref-41">Fallen Kingdom · vulcão e carros · trailer oficial</a></li>
-                      <li><a href="#card-ref-42">2012 · fuga de carro sob a erupção · cena</a></li>
-                      <li><a href="#card-ref-65">Jurassic Park (1993) · Gallimimus em debandada · a manada cruza o descampado</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep03-cena-03">Cena 03 · O lago e o tiranossauro</button>
-                    <ul class="ep-refs" id="refs-ep03-cena-03">
-                      <li><a href="#card-ref-40">Jurassic World (2015) · raptors contra o veículo · trailer</a></li>
-                      <li><a href="#card-ref-43">Jeep × Jurassic · SUV em performance · filme</a></li>
-                      <li><a href="#card-ref-67">Jurassic World (2015) · girosfera e a cachoeira · o veículo foge do dinossauro pulando na água</a></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <a class="ep-head" href="#ep04">Episódio 04 · A floresta e a capivara</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep04-cena-01">Cena 01 · Mata Atlântica</button>
-                    <ul class="ep-refs" id="refs-ep04-cena-01">
-                      <li><a href="#card-ref-30">Jurassic Park (1993) · os exteriores de Isla Nublar são Kauai. A folhagem esconde a mecânica dos animatrôni…</a></li>
-                      <li><a href="#card-ref-31">Jurassic World (2015) · selva filmada em Kauai e Oahu. Dinossauros em CGI da ILM e animatrônicos da Legacy…</a></li>
-                      <li><a href="#card-ref-32">Jurassic World Rebirth (2025) · o máximo em locação na Tailândia, em Krabi, Trang e Phang Nga. O rio do T.…</a></li>
-                    </ul>
-                    <a class="ep-scene" href="#ep04-cena-02">Cena 02 · A correnteza</a>
-                    <a class="ep-scene" href="#ep04-cena-03">Cena 03 · O Mundo Fantástico da Jetour</a>
-                  </div>
-                  <div>
-                    <a class="ep-head" href="#ep05">Episódio 05 · A vila na Toscana e Malena</a>
-                    <a class="ep-scene" href="#ep05-cena-01">Cena 01 · A vila no alto da montanha</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep05-cena-02">Cena 02 · A mesa farta</button>
-                    <ul class="ep-refs" id="refs-ep05-cena-02">
-                      <li><a href="#card-ep05-c6">Malèna · a canção no gramofone</a></li>
-                    </ul>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep05-cena-03">Cena 03 · As cortinas</button>
-                    <ul class="ep-refs" id="refs-ep05-cena-03">
-                      <li><a href="#card-ep05-c9">Uma Longa Jornada · hora mágica na cozinha</a></li>
-                      <li><a href="#card-ep05-c10">Além da Linha Vermelha · luz na cortina de renda</a></li>
-                    </ul>
-                  </div>
-                  <div>
-                    <a class="ep-head" href="#ep06">Episódio 06 · O despertar em São Paulo</a>
-                    <button type="button" class="ep-scene" aria-expanded="true" aria-controls="refs-ep06-cena-01">Cena 01 · O despertar</button>
-                    <ul class="ep-refs" id="refs-ep06-cena-01">
-                      <li><a href="#card-loc-ep06-rosewood">Penthouse Rosewood</a></li>
-                      <li><a href="#card-loc-ep06-maluhy">Casa Pelusi</a></li>
-                      <li><a href="#card-loc-ep06-olga">Vista Urbana</a></li>
-                    </ul>
-                    <a class="ep-scene" href="#ep06-cena-02">Cena 02 · A cidade</a>
-                    <a class="ep-scene" href="#ep06-cena-03">Cena 03 · A empresa</a>
-                    <a class="ep-scene" href="#ep06-cena-04">Cena 04 · O conselho</a>
-                  </div>
-                </div>
-              </div>
-            </li>
-            <li class="nav-item dropdown" id="roteiroNav">
-              <button class="nav-link dropdown-toggle btn btn-link" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="roteiroTrigger" data-bs-auto-close="outside">
-                Roteiros
-              </button>
-              <div class="dropdown-menu dropdown-menu-end roteiro-menu mt-0 border-0 rounded-0" aria-labelledby="roteiroTrigger">
-                <div class="roteiro-menu-grid">
-                  <a href="#roteiros">Visão geral</a>
-                  <a href="#roteiros-ep01">01 · O surto e a fuga</a>
-                  <a href="#roteiros-ep02">02 · A cratera + portal</a>
-                  <a href="#roteiros-ep03">03 · Os dinossauros + vulcão</a>
-                  <a href="#roteiros-ep04">04 · A floresta e a capivara</a>
-                  <a href="#roteiros-ep05">05 · A vila na Toscana e Malena</a>
-                  <a href="#roteiros-ep06">06 · O despertar em São Paulo</a>
-                </div>
-              </div>
-            </li>
-            <li class="nav-item"><a class="nav-link" href="#pessoas">Personagens</a></li>
-            <li class="nav-item"><a class="nav-link" href="#lugares">Locais e geografia</a></li>
-            <li class="nav-item"><a class="nav-link" href="#propostas">Propostas da direção</a></li>
-            <li class="nav-item"><a class="nav-link" href="#gate">Gate</a></li>
+          <ul class="navbar-nav ms-xl-auto align-items-xl-center" id="menuTopo">
+            <li class="nav-item" data-menu="canone"><a class="nav-link" href="#canone">Documento</a></li>
+            <li class="nav-item" data-menu="episodios"><a class="nav-link" href="#episodios">Episódios</a></li>
+            <li class="nav-item" data-menu="roteiros"><a class="nav-link" href="#roteiros">Roteiros</a></li>
+            <li class="nav-item" data-menu="pessoas"><a class="nav-link" href="#pessoas">Personagens</a></li>
+            <li class="nav-item" data-menu="lugares"><a class="nav-link" href="#lugares">Locais e geografia</a></li>
+            <li class="nav-item" data-menu="propostas"><a class="nav-link" href="#propostas">Direção</a></li>
           </ul>
         </div>
       </nav>
@@ -1165,7 +890,7 @@
 
     <section id="job">
       <h2>O job</h2>
-      <p>Novela em 6 episódios, em dois formatos: vertical (9:16) e horizontal (16:9), para o JETOUR G700. O CEO Magaiver foge do burnout em São Paulo e atravessa mundos fantásticos no carro. Estamos na escaleta versão 1.0 (dezembro de 2026), revisão da original de Gustavo Morais (novembro de 2026). Produção: STUDIO PHOTON.</p>
+      <p>Novela em 6 episódios, em dois formatos: vertical (9:16) e horizontal (16:9), para o JETOUR G700. O CEO Magaiver foge do burnout em São Paulo e atravessa mundos fantásticos no carro. A escaleta em uso é a 1.0 (dezembro de 2026), revisão da original de Gustavo Morais (novembro de 2026). A <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.1.pdf" target="_blank" rel="noopener noreferrer">escaleta 1.1</a> está em leitura. Produção: STUDIO PHOTON.</p>
       <p><a href="escaleta-gustavo-morais.html" target="_blank" rel="noopener noreferrer">Abrir as escaletas (versão 1.0 e original)</a> · versão 1.0 em <a href="https://docs.google.com/document/d/1aL8ZnjfQ7NbjCeqONdT6NZqfD7n0uxx5jMUFZktPyOk/edit" target="_blank" rel="noopener noreferrer">Google Docs (qualquer pessoa com o link edita)</a> e em <a href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">formato de documento portátil (PDF)</a> · <a href="04%20EXPORT/ESCALETA_JETOUR.pdf" target="_blank" rel="noopener noreferrer">original em formato de documento portátil (PDF)</a> · <a href="#roteiros">roteiros de filmagem por episódio</a></p>
     </section>
 
@@ -1183,12 +908,12 @@
 
       <article id="roteiros-ep01">
         <p class="ep-label">Roteiro · Episódio 01</p>
-        <h3>Episódio 01 · O surto e a fuga</h3>
-        <p class="lead-short">Roteiro STUDIO PHOTON · versão 1 · só nesta seção de roteiros; o cartaz do hero abre as escaletas.</p>
+        <h3>Episódio 01 · Um herói em fuga</h3>
+        <p class="lead-short">Tratamento 02, de 21 de dezembro, fechado pela direção. O tratamento 01, de Gustavo Morais, continua disponível abaixo.</p>
         <div class="roteiro-viewer">
-          <iframe title="Roteiro do episódio 01 · O surto e a fuga" src="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf"></iframe>
+          <iframe title="Roteiro do episódio 01 · Um herói em fuga" src="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V2.pdf"></iframe>
         </div>
-        <p><a href="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf" target="_blank" rel="noopener noreferrer">Abrir o roteiro do episódio 01 em nova aba</a></p>
+        <p class="doc-links"><a id="doc-roteiro-t02" href="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V2.pdf" target="_blank" rel="noopener noreferrer">Roteiro, tratamento 02</a> · <a id="doc-escaleta-11" href="01%20ESCALETA/ESCALETA_JETOUR_v1.1.pdf" target="_blank" rel="noopener noreferrer">Escaleta 1.1 (em leitura)</a> · <a id="doc-roteiro-t01" href="roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf" target="_blank" rel="noopener noreferrer">Roteiro, tratamento 01</a> · <a id="doc-escaleta-10" href="01%20ESCALETA/ESCALETA_JETOUR_v1.0.pdf" target="_blank" rel="noopener noreferrer">Escaleta 1.0</a></p>
       </article>
 
       <article id="roteiros-ep02">
@@ -1228,11 +953,11 @@
       <!-- EPISÓDIO 01 -->
       <article id="ep01">
         <p class="ep-label">Episódio 01</p>
-        <h3>Episódio 01 · O surto e a fuga</h3>
-        <p class="lead-short">Luz de São Paulo soturna, céu de sangue. O surto de Magaiver começa no elevador e explode na sacada, diante de um dragão de sete cabeças que derruba a torre dele. Para sobreviver, ele foge no G700 de prédio em prédio e atravessa um portal de arco-íris em chamas.</p>
+        <h3>Episódio 01 · Um herói em fuga</h3>
+        <p class="lead-short">Amanhece em São Paulo, menos sobre a Faria Lima, onde uma tempestade chega. O surto de Magaiver começa no elevador e explode na sala da presidência, enquanto a Soberana, um dragão de sete cabeças, destrói a avenida e vem para a torre dele. Para sobreviver, ele foge no G700 de prédio em prédio e atravessa um portal de brasas.</p>
 
-        <h4 id="ep01-cena-01">Cena 01 · O elevador</h4>
-        <p class="lead-short">Luz soturna, chuva e um sol quase vermelho-sangue sobre São Paulo. No elevador, o olhar e a respiração de Magaiver, fundador de uma multinacional de tecnologia, anunciam um surto de ansiedade prestes a estourar, até as portas se abrirem.</p>
+        <h4 id="ep01-cena-01">Cena 01 · A Faria Lima e o elevador</h4>
+        <p class="lead-short">O sol nasce na serra, e só a Faria Lima está sob nuvens azuis, com chuva fina e névoa. A câmera voa até a torre da Atlas. No elevador panorâmico, o relógio com inteligência artificial avisa da reunião do conselho, e a crise de Magaiver começa pelas mãos.</p>
         <div class="ref-grid wide">
           <button type="button" class="loc-card" command="show-modal" commandfor="loc-infinity" id="card-loc-infinity">
             <img src="pesquisa/referencias-visuais/ep01-infinity-2.jpg" width="1600" height="1200" alt="" loading="eager" decoding="async">
@@ -1246,8 +971,8 @@
           </figure>
         </div>
 
-        <h4 id="ep01-cena-02">Cena 02 · O corredor</h4>
-        <p class="lead-short">No corredor claustrofóbico, de madeira e janelas enormes, a secretária fala com gestos apressados, de iPad na mão, e Magaiver não ouve nada: cada passo dela é um impacto, e as mãos dele esfriam. Assistentes vão atrás dele, e tudo encolhe, até ele entrar, enfim, na própria sala.</p>
+        <h4 id="ep01-cena-02">Cena 02 · O corredor e a avenida</h4>
+        <p class="lead-short">Deise fala, o escritório inteiro faz barulho, e som e imagem pulsam dentro de Magaiver. Em edição paralela, a Soberana atravessa e destrói a Faria Lima. Ele fecha a porta na cara de Deise.</p>
         <div class="ref-grid wide">
           <button type="button" class="loc-card" command="show-modal" commandfor="loc-lord" id="card-loc-lord">
             <img src="pesquisa/referencias-visuais/ep01-jtm-lord.webp" width="1200" height="800" alt="" loading="eager" decoding="async">
@@ -1281,8 +1006,8 @@
           </figure>
         </div>
 
-        <h4 id="ep01-cena-03">Cena 03 · A sala de 360 graus e o presságio</h4>
-        <p class="lead-short">Na sala de vista 360 graus, cada toque da secretária no iPad aumenta a crise, até ele não conseguir respirar. Na sacada, o dragão de sete cabeças se revela em partes, à <em>Godzilla</em> (2014), e os olhos dele cruzam com os de Magaiver.</p>
+        <h4 id="ep01-cena-03">Cena 03 · A sala de vidro e o tablet</h4>
+        <p class="lead-short">O surto vem de verdade. Deise abre a porta como se o salvasse, mas é para lembrar do Pix da mãe. Os dois conversam sem ver a cidade ser destruída atrás deles, até ela erguer os olhos e o tablet cair no chão.</p>
         <div class="ref-grid wide">
           <figure class="ref-card" id="card-ref-1">
             <a href="https://www.youtube.com/watch?v=ivrTw6xGE3c" target="_blank" rel="noopener noreferrer">
@@ -1304,8 +1029,8 @@
           </figure>
         </div>
 
-        <h4 id="ep01-cena-04">Cena 04 · A queda da torre</h4>
-        <p class="lead-short">O dragão avança destruindo tudo e chega à torre: três cabeças atacam a base, duas o meio, e a Soberana entra pela janela da sala. Magaiver puxa a secretária e salta pelo vidro; os dois deslizam pela fachada inclinada, à <em>Transformers 3</em> (2011), entre executivos, mesas e computadores que voam.</p>
+        <h4 id="ep01-cena-04">Cena 04 · O olhar e a queda da torre</h4>
+        <p class="lead-short">Magaiver e a Soberana se encaram, e só então ela ataca, rápida demais. Ele arrasta Deise e a salva da mordida; a torre se inclina, os dois deslizam, ela se solta e some. Ele quebra a janela e desce pela fachada, à <em>Transformers 3</em> (2011).</p>
         <div class="ref-grid wide">
           <figure class="ref-card" id="card-ref-11">
             <a href="https://www.youtube.com/watch?v=KllvvjcRR0A" target="_blank" rel="noopener noreferrer">
@@ -2733,6 +2458,7 @@
     <section id="onde">
       <h2>Onde está</h2>
       <ul>
+        <li><strong>Esta é a versão 2.3, de 21 dez 2026.</strong> Traz o roteiro do Episódio 01, tratamento 02, fechado pela direção.</li>
         <li><strong>Documento mestre canônico: versão 2.2, de 21 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
         <li>Pasta de trabalho: <code>TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR</code></li>
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
@@ -2747,6 +2473,11 @@
     </section>
 
     <section id="mudancas">
+      <h2>O que mudou na versão 2.3</h2>
+      <ul>
+        <li><strong>Episódio 01:</strong> entra o roteiro, tratamento 02, fechado pela direção, e a escaleta 1.1. O título é Um herói em fuga. Os tratamentos e escaletas anteriores continuam disponíveis, sem alteração. <a href="#roteiros-ep01">Ler o roteiro</a></li>
+        <li><strong>Menu:</strong> cada item do topo abre um submenu ao passar o mouse, até a cena, a referência ou a parte da galeria.</li>
+      </ul>
       <h2>O que mudou na versão 2.2</h2>
       <ul>
         <li><strong>Empresa Atlas:</strong> as nove imagens das posições 1, 2 e 3 da Soberana foram corrigidas. Antes, sobravam árvores, carros e fachadas de pé atrás dela; agora tudo o que ela já alcançou aparece como ficou depois da passagem dela. <a href="#empresa-atlas">Ver a Atlas</a></li>
@@ -2827,106 +2558,170 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
   <script>
+    // Menu do topo. Os submenus são montados a partir dos títulos e cartões da própria página.
     (function () {
-      const links = document.querySelectorAll('a[href^="#"]');
-      links.forEach(function (link) {
-        link.addEventListener("click", function () {
-          const menu = document.getElementById("navPrincipal");
-          if (menu && menu.classList.contains("show") && window.bootstrap) {
-            bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      var topo = document.getElementById("menuTopo");
+      if (!topo) return;
+      var largo = window.matchMedia("(min-width: 1200px)");
+      var $ = function (sel, raiz) { return Array.prototype.slice.call((raiz || document).querySelectorAll(sel)); };
+      var limpo = function (el) { return el.textContent.replace(/\s+/g, " ").trim(); };
+      var no = function (nome, href, filhos, ir) { return { nome: nome, href: href, filhos: filhos || [], ir: ir }; };
+
+      function nomeDoCartao(el) {
+        var forte = el.querySelector("figcaption strong, span strong");
+        var nome = forte ? limpo(forte) : limpo(el);
+        var resto = el.matches("figure") ? limpo(el.querySelector("figcaption")).slice(nome.length).replace(/^\s*·?\s*/, "") : "";
+        if (nome.indexOf(" · ") < 0 && resto) {
+          var partes = resto.split(" · ");
+          nome += /^\(\d{4}\)$/.test(partes[0]) && partes[1] ? " " + partes[0] + " · " + partes[1] : " · " + partes[0].split(/\. (?=[A-ZÀ-Ý])/)[0];
+        }
+        return nome;
+      }
+      function cenas(ep) {
+        return $("h4[id]", ep).map(function (h) {
+          var refs = [], el = h.nextElementSibling;
+          while (el && el.tagName !== "H4") {
+            if (el.tagName !== "DIALOG") refs = refs.concat($("figure.ref-card[id], button.loc-card[id]", el));
+            el = el.nextElementSibling;
           }
+          return no(limpo(h), "#" + h.id, refs.map(function (r) { return no(nomeDoCartao(r), "#" + r.id); }));
         });
-      });
-      const sections = document.querySelectorAll("main section[id], main article[id]");
-      const navLinks = document.querySelectorAll(".navbar-nav a.nav-link[href^='#']");
-      const epTrigger = document.getElementById("epTrigger");
-      const roteiroTrigger = document.getElementById("roteiroTrigger");
-      const roteiroPills = document.querySelectorAll(".roteiro-nav a");
-      if (!("IntersectionObserver" in window) || !sections.length) return;
-      const map = new Map();
-      navLinks.forEach(function (a) {
-        map.set(a.getAttribute("href").slice(1), a);
-      });
-      const io = new IntersectionObserver(
-        function (entries) {
-          entries.forEach(function (entry) {
-            if (!entry.isIntersecting) return;
-            const id = entry.target.id;
-            navLinks.forEach(function (a) { a.removeAttribute("aria-current"); });
-            if (epTrigger) epTrigger.removeAttribute("aria-current");
-            document.getElementById("docTrigger").removeAttribute("aria-current");
-            if (roteiroTrigger) roteiroTrigger.removeAttribute("aria-current");
-            roteiroPills.forEach(function (a) { a.removeAttribute("aria-current"); });
-            const hit = map.get(id);
-            if (hit) hit.setAttribute("aria-current", "true");
-            else if (document.querySelector('#docNav a[href="#' + id + '"]')) document.getElementById("docTrigger").setAttribute("aria-current", "true");
-            else if (epTrigger && (id === "episodios" || (id.indexOf("ep") === 0 && id.indexOf("roteiros-ep") !== 0))) epTrigger.setAttribute("aria-current", "true");
-            else if (roteiroTrigger && (id === "roteiros" || id.indexOf("roteiros-ep") === 0)) {
-              roteiroTrigger.setAttribute("aria-current", "true");
-              if (id.indexOf("roteiros-ep") === 0) {
-                var pill = document.querySelector('.roteiro-nav a[href="#' + id + '"]');
-                if (pill) pill.setAttribute("aria-current", "true");
-              }
-            }
+      }
+      function galerias(secao) {
+        return $("h4[id]", secao).map(function (h) {
+          var el = h.nextElementSibling, caixa = null;
+          while (el && el.tagName !== "H4") { if (el.tagName === "DIALOG") { caixa = el; break; } el = el.nextElementSibling; }
+          var grupos = caixa ? $("h2.char-group", caixa).map(function (g) {
+            return no(limpo(g), "#" + h.id, [], function () {
+              if (!caixa.open) caixa.showModal();
+              g.scrollIntoView({ block: "start" });
+            });
+          }) : [];
+          return no(limpo(h).replace(/^\d+\.\s*/, ""), "#" + h.id, grupos);
+        });
+      }
+      var porId = function (id) { return document.getElementById(id); };
+      var secao = function (id, nome, filhos) { return no(nome || limpo(porId(id).querySelector("h2")), "#" + id, filhos); };
+      var arvore = {
+        canone: function () {
+          var mudou = $("#mudancas h2").map(function (h) {
+            h.id = h.id || "mudou-" + limpo(h).replace(/^.*versão\s*/, "").replace(".", "-");
+            h.style.scrollMarginTop = "5.5rem";
+            return no(limpo(h).replace("O que mudou na versão", "Versão"), "#" + h.id);
+          });
+          return [secao("canone", "Cartaz"), secao("job"), secao("onde"), secao("mudancas", "O que mudou", mudou), secao("revisao"), secao("equipe"), secao("gate")];
+        },
+        episodios: function () {
+          return $("#episodios > article[id]").map(function (ep) { return no(limpo(ep.querySelector("h3")), "#" + ep.id, cenas(ep)); });
+        },
+        roteiros: function () {
+          return $("#roteiros > article[id]").map(function (ep) {
+            var docs = $(".doc-links a[id]", ep).map(function (a) { return no(limpo(a) + " ↗", a.getAttribute("href")); });
+            if (docs.length) docs.unshift(no("Ler nesta página", "#" + ep.id));
+            return no(limpo(ep.querySelector("h3")), "#" + ep.id, docs);
           });
         },
-        { rootMargin: "-35% 0px -55% 0px", threshold: 0.01 }
-      );
-      sections.forEach(function (s) { io.observe(s); });
-    })();
-    (function () {
-      var item = document.getElementById("epNav");
-      var toggle = document.getElementById("epTrigger");
-      if (!item || !toggle || !window.bootstrap) return;
-      var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 1200px)");
-      var dd = bootstrap.Dropdown.getOrCreateInstance(toggle);
-      function openMenu() { if (fine.matches) dd.show(); }
-      function closeMenu() { if (fine.matches) dd.hide(); }
-      function arm() {
-        item.removeEventListener("pointerenter", openMenu);
-        item.removeEventListener("pointerleave", closeMenu);
-        if (!fine.matches) return;
-        item.addEventListener("pointerenter", openMenu);
-        item.addEventListener("pointerleave", closeMenu);
+        pessoas: function () { return galerias(porId("pessoas")); },
+        lugares: function () { return galerias(porId("lugares")); },
+        propostas: function () {
+          return [secao("propostas"), secao("revisao"), secao("gate")];
+        }
+      };
+
+      var irmaos = function (li) { return $(":scope > li", li.parentNode).filter(function (x) { return x !== li; }); };
+      function marcar(li, abrir) {
+        li.classList.toggle("aberto", abrir);
+        var b = li.querySelector(":scope > .abre");
+        if (b) b.setAttribute("aria-expanded", String(abrir));
+        if (!abrir) $("li.aberto", li).forEach(function (x) { marcar(x, false); });
       }
-      arm();
-      fine.addEventListener("change", arm);
-    })();
-    (function () {
-      var item = document.getElementById("docNav");
-      var toggle = document.getElementById("docTrigger");
-      if (!item || !toggle || !window.bootstrap) return;
-      var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 1200px)");
-      var dd = bootstrap.Dropdown.getOrCreateInstance(toggle);
-      function openMenu() { if (fine.matches) dd.show(); }
-      function closeMenu() { if (fine.matches) dd.hide(); }
-      function arm() {
-        item.removeEventListener("pointerenter", openMenu);
-        item.removeEventListener("pointerleave", closeMenu);
-        if (!fine.matches) return;
-        item.addEventListener("pointerenter", openMenu);
-        item.addEventListener("pointerleave", closeMenu);
+      function abrir(li) {
+        irmaos(li).forEach(function (x) { marcar(x, false); });
+        marcar(li, true);
+        if (li.parentNode !== topo || !largo.matches) return;
+        var painel = li.querySelector(".submenu"), r = painel.getBoundingClientRect();
+        [["x", r.left + painel.clientLeft], ["y", r.top + painel.clientTop], ["w", painel.clientWidth], ["h", painel.clientHeight]]
+          .forEach(function (v) { painel.style.setProperty("--menu-" + v[0], v[1] + "px"); });
       }
-      arm();
-      fine.addEventListener("change", arm);
-    })();
-    (function () {
-      var item = document.getElementById("roteiroNav");
-      var toggle = document.getElementById("roteiroTrigger");
-      if (!item || !toggle || !window.bootstrap) return;
-      var fine = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 1200px)");
-      var dd = bootstrap.Dropdown.getOrCreateInstance(toggle);
-      function openMenu() { if (fine.matches) dd.show(); }
-      function closeMenu() { if (fine.matches) dd.hide(); }
-      function arm() {
-        item.removeEventListener("pointerenter", openMenu);
-        item.removeEventListener("pointerleave", closeMenu);
-        if (!fine.matches) return;
-        item.addEventListener("pointerenter", openMenu);
-        item.addEventListener("pointerleave", closeMenu);
+      function fechar() { $(":scope > li", topo).forEach(function (li) { marcar(li, false); }); }
+      function botao(li, nome) {
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "abre"; b.textContent = "›";
+        b.setAttribute("aria-expanded", "false");
+        b.setAttribute("aria-label", "Abrir submenu: " + nome);
+        b.addEventListener("click", function () { li.classList.contains("aberto") && !largo.matches ? marcar(li, false) : abrir(li); });
+        return b;
       }
-      arm();
-      fine.addEventListener("change", arm);
+      function lista(nos, nivel) {
+        var ul = document.createElement("ul");
+        ul.className = "nivel nivel-" + nivel;
+        nos.forEach(function (n) {
+          var li = document.createElement("li"), a = document.createElement("a"), espera;
+          a.href = n.href; a.textContent = n.nome;
+          if (n.href.charAt(0) !== "#") { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+          a.addEventListener("click", function (ev) {
+            fechar();
+            if (n.ir) { ev.preventDefault(); n.ir(); }
+          });
+          li.appendChild(a);
+          if (n.filhos.length) { li.appendChild(botao(li, n.nome)); li.appendChild(lista(n.filhos, nivel + 1)); }
+          // a pequena espera deixa o mouse atravessar a lista na diagonal sem trocar de item
+          li.addEventListener("pointerenter", function (ev) { if (largo.matches && ev.pointerType === "mouse") espera = setTimeout(function () { abrir(li); }, 90); });
+          li.addEventListener("pointerleave", function () { clearTimeout(espera); });
+          ul.appendChild(li);
+        });
+        return ul;
+      }
+
+      $(":scope > li", topo).forEach(function (li) {
+        var link = li.querySelector(".nav-link"), painel = document.createElement("div"), sair, entrar;
+        painel.className = "submenu";
+        painel.appendChild(lista(arvore[li.dataset.menu](), 1));
+        li.appendChild(botao(li, limpo(link)));
+        li.appendChild(painel);
+        li.addEventListener("pointerenter", function (ev) {
+          clearTimeout(sair);
+          if (largo.matches && ev.pointerType === "mouse") entrar = setTimeout(function () { if (!li.classList.contains("aberto")) abrir(li); }, 60);
+        });
+        li.addEventListener("pointerleave", function (ev) {
+          clearTimeout(entrar);
+          if (largo.matches && ev.pointerType === "mouse") sair = setTimeout(function () { marcar(li, false); }, 260);
+        });
+        link.addEventListener("click", function (ev) {
+          if (largo.matches && ev.pointerType === "touch" && !li.classList.contains("aberto")) { ev.preventDefault(); abrir(li); return; }
+          fechar();
+        });
+        link.addEventListener("keydown", function (ev) {
+          if (ev.key !== "ArrowDown") return;
+          ev.preventDefault(); abrir(li); painel.querySelector("a").focus();
+        });
+        li.addEventListener("keydown", function (ev) {
+          if (ev.key === "Escape" && li.classList.contains("aberto")) { marcar(li, false); link.focus(); }
+        });
+        li.addEventListener("focusout", function (ev) {
+          if (largo.matches && ev.relatedTarget && !li.contains(ev.relatedTarget)) marcar(li, false);
+        });
+      });
+      window.addEventListener("resize", function () { if (largo.matches) fechar(); });
+      document.addEventListener("pointerdown", function (ev) { if (!topo.contains(ev.target)) fechar(); });
+      topo.addEventListener("click", function (ev) {
+        var menu = porId("navPrincipal");
+        if (ev.target.closest("a") && menu.classList.contains("show") && window.bootstrap) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      });
+
+      // marca no topo a seção que está na tela
+      var dono = { job: "canone", onde: "canone", mudancas: "canone", equipe: "canone", revisao: "canone", gate: "propostas" };
+      if (!("IntersectionObserver" in window)) return;
+      var io = new IntersectionObserver(function (vistos) {
+        vistos.forEach(function (v) {
+          if (!v.isIntersecting) return;
+          var id = dono[v.target.id] || v.target.id;
+          $(".nav-link", topo).forEach(function (a) {
+            if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+          });
+        });
+      }, { rootMargin: "-35% 0px -55% 0px" });
+      $("main > section[id]").forEach(function (x) { io.observe(x); });
     })();
     (function () {
       if ("commandForElement" in HTMLButtonElement.prototype) return;
@@ -2934,29 +2729,6 @@
         btn.addEventListener("click", function () {
           var dlg = document.getElementById(btn.getAttribute("commandfor"));
           if (dlg && typeof dlg.showModal === "function" && !dlg.open) dlg.showModal();
-        });
-      });
-    })();
-  </script>
-  <script>
-    (function () {
-      document.querySelectorAll(".ep-scene[aria-controls]").forEach(function (btn) {
-        var list = document.getElementById(btn.getAttribute("aria-controls"));
-        if (!list) return;
-        list.hidden = true;
-        btn.setAttribute("aria-expanded", "false");
-        btn.addEventListener("click", function () {
-          var open = btn.getAttribute("aria-expanded") === "true";
-          btn.setAttribute("aria-expanded", open ? "false" : "true");
-          list.hidden = open;
-        });
-      });
-      document.querySelectorAll(".ep-refs a").forEach(function (link) {
-        link.addEventListener("click", function () {
-          document.querySelectorAll('.ep-refs a[aria-current="page"]').forEach(function (el) {
-            el.removeAttribute("aria-current");
-          });
-          link.setAttribute("aria-current", "page");
         });
       });
     })();
