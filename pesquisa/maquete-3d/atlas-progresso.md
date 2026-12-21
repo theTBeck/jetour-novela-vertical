@@ -25,7 +25,8 @@ Os arquivos `.blend` não vão para o Git. Ficam só na máquina do estúdio.
 
 - `v023-*`: as únicas imagens da maquete no DMC desde a versão 2.1. As antigas saíram, por ordem do Mestre.
 - **Uma Soberana por imagem:** cada uma das 4 posições (nasce, meio da avenida, saída da avenida e torre) tem um mapa com legenda, a cidade inteira e uma vista de perto.
-- **Destruição até onde ela chegou:** o que fica até 60 m à frente dela, medido ao longo do caminho, aparece destruído; o resto aparece de pé. Na posição 4 tudo aparece destruído, inclusive a torre.
+- **Destruição até onde ela chegou:** o que fica até 60 m à frente dela, medido ao longo do caminho, aparece destruído; o resto aparece de pé. Na posição 4 tudo aparece destruído, inclusive a torre. Cada prédio numerado conta inteiro, pelo centro dele.
+- **Correção de 21 dez 2026:** na primeira leva, as posições 1 a 3 mostravam árvores, carros e fachadas de pé atrás da Soberana. As 9 imagens foram refeitas com os mesmos nomes.
 - **Só para as fotos:** isso é montado na hora de tirar as fotos; o arquivo da cidade não muda.
 - `v022-*` e `v021-*`: versões anteriores, fora do DMC.
 

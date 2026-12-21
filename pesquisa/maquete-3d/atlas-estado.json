@@ -185,7 +185,8 @@
     "no_git": false
   },
   "soberana_por_posicao": {
-    "regra": "uma Soberana por imagem; destruído até 60 m à frente dela ao longo do caminho, de pé o resto; na posição 4 tudo destruído",
+    "regra": "uma Soberana por imagem; destruído até 60 m à frente dela ao longo do caminho, de pé o resto; na posição 4 tudo destruído; prédio numerado conta inteiro, pelo centro",
+    "correcao_2026_12_21": "posições 1 a 3 refeitas: havia peças de pé atrás dela",
     "caminho_m": 1806,
     "posicoes_m": {
       "1 nasce": 0,
