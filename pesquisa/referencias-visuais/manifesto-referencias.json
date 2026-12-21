@@ -1110,6 +1110,16 @@
       "episode": "Ep01",
       "label": "Publicis · Le Truc · Cena 02 · Arquibancada. Degraus azuis e círculos de luz.",
       "bytes": 143727
+    },
+    {
+      "file": "ep01-elevador-3d.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\ep01-elevador-3d.jpg",
+      "episode": "Ep01",
+      "scene": "Cena 01 · A Faria Lima e o elevador",
+      "title": "Cabine do elevador do Westin recriada em 3D (elevador-westin_v001.blend)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 88041
     }
   ],
   "videos": [
@@ -1855,6 +1865,21 @@
       "height": 360,
       "bytes": 25018,
       "video_local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\CENA  03 ASA-DELTA ROOF TOP"
+    },
+    {
+      "file": "yt-c01-elevador-westin.jpg",
+      "local_path": "C:\\TheMASTERBeck\\TheAgency Studio Photon\\clients\\jetour\\Novela Vertical JETOUR\\pesquisa\\referencias-visuais\\yt-c01-elevador-westin.jpg",
+      "episode": "Ep01",
+      "scene": "Cena 01 · A Faria Lima e o elevador · elevador panorâmico",
+      "title": "Westin Peachtree Plaza, Atlanta · elevador panorâmico de vidro (Otis), 72 andares",
+      "video_id": "yQ1LDAK4r4I",
+      "video_url": "https://www.youtube.com/watch?v=yQ1LDAK4r4I",
+      "channel": "DieselDucy",
+      "thumb_url": "https://i.ytimg.com/vi/yQ1LDAK4r4I/hqdefault.jpg",
+      "width": 480,
+      "height": 360,
+      "bytes": 26200,
+      "notes": "Escolhido pelo Mestre em 21/12/2026. Mais imagens e ficha da cabine em pesquisa/elevador-panoramico/westin/."
     }
   ]
 }
