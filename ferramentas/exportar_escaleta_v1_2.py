@@ -1,0 +1,53 @@
+"""Gera 01 ESCALETA/ESCALETA_JETOUR_v1.2.html e .pdf: escaleta enxuta do Episódio 01,
+tirada do roteiro tratamento 02. Quem define falas e detalhes é o roteiro. As versões 1.0 e 1.1 não são alteradas."""
+import html, pathlib, subprocess
+
+CENAS = [
+    ("01", "A Faria Lima e o elevador", "Roteiro, cenas 1 e 2",
+     "Amanhece. Só a Faria Lima está sob nuvens pesadas e chuva fina. Algo grande se mexe acima das nuvens. "
+     "No elevador panorâmico, o relógio avisa da reunião do conselho, e a crise de Magaiver começa pelas mãos."),
+    ("02", "A avenida, a antessala e o corredor", "Roteiro, cenas 3 a 6",
+     "Uma pata gigante pisa na avenida. Deise segue Magaiver cobrando tudo, e cada som do escritório estoura dentro da cabeça dele. "
+     "Em edição paralela, a Soberana destrói a Faria Lima. Ele fecha a porta na cara de Deise."),
+    ("03", "A sala de vidro e o tablet", "Roteiro, cena 7",
+     "Na presidência, o surto vem de verdade. Deise entra com o Pix da mãe; ele pede um tempo, quase sem voz. "
+     "Atrás deles, a Soberana chega. Deise vê, e o tablet cai. A cabeça central dispara um raio de energia pura, "
+     "e Magaiver e a Soberana se encaram."),
+    ("04", "O ataque e a queda da torre", "Roteiro, cenas 8 e 9",
+     "Ela ataca, rápida demais. A cabeça de pescoço mais comprido invade a sala; Magaiver salva Deise da mordida. "
+     "A torre se inclina, os dois deslizam, ela se solta e some. Ele atravessa o vidro."),
+    ("05", "A fachada e o G700", "Roteiro, cenas 10 e 11",
+     "Magaiver desliza pela fachada e por dentro dos escritórios até cair no estacionamento do prédio vizinho. "
+     "O G700 acorda sozinho na fumaça, vem buscá-lo e insiste até ele entrar."),
+    ("06", "Os cinco prédios", "Roteiro, cena 12",
+     "O G700 salta de prédio em prédio e atravessa cinco deles, com a Soberana derrubando tudo atrás. "
+     "Não cai: aterrissa na Faria Lima e segue."),
+    ("07", "A rampa de fogo e o portal", "Roteiro, cena 13",
+     "Na avenida em chamas, a Fornalha levanta uma rampa entre a lava. O G700 sai do meio do fogo, "
+     "voa e entra num portal de brasas."),
+]
+GANCHO = "No retrovisor, a Soberana se lança atrás do carro, direto para o portal."
+
+corpo = "".join(
+    f'<h3>Cena {n} · {html.escape(tit)}</h3><p class="slug">{html.escape(ref)}</p><p>{html.escape(txt)}</p>'
+    for n, tit, ref, txt in CENAS)
+doc = f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Escaleta JETOUR G700 · versão 1.2</title><style>
+body{{font-family:Georgia,'Times New Roman',serif;font-size:11.5pt;line-height:1.5;color:#111;max-width:46em;margin:0 auto;padding:1.5em}}
+h1{{font-size:18pt;margin:0}}h2{{font-size:14pt;margin-top:1.6em}}h3{{font-size:12pt;margin:1.4em 0 .2em}}
+.sub{{color:#444}}.slug{{font-family:'Courier New',monospace;font-size:10pt;color:#555;margin:0}}
+h2,h3{{page-break-after:avoid}}@page{{size:A4;margin:18mm}}</style></head><body>
+<h1>Escaleta · JETOUR G700 · Episódio 01</h1>
+<p class="sub">Versão 1.2 · 21 dez 2026 · STUDIO PHOTON · enxuta, tirada do roteiro tratamento 02. Falas e detalhes estão no roteiro.</p>
+<h2>Episódio 01 · Um herói em fuga</h2>
+<p>Um presidente em crise de pânico, numa manhã de chuva na Faria Lima, foge da Soberana, um dragão de sete cabeças, e só sobrevive porque o carro dele, o G700, vai buscá-lo.</p>
+{corpo}
+<h3>Gancho</h3><p>{html.escape(GANCHO)}</p>
+<p class="sub">Os episódios 02 a 06 seguem na escaleta 1.1 até os roteiros deles.</p>
+</body></html>"""
+
+raiz = pathlib.Path(__file__).resolve().parents[1] / "01 ESCALETA"
+dst, pdf = raiz / "ESCALETA_JETOUR_v1.2.html", raiz / "ESCALETA_JETOUR_v1.2.pdf"
+dst.write_text(doc, encoding="utf-8", newline="\n")
+subprocess.run([r"C:\Program Files\Google\Chrome\Application\chrome.exe", "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
+                f"--print-to-pdf={pdf}", dst.as_uri()], check=True, capture_output=True, timeout=90)
+print(dst.name, pdf.stat().st_size)
