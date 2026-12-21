@@ -1,17 +1,32 @@
 # Maquete 3D da Empresa Atlas · progresso
 
-Episódio 1 · Av. Faria Lima · registro do documento mestre (DMC) versão 1.9, 20 dez 2026.
+Episódio 1 · Av. Faria Lima · registro do documento mestre (DMC) versão 2.0, 20 dez 2026.
 
-## Os dois arquivos
+## Versão canônica: a cidade inteira
 
-Só estas duas maquetes valem. Toda mudança é feita nelas, sem criar arquivo novo:
+Desde a versão 2.0 do DMC, vale a maquete da cidade inteira:
+
+- `LOCAÇÕES/LOCAÇÕES-EP01/BLENDER-JETOUR/cidade_v020.blend`, com as camadas ANTES e DEPOIS. Uma cópia idêntica está em `06 BLOCKOUT 3D/blend/cidade_v020.blend`.
+- As duas maquetes da Atlas abaixo foram encaixadas nela sem mudança nenhuma. A Atlas de pé está na camada ANTES e a destruída na camada DEPOIS.
+- No encaixe, saíram da cidade as peças antigas da área da Atlas: 5.850 no ANTES, e no DEPOIS 20 peças mais os blocos destruídos daquela área. As ruas, a Soberana e as marcas do Mestre (coleção MARCA) continuam as da cidade.
+- Os prédios verdes novos ficam na coleção `CID_PREDIOS_NOVOS`, só na camada ANTES. No DEPOIS, eles são os `DEP_PREDIO_*`.
+- Todas as imagens da cidade no DMC foram refeitas a partir dela, com o prefixo `v022-`.
+
+## As duas maquetes da Atlas
+
+Elas continuam sendo a origem da área da Atlas. Uma mudança feita nelas tem de ser encaixada de novo na cidade, sem criar arquivo novo:
 
 - `LOCAÇÕES/LOCAÇÕES-EP01/BLENDER-JETOUR/atlas-antes_v002.blend`: a cidade antes do ataque.
 - `LOCAÇÕES/LOCAÇÕES-EP01/BLENDER-JETOUR/atlas-depois_v003.blend`: a cidade depois do ataque.
 
 Os arquivos `.blend` não vão para o Git. Ficam só na máquina do estúdio.
 
-## Imagens no DMC (v021)
+## Imagens no DMC
+
+- `v022-*`: a cidade inteira com a Atlas nova. É a versão atual.
+- `v021-*`: só a área da Atlas.
+
+### v021
 
 A vista é a mesma nas duas imagens: do sudoeste, alto, olhando a torre e os prédios verdes.
 
@@ -45,6 +60,8 @@ A vista é a mesma nas duas imagens: do sudoeste, alto, olhando a torre e os pr�
 
 ## Pendências conhecidas
 
+- **Marcas antigas:** na camada ANTES da cidade, algumas marcas amarelas da coleção MARCA ficaram onde estavam os prédios antigos da área da Atlas. Elas não saem nas imagens, porque as vistas escondem essa coleção. Não foram apagadas, por regra do Mestre.
+- **Soberana na torre:** a quarta posição da escultura, na torre, continua no lugar antigo e encosta no arco.
 - **New Century e rosa:** o meio da torre atravessa a borda de cima deles, porque os modelos desses dois prédios não aceitam o corte automático. Se o Mestre quiser o rombo aberto, os dois modelos precisam ser refeitos.
 - **Aço da base:** a ligação entre o toco e o meio ainda tem vãos de até 33 m, como na queda original.
 - **Fuga do G700:** o caminho do carro pelos prédios verdes ainda não foi desenhado.
