@@ -128,8 +128,14 @@ Dragão em cor nas duas poses da argila: 16 rodadas com imagens e prompt. Índic
 - `texturas/insercao-argila/flow/cor-corpos/direita-frente/` e `texturas/insercao-argila/flow/cor-corpos/esquerda-costas/`, arquivos `prancha-*.jpg` — amostras de pele, osso, asa e cauda recortadas de `versao-atual/` · 2752×1536 · referência
 - `texturas/insercao-argila/flow/cor-corpos/volta/` — pasta para as imagens que voltarem do Flow; vazia em 14/12/2026
 
-## escultura-3d/ — maquete 3D no Blender (19/12/2026) · trabalho em curso, ainda sem aprovação
+## escultura-3d/ — escultura 3D no Blender (atualizado em 21/12/2026) · V5 Hero aguardando aprovação ao vivo no Blender
 
-- `escultura-3d/dragao-soberana-argila-v001.blend` — maquete 3D em argila cinza, 7 cabeças e 7 caudas · arquivo Blender
-- `escultura-3d/dragao-soberana-argila-v001-camera.png` — vista da câmera da maquete · 1920×1080
+- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-120m-hero-argila.blend` — escultura 3D **V5 Hero** em argila cinza pura (`11,82M tris`, busto 4K sem dizimação nas 7 cabeças com realce geométrico de micro-relevo, 7 caudas curtas e orgânicas `3 + 1 + 3`, contraluz + preenchimento frontal suave conectados na viewport, escala exata `120,00 m`)
+- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-120m-hero-argila.glb` — versão V5 `.glb` consolidada e validada (`2,2M tris`, `120,00 m`)
+- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-impressao-250mm.stl` — malha V5 `.stl` em escala `250,00 mm` para impressão 3D
+- `escultura-3d/v4-hero-detalhada/final-argila/renders-4K-v5-contraluz/` — 7 renders 4K nativos V5 (`3840×2160`, argila cinza pura em contraluz: frente, costas, 45° direita, 45° esquerda, close busto, close caudas, macro Soberana)
+- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v4-corpo-120m-hero-argila.blend` — versão anterior V4.4 (`8,34M tris`)
+- `escultura-3d/v4-hero-detalhada/final-argila/renders-4K-nativo-3840x2160/` — 6 renders 4K nativos da versão V4.4
+- `escultura-3d/dragao-soberana-argila-v001.blend` — maquete inicial em argila cinza (histórico, 19/12/2026)
+- `escultura-3d/dragao-soberana-argila-v001-camera.png` — vista da câmera da maquete inicial · 1920×1080
 - `escultura-3d/LEIA.md` — o que está nesta pasta

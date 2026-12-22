@@ -1,6 +1,6 @@
 """Gera 01 ESCALETA/ESCALETA_JETOUR_v1.2.html e .pdf: escaleta enxuta do Episódio 01,
 tirada do roteiro tratamento 02. Quem define falas e detalhes é o roteiro. As versões 1.0 e 1.1 não são alteradas."""
-import html, os, pathlib, subprocess
+import html, os, pathlib, subprocess, tempfile
 
 CENAS = [
     ("01", "A Faria Lima e o elevador", "Roteiro, cenas 1 e 2",
@@ -14,13 +14,13 @@ CENAS = [
      "Atrás deles, a Soberana chega. Deise vê, e o tablet cai. A cabeça central dispara um raio de energia pura, "
      "e Magaiver e a Soberana se encaram."),
     ("04", "O ataque e a queda da torre", "Roteiro, cenas 8 e 9",
-     "Ela ataca, rápida demais. Peçonha, a cabeça de pescoço mais comprido, invade a sala; Magaiver salva Deise da mordida. "
+     "Ela ataca, rápida demais. Fornalha, Gélida e Estrondo atacam a torre por baixo; Vendaval e Tempestade, pelo meio. Peçonha, a cabeça de pescoço mais comprido, invade a sala; Magaiver salva Deise da mordida. "
      "A torre se inclina, os dois deslizam, ela se solta e some. Ele atravessa o vidro."),
     ("05", "A fachada e o G700", "Roteiro, cenas 10 e 11",
      "Magaiver desliza pela fachada e por dentro dos escritórios até cair no estacionamento do prédio vizinho. "
      "O G700 acorda sozinho na fumaça, vem buscá-lo e insiste até ele entrar."),
     ("06", "Os cinco prédios", "Roteiro, cena 12",
-     "O G700 salta de prédio em prédio e atravessa cinco deles, com a Soberana derrubando tudo atrás. "
+     "O G700 salta de prédio em prédio e atravessa cinco deles. Atrás, Tempestade solta relâmpagos, Gélida congela as saídas e a cabeça central derruba os prédios na mordida. "
      "Não cai: aterrissa na Faria Lima e segue."),
     ("07", "A rampa de fogo e o portal", "Roteiro, cena 13",
      "Na avenida em chamas, a Fornalha levanta uma rampa entre a lava. O G700 sai do meio do fogo, "
@@ -61,6 +61,8 @@ h2,h3{{page-break-after:avoid}}@page{{size:A4;margin:18mm}}</style></head><body>
 raiz = pathlib.Path(__file__).resolve().parents[1] / "01 ESCALETA"
 dst, pdf = raiz / "ESCALETA_JETOUR_v1.2.html", raiz / "ESCALETA_JETOUR_v1.2.pdf"
 dst.write_text(doc, encoding="utf-8", newline="\n")
-subprocess.run([os.environ.get("CHROME", r"C:\Program Files\Google\Chrome\Application\chrome.exe"), "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                f"--print-to-pdf={pdf}", dst.as_uri()], check=True, capture_output=True, timeout=90)
+# perfil temporário: nunca usa o perfil do Chrome aberto
+with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as t:
+    subprocess.run([os.environ.get("CHROME", r"C:\Program Files\Google\Chrome\Application\chrome.exe"), "--headless=new", "--no-pdf-header-footer",
+                    f"--user-data-dir={t}/perfil", f"--print-to-pdf={pdf}", dst.as_uri()], check=True, capture_output=True, timeout=55)
 print(dst.name, pdf.stat().st_size)

@@ -1,0 +1,3 @@
+[mcp_servers.dragao-rag]
+command = 'C:\Program Files\nodejs\node.exe'
+args = ['C:\TheMASTERBeck\TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR\PERSONAGENS\O MONSTRO\atualização-informacoes-141226\_rag\servidor.mjs']

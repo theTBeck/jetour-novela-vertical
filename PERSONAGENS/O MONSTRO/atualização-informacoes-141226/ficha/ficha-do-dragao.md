@@ -21,6 +21,13 @@ De onde vem cada coluna:
 - **Como reconhecer:** imagens aprovadas em `versao-atual/`. Onde os chifres e as escamas descritos na escaleta forem diferentes, vale a imagem.
 - **Como age e pensa**, e qual nome fica com qual cabeça da escultura (menos a Soberana): confirmado pelo Mestre em 22/12/2026.
 
+## Regra de escrita (Mestre, 22/12/2026)
+
+- Esta tabela é consulta interna, daqui e do documento mestre. Ela não entra na abertura de roteiro nenhum.
+- No roteiro, toda vez que a Soberana ataca ou se manifesta, o texto diz **qual cabeça** age, pelo nome, e o que ela faz, conforme o jeito de agir e o ataque da tabela.
+- Não escrever "uma cabeça", "as cabeças atacam" nem "a Soberana destrói" sem dizer quem. Quando for a central, dizer "Soberana, a cabeça central".
+- "A Soberana", sozinha, só quando for o corpo inteiro: chega, avança, olha, persegue.
+
 No Episódio 01 (confirmado pelo Mestre em 22/12/2026):
 - Atacam a torre por baixo: Fornalha, Gélida e Estrondo. No meio: Vendaval e Tempestade.
 - Perfura o andar da presidência: Peçonha.
