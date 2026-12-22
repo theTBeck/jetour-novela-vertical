@@ -19,7 +19,7 @@ Vale para todo o projeto: roteiro, escaleta, documento mestre, maquete 3D, decup
 De onde vem cada coluna:
 - **Nome e o que solta:** escaleta; o raio da Soberana é a versão do Mestre de 21/12/2026.
 - **Como reconhecer:** imagens aprovadas em `versao-atual/`. Onde os chifres e as escamas descritos na escaleta forem diferentes, vale a imagem.
-- **Como age e pensa**, e qual nome fica com qual cabeça da escultura (menos a Soberana): proposta de 22/12/2026, à espera da confirmação do Mestre.
+- **Como age e pensa**, e qual nome fica com qual cabeça da escultura (menos a Soberana): confirmado pelo Mestre em 22/12/2026.
 
 No Episódio 01 (proposta, menos onde a escaleta já dava o nome):
 - Atacam a torre por baixo: Fornalha, Gélida e Estrondo. No meio: Vendaval e Tempestade.
