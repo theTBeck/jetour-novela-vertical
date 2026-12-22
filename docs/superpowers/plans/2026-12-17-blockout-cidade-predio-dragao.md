@@ -55,7 +55,7 @@ Onde um prompt abaixo diz que ela pisa, morde ou segura, o 3D faz só o efeito n
 | Quadro | 1080 × 1920, 24 quadros por segundo. Plano de 3 a 10 s |
 | Zona segura | a ação importante fica em x 120–780, y 288–1248 (`pesquisa/deep-research-05-acao-916-elevador.md`) |
 | Acontecimentos | só o que o Mestre respondeu. O resto é pergunta guardada, feita uma por vez, na rodada dela |
-| Soberana | é o Dragão inteiro. Cabeças por número, de 1 a 7 (S5). Sete cabeças e sete caudas. Fonte única: a pasta canônica `atualização-informacoes-141226`, onde nada se grava |
+| Soberana | é o Dragão inteiro. Cabeças por número e nome: 1 Soberana, 2 Peçonha, 3 Fornalha, 4 Gélida, 5 Vendaval, 6 Tempestade, 7 Estrondo (S5). Sete cabeças e sete caudas. Fonte única: a pasta canônica `atualização-informacoes-141226`, onde nada se grava |
 | Prédios que quebram | desenho nosso, sem nome nem marca |
 | Fontes proibidas | Google Maps, Earth e Street View não servem de base para modelar. Trechos de filme e fotos do Infinity Tower não vão ao Flow |
 | Crédito do filme | "Dados da cidade: © OpenStreetMap contributors; Overture Maps Foundation; Microsoft; Google Open Buildings; Prefeitura do Município de São Paulo (laser M3DC 2017 e GeoSampa)." |
@@ -164,12 +164,12 @@ Nenhuma trava a R00. Cada uma é feita na rodada indicada, uma por vez, e a resp
 | R08 | 24 | Ponto de quebra da torre e andar do estacionamento | quebra no 10º andar; estacionamento no último andar do New Century |
 | R09 | 14 | Medidas do G700 | as da página oficial |
 | R12 | 32 | Com 120 m, a cabeça 1 fica 32 m abaixo do piso da presidência (152 m). Como ela chega à janela | ela se ergue e se apoia na torre; a pata dianteira crava na fachada |
-| R11 | 28 | Qual cabeça solta qual raio | 1 sombra, 2 ácido, 3 fogo, 4 gelo, 5 vento, 6 relâmpago, 7 som |
+| R11 | 28 | Qual cabeça solta qual raio | 1 raio de energia pura (não é mais sombra), 2 ácido, 3 fogo, 4 gelo, 5 vento, 6 relâmpago, 7 som. Ver a ficha do Dragão (22/12/2026) |
 | R11 | — | Portal de anéis como na escaleta (:144 a :147) | sim, com 12 m, a largura de uma pista |
 | R12 | 25 | De onde ela ataca a torre. O caminho marcado termina em (−31, 60), a noroeste | parar ali e morder pelo lado sudoeste |
 | R15 | 33 | O que acontece com os 264 prédios altos da área amarela: todos no chão, ou os quatro desabam e os outros ficam rasgados | os quatro desabam; os outros perdem vidro, pedra e quinas |
 | R15 | 34 | O New Century está na área amarela, mas recebe a torre e o G700 sai dele. Quando ele é destruído | só depois que o G700 sai |
-| R12 | 30 | Quais cabeças atacam, e onde | 2, 3 e 4 embaixo; 5 e 6 no meio; 1 pela janela; 7 atravessa |
+| R12 | 30 | Quais cabeças atacam, e onde | 3, 4 e 7 embaixo; 5 e 6 no meio; 2 perfura o andar da presidência; 7 atravessa o prédio (roteiro, 22/12/2026) |
 | R12 | 31 | Onde fica a Deise depois da queda | some de vista quando a cabeça atravessa |
 | R12 | — | Sete momentos da escaleta ainda sem resposta: ela aparece em partes (:96), o eclipse (:98), a buzina (:120), o ataque ao New Century (:130), a mordida que erra (:141), o voo (:144) e ela se lança no portal (:147) | sim, um por um |
 | Sessão das torres | 21 | Lugar, altura e distância das três torres; marquises, antenas e as cabeças que perseguem (:132) | decidir lá |
@@ -501,7 +501,7 @@ Mostre perfil, frente, traseira e teto ao lado de G1 a G4 e liste as diferenças
 Rodada R11 — Pessoas, raios, rampa e portal. Escreva objetos.py com a função objetos().
 1. HUM_MAGAIVER e HUM_DEISE: bonecos articulados (quadril, joelho, ombro, cotovelo), com a silhueta de P1 e P2. Doze executivos e
    assistentes, de uma peça só (HUM_EXEC_<nn>), nos andares 28 a 33: a física vai levá-los.
-2. Um raio por cabeça (FX_RAIO_1 a 7), da boca ao alvo, com a forma do poder que eu respondi: sombra, jato de ácido, bolas de fogo
+2. Um raio por cabeça (FX_RAIO_1 a 7), da boca ao alvo, com a forma do poder que eu respondi: feixe de energia pura, jato de ácido, bolas de fogo
    (FX_BOLA_<nn>, 3 m), feixe de gelo, cone de vento, arcos de relâmpago, anéis de som.
 3. FX_RAMPA: placa de 10 × 8 m, com a borda em 1.500 m ao norte do ponto zero, na pista do lado leste; deitada até o marcador, depois a 20°.
    Doze jatos de lava em volta (FX_LAVA_<nn>), nunca na frente das rodas.

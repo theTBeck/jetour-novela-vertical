@@ -17,7 +17,7 @@
 - Busto em cor da fase 2: `texturas/insercao-argila/aprovadas/busto-cor-final.png`
 - Busto em cor com a cinza vulcânica aprovada: `texturas/insercao-argila/aprovadas/busto-cinzas-final.png`
 - Chapas de textura 2K (40): `texturas/chapas-2k/`, índice em `texturas/chapas-2k/index.html`
-- As sete cabeças (nomes, chifres, raios, escamas) e as cenas: `ficha/ficha-do-dragao.md`
+- As sete cabeças (nome, como reconhecer, o que cada uma solta, como age) e as cenas: `ficha/ficha-do-dragao.md`
 - Prompts da argila no Google Flow: `prompts-flow/`
 - Dragão em cor nas duas poses da argila, rodadas para o Google Flow (14/12/2026, ainda sem imagem gerada): `texturas/insercao-argila/flow/cor-corpos/`, índice em `texturas/insercao-argila/flow/cor-corpos/00-LEIA-PRIMEIRO.html`
 - Referências do Mestre: `refs/`
@@ -44,6 +44,7 @@
 
 ## Decisões do Mestre que valem
 
+- **Cada cabeça tem nome, jeito de agir e um ataque próprio (22/12/2026):** 1 Soberana, 2 Peçonha, 3 Fornalha, 4 Gélida, 5 Vendaval, 6 Tempestade, 7 Estrondo. Usar o nome em todo o projeto. Mapa em `ficha/mapa-das-sete-cabecas.jpg`.
 - O Dragão tem **sempre 7 cabeças e 7 caudas** (08/12/2026).
 - A cabeça central fica só com os dois chifres grandes de cima; os laterais saíram (08/12/2026). A versão em cor ainda tem os laterais.
 - Argila é escultura de verdade, não desenho: detalhe em relevo, nada de linhas (08/12/2026).

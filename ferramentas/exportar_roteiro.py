@@ -1,6 +1,6 @@
 """Gera o PDF do roteiro (formato do tratamento 01) a partir do arquivo .fountain.
 Uso: python ferramentas/exportar_roteiro.py roteiros/ep01/ARQUIVO.fountain"""
-import base64, html, re, subprocess, sys, tempfile
+import base64, html, os, re, subprocess, sys, tempfile
 from pathlib import Path
 import pymupdf
 
@@ -8,7 +8,7 @@ raiz = Path(__file__).resolve().parent.parent
 fonte = Path(sys.argv[1]).resolve()
 saida = fonte.with_suffix(".pdf")
 capa_v1 = pymupdf.open(raiz / "roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V1.pdf")
-chrome = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
+chrome = os.environ.get("CHROME", r"C:\Program Files\Google\Chrome\Application\chrome.exe")
 
 def img(dados, tipo="png"):
     return f"data:image/{tipo};base64," + base64.b64encode(dados).decode()
@@ -41,7 +41,7 @@ pagina = f"""<!doctype html><html lang=pt-BR><meta charset=utf-8><title>{meta['T
 @page{{size:8.5in 11in;margin:1in 1in 1in .7in}} @page capa{{margin:.9in 1in .5in}}
 body{{font:12pt/12pt 'Courier New',monospace;margin:0;padding-left:.8in;font-variant-ligatures:none}} p{{margin:0 0 12pt;orphans:2;widows:2}}
 .capa{{page:capa;break-after:page;text-align:center;margin-left:-.8in}} .capa .l{{width:2in}} .capa .c{{width:5.6in;margin:4pt 0 18pt}}
-h1{{font-size:12pt;margin:0 0 24pt;text-decoration:underline;break-after:avoid}} h1:last-child{{margin-top:24pt}}
+h1{{font-size:12pt;margin:0 0 24pt;text-decoration:underline;break-after:avoid}} h1:last-child,p+h1{{margin-top:24pt}}
 h2{{font-size:12pt;font-weight:400;margin:24pt 0 12pt;position:relative;break-after:avoid}}
 h2 i{{font-style:normal;position:absolute;left:-.75in}} h2 i.d{{left:auto;right:0}}
 .f{{break-inside:avoid;margin:0 0 12pt}} .f p{{margin:0}} .n{{padding-left:2in;break-after:avoid}} .r{{padding-left:1.4in;max-width:2.2in}} .t{{padding-left:1in;max-width:3.5in}}

@@ -8,7 +8,7 @@ Plano: `docs/superpowers/plans/2026-12-17-blockout-cidade-predio-dragao.md`. Nom
 - **Regra do Mestre (20/12/2026): alterar dentro da mesma cidade, sem gerar outra.** Em uso, e só elas abertas no Blender: `atlas-antes_v002.blend` e `atlas-depois_v003.blend`.
 - Uma ponte só com o Blender: MCP for Blender, porta 9877, telemetria desligada.
 - Prédio que quebra tem desenho nosso, sem nome nem marca. Google Maps, Earth e Street View não servem de base.
-- Dragão = Soberana. Cabeças por número, de 1 a 7. Fonte única: `atualização-informacoes-141226`.
+- Dragão = Soberana. Cabeças por número e nome: 1 Soberana, 2 Peçonha, 3 Fornalha, 4 Gélida, 5 Vendaval, 6 Tempestade, 7 Estrondo (Mestre, 22/12/2026). Fonte única: `atualização-informacoes-141226`.
 - Dados, arquivos do Blender, provas e voltas do Flow ficam só na pasta de trabalho, fora do Git.
 
 ## Ordem dos scripts (`ferramentas/`)

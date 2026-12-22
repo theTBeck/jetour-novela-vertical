@@ -1,10 +1,44 @@
-# Ficha do Dragão da Jetour — o que a escaleta diz
+# Ficha do Dragão da Jetour
+
+## As sete cabeças — definição que vale (Mestre, 22/12/2026)
+
+Vale para todo o projeto: roteiro, escaleta, documento mestre, maquete 3D, decupagem e pedidos de imagem ou vídeo. **Soberana** é o dragão inteiro e também a cabeça central. As outras seis têm nome próprio.
+
+| Nº | Nome | Como reconhecer | O que solta | Como age e pensa |
+|---|---|---|---|---|
+| 1 | **Soberana** | A do meio e a maior; cor de areia queimada, dois chifres grandes e crista vermelho-sangue | Um raio de energia pura, como a luz do sol concentrada num só feixe, forte o bastante para atravessar a Terra inteira; e a mordida que parte prédios | É a que pensa pelo corpo. Fria e sem pressa: escolhe o alvo, foca nele e só então decide. Quando ela para, as outras seis param |
+| 2 | **Peçonha** | A de trás, ao lado da cabeça de pedra; preta, com escamas em quilha e o pescoço mais comprido | Um jato de ácido verde-escuro, que derrete vidro e concreto | Traiçoeira. Espera as outras chamarem a atenção e ataca por trás, de surpresa. É a que entra onde ninguém espera |
+| 3 | **Fornalha** | A de pedra cinza, com a barba de lava endurecida | Labaredas que se partem em várias bolas de fogo | Bruta e impaciente. Não persegue: destrói o chão na frente da presa. Enche a garganta antes de cuspir |
+| 4 | **Gélida** | A de aço negro, embaixo, com o pescoço enrolado | Um raio azul de gelo, que congela o aço até estilhaçar | Calada e paciente, a caçadora. Primeiro olha, depois vai atrás e congela o caminho de fuga |
+| 5 | **Vendaval** | A de bico, a menor, de couro pardo, ao lado dos chifres da Soberana | Um sopro de furacão, que arremessa carros e arranca fachadas | Inquieta, não fica parada. Vai abrindo passagem para o corpo e arranca tudo o que está na frente |
+| 6 | **Tempestade** | A dourada, com a crista de espinhos claros | Relâmpagos laranja, em vários arcos ao mesmo tempo | Nervosa e imprevisível. Ataca vários alvos de uma vez e persegue o que se mexe no alto |
+| 7 | **Estrondo** | A preta e vermelha, com o leque laranja e a bolsa na garganta | Uma onda de som violeta, que estoura vidraças a quarteirões de distância | Exibida, a que ameaça. Infla a garganta, abre o leque e faz questão de ser ouvida antes de atacar |
+
+"Direita" e "esquerda" são de quem olha a imagem. Mapa com os nomes: `ficha/mapa-das-sete-cabecas.jpg`.
+
+De onde vem cada coluna:
+- **Nome e o que solta:** escaleta; o raio da Soberana é a versão do Mestre de 21/12/2026.
+- **Como reconhecer:** imagens aprovadas em `versao-atual/`. Onde os chifres e as escamas descritos na escaleta forem diferentes, vale a imagem.
+- **Como age e pensa**, e qual nome fica com qual cabeça da escultura (menos a Soberana): proposta de 22/12/2026, à espera da confirmação do Mestre.
+
+No Episódio 01 (proposta, menos onde a escaleta já dava o nome):
+- Atacam a torre por baixo: Fornalha, Gélida e Estrondo. No meio: Vendaval e Tempestade.
+- Perfura o andar da presidência: Peçonha.
+- Atravessa o prédio e abre a boca na frente de Magaiver: Estrondo.
+- Perseguem o G700 entre os prédios: Soberana, Gélida e Tempestade (escaleta).
+- Levanta a rampa de fogo: Fornalha (escaleta).
+
+---
+
+# Registro: o que a escaleta 1.0 diz
+
+Daqui para baixo é registro. O "raio de sombra" da Soberana e a entrada dela pela janela não valem mais.
 
 Cópia palavra por palavra, feita em 14/12/2026 (cores atualizadas no mesmo dia, por ordem do Mestre), da escaleta versão 1.0 (`escaleta-gustavo-morais.html`). Se a escaleta mudar, esta cópia precisa ser refeita.
 
 Nota: a ficha diz "Cauda" no singular; a decisão do Mestre de 08/12/2026 é sete cabeças e sete caudas.
 
-## Ficha das sete cabeças
+## Ficha das sete cabeças na escaleta 1.0
 
 Inspirado na Tiamat da cultura pop moderna — só inspiração: o nosso dragão não tem esse nome nem esse desenho. Corpo escuro, asas laranja e vinho, peito cor de osso e olhos de fogo: o fogo sai de dentro dos olhos. As cabeças não têm a mesma cor: a do meio é cor de areia queimada; em volta dela, há cabeças negras, de pedra cinza, de couro pardo, dourada e preta com vermelho. Quase o dobro da altura dos prédios. Abertas, as asas cobrem o céu. Cada cabeça tem chifres, raio e escamas próprios.
 

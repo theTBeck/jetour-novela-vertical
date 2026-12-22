@@ -2,6 +2,9 @@
 
 Lido dos arquivos em 14/12/2026. Caminhos a partir desta pasta. A situação vale para a pasta inteira.
 
+## ficha/
+- `ficha/mapa-das-sete-cabecas.jpg` — busto da versão atual com o número e o nome de cada cabeça · 1920×1080 · consulta (22/12/2026)
+
 ## versao-atual/ — VERSÃO ATUAL · escolhida pelo Mestre em 14/12/2026
 
 - `versao-atual/dragao-busto-cor-4k.jpg` — busto das sete cabeças em cor · 3840×2160, ampliado de `testes-criatura-realista-naoaprovados/busto-cor.jpg` (2720×1530)

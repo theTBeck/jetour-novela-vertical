@@ -65,12 +65,16 @@ _Avoid_: a secretária, o Metrônomo
 ## Dragão
 
 **Soberana**:
-O Dragão inteiro, de sete cabeças e sete caudas, que causa a destruição. As cabeças não têm nome próprio.
-_Avoid_: usar para uma cabeça só; Gélida, Tempestade, Fornalha, Peçonha, Estrondo e Vendaval (nomes que a escaleta dá às cabeças)
+O Dragão inteiro, de sete cabeças e sete caudas, que causa a destruição. É também o nome da cabeça central, a que pensa pelo corpo; quando o texto falar só dela, dizer "cabeça central".
+_Avoid_: monstro, Tiamat
 
-**Cabeça principal**:
-A cabeça do meio, a maior das sete.
-_Avoid_: Soberana (é o Dragão inteiro)
+**Sete cabeças**:
+Cada uma tem número, nome, jeito de agir e ataque próprio: 1 Soberana, 2 Peçonha, 3 Fornalha, 4 Gélida, 5 Vendaval, 6 Tempestade, 7 Estrondo. A ficha fica na pasta canônica do Dragão, em `ficha/ficha-do-dragao.md`.
+_Avoid_: cabeça sem nome, "uma das cabeças"
+
+**Cabeça central**:
+A cabeça 1, a do meio, a maior das sete.
+_Avoid_: cabeça principal
 
 ## Plano
 
