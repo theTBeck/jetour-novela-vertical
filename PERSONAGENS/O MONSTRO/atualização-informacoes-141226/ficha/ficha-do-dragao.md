@@ -21,10 +21,11 @@ De onde vem cada coluna:
 - **Como reconhecer:** imagens aprovadas em `versao-atual/`. Onde os chifres e as escamas descritos na escaleta forem diferentes, vale a imagem.
 - **Como age e pensa**, e qual nome fica com qual cabeça da escultura (menos a Soberana): confirmado pelo Mestre em 22/12/2026.
 
-No Episódio 01 (proposta, menos onde a escaleta já dava o nome):
+No Episódio 01 (confirmado pelo Mestre em 22/12/2026):
 - Atacam a torre por baixo: Fornalha, Gélida e Estrondo. No meio: Vendaval e Tempestade.
 - Perfura o andar da presidência: Peçonha.
 - Atravessa o prédio e abre a boca na frente de Magaiver: Estrondo.
+- Vê o carro voar para fora do estacionamento (cena 12): Gélida.
 - Perseguem o G700 entre os prédios: Soberana, Gélida e Tempestade (escaleta).
 - Levanta a rampa de fogo: Fornalha (escaleta).
 
