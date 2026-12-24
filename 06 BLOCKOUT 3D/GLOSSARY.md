@@ -5,8 +5,8 @@ A maquete 3D cinza do Episódio 01 da novela vertical JETOUR, montada no Blender
 ## Texto e lugar
 
 **Texto-fonte**:
-O texto que serve de base para os acontecimentos e a ordem do blockout, sempre com a confirmação do Mestre; no Episódio 01, a escaleta v1.0.
-_Avoid_: roteiro (é o Tratamento 01)
+O texto que serve de base para os acontecimentos e a ordem do blockout, sempre com a confirmação do Mestre; no Episódio 01, o roteiro tratamento 04, confirmado em 24/12/2026.
+_Avoid_: tratamentos 01 a 03, escaleta 1.0 (são histórico)
 
 **Locação**:
 Um lugar de São Paulo que o Mestre escolhe e o blockout reconstrói.
@@ -70,7 +70,8 @@ _Avoid_: monstro, Tiamat
 
 **Sete cabeças**:
 Cada uma tem número, nome, jeito de agir e ataque próprio: 1 Soberana, 2 Peçonha, 3 Fornalha, 4 Gélida, 5 Vendaval, 6 Tempestade, 7 Estrondo. A ficha fica na pasta canônica do Dragão, em `ficha/ficha-do-dragao.md`.
-_Avoid_: cabeça sem nome, "uma das cabeças"
+Os nomes são só da produção: no roteiro não aparecem.
+_Avoid_: na maquete e na decupagem, cabeça sem nome
 
 **Cabeça central**:
 A cabeça 1, a do meio, a maior das sete.
@@ -83,7 +84,7 @@ Um trecho contínuo de uma cena, visto por uma só câmera, que vira uma geraç�
 _Avoid_: take, shot, cena
 
 **Montagem paralela**:
-A alternância entre Magaiver em crise de ansiedade, subindo ao andar da presidência, e a Soberana destruindo a cidade, até o ataque ao prédio herói.
+A alternância entre Magaiver em crise de ansiedade, subindo ao andar da presidência, e a Soberana destruindo a cidade, até o ataque ao prédio herói. Vem do tratamento 02; o tratamento 04 não tem montagem paralela.
 _Avoid_: flashback, cena intercalada
 
 **Relógio**:

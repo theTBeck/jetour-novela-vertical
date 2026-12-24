@@ -21,20 +21,16 @@ De onde vem cada coluna:
 - **Como reconhecer:** imagens aprovadas em `versao-atual/`. Onde os chifres e as escamas descritos na escaleta forem diferentes, vale a imagem.
 - **Como age e pensa**, e qual nome fica com qual cabeça da escultura (menos a Soberana): confirmado pelo Mestre em 22/12/2026.
 
-## Regra de escrita (Mestre, 22/12/2026)
+## Regra de escrita (Mestre, 22/12/2026, confirmada no tratamento 04)
 
-- Esta tabela é consulta interna, daqui e do documento mestre. Ela não entra na abertura de roteiro nenhum.
-- No roteiro, toda vez que a Soberana ataca ou se manifesta, o texto diz **qual cabeça** age, pelo nome, e o que ela faz, conforme o jeito de agir e o ataque da tabela.
-- Não escrever "uma cabeça", "as cabeças atacam" nem "a Soberana destrói" sem dizer quem. Quando for a central, dizer "Soberana, a cabeça central".
-- "A Soberana", sozinha, só quando for o corpo inteiro: chega, avança, olha, persegue.
+- Esta tabela é consulta interna da produção. Ela e os nomes das cabeças não entram no roteiro.
+- No roteiro, o dragão inteiro é "a Soberana"; quando só uma cabeça age, o texto diz "a cabeça principal", "uma outra cabeça" ou "uma das cabeças".
+- Na decupagem, na maquete e nos pedidos de imagem ou vídeo, dizer sempre qual cabeça age, pelo nome.
+- Esta regra substitui a de 21/12/2026, que mandava nomear a cabeça em cada ataque do roteiro.
 
-No Episódio 01 (confirmado pelo Mestre em 22/12/2026):
-- Atacam a torre por baixo: Fornalha, Gélida e Estrondo. No meio: Vendaval e Tempestade.
-- Perfura o andar da presidência: Peçonha.
-- Atravessa o prédio e abre a boca na frente de Magaiver: Estrondo.
-- Vê o carro voar para fora do estacionamento (cena 12): Gélida.
-- Perseguem o G700 entre os prédios: Soberana, Gélida e Tempestade (escaleta).
-- Levanta a rampa de fogo: Fornalha (escaleta).
+No Episódio 01, pelo tratamento 04 (24/12/2026):
+- Definido: Soberana, a central, acende a garganta na sala da presidência (cena 3); Fornalha cospe a bola de fogo na avenida (cena 7).
+- Sugestões, ainda sem confirmação do Mestre: tabela em `01 ESCALETA/ESCALETA_JETOUR_v1.3-ANEXO-REFERENCIAS-EP01.md`.
 
 ---
 

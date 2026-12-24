@@ -14,6 +14,8 @@ Ficaram fora dela e **não são fonte**: `PERSONAGENS/O MONSTRO/cor/`, `sem-chif
 
 O documento mestre (`documento-mestre.html`) e a escaleta continuam na raiz, porque são da novela inteira. O trecho da escaleta sobre o Dragão está copiado em `PERSONAGENS/O MONSTRO/atualização-informacoes-141226/ficha/ficha-do-dragao.md`.
 
-## Ataques da Soberana no roteiro (Mestre, 22 dez 2026)
+## Roteiro que vale no Episódio 01 (Mestre, 24 dez 2026)
 
-Todo ataque diz qual das sete cabeças age, pelo nome, conforme o jeito de agir e o ataque dela. A tabela e a regra de escrita estão em `PERSONAGENS/O MONSTRO/atualização-informacoes-141226/ficha/ficha-do-dragao.md`; ela é consulta interna e não entra na abertura do roteiro.
+Tratamento 04, confirmado: `roteiros/ep01/STUDIOPHOTON_ROTEIRO_JETOUR_V4.pdf`. Substitui os tratamentos 01 a 03, que ficam como histórico. Escaleta: `01 ESCALETA/ESCALETA_JETOUR_v1.3.pdf`. As sete cenas do documento mestre têm o mesmo número das cenas do roteiro.
+
+No roteiro, o dragão inteiro é "a Soberana". Os nomes das sete cabeças são consulta interna da produção e não aparecem no roteiro. Quem ataca em cada cena: `01 ESCALETA/ESCALETA_JETOUR_v1.3-ANEXO-REFERENCIAS-EP01.md`. Referências e notas de câmera também ficam nesse anexo, fora do roteiro.

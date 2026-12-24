@@ -1,5 +1,7 @@
 # Flow Production Plan: Episódio 01 — Um herói em fuga
 
+> **Histórico (24/12/2026):** feito pelo tratamento 01. O roteiro que vale é o tratamento 04; este plano será refeito depois da decupagem técnica.
+
 - **Project Name**: STUDIO PHOTON — JETOUR EP01 Um Herói em Fuga
 - **Aspect Ratio**: 9:16. O roteiro no DMC se intitula novela vertical. O job no DMC também pede 16:9: a mesma lista pode ser refeita nesse formato, sem mudar a ação.
 - **Default Video Model**: Veo 3.1 - Lite [Lower Priority] (rascunho, x1). Passagem herói: Omni 1.2 Flash (720p, mesma duração)
