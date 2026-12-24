@@ -9,18 +9,18 @@ CENAS = [
     ("02", "O andar da presidência", "Roteiro, cena 2",
      "Deise vai atrás dele cobrando tudo, e cada ruído o incomoda. Ele fecha a porta da presidência na cara dela."),
     ("03", "A sala da presidência e o ataque", "Roteiro, cena 3",
-     "Deise entra com o Pix do hospital da mãe, e Magaiver explode com ela. Pela janela, ela vê a Soberana. "
+     "Deise entra com o Pix do hospital da mãe, e Magaiver explode com ela. Pela janela, ela vê a Soberana, preta, de olhos de fogo. "
      "O rugido estilhaça os vidros. Os dois correm, uma cabeça engole o elevador, o chão se parte. "
      "Deise fica pendurada na borda; Magaiver despenca num bloco de concreto."),
     ("04", "O estacionamento e o G700", "Roteiro, cena 4",
      "Ele cai em pose de super-herói. O G700, debochado, o recebe e o empurra para dentro. "
      "Uma cabeça da Soberana invade o andar, e o carro atravessa a janela de vidro."),
     ("05", "O vão entre os prédios", "Roteiro, cena 5",
-     "Em câmera lenta, algumas cabeças tentam comer o carro. Deise passa voando pela janela, ainda digitando no tablet."),
+     "Em câmera lenta, algumas cabeças tentam comer o carro. Deise passa voando pela janela, ainda digitando no iPad."),
     ("06", "O prédio vizinho", "Roteiro, cena 6",
      "O carro desvia de mesas e colunas, com a Soberana a 70 metros, e atravessa uma parede de vidro."),
     ("07", "A Faria Lima, a rampa e o portal", "Roteiro, cena 7",
-     "O G700 toca o asfalto e entra o letreiro da suspensão. Magaiver tenta acordar. Uma bola de fogo explode a avenida, e um bloco de concreto vira rampa. "
+     "O G700 toca o asfalto e entra o letreiro: “SUSPENSÃO NAS 4 RODAS. TECNOLOGIA DE PONTA.” Magaiver tenta acordar. Uma bola de fogo explode a avenida, e um bloco de concreto vira rampa. "
      "O carro atravessa a cortina de fogo e cai num portal de brasas."),
 ]
 GANCHO = "O portal se fecha num ponto de brasa antes de a Soberana chegar. Ela ruge, indignada, para a avenida vazia."
