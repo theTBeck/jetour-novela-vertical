@@ -128,14 +128,25 @@ Dragão em cor nas duas poses da argila: 16 rodadas com imagens e prompt. Índic
 - `texturas/insercao-argila/flow/cor-corpos/direita-frente/` e `texturas/insercao-argila/flow/cor-corpos/esquerda-costas/`, arquivos `prancha-*.jpg` — amostras de pele, osso, asa e cauda recortadas de `versao-atual/` · 2752×1536 · referência
 - `texturas/insercao-argila/flow/cor-corpos/volta/` — pasta para as imagens que voltarem do Flow; vazia em 14/12/2026
 
-## escultura-3d/ — escultura 3D no Blender (atualizado em 21/12/2026) · V5 Hero aguardando aprovação ao vivo no Blender
+## escultura-3d/ — escultura 3D no Blender · APROVADA pelo Mestre em 22/12/2026 · V9 Hero Contínuo 1:1 (12,85M tris, conexão costas-caudas contínua)
 
-- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-120m-hero-argila.blend` — escultura 3D **V5 Hero** em argila cinza pura (`11,82M tris`, busto 4K sem dizimação nas 7 cabeças com realce geométrico de micro-relevo, 7 caudas curtas e orgânicas `3 + 1 + 3`, contraluz + preenchimento frontal suave conectados na viewport, escala exata `120,00 m`)
-- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-120m-hero-argila.glb` — versão V5 `.glb` consolidada e validada (`2,2M tris`, `120,00 m`)
-- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-impressao-250mm.stl` — malha V5 `.stl` em escala `250,00 mm` para impressão 3D
-- `escultura-3d/v4-hero-detalhada/final-argila/renders-4K-v5-contraluz/` — 7 renders 4K nativos V5 (`3840×2160`, argila cinza pura em contraluz: frente, costas, 45° direita, 45° esquerda, close busto, close caudas, macro Soberana)
-- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v4-corpo-120m-hero-argila.blend` — versão anterior V4.4 (`8,34M tris`)
-- `escultura-3d/v4-hero-detalhada/final-argila/renders-4K-nativo-3840x2160/` — 6 renders 4K nativos da versão V4.4
+- `escultura-3d/v7-rebuild-ref/final-argila/renders-4k-v9-hero/soberana-v9-hero-120m-argila.blend` — escultura 3D **V9 Hero Contínuo Master** em argila Chavant cinza neutra pura (`12,85M tris`, `6,43M vértices`, `386,0 MB`): reconstrução em peça única contínua de costas → lombar → sacrum → pelve → 7 caudas (`3 + 1 + 3`) fiel à referência `v3-costas-7x7` em 360° (eliminando degrau/bolsa/membrana no ângulo 3/4 traseiro), relevo High-Pass 4K dorsal/sacral sem protuberância, anéis geodésicos 360° nas 7 caudas, clava espinhosa 360°, escápulas/flancos blindados + 100% da silhueta, proporções (`120,00 m` altura, `259,00 m` envergadura), 7 cabeças 4K e hiper-detalhe V8 preservados + 16 câmeras nomeadas
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v9-hero-120m-argila.glb` — versão V9 `.glb` consolidada e validada (`3,20M tris`, `73,3 MB`, `120,00 m`, zero avisos glTF)
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v9-hero-impressao-250mm.stl` — malha V9 `.stl` em escala `250,00 mm` para impressão 3D (`152,8 MB`)
+- `escultura-3d/v7-rebuild-ref/final-argila/renders-4k-v9-hero/` — 8 renders 4K UHD nativos V9 (`3840×2160` PNG: frente, costas, 3/4 traseiro da conexão, close caudas/sacrum, 45° dir, 45° esq, close busto e macro Soberana)
+- `escultura-3d/v7-rebuild-ref/final-argila/comparacao_v9_conexao_34_antes_depois.jpg`, `comparacao_v9_costas_vs_ref.jpg`, `comparacao_v9_frente_vs_ref.jpg` e `v9_quad_costas_conexao_4K.jpg` — pranchas comparativas Antes/Depois no 3/4 traseiro, Costas vs. `v3-costas-7x7`, Frente vs. Ref e mosaico 4K das costas/conexão
+- `escultura-3d/v7-rebuild-ref/final-argila/renders-4k-v8-hiperdetalhe/soberana-v8-hiperdetalhe-120m-argila.blend` — versão anterior V8 Hiper-Detalhe (`13,86M tris`, histórico — substituída pela V9 após correção contínua das costas/caudas)
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v8-hiperdetalhe-120m-argila.glb` — versão V8 `.glb` (`3,20M tris`, `73,3 MB`, histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v8-hiperdetalhe-impressao-250mm.stl` — malha V8 `.stl` (`250,00 mm`, `152,6 MB`, histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/renders-4k-v8-hiperdetalhe/` — 10 renders 4K UHD da versão V8 (histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/comparacao_v8_frente_vs_ref.jpg`, `comparacao_v8_costas_vs_ref.jpg` e `v8_quad_macro_detalhes_4K.jpg` — pranchas V8 (histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v7-hero-120m-argila.blend` — versão base V7 (`8,59M tris`, histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v7-hero-120m-argila.glb` — versão V7 `.glb` (`2,63M tris`, `61,2 MB`, histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/soberana-v7-hero-impressao-250mm.stl` — malha V7 `.stl` (`250,00 mm`, `127,5 MB`, histórico)
+- `escultura-3d/v7-rebuild-ref/final-argila/renders-4k/` — 7 renders 4K UHD da versão V7 (histórico)
+- `escultura-3d/v7-rebuild-ref/ref_01_frente_canonica.jpg` e `ref_02_costas_canonica.jpg` — par canônico frente/costas (`v3-costas-7x7`) usado como base das reconstruções V7/V8/V9
+- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v5-corpo-120m-hero-argila.blend` — versão anterior V5 (`11,82M tris`, histórico)
+- `escultura-3d/v4-hero-detalhada/final-argila/soberana-v4-corpo-120m-hero-argila.blend` — versão anterior V4.4 (`8,34M tris`, histórico)
 - `escultura-3d/dragao-soberana-argila-v001.blend` — maquete inicial em argila cinza (histórico, 19/12/2026)
 - `escultura-3d/dragao-soberana-argila-v001-camera.png` — vista da câmera da maquete inicial · 1920×1080
 - `escultura-3d/LEIA.md` — o que está nesta pasta

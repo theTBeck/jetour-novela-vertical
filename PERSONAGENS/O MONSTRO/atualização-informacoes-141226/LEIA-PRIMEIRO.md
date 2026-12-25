@@ -10,6 +10,7 @@
 
 ## Onde está o que se pede
 
+- **Escultura 3D em argila cinza aprovada (22/12/2026):** `escultura-3d/v7-rebuild-ref/final-argila/renders-4k-v9-hero/soberana-v9-hero-120m-argila.blend` (V9 Hero Contínuo, `12,85M` tris, `120,00 m`, peça única costas→sacrum→7 caudas), `.glb`, `.stl` (`250 mm`) e `renders-4k-v9-hero/` — detalhes em `escultura-3d/LEIA.md`
 - **Versão atual do Dragão no documento mestre (14/12/2026):** `versao-atual/` — busto, corpo inteiro de frente e corpo a 45° pelos dois lados, em cor. São as únicas imagens do Dragão no documento mestre, por ordem do Mestre.
 - Textura com máximo detalhe (argila cinza, as últimas): `dragão-2k-ultimastexturas-maxdetalhe/`
 - Argila aprovada em maior resolução (5504×3072): `argila-5k-defimedia-testeparatexturareal/`
@@ -26,6 +27,7 @@
 
 ## Pastas e situação
 
+- `escultura-3d/` — **APROVADA** (22/12/2026): escultura 3D oficial em argila cinza V9 Hero Contínuo (`12,85M` tris, `120,00 m`, `.blend`, `.glb`, `.stl` `250 mm` e 8 renders 4K).
 - `aprovados/` — aprovados: argilas e cor.
 - `argila-5k-defimedia-testeparatexturareal/` — argila aprovada em 5K, para teste de textura real.
 - `argilas-5k-mediodetalhe/` — cópia idêntica das três argilas 5K acima.
@@ -44,6 +46,7 @@
 
 ## Decisões do Mestre que valem
 
+- **Escultura 3D oficial em argila cinza aprovada (22/12/2026):** `escultura-3d/v7-rebuild-ref/final-argila/renders-4k-v9-hero/soberana-v9-hero-120m-argila.blend` (V9 Hero Contínuo, `12,85M` tris, `7 × 7`, escala `120,00 m`, costas e 7 caudas em peça única contínua conforme `v3-costas-7x7`).
 - **Cada cabeça tem nome, jeito de agir e um ataque próprio (22/12/2026):** 1 Soberana, 2 Peçonha, 3 Fornalha, 4 Gélida, 5 Vendaval, 6 Tempestade, 7 Estrondo. Usar o nome em todo o projeto. Mapa em `ficha/mapa-das-sete-cabecas.jpg`.
 - O Dragão tem **sempre 7 cabeças e 7 caudas** (08/12/2026).
 - A cabeça central fica só com os dois chifres grandes de cima; os laterais saíram (08/12/2026). A versão em cor ainda tem os laterais.
