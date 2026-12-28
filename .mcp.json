@@ -1,4 +1,4 @@
-﻿{
+{
     "mcpServers":  {
                        "dragao-rag":  {
                                           "command":  "C:\\Program Files\\nodejs\\node.exe",
@@ -9,13 +9,8 @@
                        "blender-set-rag":  {
                                                "command":  "C:\\Program Files\\nodejs\\node.exe",
                                                "args":  [
-                                                            "C:\\TheMASTERBeck\\repos-cursor\\ops\\project-rag\\mcp-server.mjs"
-                                                        ],
-                                               "env":  {
-                                                           "PROJECT_RAG_ROOT":  "C:\\TheMASTERBeck\\INTELIGENCIA-ARTIFICIAL\\Thiago-Beck\\repos-cursor\\cerebro\\40-operacao\\blender-set-manuais",
-                                                           "PROJECT_RAG_SLUG":  "blender-set-manuais",
-                                                           "PROJECT_RAG_PROFILE":  "vault"
-                                                       }
+                                                            "C:\\TheMASTERBeck\\repos-cursor\\ops\\blender-set\\_rag\\servidor.mjs"
+                                                        ]
                                            }
                    }
 }

@@ -27,3 +27,10 @@ Apoio: `confere.py` (números de cada rodada), `quebra.py` e `teste_quebra.py` (
 
 ## Crédito do filme
 Dados da cidade: © OpenStreetMap contributors; Overture Maps Foundation; Microsoft; Google Open Buildings; Prefeitura do Município de São Paulo (laser M3DC 2017 e GeoSampa).
+
+## Fluxo de Decupagem, Set Virtual e Clay Rendering Dreamina (Mestre, 27/12/2026)
+- **Plano ativo de execução cena a cena:** docs/superpowers/plans/2026-12-27-plano-decupagem-blockout-clay-dreamina.md (espelhado e indexado no RAG `blender-set-rag em cerebro/40-operacao/blender-set-manuais/PLANO-DECUPAGEM-BLOCKOUT-CLAY-DREAMINA.md).
+- **Blockout & Clay Render oficial:** usar sempre o perfil C:\TheMASTERBeck\repos-cursor\ops\blender-set\perfil no Blender 5.3 com o plugin da Dreamina CapCut **Seedance 2.5 Clay Render & Upload** (jimeng_blender_uploader v2.0.0, aba **Dreamina**) para gerar o *clay render* de referência para o **Seedance 2.6** / **Seedream 5.5**.
+- **Conta:** proibido gerar na conta OTS (exclusiva de *Ofélia*); somente render local até logar na conta Dreamina do Mestre para a JETOUR.
+- **Consulta RAG na execução:** servidor MCP `blender-set-rag ou 
+ode "C:/TheMASTERBeck/repos-cursor/ops/blender-set/_rag/consultar.mjs" "sua pergunta".
