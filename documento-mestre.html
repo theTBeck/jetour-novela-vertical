@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="dmc-versao" content="2.8 · 2026-12-24">
+  <meta name="dmc-versao" content="2.9 · 2026-12-31">
   <link rel="canonical" href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html">
   <title>Documento mestre — Novelas verticais JETOUR · STUDIO PHOTON</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
@@ -787,6 +787,61 @@
       aspect-ratio: 1 / 1;
       max-height: 400px;
     }
+    .ref-card.plano video,
+    .ref-card.plano model-viewer {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #1c1c1e;
+      scale: 1;
+    }
+    .ref-card.plano:hover video,
+    .ref-card.plano:focus-within video { scale: 1; }
+    .sb-titulo {
+      margin: 1.75rem 0 .5rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+    .sb-estado {
+      display: block;
+      font-size: .75rem;
+      font-weight: 700;
+      color: #8a4b00;
+    }
+    .sb-estado.ok { color: #1f6b3a; }
+    .ref-grid.storyboard figcaption strong { display: block; }
+    .ref-grid.storyboard .ref-card.plano > a {
+      display: block;
+      aspect-ratio: 9 / 16;
+      max-height: none;
+    }
+    .ref-grid.storyboard .ref-card.plano > a img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 9 / 16;
+      max-height: none;
+      object-fit: cover;
+      object-position: center;
+    }
+    .ref-card.plano .sb-vazio {
+      aspect-ratio: 9 / 16;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      text-align: center;
+      font-size: .9rem;
+      opacity: .7;
+      border: 1px dashed currentColor;
+    }
+    .ref-card.plano .plano-links a {
+      display: inline;
+      aspect-ratio: auto;
+      background: none;
+    }
+    .char-grid.card-unico { grid-template-columns: minmax(0, 640px); }
+    .char-grid.card-unico img { aspect-ratio: auto; object-fit: contain; }
+    .char-grid.corpo img { aspect-ratio: 3 / 8; object-position: center; }
     .ref-card.portrait a {
       aspect-ratio: 9 / 16;
     }
@@ -852,7 +907,7 @@
 
   <header class="site-top">
     <div class="container-xl py-2">
-      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 2.8 · 24 dez 2026</p>
+      <p class="brand-kicker">Campanha · Novelas verticais · JETOUR · STUDIO PHOTON · Versão 2.9 · 31 dez 2026</p>
       <nav class="navbar navbar-expand-xl px-0 py-1" aria-label="Principal">
         <a class="navbar-brand" href="#canone">Documento mestre</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal" aria-controls="navPrincipal" aria-expanded="false" aria-label="Abrir menu">
@@ -975,6 +1030,72 @@
               <img src="pesquisa/referencias-visuais/ep01-elevador-3d.jpg" width="1280" height="720" alt="Cabine do elevador recriada em 3D, com as sombras das colunas no piso" loading="eager" decoding="async">
             </a>
             <figcaption><strong>Elevador da Infinity, em 3D</strong> · a cabine do Westin recriada na maquete, com tapete cinza e as sombras das colunas no piso</figcaption>
+          </figure>
+        </div>
+
+        <h4 id="ep01-cena-01-plano-01">Cena 1 · O elevador em 3D</h4>
+        <p class="lead-short">A maquete da cabine, com o Magaiver, a câmera e as luzes do Plano 1. Arraste para girar e role para aproximar.</p>
+        <div class="ref-grid">
+          <figure class="ref-card plano" id="card-1101-3d">
+            <model-viewer id="mv-1101" alt="Elevador em 3D com o Magaiver, a câmera e as luzes do Plano 1" camera-controls touch-action="pan-y" camera-orbit="200deg 62deg 5.5m" camera-target="0.1m 1.2m -0.8m" min-camera-orbit="auto auto 0.6m" max-camera-orbit="auto auto 45m" shadow-intensity="0.6" exposure="0.9"></model-viewer>
+            <figcaption><strong>Cena em 3D</strong> · arraste para girar, role para aproximar. Amarelo: câmera. Vermelho: luzes. Verde: leitor dos andares</figcaption>
+          </figure>
+        </div>
+
+        <h4 id="ep01-cena-01-storyboard">Storyboard da Cena 1</h4>
+        <p class="lead-short">Nove planos, cerca de 40 segundos. A crise desce do rosto para a mão, e o punho fechado a leva até a saída do elevador. Dia escuro de tempestade, com uma brecha de sol e sem raio.</p>
+        <h5 class="sb-titulo">Plano 1.1.01 · O rosto · 8 s · quatro momentos</h5>
+        <div class="ref-grid storyboard">
+          <figure class="ref-card plano" id="sb-1101-1">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-1.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-1.jpg" width="1080" height="1920" alt="Magaiver no elevador, queixo baixo e olhar caído, nuvens escuras atrás e luz verde do leitor no rosto" loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.01 · 1 · Preso para dentro</strong> · queixo baixo, olhar caído, boca fechada</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1101-2">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-2.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-2.jpg" width="1080" height="1920" alt="Magaiver no elevador, olhos fechados, testa enrugada e lábios se abrindo, tentando respirar" loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.01 · 2 · Tenta respirar</strong> · fecha os olhos, a testa sobe, o ar não entra</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1101-3">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-3.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-3.jpg" width="1080" height="1920" alt="Magaiver no elevador, olhos molhados, testa muito enrugada, suor nas têmporas e boca entreaberta, com o pânico chegando" loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.01 · 3 · Os olhos abrem</strong> · molhados, olhando para a frente sem ver</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1101-4">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-4.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-storyboard-4.jpg" width="1080" height="1920" alt="Magaiver no elevador, cabeça caída, testa contraída, olhos quase fechados, suor e boca entreaberta, sem ar" loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.01 · 4 · Sem ar</strong> · boca entreaberta, testa franzida, sem alívio</figcaption>
+          </figure>
+        </div>
+        <h5 class="sb-titulo">Planos 1.1.02 a 1.1.09</h5>
+        <div class="ref-grid storyboard">
+          <figure class="ref-card plano" id="sb-1102">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.02-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.02-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.02: A mão direita treme junto à coxa. Ele tenta parar os dedos e não consegue." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.02 · A mão · 3 s</strong>A mão direita treme junto à coxa. Ele tenta parar os dedos e não consegue.<br><em>Quadro:</em> Detalhe, 47 mm.<br><em>Som:</em> Respiração curta, trovão ao longe.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1103">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.03-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.03-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.03: O pulso sobe com o relógio aceso. Ele firma o braço e engole." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.03 · O alerta · 5 s</strong>O pulso sobe com o relógio aceso. Ele firma o braço e engole.<br><em>Quadro:</em> Detalhe, ponto de vista dele, 40 mm.<br><em>Som:</em> Relógio apita: “A reunião dos acionistas começa em dez minutos.”.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1104">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.04-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.04-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.04: São Paulo sob nuvens escuras, com uma brecha de sol. Ele solta o ar e se endireita." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.04 · O horizonte · 5 s</strong>São Paulo sob nuvens escuras, com uma brecha de sol. Ele solta o ar e se endireita.<br><em>Quadro:</em> Por cima do ombro, 29 mm, avanço lento.<br><em>Som:</em> Trovão forte, sem raio na imagem.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1105">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.05-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.05-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.05: Os números do leitor sobem." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.05 · Os andares · 2 s</strong>Os números do leitor sobem.<br><em>Quadro:</em> Detalhe, ponto de vista dele, 58 mm.<br><em>Som:</em> Um bipe por andar.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1106">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.06-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.06-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.06: Seca a testa e bate de leve na parede. No terceiro soco, o punho fica encostado." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.06 · Suor e socos · 5 s</strong>Seca a testa e bate de leve na parede. No terceiro soco, o punho fica encostado.<br><em>Quadro:</em> Plano médio, de lado, 29 mm.<br><em>Som:</em> Três batidas surdas.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1107">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.07-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.07-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.07: Colado à porta, ele trava o maxilar, compõe o rosto e fecha o punho para esconder o tremor." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.07 · A máscara · 4 s</strong>Colado à porta, ele trava o maxilar, compõe o rosto e fecha o punho para esconder o tremor.<br><em>Quadro:</em> Primeiro plano, três quartos, 47 mm.<br><em>Som:</em> O elevador apita e para.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1108">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.08-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.08-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.08: A porta abre e revela Deise com o iPad. Ele não move a cabeça." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.08 · Deise · 4 s</strong>A porta abre e revela Deise com o iPad. Ele não move a cabeça.<br><em>Quadro:</em> Por trás do ombro dele, 29 mm.<br><em>Som:</em> “Seja bem-vindo ao Grupo Atlas Tech.”.</figcaption>
+          </figure>
+          <figure class="ref-card plano" id="sb-1109">
+            <a href="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.09-storyboard.jpg" target="_blank" rel="noopener noreferrer"><img src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.09-storyboard.jpg" width="1080" height="1920" alt="Fotograma do plano 1.1.09: Ele passa por ela sem olhar. Ela recolhe a frase e vai atrás. Liga na cena 2." loading="lazy" decoding="async"></a>
+            <figcaption><span class="sb-estado ok">Aprovado</span><strong>1.1.09 · Ignorada · 4 s</strong>Ele passa por ela sem olhar. Ela recolhe a frase e vai atrás. Liga na cena 2.<br><em>Quadro:</em> Do corredor, 40 mm.<br><em>Som:</em> Passos, trovão abafado.</figcaption>
           </figure>
         </div>
 
@@ -1825,11 +1946,11 @@
         </div>
       </dialog>
       <h4 id="magaiver">2. Magaiver · protagonista</h4>
-      <p class="lead-short">CEO de tecnologia em burnout. Terno preto, camisa listrada clara e gravata preta. Cabelo cacheado e barba. Clique para ver frente e costas e os bustos.</p>
+      <p class="lead-short">CEO de tecnologia em burnout. Terno preto, camisa listrada clara e gravata preta. Cabelo cacheado e barba. Clique para ver o card: três planos de rosto, corpo de frente e corpo de costas.</p>
       <div class="ref-grid wide">
         <button type="button" class="loc-card char" command="show-modal" commandfor="loc-magaiver" id="card-loc-magaiver">
           <img src="PERSONAGENS/MAGAIVER/painel/magaiver-busto-frente.jpg" width="768" height="1024" alt="" loading="lazy" decoding="async">
-          <span><strong>Magaiver</strong>4 imagens · frente e costas e três bustos</span>
+          <span><strong>Magaiver</strong>Card · três rostos, corpo de frente e de costas</span>
         </button>
       </div>
       <dialog id="loc-magaiver" class="loc-gallery" aria-labelledby="loc-magaiver-title" closedby="any">
@@ -1838,12 +1959,24 @@
           <form method="dialog"><button type="submit" autofocus>Fechar</button></form>
         </div>
         <div class="loc-photos">
-            <h2 class="char-group">Corpo inteiro</h2>
-            <p class="char-lead">Terno preto, fundo cinza. Frente e costas na mesma chapa.</p>
-            <div class="char-grid sheet">
+            <h2 class="char-group">Card</h2>
+            <p class="char-lead">Uma chapa só: os três planos de rosto e o corpo inteiro, de frente e de costas.</p>
+            <div class="char-grid card-unico">
               <figure>
-                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-corpo-frente-costas.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-corpo-frente-costas.jpg" width="768" height="1024" alt="Magaiver de frente e de costas, corpo inteiro, de terno preto" loading="lazy" decoding="async"></a>
-                <figcaption>Frente e costas</figcaption>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-card.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-card.jpg" width="2720" height="3407" alt="Card do Magaiver: três planos de rosto, corpo inteiro de frente e de costas" loading="lazy" decoding="async"></a>
+                <figcaption>Card do Magaiver</figcaption>
+              </figure>
+            </div>
+            <h2 class="char-group">Corpo inteiro</h2>
+            <p class="char-lead">Terno preto, camisa listrada clara e gravata preta.</p>
+            <div class="char-grid corpo">
+              <figure>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-listrada-corpo-frente.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-listrada-corpo-frente.jpg" width="876" height="2336" alt="Magaiver de frente, corpo inteiro" loading="lazy" decoding="async"></a>
+                <figcaption>Frente</figcaption>
+              </figure>
+              <figure>
+                <a href="PERSONAGENS/MAGAIVER/painel/magaiver-listrada-corpo-costas.jpg" target="_blank" rel="noopener noreferrer"><img src="PERSONAGENS/MAGAIVER/painel/magaiver-listrada-corpo-costas.jpg" width="876" height="2336" alt="Magaiver de costas, corpo inteiro" loading="lazy" decoding="async"></a>
+                <figcaption>Costas</figcaption>
               </figure>
             </div>
             <h2 class="char-group">Busto</h2>
@@ -2461,8 +2594,8 @@
     <section id="onde">
       <h2>Onde está</h2>
       <ul>
-        <li><strong>Esta é a versão 2.8, de 24 dez 2026.</strong> O Episódio 01 segue o roteiro tratamento 04, confirmado, e a escaleta 1.3.</li>
-        <li><strong>Documento mestre canônico: versão 2.8, de 24 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
+        <li><strong>Esta é a versão 2.9, de 31 dez 2026.</strong> Entram o card do Magaiver, a cena do elevador em 3D e o storyboard da Cena 1. O Episódio 01 segue o roteiro tratamento 04, confirmado, e a escaleta 1.3.</li>
+        <li><strong>Documento mestre canônico: versão 2.9, de 31 dez 2026.</strong> Vale só o que está no <a href="https://thetbeck.github.io/jetour-novela-vertical/documento-mestre.html" target="_blank" rel="noopener noreferrer">link do GitHub Pages</a>, o link da equipe. Qualquer outra cópia foi substituída por esta.</li>
         <li>Pasta de trabalho: <code>TheAgency Studio Photon\clients\jetour\Novela Vertical JETOUR</code></li>
         <li>Pesquisa e dossiês: <code>pesquisa/</code> · imagens em <code>pesquisa/referencias-visuais/</code> (<a href="pesquisa/referencias-visuais/manifesto-referencias.json" target="_blank" rel="noopener noreferrer">manifesto</a>)</li>
         <li>Coordenadas e KML: <a href="pesquisa/geo/LINKS-MAPS-EARTH.md" target="_blank" rel="noopener noreferrer">pesquisa/geo</a></li>
@@ -2476,6 +2609,12 @@
     </section>
 
     <section id="mudancas">
+      <h2>O que mudou na versão 2.9</h2>
+      <ul>
+        <li><strong>Magaiver:</strong> ganhou um card com três planos de rosto, corpo inteiro de frente e de costas. <a href="#magaiver">Ver o Magaiver</a></li>
+        <li><strong>Cena 1.1.01:</strong> o primeiro plano do elevador entra como cena em 3D, para girar e aproximar. <a href="#ep01-cena-01-plano-01">Ver a cena em 3D</a></li>
+        <li><strong>Storyboard da Cena 1:</strong> nove planos, em doze fotogramas aprovados. <a href="#ep01-cena-01-storyboard">Ver o storyboard</a></li>
+      </ul>
       <h2>O que mudou na versão 2.8</h2>
       <ul>
         <li><strong>Roteiro do Episódio 01, tratamento 04:</strong> confirmado pela direção, substitui os anteriores. <a href="#roteiros-ep01">Ler o roteiro</a></li>
@@ -2762,6 +2901,14 @@
         });
       });
     })();
+  </script>
+  <script defer src="06%20BLOCKOUT%203D/cenas/cena-01/dmc/JETOUR-1.1.01-3d.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.1.0/dist/model-viewer-umd.min.js" integrity="sha384-3zI43JWQZiE/jD030jK0y6soJHDh9Y/e9OUAijZ+d3hqElQEOd2v5OYTSHdwy9/g" crossorigin="anonymous"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var mv = document.getElementById("mv-1101");
+      if (mv && window.CENA_1_1_01) mv.setAttribute("src", window.CENA_1_1_01);
+    });
   </script>
   <script src="revisao/resumo.js?v=2"></script>
   <script src="revisao/painel.js?v=21"></script>
